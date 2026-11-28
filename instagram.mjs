@@ -185,6 +185,9 @@ const storyCss = css.replace(`html, body { width: 1080px; height: ${H}px; }`, "h
 .story .tap p { font: 600 34px/1.3 Inter; color: rgb(243 241 230 / .85); }
 .story .tap strong { display: block; font: 400 64px/1.1 "Lilita One"; color: #ddd65c; margin-top: 10px; }
 .story .tap .arrow { font-size: 64px; color: #e35fb8; margin-top: 8px; line-height: 1; }
+.tight .story h1 { font-size: 96px; } .tight .story .hero { height: 360px; margin-top: 30px; }
+.tight .story .hl { margin-top: 32px; gap: 14px; } .tight .story .hl li { font-size: 31px; }
+.tight .story .sub { font-size: 34px; }
 `;
 const highlights = r.pros.slice(0, 3).map((x) => shortItem(x).replace(/\s+—.*$/, ""));
 const storyPage = (tap, extraCss = "") => `<!doctype html><html><head><meta charset="utf-8"><style>${storyCss}${extraCss}</style></head><body><div class="story">
@@ -232,10 +235,12 @@ await p.setViewportSize({ width: 1080, height: 1920 });
 for (const [file, html] of [["story.jpg", storyHtml], ["whatsapp-status.jpg", waHtml]]) {
   await p.setContent(html, { waitUntil: "networkidle" });
   await p.evaluate(() => document.fonts.ready);
-  const over = await p.evaluate(() => {
+  const check = () => p.evaluate(() => {
     const tap = document.querySelector(".tap").getBoundingClientRect().top;
     return [...document.querySelectorAll(".story > *:not(.tap):not(.glow)")].some((c) => c.getBoundingClientRect().bottom > tap - 10);
   });
+  let over = await check();
+  if (over) { await p.evaluate(() => document.body.classList.add("tight")); over = await check(); }
   if (over) console.warn(`⚠ ${file}: konten terlalu panjang — persingkat kelebihan atau judul.`);
   await p.screenshot({ path: join(OUT, file), type: "jpeg", quality: 85 });
 }

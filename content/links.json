@@ -21,6 +21,10 @@
       "target": "/review/kartu-kredit-bca-krisflyer-visa-signature/"
     },
     {
+      "code": "bca-kki",
+      "target": "/review/kartu-kredit-bca-kki/"
+    },
+    {
       "code": "bca-jcb-vs-batik",
       "target": "/bandingkan/?p=kartu-kredit-bca-jcb-black,kartu-kredit-bca-card-platinum-batik"
     },
