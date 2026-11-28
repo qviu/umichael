@@ -46,7 +46,7 @@ img { max-width: 100%; }
 code { background: var(--surface-2); padding: 1px 6px; border-radius: 6px; font-size: .9em; }
 
 /* header */
-.site-header { background: var(--forest); border-bottom: 3px solid var(--lime); position: sticky; top: 0; z-index: 5; }
+.site-header { background: var(--forest); border-bottom: 3px solid var(--pink); position: sticky; top: 0; z-index: 5; }
 .header-row { display: flex; align-items: center; gap: 16px; height: 64px; }
 .logo { font: 400 1.7rem/1 "Lilita One", var(--font); color: var(--lime); text-decoration: none; letter-spacing: .01em; }
 .logo .tld { color: var(--on-forest); }
@@ -165,7 +165,7 @@ code { background: var(--surface-2); padding: 1px 6px; border-radius: 6px; font-
 .method li { margin: 8px 0; }
 
 /* footer */
-.site-footer { margin-top: 48px; border-top: 3px solid var(--lime); background: var(--forest); color: var(--on-forest); padding: 36px 0 20px; }
+.site-footer { margin-top: 48px; border-top: 3px solid var(--pink); background: var(--forest); color: var(--on-forest); padding: 36px 0 20px; }
 .footer-grid { display: grid; grid-template-columns: minmax(200px, 1.6fr) repeat(auto-fit, minmax(130px, 1fr)); gap: 24px; }
 .footer-grid h3 { font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; color: var(--lime); margin: 0 0 10px; }
 .footer-grid a:not(.logo) { display: block; color: var(--on-forest); text-decoration: none; padding: 3px 0; font-size: .95rem; }
