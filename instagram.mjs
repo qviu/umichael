@@ -104,7 +104,7 @@ h2 { font: 400 92px/1.05 "Lilita One"; color: #ddd65c; margin-top: 22px; }
 .glow { position: absolute; width: 700px; height: 700px; border-radius: 50%; right: -260px; top: -260px; background: #ddd65c; opacity: .07; }
 `;
 
-const top = (label) => `<div class="glow"></div><div class="top"><div class="logo">michael<b>.</b><i>asia</i></div><div class="pill">${label}</div></div>`;
+const top = (label) => `<div class="glow"></div><div class="top"><div class="logo">michael<i>asia</i></div><div class="pill">${label}</div></div>`;
 const foot = (n) => `<div class="foot"><span>@michaelasia</span><div class="dots">${Array.from({ length: TOTAL }, (_, i) => `<i class="${i + 1 === n ? "on" : ""}"></i>`).join("")}</div><span class="swipe">${n < TOTAL ? "Geser →" : "Simpan 🔖"}</span></div>`;
 const page = (body) => `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body class="${PORTRAIT ? "" : "sq"}"><div class="slide">${body}</div></body></html>`;
 const shortItem = (t) => esc(t.replace(/\s*\(.*?\)\s*/g, " ").replace(/\s+—\s+.*/, "").trim());
@@ -188,7 +188,7 @@ const storyCss = css.replace(`html, body { width: 1080px; height: ${H}px; }`, "h
 const highlights = r.pros.slice(0, 3).map((x) => shortItem(x).replace(/\s+—.*$/, ""));
 const storyPage = (tap, extraCss = "") => `<!doctype html><html><head><meta charset="utf-8"><style>${storyCss}${extraCss}</style></head><body><div class="story">
   <div class="glow"></div>
-  <div class="top"><div class="logo">michael<b>.</b><i>asia</i></div><div class="pill">Review baru</div></div>
+  <div class="top"><div class="logo">michael<i>asia</i></div><div class="pill">Review baru</div></div>
   <div class="eyebrow">${cat.icon} ${esc(cat.name)}</div>
   <h1>${esc(r.product)}</h1>
   ${img ? `<div class="hero"><img src="${img}"></div>` : `<p class="sub">${esc(r.summary)}</p>`}

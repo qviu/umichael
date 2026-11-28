@@ -98,7 +98,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script
 <a class="skip" href="#main">Lewati ke konten</a>
 <header class="site-header">
   <div class="wrap header-row">
-    <a class="logo" href="/">michael<span class="dot">.</span><span class="tld">asia</span></a>
+    <a class="logo" href="/">michael<span class="tld">asia</span></a>
     <form class="search" action="/cari/" role="search">
       <input type="search" name="q" placeholder="Cari review…" aria-label="Cari review">
     </form>
@@ -113,7 +113,7 @@ ${body}
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div>
-      <a class="logo" href="/">michael<span class="dot">.</span><span class="tld">asia</span></a>
+      <a class="logo" href="/">michael<span class="tld">asia</span></a>
       <p>${esc(site.tagline)}</p>
     </div>
     <div>

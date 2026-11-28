@@ -49,7 +49,6 @@ code { background: var(--surface-2); padding: 1px 6px; border-radius: 6px; font-
 .site-header { background: var(--forest); border-bottom: 3px solid var(--lime); position: sticky; top: 0; z-index: 5; }
 .header-row { display: flex; align-items: center; gap: 16px; height: 64px; }
 .logo { font: 400 1.7rem/1 "Lilita One", var(--font); color: var(--lime); text-decoration: none; letter-spacing: .01em; }
-.logo .dot { color: var(--pink); }
 .logo .tld { color: var(--on-forest); }
 .search { margin-left: auto; flex: 0 1 280px; }
 .search input { background: rgb(255 255 255 / .1) !important; border-color: rgb(255 255 255 / .2) !important; color: var(--on-forest) !important; }

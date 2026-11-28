@@ -69,7 +69,7 @@ ${extra}
   @keyframes d { 0% { content: ""; } 25% { content: "."; } 50% { content: ".."; } 75% { content: "..."; } }
 </style>
 </head>`;
-const logo = `<a class="logo" href="${site.url}">michael<b>.</b><i>asia</i></a><div class="line"></div>`;
+const logo = `<a class="logo" href="${site.url}">michael<i>asia</i></a><div class="line"></div>`;
 
 const redirectPage = (url, title) => `${head(`${title} — ${site.name}`,
   `<link rel="canonical" href="${esc(url)}">
