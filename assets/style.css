@@ -311,3 +311,15 @@ body.has-tray { padding-bottom: 76px; }
 .promo-code code { font: 700 1.35rem/1 ui-monospace, SFMono-Regular, Menlo, monospace; background: none; color: var(--lime); padding: 0; letter-spacing: .04em; }
 .promo-copy { margin-left: auto; font: 600 .9rem var(--font); background: transparent; color: var(--on-forest); border: 1.5px solid rgb(255 255 255 / .4); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
 .promo-disc { font-size: .8rem; opacity: .7; margin-bottom: 0 !important; }
+
+/* ---------- kontak marketing ---------- */
+.contacts { margin: 26px 0; }
+.contacts h2 { font: 600 1.3rem/1.3 var(--serif); margin: 0 0 12px; }
+.contact-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+.contact { display: flex; align-items: center; gap: 14px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; }
+.contact-avatar { flex: none; width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; background: var(--forest); color: var(--lime); font: 400 1.4rem/1 "Lilita One", var(--font); }
+.contact-info { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.contact-info span { color: var(--muted); font-size: .9rem; }
+.contact-info small { color: var(--muted); font-size: .8rem; }
+.btn-wa { background: #1fa855; color: #fff; flex: none; }
+.contacts-disc { font-size: .82rem; color: var(--muted); margin-top: 10px; }

@@ -5,7 +5,9 @@
       "name": "Kartu Kredit",
       "icon": "💳",
       "group": "Keuangan",
-      "intro": "Bandingkan iuran tahunan, bunga, cashback, dan poin reward sebelum memilih kartu kredit."
+      "intro": "Bandingkan iuran tahunan, bunga, cashback, dan poin reward sebelum memilih kartu kredit.",
+      "contactsTitle": "Ingin mengajukan kartu kredit? Hubungi marketing",
+      "contacts": []
     },
     {
       "slug": "reksa-dana",
