@@ -17,6 +17,10 @@
       "target": "/review/kartu-kredit-bca-blibli-tiket-mastercard/"
     },
     {
+      "code": "bca-krisflyer",
+      "target": "/review/kartu-kredit-bca-krisflyer-visa-signature/"
+    },
+    {
       "code": "bca-jcb-vs-batik",
       "target": "/bandingkan/?p=kartu-kredit-bca-jcb-black,kartu-kredit-bca-card-platinum-batik"
     },
