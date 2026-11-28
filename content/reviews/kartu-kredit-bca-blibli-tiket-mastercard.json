@@ -3,7 +3,7 @@
   "product": "BCA Blibli Tiket Mastercard",
   "category": "kartu-kredit",
   "date": "2026-11-28",
-  "price": "Iuran tahunan Rp125.000",
+  "price": "Iuran tahunan Rp125.000 (gratis tahun pertama)",
   "image": "",
   "imageCaption": "",
   "summary": "Kartu gabungan pengganti BCA Blibli dan BCA tiket.com. Reward 1% berupa Blibli Tiket Points di Blibli, tiket.com, dan toko mitra, plus welcome bonus besar. Paling menguntungkan bagi yang sering belanja dan pesan tiket di ekosistem Blibli Tiket.",
@@ -14,7 +14,7 @@
     },
     {
       "label": "Iuran tahunan",
-      "value": "Rp125.000 (kartu tambahan Rp100.000) — cek ketentuan terbaru"
+      "value": "Gratis tahun pertama, lalu Rp125.000 (kartu tambahan Rp100.000)"
     },
     {
       "label": "Cashback",
@@ -53,7 +53,7 @@
     "Reward 1% di Blibli, tiket.com, Blibli & Hello Store, Ranch Market, dan Farmers Market",
     "Satu kartu untuk dua platform — tidak perlu dua kartu terpisah lagi",
     "Welcome bonus besar untuk nasabah baru",
-    "Iuran tahunan rendah dan syarat ringan",
+    "Iuran gratis tahun pertama, lalu hanya Rp125.000 per tahun",
     "Jaringan Mastercard, diterima luas di dalam dan luar negeri"
   ],
   "cons": [
@@ -62,9 +62,9 @@
     "Poin hanya bisa dipakai di ekosistem Blibli Tiket",
     "Tidak ada akses lounge bandara"
   ],
-  "body": "## Sekilas BCA Blibli Tiket Mastercard\n\nBCA Blibli Tiket Mastercard adalah kartu kredit co-branding BCA dengan ekosistem Blibli Tiket yang diluncurkan di BCA Expo 2026 dengan konsep *One Card More Rewards*. Kartu ini menggabungkan dua kartu sebelumnya — BCA Blibli Mastercard dan BCA tiket.com Mastercard — sehingga benefit yang dulu terpisah kini bisa dinikmati dengan satu kartu.\n\nPemegang kartu lama tidak perlu khawatir: kartu dengan desain lama tetap bisa dipakai hingga tanggal kedaluwarsa yang tertera.\n\n## Reward: Blibli Tiket Points\n\nReward diberikan dalam bentuk **Blibli Tiket Points**:\n\n- **1%** untuk transaksi di Blibli, tiket.com, toko offline Blibli & Hello Store, Ranch Market, dan Farmers Market\n- sekitar **0,25%** untuk transaksi di merchant lain\n\nPoin bisa dipakai lintas platform di ekosistem Blibli Tiket — Blibli, tiket.com, Ranch Market, Farmers Market, Dekoruma, dan lainnya — dan **berlaku 1 tahun**. Jadi kartu ini paling cocok untuk Anda yang memang rutin belanja di Blibli atau memesan hotel dan tiket pesawat lewat tiket.com.\n\n## Welcome bonus\n\nUntuk nasabah baru, BCA menawarkan welcome bonus yang cukup besar: 600.000 Blibli Tiket Points setelah belanja Rp3 juta di tiket.com dalam 90 hari sejak kartu disetujui, plus e-voucher Blibli untuk pengajuan lewat Blibli.com. Total benefit sambutan disebut mencapai sekitar Rp1,8 juta. Syarat dan periode promo bisa berubah, jadi cek halaman resmi sebelum mengajukan.\n\n## Biaya dan syarat\n\nIuran tahunan kartu co-branding ini Rp125.000 untuk kartu utama dan Rp100.000 untuk kartu tambahan; beberapa sumber menyebut iuran tahun pertama gratis. Limit minimum kartu utama Rp3 juta dan kartu tambahan Rp1 juta (berlaku sejak 4 Juni 2026), dengan syarat penghasilan sekitar Rp3 juta per bulan. Masa berlaku kartu kredit BCA kini 7 tahun.\n\n## Bagaimana dengan pemegang kartu lama?\n\nSejak 1 Mei 2026, BCA sudah menyesuaikan benefit kartu BCA Blibli Mastercard dan BCA tiket.com Mastercard versi lama. Kalau Anda masih memegang kartu lama, bandingkan benefitnya dengan kartu gabungan ini dan tanyakan ke Halo BCA soal opsi penggantian.\n\n## Cocok untuk siapa?\n\nCocok untuk pelanggan setia Blibli dan tiket.com, serta yang sering belanja di Ranch Market atau Farmers Market. Kurang cocok kalau sebagian besar belanja Anda di luar ekosistem tersebut — reward 0,25% tergolong kecil, dan poinnya hanya bisa dipakai di ekosistem Blibli Tiket.",
+  "body": "## Sekilas BCA Blibli Tiket Mastercard\n\nBCA Blibli Tiket Mastercard adalah kartu kredit co-branding BCA dengan ekosistem Blibli Tiket yang diluncurkan di BCA Expo 2026 dengan konsep *One Card More Rewards*. Kartu ini menggabungkan dua kartu sebelumnya — BCA Blibli Mastercard dan BCA tiket.com Mastercard — sehingga benefit yang dulu terpisah kini bisa dinikmati dengan satu kartu.\n\nPemegang kartu lama tidak perlu khawatir: kartu dengan desain lama tetap bisa dipakai hingga tanggal kedaluwarsa yang tertera.\n\n## Reward: Blibli Tiket Points\n\nReward diberikan dalam bentuk **Blibli Tiket Points**:\n\n- **1%** untuk transaksi di Blibli, tiket.com, toko offline Blibli & Hello Store, Ranch Market, dan Farmers Market\n- sekitar **0,25%** untuk transaksi di merchant lain\n\nPoin bisa dipakai lintas platform di ekosistem Blibli Tiket — Blibli, tiket.com, Ranch Market, Farmers Market, Dekoruma, dan lainnya — dan **berlaku 1 tahun**. Jadi kartu ini paling cocok untuk Anda yang memang rutin belanja di Blibli atau memesan hotel dan tiket pesawat lewat tiket.com.\n\n## Welcome bonus\n\nUntuk nasabah baru, BCA menawarkan welcome bonus yang cukup besar: 600.000 Blibli Tiket Points setelah belanja Rp3 juta di tiket.com dalam 90 hari sejak kartu disetujui, plus e-voucher Blibli untuk pengajuan lewat Blibli.com. Total benefit sambutan disebut mencapai sekitar Rp1,8 juta. Syarat dan periode promo bisa berubah, jadi cek halaman resmi sebelum mengajukan.\n\n## Biaya dan syarat\n\nIuran tahunan **gratis di tahun pertama**. Mulai tahun kedua, iurannya Rp125.000 untuk kartu utama dan Rp100.000 untuk kartu tambahan. Limit minimum kartu utama Rp3 juta dan kartu tambahan Rp1 juta (berlaku sejak 4 Juni 2026), dengan syarat penghasilan sekitar Rp3 juta per bulan. Masa berlaku kartu kredit BCA kini 7 tahun.\n\n## Bagaimana dengan pemegang kartu lama?\n\nSejak 1 Mei 2026, BCA sudah menyesuaikan benefit kartu BCA Blibli Mastercard dan BCA tiket.com Mastercard versi lama. Kalau Anda masih memegang kartu lama, bandingkan benefitnya dengan kartu gabungan ini dan tanyakan ke Halo BCA soal opsi penggantian.\n\n## Cocok untuk siapa?\n\nCocok untuk pelanggan setia Blibli dan tiket.com, serta yang sering belanja di Ranch Market atau Farmers Market. Kurang cocok kalau sebagian besar belanja Anda di luar ekosistem tersebut — reward 0,25% tergolong kecil, dan poinnya hanya bisa dipakai di ekosistem Blibli Tiket.",
   "gallery": [],
-  "verdict": "BCA Blibli Tiket Mastercard adalah pilihan tepat bagi pengguna aktif Blibli dan tiket.com: reward 1% di ekosistemnya, welcome bonus besar, dan iuran ringan. Di luar ekosistem, rewardnya biasa saja — jadikan kartu ini kartu khusus belanja online dan perjalanan Anda.",
+  "verdict": "BCA Blibli Tiket Mastercard adalah pilihan tepat bagi pengguna aktif Blibli dan tiket.com: reward 1% di ekosistemnya, welcome bonus besar, serta iuran gratis di tahun pertama. Di luar ekosistem, rewardnya biasa saja — jadikan kartu ini kartu khusus belanja online dan perjalanan Anda.",
   "checked": "November 2026",
   "sources": [
     {
