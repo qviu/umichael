@@ -1,0 +1,13 @@
+{
+  "name": "michael-asia",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Situs info & review produk Michael.asia + pemendek link michaelasia.com",
+  "scripts": {
+    "build": "node build.mjs && node build-short.mjs",
+    "serve": "node serve.mjs",
+    "serve:short": "DIST=dist-short PORT=8081 node serve.mjs",
+    "dev": "npm run build && node serve.mjs"
+  }
+}

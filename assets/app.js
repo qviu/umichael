@@ -1,0 +1,235 @@
+// Menu mobile
+const btn = document.querySelector(".menu-btn");
+const nav = document.getElementById("nav");
+btn?.addEventListener("click", () => {
+  const open = nav.classList.toggle("open");
+  btn.setAttribute("aria-expanded", open);
+});
+
+// Halaman pencarian
+const results = document.getElementById("results");
+if (results) {
+  const input = document.getElementById("q");
+  const status = document.getElementById("search-status");
+  const q = new URLSearchParams(location.search).get("q") || "";
+  input.value = q;
+  const esc = (s = "") => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+
+  fetch("/search.json").then((r) => r.json()).then((items) => {
+    const run = (query) => {
+      const terms = norm(query).split(/\s+/).filter(Boolean);
+      if (!terms.length) { results.innerHTML = ""; status.textContent = "Ketik kata kunci untuk mencari."; return; }
+      const hits = items
+        .map((it) => {
+          const title = norm(it.t), hay = norm(`${it.t} ${it.s} ${it.c} ${it.k}`);
+          if (!terms.every((t) => hay.includes(t))) return null;
+          return { it, score: terms.filter((t) => title.includes(t)).length };
+        })
+        .filter(Boolean)
+        .sort((a, b) => b.score - a.score);
+      status.textContent = hits.length ? `${hits.length} hasil untuk “${query}”` : `Tidak ada hasil untuk “${query}”.`;
+      results.innerHTML = hits.map(({ it }) => `
+<article class="card"><a class="card-link" href="${it.u}">
+  <div class="card-top"><span class="chip">${it.i} ${esc(it.c)}</span></div>
+  <h3>${esc(it.t)}</h3><p>${esc(it.s)}</p>
+  ${it.r ? `<div class="card-meta"><span class="stars" aria-label="Rating ${it.r} dari 5"><span class="stars-fill" style="width:${it.r / 5 * 100}%"></span></span><b class="score">${it.r.toFixed(1)}</b><span class="price">${esc(it.p)}</span></div>` : ""}
+</a></article>`).join("");
+    };
+    run(q);
+    input.addEventListener("input", () => {
+      run(input.value);
+      history.replaceState(null, "", input.value ? `?q=${encodeURIComponent(input.value)}` : location.pathname);
+    });
+  }).catch(() => { status.textContent = "Pencarian tidak dapat dimuat."; });
+}
+
+// ================= Bandingkan =================
+const CMP_KEY = "michael-cmp", CMP_MAX = 4;
+const escH = (s = "") => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const cmpLoad = () => { try { return JSON.parse(localStorage.getItem(CMP_KEY)) || []; } catch { return []; } };
+const cmpSave = (l) => { try { localStorage.setItem(CMP_KEY, JSON.stringify(l)); } catch {} };
+let cmpSel = cmpLoad(); // [{s: slug, c: kategori, n: nama}]
+
+function cmpToast(msg) {
+  let t = document.querySelector(".cmp-toast");
+  if (!t) { t = document.createElement("div"); t.className = "cmp-toast"; t.setAttribute("role", "status"); document.body.append(t); }
+  t.textContent = msg; t.classList.add("show");
+  clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 2600);
+}
+
+function cmpToggle({ s, c, n }) {
+  if (cmpSel.some((x) => x.s === s)) cmpSel = cmpSel.filter((x) => x.s !== s);
+  else if (cmpSel.length && cmpSel[0].c !== c) {
+    if (!confirm("Produk ini dari kategori lain. Mulai perbandingan baru?")) return;
+    cmpSel = [{ s, c, n }];
+  } else if (cmpSel.length >= CMP_MAX) return cmpToast(`Maksimal ${CMP_MAX} produk. Hapus salah satu dulu.`);
+  else cmpSel.push({ s, c, n });
+  cmpSave(cmpSel); cmpRender();
+}
+
+function cmpRender() {
+  document.querySelectorAll(".cmp-btn").forEach((b) => {
+    const on = cmpSel.some((x) => x.s === b.dataset.slug);
+    b.setAttribute("aria-pressed", on);
+    b.textContent = on ? "✓ Dibandingkan" : "+ Bandingkan";
+  });
+  const tray = document.getElementById("cmp-tray");
+  if (!tray || document.getElementById("cmp-app")) return;
+  tray.hidden = !cmpSel.length;
+  document.body.classList.toggle("has-tray", cmpSel.length > 0);
+  tray.innerHTML = `<div class="wrap cmp-tray-row">
+    <div class="cmp-tray-items">${cmpSel.map((x) => `<span class="cmp-chip">${escH(x.n)}<button type="button" data-rm="${x.s}" aria-label="Hapus ${escH(x.n)}">×</button></span>`).join("")}
+      ${cmpSel.length < 2 ? `<span class="cmp-hint">Pilih ${2 - cmpSel.length} produk lagi</span>` : ""}</div>
+    <div class="cmp-tray-actions">
+      <button type="button" class="cmp-clear">Hapus</button>
+      <a class="btn btn-sm${cmpSel.length < 2 ? " is-disabled" : ""}" href="/bandingkan/?p=${cmpSel.map((x) => x.s).join(",")}"${cmpSel.length < 2 ? ' aria-disabled="true" tabindex="-1"' : ""}>Bandingkan (${cmpSel.length})</a>
+    </div></div>`;
+}
+
+document.addEventListener("click", (e) => {
+  const b = e.target.closest(".cmp-btn");
+  if (b) return cmpToggle({ s: b.dataset.slug, c: b.dataset.cat, n: b.dataset.name });
+  const rm = e.target.closest("[data-rm]");
+  if (rm && rm.closest("#cmp-tray")) { cmpSel = cmpSel.filter((x) => x.s !== rm.dataset.rm); cmpSave(cmpSel); return cmpRender(); }
+  if (e.target.closest(".cmp-clear")) { cmpSel = []; cmpSave(cmpSel); cmpRender(); }
+});
+cmpRender();
+
+// ---------- halaman /bandingkan/ ----------
+const app = document.getElementById("cmp-app");
+if (app) {
+  fetch("/compare.json").then((r) => r.json()).then(({ categories, products }) => {
+    const bySlug = Object.fromEntries(products.map((p) => [p.slug, p]));
+    const catOf = Object.fromEntries(categories.map((c) => [c.slug, c]));
+    const fromUrl = (new URLSearchParams(location.search).get("p") || "").split(",").filter((s) => bySlug[s]);
+    let list = (fromUrl.length ? fromUrl : cmpSel.map((x) => x.s).filter((s) => bySlug[s])).slice(0, CMP_MAX);
+    let onlyDiff = false;
+    const star = (r) => `<span class="stars" role="img" aria-label="Rating ${r} dari 5"><span class="stars-fill" style="width:${r / 5 * 100}%"></span></span>`;
+
+    const sync = () => {
+      cmpSel = list.map((s) => ({ s, c: bySlug[s].cat, n: bySlug[s].name })); cmpSave(cmpSel);
+      history.replaceState(null, "", list.length ? `?p=${list.join(",")}` : location.pathname);
+    };
+
+    const picker = (cat) => {
+      const opts = products.filter((p) => (!cat || p.cat === cat) && !list.includes(p.slug));
+      if (!opts.length || list.length >= CMP_MAX) return "";
+      const groups = cat ? [catOf[cat]] : categories;
+      return `<label class="cmp-add"><span>+ Tambah produk</span><select id="cmp-select"><option value="">Pilih…</option>${groups.map((c) => {
+        const o = opts.filter((p) => p.cat === c.slug);
+        return o.length ? `<optgroup label="${escH(c.name)}">${o.map((p) => `<option value="${p.slug}">${escH(p.name)}</option>`).join("")}</optgroup>` : "";
+      }).join("")}</select></label>`;
+    };
+
+    const render = () => {
+      const items = list.map((s) => bySlug[s]);
+      const cat = items[0]?.cat;
+      if (items.length < 2) {
+        app.innerHTML = `<div class="cmp-empty">
+          <p>${items.length ? `Anda memilih <strong>${escH(items[0].name)}</strong>. Tambahkan minimal satu produk lagi.` : "Belum ada produk yang dipilih. Pilih dari daftar di bawah, atau klik <strong>+ Bandingkan</strong> di kartu produk mana pun."}</p>
+          ${picker(cat)}
+          <div class="cmp-cats">${categories.filter((c) => products.filter((p) => p.cat === c.slug).length >= 2).map((c) => {
+            const s = products.filter((p) => p.cat === c.slug).slice(0, CMP_MAX).map((p) => p.slug).join(",");
+            return `<a class="tile" href="?p=${s}"><span class="tile-icon">${c.icon}</span><span class="tile-name">Bandingkan ${escH(c.name)}</span></a>`;
+          }).join("")}</div></div>`;
+        return bind();
+      }
+      const best = Math.max(...items.map((p) => p.rating));
+      const mixed = items.some((p) => p.cat !== cat);
+      const keys = [...new Set(items.flatMap((p) => Object.keys(p.specs)))];
+      const same = (vals) => vals.every((v) => v === vals[0]);
+      const row = (label, vals, html = (v) => escH(v ?? "—"), always = false) => {
+        if (onlyDiff && !always && same(vals.map((v) => JSON.stringify(v ?? "—")))) return "";
+        return `<tr><th scope="row">${label}</th>${vals.map((v) => `<td>${html(v)}</td>`).join("")}</tr>`;
+      };
+      const ul = (a) => `<ul>${a.map((x) => `<li>${escH(x)}</li>`).join("")}</ul>`;
+      app.innerHTML = `
+        ${mixed ? `<p class="note">Produk yang dipilih berasal dari kategori berbeda, jadi sebagian baris mungkin tidak sebanding.</p>` : ""}
+        <div class="cmp-toolbar">
+          ${picker(mixed ? null : cat)}
+          <label class="cmp-toggle"><input type="checkbox" id="cmp-diff"${onlyDiff ? " checked" : ""}> Tampilkan perbedaan saja</label>
+          <button type="button" class="btn btn-sm btn-ghost" id="cmp-share">🔗 Salin link</button>
+        </div>
+        <div class="table-scroll cmp-scroll"><table class="cmp-table" style="--cols:${items.length}">
+          <thead><tr><th scope="col" class="cmp-corner">${catOf[cat] ? `${catOf[cat].icon} ${escH(catOf[cat].name)}` : ""}</th>${items.map((p) => `
+            <th scope="col"><div class="cmp-head">
+              <button type="button" class="cmp-x" data-x="${p.slug}" aria-label="Keluarkan ${escH(p.name)}">×</button>
+              ${p.rating === best ? `<span class="badge badge-best">Skor tertinggi</span>` : ""}
+              ${p.sample ? `<span class="badge badge-sample">Contoh</span>` : ""}
+              ${p.img ? `<img class="cmp-img" src="${p.img}" alt="" loading="lazy">` : ""}
+              <a class="cmp-name" href="/review/${p.slug}/">${escH(p.name)}</a>
+              <div class="cmp-score">${star(p.rating)} <b>${p.rating.toFixed(1)}</b></div>
+              <div class="cmp-price">${escH(p.price)}</div>
+            </div></th>`).join("")}</tr></thead>
+          <tbody>
+            ${row("Ringkasan", items.map((p) => p.summary), escH, true)}
+            ${keys.map((k) => row(escH(k), items.map((p) => p.specs[k]))).join("")}
+            ${row("👍 Kelebihan", items.map((p) => p.pros), ul, true)}
+            ${row("👎 Kekurangan", items.map((p) => p.cons), ul, true)}
+            ${row("Kesimpulan", items.map((p) => p.verdict), escH, true)}
+            <tr><th scope="row"></th>${items.map((p) => `<td><a class="btn btn-sm" href="/review/${p.slug}/">Baca review →</a></td>`).join("")}</tr>
+          </tbody>
+        </table></div>
+        ${items.some((p) => catOf[p.cat]?.finance) ? `<aside class="note"><strong>Penting:</strong> perbandingan ini bersifat edukasi, bukan rekomendasi. Biaya, bunga, dan fasilitas dapat berubah — cek dokumen resmi (RIPLAY/prospektus) dan pastikan produk diawasi OJK.</aside>` : ""}`;
+      bind();
+    };
+
+    const bind = () => {
+      app.querySelector("#cmp-select")?.addEventListener("change", (e) => {
+        if (!e.target.value) return;
+        list.push(e.target.value); sync(); render();
+      });
+      app.querySelectorAll("[data-x]").forEach((b) => b.addEventListener("click", () => { list = list.filter((s) => s !== b.dataset.x); sync(); render(); }));
+      app.querySelector("#cmp-diff")?.addEventListener("change", (e) => { onlyDiff = e.target.checked; render(); });
+      app.querySelector("#cmp-share")?.addEventListener("click", async () => {
+        try { await navigator.clipboard.writeText(location.href); cmpToast("Link perbandingan disalin."); }
+        catch { prompt("Salin link ini:", location.href); }
+      });
+    };
+
+    sync(); render();
+  }).catch(() => { app.innerHTML = `<p class="muted">Data perbandingan tidak dapat dimuat.</p>`; });
+}
+
+// ================= Halaman /review/: filter & urutkan =================
+const rvGrid = document.getElementById("rv-grid");
+if (rvGrid) {
+  const cards = [...rvGrid.children];
+  const sortSel = document.getElementById("rv-sort");
+  const real = document.getElementById("rv-real");
+  const count = document.getElementById("rv-count");
+  const empty = document.getElementById("rv-empty");
+  const chips = [...document.querySelectorAll(".rv-chip")];
+  const qs = new URLSearchParams(location.search);
+  let f = qs.get("kategori") || "";
+  if (!chips.some((c) => c.dataset.f === f)) f = "";
+  if (["date", "rating", "name"].includes(qs.get("urut"))) sortSel.value = qs.get("urut");
+  if (real && qs.get("asli") === "1") real.checked = true;
+
+  const apply = () => {
+    chips.forEach((c) => c.setAttribute("aria-pressed", c.dataset.f === f));
+    const by = sortSel.value;
+    const sorted = [...cards].sort((a, b) =>
+      by === "rating" ? b.dataset.rating - a.dataset.rating || b.dataset.date.localeCompare(a.dataset.date)
+      : by === "name" ? a.dataset.name.localeCompare(b.dataset.name, "id")
+      : b.dataset.date.localeCompare(a.dataset.date));
+    let n = 0;
+    for (const c of sorted) {
+      const show = (!f || c.dataset.cat === f) && !(real?.checked && c.dataset.sample === "1");
+      c.hidden = !show; if (show) n++;
+      rvGrid.append(c);
+    }
+    count.textContent = `Menampilkan ${n} review`;
+    empty.hidden = n > 0;
+    const p = new URLSearchParams();
+    if (f) p.set("kategori", f);
+    if (by !== "date") p.set("urut", by);
+    if (real?.checked) p.set("asli", "1");
+    history.replaceState(null, "", p.toString() ? `?${p}` : location.pathname);
+  };
+  chips.forEach((c) => c.addEventListener("click", () => { f = c.dataset.f; apply(); }));
+  sortSel.addEventListener("change", apply);
+  real?.addEventListener("change", apply);
+  apply();
+}
