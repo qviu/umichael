@@ -21,6 +21,7 @@ if (!r) {
 }
 const cat = categories.find((c) => c.slug === r.category);
 const finance = cat.group === "Keuangan";
+const affiliate = cat.group === "Produk Affiliate" || !!r.buyUrl;
 const esc = (s = "") => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
 // link pendek ke review ini (kalau ada di content/links.mjs)
@@ -149,7 +150,7 @@ const tags = {
   ponsel: "#reviewhp #smartphone #gadget #hpbaru #teknologi",
   router: "#router #wifi #internet #gadget #teknologi",
   laptop: "#laptop #reviewlaptop #gadget #teknologi #kerja",
-  audio: "#earbuds #tws #audio #gadget #review",
+  makanan: "#reviewmakanan #kuliner #jajanan #makananenak #rekomendasimakanan",
 }[r.category] || "#review";
 const brandTag = "#" + r.product.replace(/\(.*?\)/g, "").replace(/[^A-Za-z0-9]/g, "");
 const caption = `${r.title.replace(/^Review\s+/, "")} 💳✨
@@ -164,7 +165,7 @@ ${r.cons.slice(0, 3).map((p) => `• ${p}`).join("\n")}
 
 Review lengkap + tabel perbandingan: ${shortUrl} (link di bio)
 ${finance ? `\nInfo ini bersifat edukasi, bukan rekomendasi. Biaya & fasilitas dapat berubah — selalu cek situs resmi penerbit.${r.checked ? ` Data per ${r.checked}.` : ""}\n` : ""}
-Simpan 🔖 & bagikan ke teman yang butuh!
+${affiliate ? "Mengandung link afiliasi — komisi tidak menambah harga untuk Anda.\n\n" : ""}Simpan 🔖 & bagikan ke teman yang butuh!
 
 #michaelasia ${brandTag} ${tags} #review #reviewjujur
 `;

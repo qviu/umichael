@@ -60,6 +60,7 @@ const fmtDate = (d) =>
   new Date(d + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
 
 const sortedReviews = [...reviews].sort(byDate);
+const groups = [...new Set(categories.map((c) => c.group))];
 const sortedGuides = [...guides].sort(byDate);
 
 async function out(path, html) {
@@ -116,14 +117,10 @@ ${body}
       <a class="logo" href="/">michael<span class="tld">asia</span></a>
       <p>${esc(site.tagline)}</p>
     </div>
-    <div>
-      <h3>Keuangan</h3>
-      ${categories.filter((c) => c.group === "Keuangan").map((c) => `<a href="/kategori/${c.slug}/">${c.name}</a>`).join("")}
-    </div>
-    <div>
-      <h3>Teknologi</h3>
-      ${categories.filter((c) => c.group === "Teknologi").map((c) => `<a href="/kategori/${c.slug}/">${c.name}</a>`).join("")}
-    </div>
+    ${groups.map((g) => `<div>
+      <h3>${esc(g)}</h3>
+      ${categories.filter((c) => c.group === g).map((c) => `<a href="/kategori/${c.slug}/">${c.name}</a>`).join("")}
+    </div>`).join("")}
     <div>
       <h3>Michael.asia</h3>
       <a href="/bandingkan/">Bandingkan produk</a><a href="/tentang/">Tentang</a><a href="/disclaimer/">Disclaimer</a><a href="mailto:${site.email}">Kontak</a>
@@ -162,6 +159,9 @@ const guideCard = (g) => `<article class="card card-guide">
   </a>
 </article>`;
 const isFinance = (slug) => cat(slug).group === "Keuangan";
+const isAffiliate = (slug) => cat(slug).group === "Produk Affiliate";
+const affiliateNote = `<aside class="note note-aff"><strong>Pengungkapan:</strong> halaman ini memuat link afiliasi. Jika Anda membeli lewat link tersebut, ${esc(site.name)} bisa mendapat komisi tanpa biaya tambahan untuk Anda. Penilaian tetap independen.</aside>`;
+const buyBtn = (r) => r.buyUrl ? `<a class="btn btn-buy" href="${esc(r.buyUrl)}" rel="sponsored nofollow noopener" target="_blank">${esc(r.buyLabel || "Beli sekarang")} ↗</a>` : "";
 const financeNote = `<aside class="note"><strong>Penting:</strong> informasi ini bersifat edukasi dan bukan rekomendasi untuk membeli produk keuangan tertentu. Biaya, bunga, dan syarat dapat berubah; selalu cek dokumen resmi (RIPLAY, prospektus, fund fact sheet) dan pastikan produk diawasi OJK. Kinerja masa lalu tidak menjamin kinerja masa depan.</aside>`;
 
 // ---------- halaman ----------
@@ -234,7 +234,7 @@ function categoryPage(c) {
     <h1>${c.icon} ${c.name}</h1>
     <p class="lead">${esc(c.intro)}</p>
   </header>
-  ${isFinance(c.slug) ? financeNote : ""}
+  ${isFinance(c.slug) ? financeNote : ""}${isAffiliate(c.slug) ? affiliateNote : ""}
   ${table}
   <section class="section">
     <h2 class="section-title">Semua review ${c.name.toLowerCase()}</h2>
@@ -259,7 +259,7 @@ function reviewPage(r) {
     body: `
 <article class="wrap article">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <a href="/review/">Review</a> › <a href="/kategori/${c.slug}/">${c.name}</a> › <span>${esc(r.product)}</span></nav>
-  ${r.sample ? `<div class="note note-sample">Ini <strong>konten contoh</strong> dengan produk fiktif. Ganti di <code>content/data.mjs</code>.</div>` : ""}
+  ${r.sample ? `<div class="note note-sample">Ini <strong>konten contoh</strong> dengan produk fiktif. Edit atau hapus lewat <a href="/admin/">halaman admin</a>.</div>` : ""}
   <header class="article-head">
     <span class="chip">${c.icon} ${c.name}</span>
     <h1>${esc(r.title)}</h1>
@@ -271,7 +271,7 @@ function reviewPage(r) {
       <p class="product-name">${esc(r.product)}</p>
       <p class="price">${esc(r.price)}</p>
       <p>${esc(r.summary)}</p>
-      ${cmpBtn(r, "cmp-btn-lg")}
+      <div class="buy-row">${buyBtn(r)}${cmpBtn(r, "cmp-btn-lg")}</div>
     </div>
   </div>
   <div class="proscons">
@@ -284,9 +284,9 @@ function reviewPage(r) {
     <h2>Spesifikasi & detail</h2>
     <table><tbody>${Object.entries(r.specs).map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join("")}</tbody></table>
   </section>
-  <section class="verdict"><h2>Kesimpulan</h2><p>${esc(r.verdict)}</p></section>
+  <section class="verdict"><h2>Kesimpulan</h2><p>${esc(r.verdict)}</p>${r.buyUrl ? `<p>${buyBtn(r)}</p>` : ""}</section>
   ${r.sources?.length ? `<section class="sources"><h2>Sumber</h2>${r.checked ? `<p class="muted">Data dicek per ${esc(r.checked)}. Biaya dan fasilitas dapat berubah — selalu cek situs resmi penerbit.</p>` : ""}<ul>${r.sources.map(([t, u]) => `<li><a href="${esc(u)}" rel="nofollow noopener" target="_blank">${esc(t)}</a></li>`).join("")}</ul></section>` : ""}
-  ${isFinance(r.category) ? financeNote : ""}
+  ${isFinance(r.category) ? financeNote : ""}${isAffiliate(r.category) || r.buyUrl ? affiliateNote : ""}
 </article>
 ${related.length ? `<section class="wrap section"><h2 class="section-title">Review ${c.name.toLowerCase()} lainnya</h2><div class="grid">${related.map(card).join("")}</div></section>` : ""}`,
   });
@@ -306,7 +306,7 @@ function guidePage(g) {
   </header>
   <p class="lead">${esc(g.summary)}</p>
   <div class="prose">${md(g.body, g.slug)}</div>
-  ${isFinance(g.category) ? financeNote : ""}
+  ${isFinance(g.category) ? financeNote : ""}${isAffiliate(g.category) ? affiliateNote : ""}
   <p><a class="btn" href="/kategori/${c.slug}/">Lihat semua review ${c.name.toLowerCase()} →</a></p>
 </article>`,
   });
@@ -329,7 +329,7 @@ for (const g of guides) await out(`panduan/${g.slug}/index.html`, guidePage(g));
 const realCount = reviews.filter((r) => !r.sample).length;
 await out("review/index.html", layout({
   title: "Semua Review Produk",
-  description: `Kumpulan ${reviews.length} review produk di ${site.name}: kartu kredit, reksa dana, ponsel, router, laptop, dan audio.`,
+  description: `Kumpulan ${reviews.length} review produk di ${site.name}: ${categories.map((c) => c.name.toLowerCase()).join(", ")}.`,
   path: "/review/",
   body: `<div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <span>Review</span></nav>
@@ -370,7 +370,7 @@ await out("panduan/index.html", layout({
 }));
 
 await out("tentang/index.html", simplePage("/tentang/", "Tentang Michael.asia", `
-<p>${esc(site.name)} adalah situs info dan review produk untuk pembaca Indonesia — mulai dari produk keuangan seperti kartu kredit dan reksa dana, sampai gadget seperti ponsel, router, laptop, dan perangkat audio.</p>
+<p>${esc(site.name)} adalah situs info dan review produk untuk pembaca Indonesia — mulai dari produk keuangan seperti kartu kredit dan reksa dana, gadget seperti ponsel, router, dan laptop, sampai makanan dan produk pilihan lainnya.</p>
 <h2>Prinsip kami</h2>
 <p><strong>Independen.</strong> Penilaian tidak dipengaruhi oleh pihak mana pun. Jika ada tautan afiliasi atau produk pinjaman dari produsen, kami akan menyebutkannya dengan jelas di artikel.</p>
 <p><strong>Jelas.</strong> Bahasa sederhana, tabel yang mudah dibandingkan, serta kelebihan dan kekurangan yang jujur.</p>
@@ -491,6 +491,8 @@ const cmsConfig = {
         { name: "gallery", label: "Galeri", label_singular: "foto", widget: "list", ...opt, summary: "{{fields.caption}}",
           fields: [{ name: "file", label: "Foto", widget: "image" }, str("caption", "Keterangan", opt)] },
         { name: "verdict", label: "Kesimpulan", widget: "text" },
+        str("buyUrl", "Link beli (affiliate)", { ...opt, hint: "Opsional. Link Shopee/Tokopedia/dll. Menampilkan tombol beli + catatan afiliasi." }),
+        str("buyLabel", "Teks tombol beli", { ...opt, hint: "Misalnya “Beli di Shopee”. Kosongkan untuk “Beli sekarang”." }),
         str("checked", "Data dicek per", { ...opt, hint: "Misalnya “November 2026”." }),
         { name: "sources", label: "Sumber", label_singular: "sumber", widget: "list", ...opt, summary: "{{fields.title}}",
           fields: [str("title", "Judul sumber"), str("url", "Link")] },
@@ -523,7 +525,7 @@ const cmsConfig = {
             fields: [
               str("slug", "Kode (URL)", { hint: "Jangan diubah untuk kategori yang sudah punya review." }),
               str("name", "Nama"), str("icon", "Ikon (emoji)"),
-              { name: "group", label: "Kelompok", widget: "select", options: ["Keuangan", "Teknologi"] },
+              { name: "group", label: "Kelompok", widget: "select", options: ["Keuangan", "Teknologi", "Produk Affiliate"] },
               { name: "intro", label: "Deskripsi", widget: "text" },
             ] }] },
         { name: "site", label: "Info situs", file: "content/site.json", format: "json",

@@ -34,6 +34,13 @@
       "icon": "💻",
       "group": "Teknologi",
       "intro": "Laptop untuk kerja, kuliah, dan gaming — kami uji layar, baterai, dan performa harian."
+    },
+    {
+      "slug": "makanan",
+      "name": "Makanan",
+      "icon": "🍜",
+      "group": "Produk Affiliate",
+      "intro": "Review makanan dan camilan yang bisa dibeli online — rasa, porsi, harga, dan apakah layak dibeli lagi."
     }
   ]
 }
