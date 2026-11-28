@@ -1,7 +1,8 @@
 // Generator carousel Instagram dari data review.
 // Pakai:  node instagram.mjs <slug-review>            → slide persegi 1080×1080 (default)
 //         node instagram.mjs <slug-review> --portrait → slide 1080×1350 (4:5)
-// Hasil:  instagram/<slug>/slide-1.jpg … slide-5.jpg, story.jpg (1080×1920, 9:16), caption.txt
+// Hasil:  instagram/<slug>/slide-1.jpg … slide-5.jpg, story.jpg (1080×1920, 9:16), caption.txt,
+//         whatsapp-status.jpg (1080×1920) + whatsapp-status.txt (teks keterangan status)
 import { mkdir, writeFile, readFile } from "node:fs/promises";
 import { join, dirname, extname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -185,15 +186,27 @@ const storyCss = css.replace(`html, body { width: 1080px; height: ${H}px; }`, "h
 .story .tap .arrow { font-size: 64px; color: #e35fb8; margin-top: 8px; line-height: 1; }
 `;
 const highlights = r.pros.slice(0, 3).map((x) => shortItem(x).replace(/\s+—.*$/, ""));
-const storyHtml = `<!doctype html><html><head><meta charset="utf-8"><style>${storyCss}</style></head><body><div class="story">
+const storyPage = (tap, extraCss = "") => `<!doctype html><html><head><meta charset="utf-8"><style>${storyCss}${extraCss}</style></head><body><div class="story">
   <div class="glow"></div>
   <div class="top"><div class="logo">michael<b>.</b><i>asia</i></div><div class="pill">Review baru</div></div>
   <div class="eyebrow">${cat.icon} ${esc(cat.name)}</div>
   <h1>${esc(r.product)}</h1>
   ${img ? `<div class="hero"><img src="${img}"></div>` : `<p class="sub">${esc(r.summary)}</p>`}
   <ul class="hl">${highlights.map((h) => `<li>${h}</li>`).join("")}</ul>
-  <div class="tap"><p>Kelebihan, kekurangan &amp; kesimpulan lengkap</p><strong>Lihat postingan terbaru</strong><div class="arrow">↓</div></div>
+  ${tap}
 </div></body></html>`;
+// Instagram Story: ajak ke postingan (pasang stiker link/postingan di ruang bawah)
+const storyHtml = storyPage(`<div class="tap"><p>Kelebihan, kekurangan &amp; kesimpulan lengkap</p><strong>Lihat postingan terbaru</strong><div class="arrow">↓</div></div>`);
+// Status WhatsApp: link dicetak di gambar; bawah dikosongkan untuk teks keterangan status
+const waHtml = storyPage(`<div class="tap wa"><p>Baca review lengkap &amp; bandingkan</p><strong>${esc(shortUrl)}</strong></div>`,
+  `.story .tap.wa { margin-bottom: 330px; background: #ddd65c; color: #1a3626; border-radius: 32px; padding: 34px 30px; }
+   .story .tap.wa p { color: #1a3626; opacity: .8; } .story .tap.wa strong { color: #1a3626; font-size: 62px; }`);
+const waCaption = `Review baru: ${r.product} ${cat.icon}
+
+${highlights.map((h) => `✅ ${h.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&")}`).join("\n")}
+
+Kelebihan, kekurangan & kesimpulan lengkap 👉 https://${shortUrl}
+`;
 
 // render
 const require = createRequire(import.meta.url);
@@ -215,14 +228,17 @@ for (const [i, html] of slides.entries()) {
   await p.screenshot({ path: join(OUT, `slide-${i + 1}.jpg`), type: "jpeg", quality: 85 });
 }
 await p.setViewportSize({ width: 1080, height: 1920 });
-await p.setContent(storyHtml, { waitUntil: "networkidle" });
-await p.evaluate(() => document.fonts.ready);
-const storyOverflow = await p.evaluate(() => {
-  const tap = document.querySelector(".tap").getBoundingClientRect().top;
-  return [...document.querySelectorAll(".story > *:not(.tap):not(.glow)")].some((c) => c.getBoundingClientRect().bottom > tap - 10);
-});
-if (storyOverflow) console.warn("⚠ Story: konten terlalu panjang — persingkat kelebihan atau judul.");
-await p.screenshot({ path: join(OUT, "story.jpg"), type: "jpeg", quality: 85 });
+for (const [file, html] of [["story.jpg", storyHtml], ["whatsapp-status.jpg", waHtml]]) {
+  await p.setContent(html, { waitUntil: "networkidle" });
+  await p.evaluate(() => document.fonts.ready);
+  const over = await p.evaluate(() => {
+    const tap = document.querySelector(".tap").getBoundingClientRect().top;
+    return [...document.querySelectorAll(".story > *:not(.tap):not(.glow)")].some((c) => c.getBoundingClientRect().bottom > tap - 10);
+  });
+  if (over) console.warn(`⚠ ${file}: konten terlalu panjang — persingkat kelebihan atau judul.`);
+  await p.screenshot({ path: join(OUT, file), type: "jpeg", quality: 85 });
+}
 await browser.close();
 await writeFile(join(OUT, "caption.txt"), caption);
-console.log(`✔ ${slides.length} slide + story + caption → instagram/${r.slug}/`);
+await writeFile(join(OUT, "whatsapp-status.txt"), waCaption);
+console.log(`✔ ${slides.length} slide + story IG + status WhatsApp + caption → instagram/${r.slug}/`);

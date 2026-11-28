@@ -65,5 +65,5 @@ Upload dari HP: buka repo di github.com → folder `content/images` → **Add fi
 ```bash
 node instagram.mjs kartu-kredit-bca-jcb-black
 ```
-Membuat 5 slide persegi 1080×1080 (tambahkan `--portrait` untuk 1080×1350) (sampul, fakta utama, kelebihan, kekurangan, kesimpulan + link pendek), `story.jpg` 1080×1920, dan `caption.txt`
+Membuat 5 slide persegi 1080×1080 (tambahkan `--portrait` untuk 1080×1350) (sampul, fakta utama, kelebihan, kekurangan, kesimpulan + link pendek), `story.jpg` 1080×1920, `caption.txt`, serta `whatsapp-status.jpg` + `whatsapp-status.txt` untuk Status WhatsApp
 di `instagram/<slug>/`. Sumbernya data review yang sama, jadi cukup perbarui `content/data.mjs`.
