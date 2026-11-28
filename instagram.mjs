@@ -1,6 +1,6 @@
 // Generator carousel Instagram dari data review.
 // Pakai:  node instagram.mjs <slug-review>
-// Hasil:  instagram/<slug>/slide-1.png … slide-5.png + caption.txt  (1080×1350, rasio 4:5)
+// Hasil:  instagram/<slug>/slide-1.png … slide-5.png (1080×1350, 4:5), story.png (1080×1920, 9:16), caption.txt
 import { mkdir, writeFile, readFile } from "node:fs/promises";
 import { join, dirname, extname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -145,6 +145,33 @@ Simpan 🔖 & bagikan ke teman yang butuh!
 #michaelasia ${brandTag} ${tags} #review #reviewjujur
 `;
 
+
+// ---------- Story 1080×1920 ----------
+// Area aman: ±250 px atas & bawah dibiarkan untuk tampilan Instagram (nama akun, kolom balas).
+const storyCss = css.replace("html, body { width: 1080px; height: 1350px; }", "html, body { width: 1080px; height: 1920px; }") + `
+.story { position: relative; width: 1080px; height: 1920px; padding: 250px 88px 0; display: flex; flex-direction: column; }
+.story h1 { font-size: 120px; margin-top: 18px; }
+.story .eyebrow { margin-top: 48px; }
+.story .hero { height: 440px; margin-top: 40px; }
+.story .hl { list-style: none; padding: 0; margin-top: 44px; display: flex; flex-direction: column; gap: 18px; }
+.story .hl li { font: 600 35px/1.25 Inter; display: flex; gap: 22px; align-items: center; }
+.story .hl li::before { content: "✓"; flex: none; width: 56px; height: 56px; border-radius: 50%; background: #ddd65c; color: #1a3626; display: grid; place-items: center; font: 800 30px/1 Inter; }
+.story .tap { margin-top: auto; margin-bottom: 250px; text-align: center; padding-top: 30px; }
+.story .tap p { font: 600 34px/1.3 Inter; color: rgb(243 241 230 / .85); }
+.story .tap strong { display: block; font: 400 64px/1.1 "Lilita One"; color: #ddd65c; margin-top: 10px; }
+.story .tap .arrow { font-size: 64px; color: #e35fb8; margin-top: 8px; line-height: 1; }
+`;
+const highlights = r.pros.slice(0, 3).map((x) => shortItem(x).replace(/\s+—.*$/, ""));
+const storyHtml = `<!doctype html><html><head><meta charset="utf-8"><style>${storyCss}</style></head><body><div class="story">
+  <div class="glow"></div>
+  <div class="top"><div class="logo">michael<b>.</b><i>asia</i></div><div class="pill">Review baru</div></div>
+  <div class="eyebrow">${cat.icon} ${esc(cat.name)}</div>
+  <h1>${esc(r.product)}</h1>
+  ${img ? `<div class="hero"><img src="${img}"></div>` : `<p class="sub">${esc(r.summary)}</p>`}
+  <ul class="hl">${highlights.map((h) => `<li>${h}</li>`).join("")}</ul>
+  <div class="tap"><p>Kelebihan, kekurangan &amp; kesimpulan lengkap</p><strong>Lihat postingan terbaru</strong><div class="arrow">↓</div></div>
+</div></body></html>`;
+
 // render
 const require = createRequire(import.meta.url);
 const { chromium } = require("playwright");
@@ -164,6 +191,15 @@ for (const [i, html] of slides.entries()) {
   if (overflow) console.warn(`⚠ Slide ${i + 1}: teks terlalu panjang, sebagian bisa tertutup — persingkat datanya.`);
   await p.screenshot({ path: join(OUT, `slide-${i + 1}.png`) });
 }
+await p.setViewportSize({ width: 1080, height: 1920 });
+await p.setContent(storyHtml, { waitUntil: "networkidle" });
+await p.evaluate(() => document.fonts.ready);
+const storyOverflow = await p.evaluate(() => {
+  const tap = document.querySelector(".tap").getBoundingClientRect().top;
+  return [...document.querySelectorAll(".story > *:not(.tap):not(.glow)")].some((c) => c.getBoundingClientRect().bottom > tap - 10);
+});
+if (storyOverflow) console.warn("⚠ Story: konten terlalu panjang — persingkat kelebihan atau judul.");
+await p.screenshot({ path: join(OUT, "story.png") });
 await browser.close();
 await writeFile(join(OUT, "caption.txt"), caption);
-console.log(`✔ ${slides.length} slide + caption → instagram/${r.slug}/`);
+console.log(`✔ ${slides.length} slide + story + caption → instagram/${r.slug}/`);
