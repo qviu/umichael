@@ -33,7 +33,7 @@ if (results) {
 <article class="card"><a class="card-link" href="${it.u}">
   <div class="card-top"><span class="chip">${it.i} ${esc(it.c)}</span></div>
   <h3>${esc(it.t)}</h3><p>${esc(it.s)}</p>
-  ${it.r ? `<div class="card-meta"><span class="stars" aria-label="Rating ${it.r} dari 5"><span class="stars-fill" style="width:${it.r / 5 * 100}%"></span></span><b class="score">${it.r.toFixed(1)}</b><span class="price">${esc(it.p)}</span></div>` : ""}
+  ${it.p ? `<div class="card-meta"><span class="price">${esc(it.p)}</span></div>` : ""}
 </a></article>`).join("");
     };
     run(q);
@@ -105,7 +105,6 @@ if (app) {
     const fromUrl = (new URLSearchParams(location.search).get("p") || "").split(",").filter((s) => bySlug[s]);
     let list = (fromUrl.length ? fromUrl : cmpSel.map((x) => x.s).filter((s) => bySlug[s])).slice(0, CMP_MAX);
     let onlyDiff = false;
-    const star = (r) => `<span class="stars" role="img" aria-label="Rating ${r} dari 5"><span class="stars-fill" style="width:${r / 5 * 100}%"></span></span>`;
 
     const sync = () => {
       cmpSel = list.map((s) => ({ s, c: bySlug[s].cat, n: bySlug[s].name })); cmpSave(cmpSel);
@@ -135,7 +134,6 @@ if (app) {
           }).join("")}</div></div>`;
         return bind();
       }
-      const best = Math.max(...items.map((p) => p.rating));
       const mixed = items.some((p) => p.cat !== cat);
       const keys = [...new Set(items.flatMap((p) => Object.keys(p.specs)))];
       const same = (vals) => vals.every((v) => v === vals[0]);
@@ -155,11 +153,9 @@ if (app) {
           <thead><tr><th scope="col" class="cmp-corner">${catOf[cat] ? `${catOf[cat].icon} ${escH(catOf[cat].name)}` : ""}</th>${items.map((p) => `
             <th scope="col"><div class="cmp-head">
               <button type="button" class="cmp-x" data-x="${p.slug}" aria-label="Keluarkan ${escH(p.name)}">×</button>
-              ${p.rating === best ? `<span class="badge badge-best">Skor tertinggi</span>` : ""}
               ${p.sample ? `<span class="badge badge-sample">Contoh</span>` : ""}
               ${p.img ? `<img class="cmp-img" src="${p.img}" alt="" loading="lazy">` : ""}
               <a class="cmp-name" href="/review/${p.slug}/">${escH(p.name)}</a>
-              <div class="cmp-score">${star(p.rating)} <b>${p.rating.toFixed(1)}</b></div>
               <div class="cmp-price">${escH(p.price)}</div>
             </div></th>`).join("")}</tr></thead>
           <tbody>
@@ -204,15 +200,14 @@ if (rvGrid) {
   const qs = new URLSearchParams(location.search);
   let f = qs.get("kategori") || "";
   if (!chips.some((c) => c.dataset.f === f)) f = "";
-  if (["date", "rating", "name"].includes(qs.get("urut"))) sortSel.value = qs.get("urut");
+  if (["date", "name"].includes(qs.get("urut"))) sortSel.value = qs.get("urut");
   if (real && qs.get("asli") === "1") real.checked = true;
 
   const apply = () => {
     chips.forEach((c) => c.setAttribute("aria-pressed", c.dataset.f === f));
     const by = sortSel.value;
     const sorted = [...cards].sort((a, b) =>
-      by === "rating" ? b.dataset.rating - a.dataset.rating || b.dataset.date.localeCompare(a.dataset.date)
-      : by === "name" ? a.dataset.name.localeCompare(b.dataset.name, "id")
+      by === "name" ? a.dataset.name.localeCompare(b.dataset.name, "id")
       : b.dataset.date.localeCompare(a.dataset.date));
     let n = 0;
     for (const c of sorted) {

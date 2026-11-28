@@ -82,7 +82,6 @@ h2 { font: 400 92px/1.05 "Lilita One"; color: #ddd65c; margin-top: 22px; }
 
 const top = (label) => `<div class="glow"></div><div class="top"><div class="logo">michael<b>.</b><i>asia</i></div><div class="pill">${label}</div></div>`;
 const foot = (n) => `<div class="foot"><span>@michaelasia</span><div class="dots">${Array.from({ length: TOTAL }, (_, i) => `<i class="${i + 1 === n ? "on" : ""}"></i>`).join("")}</div><span class="swipe">${n < TOTAL ? "Geser →" : "Simpan 🔖"}</span></div>`;
-const stars = (v) => `<span class="stars">★★★★★<span style="width:${(v / 5) * 100}%">★★★★★</span></span>`;
 const page = (body) => `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body><div class="slide">${body}</div></body></html>`;
 const shortItem = (t) => esc(t.replace(/\s*\(.*?\)\s*/g, " ").replace(/\s+—\s+.*/, "").trim());
 
@@ -92,8 +91,8 @@ const slides = [
     <div class="eyebrow">Review jujur</div>
     <h1>${esc(r.product)}</h1>
     ${img ? `<div class="hero"><img src="${img}"></div>` : `<p class="sub">${esc(r.summary)}</p>`}
-    <div class="score"><div class="big">${r.rating.toFixed(1)}<small>/5</small></div>${stars(r.rating)}</div>
-    <div style="margin-top:28px"><span class="price">${esc(r.price)}</span></div>
+    <div style="margin-top:44px"><span class="price">${esc(r.price)}</span></div>
+    ${img ? `<p class="sub" style="font-size:36px">${esc(r.summary.split(/(?<=\.)\s/)[0])}</p>` : ""}
     ${foot(1)}`),
   // 2. Fakta utama
   page(`${top("Fakta utama")}
@@ -138,8 +137,6 @@ ${r.pros.slice(0, 4).map((p) => `• ${p}`).join("\n")}
 
 👎 Kekurangan
 ${r.cons.slice(0, 3).map((p) => `• ${p}`).join("\n")}
-
-⭐ Skor: ${r.rating.toFixed(1)}/5
 
 Review lengkap + tabel perbandingan: ${shortUrl} (link di bio)
 ${finance ? `\nInfo ini bersifat edukasi, bukan rekomendasi. Biaya & fasilitas dapat berubah — selalu cek situs resmi penerbit.${r.checked ? ` Data per ${r.checked}.` : ""}\n` : ""}

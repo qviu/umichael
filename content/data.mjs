@@ -33,14 +33,13 @@ export const categories = [
     intro: "Earbuds, headphone, dan speaker: kualitas suara, ANC, dan kenyamanan pemakaian." },
 ];
 
-// rating: 0–5. price: teks bebas. specs: tabel spesifikasi (juga dipakai untuk tabel perbandingan kategori).
+// price: teks bebas. specs: tabel spesifikasi (juga dipakai untuk tabel perbandingan kategori).
 export const reviews = [
   {
     slug: "kartu-kredit-bca-card-platinum-batik",
     category: "kartu-kredit",
     title: "Review BCA Card Platinum Batik: Iuran Ringan, Reward 0,3%, Desain Paling Indonesia",
     product: "BCA Card Platinum Batik",
-    rating: 4.0,
     date: "2026-11-23",
     price: "Iuran tahunan Rp250.000",
     summary: "Kartu kredit private label BCA dengan desain batik karya Iwan Tirta. Iurannya ringan dan reward 0,3% lebih tinggi dari banyak kartu BCA lain, tetapi limit minimumnya kini Rp50 juta dan jaringannya tidak seluas Visa/Mastercard.",
@@ -104,7 +103,6 @@ export const reviews = [
     product: "BCA JCB Black",
     image: "bca-jcb-black.jpg",
     imageCaption: "Kartu BCA JCB Black milik penulis",
-    rating: 4.2,
     date: "2026-11-23",
     price: "Iuran tahunan Rp450.000",
     summary: "Kartu premium BCA dengan iuran terjangkau, reward dobel di Jepang, Korea Selatan, dan Singapura, plus akses lounge bandara lewat LoungeKey dan JCB Lounge. Reward untuk belanja harian di Indonesia tergolong kecil.",
@@ -165,7 +163,6 @@ export const reviews = [
     title: "Review Kartu Kredit Cashback Plus: Cashback Belanja Harian Tanpa Ribet",
     product: "Kartu Cashback Plus (contoh)",
     sample: true,
-    rating: 4.3,
     date: "2026-11-18",
     price: "Iuran tahunan Rp0 tahun pertama",
     summary: "Cashback flat untuk supermarket dan e-commerce, iuran gratis tahun pertama. Cocok untuk pengguna yang ingin hadiah sederhana tanpa mengumpulkan poin.",
@@ -194,7 +191,6 @@ export const reviews = [
     title: "Review Kartu Travel Miles: Kumpulkan Miles untuk Tiket Pesawat",
     product: "Kartu Travel Miles (contoh)",
     sample: true,
-    rating: 4.0,
     date: "2026-11-05",
     price: "Iuran tahunan Rp750.000",
     summary: "Miles untuk setiap transaksi, akses lounge bandara, dan asuransi perjalanan. Iurannya tinggi, jadi hanya worth it untuk yang sering terbang.",
@@ -221,7 +217,6 @@ export const reviews = [
     title: "Review Reksa Dana Pasar Uang Stabil: Tempat Parkir Dana Darurat",
     product: "RDPU Stabil (contoh)",
     sample: true,
-    rating: 4.5,
     date: "2026-11-15",
     price: "Minimal pembelian Rp10.000",
     summary: "Reksa dana pasar uang dengan fluktuasi rendah dan pencairan cepat. Cocok untuk dana darurat dan tujuan jangka pendek.",
@@ -251,7 +246,6 @@ export const reviews = [
     title: "Review Reksa Dana Indeks Saham: Investasi Jangka Panjang Berbiaya Rendah",
     product: "RD Indeks Saham (contoh)",
     sample: true,
-    rating: 4.2,
     date: "2026-10-28",
     price: "Minimal pembelian Rp100.000",
     summary: "Mengikuti indeks saham utama dengan biaya pengelolaan rendah. Fluktuasi tinggi, cocok untuk horizon 5 tahun ke atas.",
@@ -281,7 +275,6 @@ export const reviews = [
     image: "contoh-nova-x-pro.svg",
     imageCaption: "Ilustrasi Nova X Pro (contoh)",
     sample: true,
-    rating: 4.4,
     date: "2026-11-20",
     price: "Rp6,5 juta",
     summary: "Kamera utama 50 MP yang tajam, layar AMOLED 120 Hz, dan baterai 5.000 mAh. Performa gaming bagus tapi agak panas saat sesi panjang.",
@@ -312,7 +305,6 @@ export const reviews = [
     title: "Review Lite A5: Ponsel Rp2 Jutaan yang Awet Baterai",
     product: "Lite A5 (contoh)",
     sample: true,
-    rating: 3.8,
     date: "2026-10-30",
     price: "Rp2,2 juta",
     summary: "Baterai besar dan layar 90 Hz di harga terjangkau. Kamera dan performa sekadar cukup untuk kebutuhan dasar.",
@@ -340,7 +332,6 @@ export const reviews = [
     title: "Review Mesh Home AX3000: Wi-Fi 6 Merata ke Seluruh Rumah",
     product: "Mesh Home AX3000 (contoh)",
     sample: true,
-    rating: 4.6,
     date: "2026-11-10",
     price: "Rp2,8 juta (paket 2 unit)",
     summary: "Sistem mesh Wi-Fi 6 yang mudah dipasang lewat aplikasi, menghilangkan titik mati di rumah dua lantai.",
@@ -367,7 +358,6 @@ export const reviews = [
     title: "Review MiFi Portable 4G: Internet Cadangan Saat Bepergian",
     product: "MiFi Portable 4G (contoh)",
     sample: true,
-    rating: 3.9,
     date: "2026-10-22",
     price: "Rp650 ribu",
     summary: "Modem portabel berbasis kartu SIM untuk hingga 10 perangkat. Praktis untuk mudik dan kerja dari mana saja.",
@@ -392,7 +382,6 @@ export const reviews = [
     title: "Review WorkBook 14: Laptop Kerja Ringan dengan Baterai Seharian",
     product: "WorkBook 14 (contoh)",
     sample: true,
-    rating: 4.3,
     date: "2026-11-01",
     price: "Rp11,9 juta",
     summary: "Bobot 1,2 kg, layar 14\" yang tajam, dan baterai lebih dari 12 jam. Ideal untuk pekerja mobile dan mahasiswa.",
@@ -417,7 +406,6 @@ export const reviews = [
     title: "Review Earbuds ANC S2: Peredam Bising Bagus di Bawah Rp1 Juta",
     product: "Earbuds ANC S2 (contoh)",
     sample: true,
-    rating: 4.1,
     date: "2026-10-18",
     price: "Rp899 ribu",
     summary: "ANC efektif untuk suara kendaraan, baterai total 30 jam, dan aplikasi EQ. Mikrofon kurang baik di tempat ramai.",
@@ -438,7 +426,7 @@ export const reviews = [
   },
 ];
 
-// Artikel panduan (tanpa rating)
+// Artikel panduan
 export const guides = [
   {
     slug: "cara-memilih-kartu-kredit-pertama",

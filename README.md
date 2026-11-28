@@ -14,9 +14,9 @@ npm run build      # hasil di folder dist/
 Semua konten ada di `content/data.mjs`:
 
 - `categories` — daftar kategori (tambah kategori baru cukup dengan menambah satu objek).
-- `reviews` — review produk: rating, harga, kelebihan/kekurangan, spesifikasi, isi, kesimpulan.
+- `reviews` — review produk: harga, kelebihan/kekurangan, spesifikasi, isi, kesimpulan.
   Kunci `specs` dipakai untuk **tabel perbandingan** otomatis di halaman kategori, jadi gunakan nama kunci yang sama untuk produk sekategori.
-- `guides` — artikel panduan tanpa rating.
+- `guides` — artikel panduan.
 
 Di isi artikel (`body`), baris yang diawali `## ` menjadi subjudul, dan `**teks**` menjadi tebal.
 

@@ -111,7 +111,7 @@ code { background: var(--surface-2); padding: 1px 6px; border-radius: 6px; font-
 .card p { color: var(--muted); font-size: .95rem; margin: 0 0 14px; flex: 1; }
 .card-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .card-meta { display: flex; align-items: center; gap: 8px; font-size: .9rem; color: var(--muted); flex-wrap: wrap; }
-.card-meta .price { margin-left: auto; }
+.card-meta .price { font-weight: 600; color: var(--brand); }
 .chip { font-size: .8rem; background: var(--surface-2); color: var(--muted); padding: 3px 10px; border-radius: 999px; }
 .badge { font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; padding: 2px 8px; border-radius: 6px; }
 .badge-sample { background: var(--warn-bg); color: var(--text); border: 1px solid var(--warn-border); }
@@ -128,7 +128,7 @@ code { background: var(--surface-2); padding: 1px 6px; border-radius: 6px; font-
 .article-head { padding: 16px 0 8px; }
 .article-head h1 { font: 600 clamp(1.7rem, 4vw, 2.4rem)/1.2 var(--serif); margin: 12px 0 8px; letter-spacing: -.01em; }
 .byline { color: var(--muted); font-size: .92rem; margin: 0; }
-.scorebox { display: grid; grid-template-columns: auto 1fr; gap: 24px; align-items: center; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; margin: 20px 0; box-shadow: var(--shadow); }
+.scorebox { display: grid; grid-template-columns: 1fr; gap: 24px; align-items: center; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; margin: 20px 0; box-shadow: var(--shadow); }
 .scorebox-main { text-align: center; }
 .scorebox-main .score { display: none; }
 .big-score { font: 700 3rem/1 var(--serif); }
@@ -182,7 +182,6 @@ code { background: var(--surface-2); padding: 1px 6px; border-radius: 6px; font-
   .nav.open { display: flex; }
   .hero { padding: 40px 0 32px; }
   .grid { grid-template-columns: 1fr; }
-  .scorebox { grid-template-columns: 1fr; text-align: center; }
   .proscons { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .footer-grid > :first-child { grid-column: 1 / -1; }

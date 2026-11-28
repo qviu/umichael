@@ -44,8 +44,6 @@ const byDate = (a, b) => b.date.localeCompare(a.date);
 const cat = (slug) => categories.find((c) => c.slug === slug);
 const fmtDate = (d) =>
   new Date(d + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
-const stars = (r) =>
-  `<span class="stars" role="img" aria-label="Rating ${r} dari 5"><span class="stars-fill" style="width:${(r / 5) * 100}%"></span></span><b class="score">${r.toFixed(1)}</b>`;
 
 const sortedReviews = [...reviews].sort(byDate);
 const sortedGuides = [...guides].sort(byDate);
@@ -130,13 +128,13 @@ const cmpBtn = (r, cls = "") =>
 const sampleBadge = (r) => (r.sample ? `<span class="badge badge-sample" title="Konten contoh — ganti dengan review asli">Contoh</span>` : "");
 const card = (r) => {
   const c = cat(r.category);
-  return `<article class="card" data-cat="${r.category}" data-rating="${r.rating}" data-date="${r.date}" data-name="${esc(r.product.toLowerCase())}" data-sample="${r.sample ? 1 : 0}">
+  return `<article class="card" data-cat="${r.category}" data-date="${r.date}" data-name="${esc(r.product.toLowerCase())}" data-sample="${r.sample ? 1 : 0}">
   <a class="card-link" href="/review/${r.slug}/">
     ${(() => { const src = imgSrc(r.image, r.slug); return src ? `<div class="card-img"><img src="${src}" alt="" loading="lazy" decoding="async"></div>` : ""; })()}
     <div class="card-top"><span class="chip">${c.icon} ${c.name}</span>${sampleBadge(r)}</div>
     <h3>${esc(r.title)}</h3>
     <p>${esc(r.summary)}</p>
-    <div class="card-meta">${stars(r.rating)}<span class="price">${esc(r.price)}</span></div>
+    <div class="card-meta"><span class="price">${esc(r.price)}</span></div>
   </a>
   ${cmpBtn(r)}
 </article>`;
@@ -158,7 +156,6 @@ function homePage() {
     const n = reviews.filter((r) => r.category === c.slug).length;
     return `<a class="tile" href="/kategori/${c.slug}/"><span class="tile-icon">${c.icon}</span><span class="tile-name">${c.name}</span><span class="tile-count">${n} review</span></a>`;
   }).join("");
-  const top = [...reviews].sort((a, b) => b.rating - a.rating).slice(0, 3);
   return layout({
     path: "/",
     jsonld: { "@context": "https://schema.org", "@type": "WebSite", name: site.name, url: site.url,
@@ -178,10 +175,6 @@ function homePage() {
 <section class="wrap section">
   <h2 class="section-title">Kategori</h2>
   <div class="tiles">${catTiles}</div>
-</section>
-<section class="wrap section">
-  <h2 class="section-title">Rating tertinggi</h2>
-  <div class="grid">${top.map(card).join("")}</div>
 </section>
 <section class="wrap section">
   <div class="section-head"><h2 class="section-title">Review terbaru</h2><a class="more" href="/review/">Semua review (${reviews.length}) →</a></div>
@@ -212,8 +205,8 @@ function categoryPage(c) {
 <section class="section">
   <div class="section-head"><h2 class="section-title">Tabel perbandingan</h2><a class="btn btn-sm" href="/bandingkan/?p=${list.slice(0, 4).map((r) => r.slug).join(",")}">Bandingkan berdampingan →</a></div>
   <div class="table-scroll"><table class="compare">
-    <thead><tr><th scope="col">Produk</th><th scope="col">Rating</th>${keys.map((k) => `<th scope="col">${esc(k)}</th>`).join("")}</tr></thead>
-    <tbody>${list.map((r) => `<tr><th scope="row"><a href="/review/${r.slug}/">${esc(r.product)}</a></th><td>${r.rating.toFixed(1)}</td>${keys.map((k) => `<td>${esc(r.specs[k] ?? "—")}</td>`).join("")}</tr>`).join("")}</tbody>
+    <thead><tr><th scope="col">Produk</th>${keys.map((k) => `<th scope="col">${esc(k)}</th>`).join("")}</tr></thead>
+    <tbody>${list.map((r) => `<tr><th scope="row"><a href="/review/${r.slug}/">${esc(r.product)}</a></th>${keys.map((k) => `<td>${esc(r.specs[k] ?? "—")}</td>`).join("")}</tr>`).join("")}</tbody>
   </table></div>
 </section>` : "";
   return layout({
@@ -244,7 +237,6 @@ function reviewPage(r) {
   const jsonld = r.sample ? null : {
     "@context": "https://schema.org", "@type": "Review",
     itemReviewed: { "@type": "Product", name: r.product },
-    reviewRating: { "@type": "Rating", ratingValue: r.rating, bestRating: 5 },
     author: { "@type": "Person", name: site.author },
     datePublished: r.date, name: r.title, reviewBody: r.summary,
   };
@@ -261,10 +253,6 @@ function reviewPage(r) {
   </header>
   ${r.image ? figure(r.image, r.imageCaption, r.slug, "fig-hero") : ""}
   <div class="scorebox">
-    <div class="scorebox-main">
-      <div class="big-score">${r.rating.toFixed(1)}<small>/5</small></div>
-      ${stars(r.rating)}
-    </div>
     <div class="scorebox-info">
       <p class="product-name">${esc(r.product)}</p>
       <p class="price">${esc(r.price)}</p>
@@ -345,7 +333,6 @@ await out("review/index.html", layout({
       <label class="rv-sort">Urutkan
         <select id="rv-sort">
           <option value="date">Terbaru</option>
-          <option value="rating">Rating tertinggi</option>
           <option value="name">Nama A–Z</option>
         </select>
       </label>
@@ -419,13 +406,13 @@ await out("404.html", layout({
 // data perbandingan
 await out("compare.json", JSON.stringify({
   categories: categories.map((c) => ({ slug: c.slug, name: c.name, icon: c.icon, finance: c.group === "Keuangan" })),
-  products: sortedReviews.map((r) => ({ slug: r.slug, cat: r.category, name: r.product, rating: r.rating, price: r.price,
+  products: sortedReviews.map((r) => ({ slug: r.slug, cat: r.category, name: r.product, price: r.price,
     summary: r.summary, specs: r.specs, pros: r.pros, cons: r.cons, verdict: r.verdict, sample: !!r.sample, img: imgSrc(r.image, r.slug) })),
 }));
 
 // indeks pencarian
 const index = [
-  ...reviews.map((r) => ({ t: r.title, s: r.summary, u: `/review/${r.slug}/`, c: cat(r.category).name, i: cat(r.category).icon, r: r.rating, p: r.price, k: [r.product, ...r.pros, ...r.cons].join(" ") })),
+  ...reviews.map((r) => ({ t: r.title, s: r.summary, u: `/review/${r.slug}/`, c: cat(r.category).name, i: cat(r.category).icon, p: r.price, k: [r.product, ...r.pros, ...r.cons].join(" ") })),
   ...guides.map((g) => ({ t: g.title, s: g.summary, u: `/panduan/${g.slug}/`, c: `Panduan · ${cat(g.category).name}`, i: "📘", k: g.body.join(" ") })),
 ];
 await out("search.json", JSON.stringify(index));
