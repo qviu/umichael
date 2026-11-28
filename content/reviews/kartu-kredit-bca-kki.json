@@ -6,7 +6,7 @@
   "price": "Bebas iuran tahunan selamanya",
   "image": "",
   "imageCaption": "",
-  "summary": "Kartu kredit virtual di myBCA untuk membayar QRIS dengan limit kartu kredit. Bebas iuran tahunan selamanya dan otomatis didapat saat mengajukan kartu kredit BCA baru mulai 19 Agustus 2026. Hanya untuk transaksi di Indonesia — praktis untuk QRIS, tapi bukan pengganti kartu kredit biasa.",
+  "summary": "Kartu kredit virtual di myBCA untuk membayar lewat scan QRIS dengan limit kartu kredit, dan bisa diubah jadi cicilan untuk transaksi Rp500.000 ke atas. Bebas iuran selamanya, otomatis didapat saat mengajukan kartu kredit BCA baru mulai 19 Agustus 2026. Tanpa reward dan hanya untuk transaksi di Indonesia.",
   "specs": [
     {
       "label": "Jaringan",
@@ -22,7 +22,7 @@
     },
     {
       "label": "Cashback",
-      "value": "— (cek ketentuan reward terbaru)"
+      "value": "Tidak ada reward (poin/cashback)"
     },
     {
       "label": "Batas cashback",
@@ -33,8 +33,8 @@
       "value": "Mengikuti kartu kredit BCA Card yang diajukan"
     },
     {
-      "label": "Cicilan 0%",
-      "value": "—"
+      "label": "Cicilan",
+      "value": "Bisa diubah jadi cicilan untuk transaksi ≥ Rp500.000"
     },
     {
       "label": "Limit minimum",
@@ -51,7 +51,8 @@
   ],
   "pros": [
     "Bayar QRIS dengan limit kartu kredit — tidak memotong saldo rekening",
-    "Bisa scan atau tap QRIS di jutaan merchant di Indonesia",
+    "Bisa scan QRIS di jutaan merchant di Indonesia",
+    "Transaksi Rp500.000 ke atas bisa diubah menjadi cicilan",
     "Kartu virtual, langsung di myBCA — tidak ada kartu fisik yang bisa hilang",
     "Bebas iuran tahunan selamanya",
     "Otomatis didapat saat mengajukan kartu kredit BCA baru (mulai 19 Agustus 2026)"
@@ -60,11 +61,11 @@
     "Hanya untuk transaksi domestik lewat QRIS — tidak bisa dipakai di luar negeri atau EDC biasa",
     "Maksimal Rp10 juta per transaksi QRIS",
     "Tidak bisa diajukan sendiri — didapat bersama pengajuan kartu kredit BCA baru",
-    "Ketentuan reward untuk transaksi KKI belum dijelaskan rinci"
+    "Tidak ada reward apa pun — tanpa poin maupun cashback"
   ],
-  "body": "## Apa itu KKI?\n\nKartu Kredit Indonesia (KKI) adalah kartu kredit dengan jaringan domestik yang diluncurkan Bank Indonesia bersama ASPI. Untuk segmen individu, KKI resmi diterbitkan pada 17 Agustus 2026 oleh delapan bank, salah satunya BCA. Bedanya dengan kartu kredit biasa: KKI dipakai lewat **QRIS**, bukan digesek di mesin EDC.\n\n## BCA KKI: kartu virtual di myBCA\n\nBCA KKI berbentuk **kartu virtual** tanpa kartu fisik, dan berfungsi sebagai sumber dana saat membayar QRIS di aplikasi myBCA — baik dengan **QRIS Scan** maupun **QRIS Tap**. Begitu dipilih sebagai sumber dana, transaksi QRIS Anda dibayar memakai limit kartu kredit, bukan saldo rekening, dan ditagihkan seperti transaksi kartu kredit biasa.\n\n## Siapa yang bisa memakai?\n\nBCA KKI tidak diajukan terpisah. Menurut Halo BCA, kartu ini **otomatis didapatkan oleh nasabah yang mengajukan kartu kredit BCA baru mulai 19 Agustus 2026**, dan hanya untuk **pemegang kartu utama**. Halaman resmi BCA menyebut KKI diterbitkan bersama kartu kredit BCA berlogo BCA Card yang disetujui. Jika Anda sudah memegang kartu kredit BCA sebelum tanggal tersebut, tanyakan ke Halo BCA apakah KKI bisa diaktifkan untuk Anda. Aktivasinya bisa lewat myBCA, BCA mobile, Halo BCA, atau SMS. Syarat usia mengikuti kartu kredit BCA: 21 tahun (atau sudah menikah) hingga 65 tahun untuk kartu utama.\n\n## Biaya dan batas transaksi\n\nKabar baiknya: menurut konfirmasi Halo BCA, BCA KKI **bebas iuran tahunan selamanya** — bukan hanya di tahun pertama. Batas transaksi QRIS memakai KKI maksimal **Rp10 juta per transaksi**, dan limit Anda ditentukan analisis BCA. Bunga kartu kredit mengikuti batas maksimum yang berlaku, yaitu 1,75% per bulan — jadi tetap bayar tagihan penuh sebelum jatuh tempo.\n\n## Kelebihan utama: QRIS tanpa memotong saldo\n\nBagi yang sudah terbiasa membayar apa saja pakai QRIS — warung, kafe, parkir, hingga toko online — BCA KKI membuat semua transaksi itu bisa ditagih belakangan seperti kartu kredit. Arus kas lebih fleksibel, dan semua pengeluaran tercatat rapi di tagihan kartu kredit.\n\n## Keterbatasan\n\nKKI hanya bisa dipakai **di Indonesia** dan **lewat QRIS**. Untuk belanja di luar negeri, situs online internasional, atau merchant yang hanya menerima kartu, Anda tetap perlu kartu kredit berjaringan Visa, Mastercard, JCB, atau UnionPay.\n\n## Cocok untuk siapa?\n\nCocok untuk pemegang kartu kredit BCA berlogo BCA Card yang sering bertransaksi lewat QRIS dan ingin memakai limit kartu kredit alih-alih saldo rekening. Anggap KKI sebagai fitur tambahan dari kartu kredit BCA Anda, bukan kartu utama.",
+  "body": "## Apa itu KKI?\n\nKartu Kredit Indonesia (KKI) adalah kartu kredit dengan jaringan domestik yang diluncurkan Bank Indonesia bersama ASPI. Untuk segmen individu, KKI resmi diterbitkan pada 17 Agustus 2026 oleh delapan bank, salah satunya BCA. Bedanya dengan kartu kredit biasa: KKI dipakai lewat **QRIS**, bukan digesek di mesin EDC.\n\n## BCA KKI: kartu virtual di myBCA\n\nBCA KKI berbentuk **kartu virtual** tanpa kartu fisik, dan berfungsi sebagai sumber dana saat membayar QRIS di aplikasi myBCA lewat **scan QRIS**. Begitu dipilih sebagai sumber dana, transaksi QRIS Anda dibayar memakai limit kartu kredit, bukan saldo rekening, dan ditagihkan seperti transaksi kartu kredit biasa.\n\n## Siapa yang bisa memakai?\n\nBCA KKI tidak diajukan terpisah. Menurut Halo BCA, kartu ini **otomatis didapatkan oleh nasabah yang mengajukan kartu kredit BCA baru mulai 19 Agustus 2026**, dan hanya untuk **pemegang kartu utama**. Halaman resmi BCA menyebut KKI diterbitkan bersama kartu kredit BCA berlogo BCA Card yang disetujui. Jika Anda sudah memegang kartu kredit BCA sebelum tanggal tersebut, tanyakan ke Halo BCA apakah KKI bisa diaktifkan untuk Anda. Aktivasinya bisa lewat myBCA, BCA mobile, Halo BCA, atau SMS. Syarat usia mengikuti kartu kredit BCA: 21 tahun (atau sudah menikah) hingga 65 tahun untuk kartu utama.\n\n## Biaya dan batas transaksi\n\nKabar baiknya: menurut konfirmasi Halo BCA, BCA KKI **bebas iuran tahunan selamanya** — bukan hanya di tahun pertama. Batas transaksi QRIS memakai KKI maksimal **Rp10 juta per transaksi**, dan limit Anda ditentukan analisis BCA. Bunga kartu kredit mengikuti batas maksimum yang berlaku, yaitu 1,75% per bulan — jadi tetap bayar tagihan penuh sebelum jatuh tempo.\n\n## Cicilan untuk transaksi Rp500.000 ke atas\n\nTransaksi QRIS memakai BCA KKI dengan nominal **Rp500.000 atau lebih** bisa diubah menjadi **cicilan**. Ini berguna untuk pembelian yang agak besar di merchant yang hanya menerima QRIS.\n\n## Tidak ada reward\n\nPerlu dicatat: BCA KKI **tidak memberikan reward apa pun** — tidak ada Reward BCA, poin, maupun cashback. Manfaatnya murni kemudahan membayar QRIS dengan limit kartu kredit dan opsi cicilan. Jika Anda mengejar poin atau miles, gunakan kartu kredit BCA lain di merchant yang menerima kartu.\n\n## Kelebihan utama: QRIS tanpa memotong saldo\n\nBagi yang sudah terbiasa membayar apa saja pakai QRIS — warung, kafe, parkir, hingga toko online — BCA KKI membuat semua transaksi itu bisa ditagih belakangan seperti kartu kredit. Arus kas lebih fleksibel, dan semua pengeluaran tercatat rapi di tagihan kartu kredit.\n\n## Keterbatasan\n\nKKI hanya bisa dipakai **di Indonesia** dan **lewat QRIS**. Untuk belanja di luar negeri, situs online internasional, atau merchant yang hanya menerima kartu, Anda tetap perlu kartu kredit berjaringan Visa, Mastercard, JCB, atau UnionPay.\n\n## Cocok untuk siapa?\n\nCocok untuk pemegang kartu kredit BCA berlogo BCA Card yang sering bertransaksi lewat QRIS dan ingin memakai limit kartu kredit alih-alih saldo rekening. Anggap KKI sebagai fitur tambahan dari kartu kredit BCA Anda, bukan kartu utama.",
   "gallery": [],
-  "verdict": "BCA KKI adalah tambahan praktis tanpa biaya: bayar QRIS dengan limit kartu kredit langsung dari myBCA, bebas iuran tahunan selamanya, dan otomatis didapat saat mengajukan kartu kredit BCA baru. Keterbatasannya jelas — hanya domestik dan hanya lewat QRIS — jadi tetap andalkan kartu kredit biasa untuk transaksi lain.",
+  "verdict": "BCA KKI adalah tambahan praktis tanpa biaya: bayar lewat scan QRIS dengan limit kartu kredit langsung dari myBCA, bisa dicicil untuk transaksi Rp500.000 ke atas, dan bebas iuran tahunan selamanya. Namun tidak ada reward sama sekali, dan hanya bisa dipakai di Indonesia lewat QRIS — jadi tetap andalkan kartu kredit biasa untuk mengumpulkan poin dan bertransaksi di luar QRIS.",
   "checked": "November 2026",
   "sources": [
     {
