@@ -1,6 +1,6 @@
 // Generator carousel Instagram dari data review.
 // Pakai:  node instagram.mjs <slug-review>
-// Hasil:  instagram/<slug>/slide-1.png … slide-5.png (1080×1350, 4:5), story.png (1080×1920, 9:16), caption.txt
+// Hasil:  instagram/<slug>/slide-1.jpg … slide-5.jpg (1080×1350, 4:5), story.jpg (1080×1920, 9:16), caption.txt
 import { mkdir, writeFile, readFile } from "node:fs/promises";
 import { join, dirname, extname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -189,7 +189,7 @@ for (const [i, html] of slides.entries()) {
   let overflow = await check();
   if (overflow) { await p.evaluate(() => document.body.classList.add("tight")); overflow = await check(); }
   if (overflow) console.warn(`⚠ Slide ${i + 1}: teks terlalu panjang, sebagian bisa tertutup — persingkat datanya.`);
-  await p.screenshot({ path: join(OUT, `slide-${i + 1}.png`) });
+  await p.screenshot({ path: join(OUT, `slide-${i + 1}.jpg`), type: "jpeg", quality: 85 });
 }
 await p.setViewportSize({ width: 1080, height: 1920 });
 await p.setContent(storyHtml, { waitUntil: "networkidle" });
@@ -199,7 +199,7 @@ const storyOverflow = await p.evaluate(() => {
   return [...document.querySelectorAll(".story > *:not(.tap):not(.glow)")].some((c) => c.getBoundingClientRect().bottom > tap - 10);
 });
 if (storyOverflow) console.warn("⚠ Story: konten terlalu panjang — persingkat kelebihan atau judul.");
-await p.screenshot({ path: join(OUT, "story.png") });
+await p.screenshot({ path: join(OUT, "story.jpg"), type: "jpeg", quality: 85 });
 await browser.close();
 await writeFile(join(OUT, "caption.txt"), caption);
 console.log(`✔ ${slides.length} slide + story + caption → instagram/${r.slug}/`);
