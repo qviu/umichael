@@ -12,7 +12,13 @@ const YEAR = new Date().getFullYear();
 // ---------- util ----------
 const esc = (s = "") =>
   String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const inline = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+// Markdown sebaris: **tebal**, *miring*, [teks](https://link)
+const inline = (s) =>
+  esc(s)
+    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/(^|[^*])\*(?!\s)([^*]+?)\*(?!\*)/g, "$1<em>$2</em>")
+    .replace(/\[([^\]]+)\]\(((?:https?:\/\/|\/)[^\s)]+)\)/g, (_, t, u) =>
+      `<a href="${u}"${u.startsWith("http") ? ' rel="noopener" target="_blank"' : ""}>${t}</a>`);
 // ---------- gambar (folder content/images → /img/) ----------
 const IMG_DIR = join(ROOT, "content", "images");
 const IMG_OK = /\.(jpe?g|png|webp|avif|gif|svg)$/i;
@@ -33,12 +39,20 @@ const figure = (file, caption, where, cls = "") => {
   return src ? `<figure class="fig ${cls}"><img src="${src}" alt="${esc(caption || "")}" loading="lazy" decoding="async">${caption ? `<figcaption>${esc(caption)}</figcaption>` : ""}</figure>` : "";
 };
 // isi artikel: "## Judul", "![keterangan](file.jpg)", atau paragraf
-const md = (lines, where = "") =>
-  lines.map((l) => {
-    if (l.startsWith("## ")) return `<h2>${inline(l.slice(3))}</h2>`;
-    const m = l.match(/^!\[(.*?)\]\((.+?)\)$/);
-    if (m) return figure(m[2], m[1], where);
-    return `<p>${inline(l)}</p>`;
+// Isi artikel: blok Markdown — "## Subjudul", "### Subjudul kecil", "![keterangan](file.jpg)",
+// daftar ("- butir" / "1. butir"), atau paragraf.
+const md = (blocks, where = "") =>
+  blocks.map((b) => {
+    if (/^#{2,3} /.test(b) && !b.includes("\n")) {
+      const lv = b.startsWith("### ") ? 3 : 2;
+      return `<h${lv}>${inline(b.replace(/^#+ /, ""))}</h${lv}>`;
+    }
+    const m = b.match(/^!\[(.*?)\]\((.+?)\)$/);
+    if (m) return figure(m[2].replace(/^\/?img\//, "").replace(/^\/?content\/images\//, ""), m[1], where);
+    const lines = b.split("\n");
+    if (lines.every((l) => /^\s*[-*] /.test(l))) return `<ul>${lines.map((l) => `<li>${inline(l.replace(/^\s*[-*] /, ""))}</li>`).join("")}</ul>`;
+    if (lines.every((l) => /^\s*\d+[.)] /.test(l))) return `<ol>${lines.map((l) => `<li>${inline(l.replace(/^\s*\d+[.)] /, ""))}</li>`).join("")}</ol>`;
+    return `<p>${lines.map(inline).join("<br>")}</p>`;
   }).join("\n");
 const byDate = (a, b) => b.date.localeCompare(a.date);
 const cat = (slug) => categories.find((c) => c.slug === slug);
@@ -426,7 +440,114 @@ await out("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => `  <url><loc>${site.url}${u}</loc></url>`).join("\n")}
 </urlset>`);
-await out("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
+await out("robots.txt", `User-agent: *\nAllow: /\nDisallow: /admin/\nSitemap: ${site.url}/sitemap.xml\n`);
+
+// ---------- halaman admin (Sveltia CMS) ----------
+// Mengedit file di content/ lewat GitHub; setiap simpan = commit → situs ter-deploy ulang.
+const CMS_VERSION = "0.265.1";
+const catOptions = categories.map((c) => ({ label: `${c.icon} ${c.name}`, value: c.slug }));
+const str = (name, label, extra = {}) => ({ name, label, widget: "string", ...extra });
+const opt = { required: false };
+const cmsConfig = {
+  backend: {
+    name: "github", repo: "qviu/umichael", branch: "main",
+    commit_messages: {
+      create: "Tambah {{collection}} “{{slug}}” lewat admin",
+      update: "Perbarui {{collection}} “{{slug}}” lewat admin",
+      delete: "Hapus {{collection}} “{{slug}}” lewat admin",
+      uploadMedia: "Upload gambar “{{path}}” lewat admin",
+      deleteMedia: "Hapus gambar “{{path}}” lewat admin",
+    },
+  },
+  site_url: site.url,
+  display_url: site.url,
+  logo: { src: "/assets/favicon.svg" },
+  media_folder: "content/images",
+  public_folder: "/img",
+  editor: { preview: false },
+  collections: [
+    {
+      name: "reviews", label: "Review", label_singular: "review",
+      folder: "content/reviews", extension: "json", format: "json", create: true, delete: true,
+      identifier_field: "product", slug: "{{fields.category}}-{{slug}}",
+      summary: "{{product}} · {{date}}",
+      sortable_fields: ["date", "product", "category"],
+      view_groups: [{ label: "Kategori", field: "category" }],
+      fields: [
+        str("title", "Judul artikel"),
+        str("product", "Nama produk", { hint: "Dipakai juga untuk alamat halaman (URL) saat review baru dibuat." }),
+        { name: "category", label: "Kategori", widget: "select", options: catOptions },
+        { name: "date", label: "Tanggal", widget: "datetime", format: "YYYY-MM-DD", time_format: false, default: "{{now}}" },
+        str("price", "Harga / iuran", { hint: "Tampil di kartu review, misalnya “Iuran tahunan Rp450.000”." }),
+        { name: "image", label: "Foto utama", widget: "image", ...opt, hint: "JPG/PNG < 300 KB. Tutup nomor kartu, CVV, dan tanggal kedaluwarsa." },
+        str("imageCaption", "Keterangan foto", opt),
+        { name: "summary", label: "Ringkasan", widget: "text" },
+        { name: "specs", label: "Spesifikasi", label_singular: "baris", widget: "list", summary: "{{fields.label}}: {{fields.value}}",
+          hint: "Pakai nama baris yang sama untuk produk sekategori agar tabel perbandingan rapi.",
+          fields: [str("label", "Nama"), str("value", "Isi")] },
+        { name: "pros", label: "Kelebihan", label_singular: "kelebihan", widget: "list", field: str("item", "Kelebihan") },
+        { name: "cons", label: "Kekurangan", label_singular: "kekurangan", widget: "list", field: str("item", "Kekurangan") },
+        { name: "body", label: "Isi artikel", widget: "markdown", hint: "Gunakan Heading 2 untuk subjudul. Gambar bisa disisipkan di tengah artikel." },
+        { name: "gallery", label: "Galeri", label_singular: "foto", widget: "list", ...opt, summary: "{{fields.caption}}",
+          fields: [{ name: "file", label: "Foto", widget: "image" }, str("caption", "Keterangan", opt)] },
+        { name: "verdict", label: "Kesimpulan", widget: "text" },
+        str("checked", "Data dicek per", { ...opt, hint: "Misalnya “November 2026”." }),
+        { name: "sources", label: "Sumber", label_singular: "sumber", widget: "list", ...opt, summary: "{{fields.title}}",
+          fields: [str("title", "Judul sumber"), str("url", "Link")] },
+        { name: "sample", label: "Konten contoh (produk fiktif)", widget: "boolean", default: false },
+      ],
+    },
+    {
+      name: "guides", label: "Panduan", label_singular: "panduan",
+      folder: "content/guides", extension: "json", format: "json", create: true, delete: true,
+      identifier_field: "title", slug: "{{slug}}", summary: "{{title}} · {{date}}",
+      fields: [
+        str("title", "Judul"),
+        { name: "category", label: "Kategori", widget: "select", options: catOptions },
+        { name: "date", label: "Tanggal", widget: "datetime", format: "YYYY-MM-DD", time_format: false, default: "{{now}}" },
+        { name: "summary", label: "Ringkasan", widget: "text" },
+        { name: "body", label: "Isi", widget: "markdown" },
+      ],
+    },
+    {
+      name: "settings", label: "Pengaturan", editor: { preview: false },
+      files: [
+        { name: "links", label: "Link pendek (michaelasia.com)", file: "content/links.json", format: "json",
+          fields: [{ name: "links", label: "Link", label_singular: "link", widget: "list", summary: "/{{fields.code}} → {{fields.target}}",
+            fields: [
+              str("code", "Kode", { hint: "Huruf kecil, angka, tanda minus. Contoh: bca-jcb", pattern: ["^[a-z0-9]+(-[a-z0-9]+)*$", "Hanya huruf kecil, angka, dan tanda minus"] }),
+              str("target", "Tujuan", { hint: "Path di michael.asia (contoh: /review/kartu-kredit-bca-jcb-black/) atau URL lengkap." }),
+            ] }] },
+        { name: "categories", label: "Kategori", file: "content/categories.json", format: "json",
+          fields: [{ name: "categories", label: "Kategori", label_singular: "kategori", widget: "list", summary: "{{fields.icon}} {{fields.name}}",
+            fields: [
+              str("slug", "Kode (URL)", { hint: "Jangan diubah untuk kategori yang sudah punya review." }),
+              str("name", "Nama"), str("icon", "Ikon (emoji)"),
+              { name: "group", label: "Kelompok", widget: "select", options: ["Keuangan", "Teknologi"] },
+              { name: "intro", label: "Deskripsi", widget: "text" },
+            ] }] },
+        { name: "site", label: "Info situs", file: "content/site.json", format: "json",
+          fields: [str("name", "Nama situs"), str("url", "Alamat situs"), str("tagline", "Slogan"),
+            { name: "description", label: "Deskripsi", widget: "text" }, str("author", "Penulis"), str("email", "Email kontak"),
+            str("lang", "Bahasa"), str("shortDomain", "Domain link pendek")] },
+      ],
+    },
+  ],
+};
+await out("admin/config.yml", JSON.stringify(cmsConfig, null, 2)); // JSON adalah YAML yang valid
+await out("admin/index.html", `<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin · ${esc(site.name)}</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<script src="https://unpkg.com/@sveltia/cms@${CMS_VERSION}/dist/sveltia-cms.js"></script>
+</body>
+</html>`);
 
 for (const w of imgWarn) console.warn(`⚠ ${w}`);
 console.log(`✔ Build selesai: ${urls.length + 2} halaman → dist/`);

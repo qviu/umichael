@@ -1,0 +1,32 @@
+{
+  "links": [
+    {
+      "code": "bca-jcb",
+      "target": "/review/kartu-kredit-bca-jcb-black/"
+    },
+    {
+      "code": "bca-batik",
+      "target": "/review/kartu-kredit-bca-card-platinum-batik/"
+    },
+    {
+      "code": "bca-jcb-vs-batik",
+      "target": "/bandingkan/?p=kartu-kredit-bca-jcb-black,kartu-kredit-bca-card-platinum-batik"
+    },
+    {
+      "code": "cashback",
+      "target": "/review/kartu-kredit-cashback-plus/"
+    },
+    {
+      "code": "kk",
+      "target": "/kategori/kartu-kredit/"
+    },
+    {
+      "code": "reksadana",
+      "target": "/kategori/reksa-dana/"
+    },
+    {
+      "code": "wifi",
+      "target": "/panduan/tips-wifi-rumah-lebih-kencang/"
+    }
+  ]
+}

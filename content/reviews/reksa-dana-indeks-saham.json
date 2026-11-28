@@ -1,0 +1,52 @@
+{
+  "title": "Review Reksa Dana Indeks Saham: Investasi Jangka Panjang Berbiaya Rendah",
+  "product": "RD Indeks Saham (contoh)",
+  "category": "reksa-dana",
+  "date": "2026-10-28",
+  "price": "Minimal pembelian Rp100.000",
+  "image": "",
+  "imageCaption": "",
+  "summary": "Mengikuti indeks saham utama dengan biaya pengelolaan rendah. Fluktuasi tinggi, cocok untuk horizon 5 tahun ke atas.",
+  "specs": [
+    {
+      "label": "Jenis",
+      "value": "Indeks saham"
+    },
+    {
+      "label": "Profil risiko",
+      "value": "Tinggi"
+    },
+    {
+      "label": "Minimal pembelian",
+      "value": "Rp100.000"
+    },
+    {
+      "label": "Biaya pembelian/penjualan",
+      "value": "0%"
+    },
+    {
+      "label": "Biaya pengelolaan",
+      "value": "Maks. 1% per tahun"
+    },
+    {
+      "label": "Horizon ideal",
+      "value": "> 5 tahun"
+    }
+  ],
+  "pros": [
+    "Biaya lebih rendah dari reksa dana saham aktif",
+    "Diversifikasi ke banyak saham",
+    "Strategi sederhana dan transparan"
+  ],
+  "cons": [
+    "Nilai bisa turun tajam saat pasar jatuh",
+    "Tidak bisa mengalahkan indeks",
+    "Butuh kesabaran jangka panjang"
+  ],
+  "body": "## Mengapa reksa dana indeks?\n\nDaripada memilih saham sendiri, reksa dana indeks membeli sekeranjang saham sesuai komposisi indeks. Biayanya umumnya lebih rendah karena pengelolaannya pasif.\n\n## Strategi investasi rutin\n\nInvestasi bulanan dengan nominal tetap (dollar-cost averaging) membantu mengurangi dampak volatilitas jangka pendek.",
+  "gallery": [],
+  "verdict": "Fondasi yang baik untuk portofolio jangka panjang, asalkan Anda siap menghadapi naik-turun pasar.",
+  "checked": "",
+  "sources": [],
+  "sample": true
+}

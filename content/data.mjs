@@ -1,482 +1,56 @@
 // ============================================================
-//  DATA SITUS MICHAEL.ASIA
-//  Tambah / ubah review di sini, lalu jalankan:  npm run build
-//
-//  CATATAN: semua review di bawah adalah KONTEN CONTOH dengan
-//  nama produk fiktif. Ganti dengan review asli Anda sebelum
-//  situs dipublikasikan, lalu set `sample: false` (atau hapus).
+//  PEMBACA KONTEN MICHAEL.ASIA
+//  Isi situs disimpan sebagai file JSON agar bisa diedit lewat
+//  halaman admin (michael.asia/admin/) atau langsung di GitHub:
+//    content/site.json         — nama situs, URL, email
+//    content/categories.json   — daftar kategori
+//    content/reviews/*.json    — satu file per review (nama file = slug/URL)
+//    content/guides/*.json     — satu file per panduan
+//    content/links.json        — link pendek michaelasia.com
+//  File ini hanya membaca JSON tersebut; tidak perlu diedit.
 // ============================================================
+import { readFileSync, readdirSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
 
-export const site = {
-  name: "Michael.asia",
-  url: "https://michael.asia",
-  tagline: "Info & review produk yang jujur, jelas, dan mudah dipahami.",
-  description:
-    "Michael.asia menyajikan info dan review independen tentang kartu kredit, reksa dana, ponsel, router, laptop, dan produk lainnya untuk pembaca Indonesia.",
-  author: "Michael",
-  email: "halo@michael.asia",
-  lang: "id",
-};
+const DIR = dirname(fileURLToPath(import.meta.url));
+const read = (f) => JSON.parse(readFileSync(join(DIR, f), "utf8"));
+const folder = (d) =>
+  readdirSync(join(DIR, d))
+    .filter((f) => f.endsWith(".json"))
+    .sort()
+    .map((f) => ({ slug: f.replace(/\.json$/, ""), ...read(join(d, f)) }));
 
-export const categories = [
-  { slug: "kartu-kredit", name: "Kartu Kredit", icon: "💳", group: "Keuangan",
-    intro: "Bandingkan iuran tahunan, bunga, cashback, dan poin reward sebelum memilih kartu kredit." },
-  { slug: "reksa-dana", name: "Reksa Dana", icon: "📈", group: "Keuangan",
-    intro: "Ulasan reksa dana pasar uang, pendapatan tetap, campuran, dan saham — lengkap dengan biaya dan profil risikonya." },
-  { slug: "ponsel", name: "Ponsel", icon: "📱", group: "Teknologi",
-    intro: "Review ponsel dari kelas entry hingga flagship: kamera, baterai, performa, dan nilai untuk uang." },
-  { slug: "router", name: "Router & Wi-Fi", icon: "📶", group: "Teknologi",
-    intro: "Router, mesh Wi-Fi, dan modem: jangkauan, kecepatan nyata, dan kemudahan setup di rumah." },
-  { slug: "laptop", name: "Laptop", icon: "💻", group: "Teknologi",
-    intro: "Laptop untuk kerja, kuliah, dan gaming — kami uji layar, baterai, dan performa harian." },
-  { slug: "audio", name: "Audio", icon: "🎧", group: "Teknologi",
-    intro: "Earbuds, headphone, dan speaker: kualitas suara, ANC, dan kenyamanan pemakaian." },
-];
+// Isi artikel ditulis dalam Markdown; dipecah per blok (dipisah baris kosong).
+const blocks = (md = "") =>
+  String(md).replace(/\r\n/g, "\n").split(/\n\s*\n/).map((b) => b.trim()).filter(Boolean);
 
-// price: teks bebas. specs: tabel spesifikasi (juga dipakai untuk tabel perbandingan kategori).
-export const reviews = [
-  {
-    slug: "kartu-kredit-bca-card-platinum-batik",
-    category: "kartu-kredit",
-    title: "Review BCA Card Platinum Batik: Iuran Ringan, Reward 0,3%, Desain Paling Indonesia",
-    product: "BCA Card Platinum Batik",
-    date: "2026-11-23",
-    price: "Iuran tahunan Rp250.000",
-    summary: "Kartu kredit private label BCA dengan desain batik karya Iwan Tirta. Iurannya ringan dan reward 0,3% lebih tinggi dari banyak kartu BCA lain, tetapi limit minimumnya kini Rp50 juta dan jaringannya tidak seluas Visa/Mastercard.",
-    specs: {
-      "Jaringan": "BCA Card (private label BCA)",
-      "Iuran tahunan": "Rp250.000 (kartu tambahan Rp175.000)",
-      "Cashback": "Reward BCA ±0,3% per transaksi",
-      "Batas cashback": "—",
-      "Minimal penghasilan": "Berbeda antar sumber — konfirmasi ke BCA",
-      "Cicilan 0%": "Cek promo BCA yang berlaku",
-      "Limit minimum": "Rp50 juta (kartu tambahan Rp5 juta), sejak 4 Juni 2026",
-      "Lounge bandara": "—",
-      "Flazz": "Tidak ada di kartu keluaran sekarang",
-      "Masa berlaku kartu": "7 tahun",
-    },
-    pros: [
-      "Iuran tahunan Rp250.000 — termasuk murah untuk kelas Platinum",
-      "Reward BCA ±0,3% per transaksi, lebih tinggi dari BCA JCB Black (±0,2%)",
-      "Desain batik motif burung Phoenix dan Mega Mendung karya Iwan Tirta",
-      "Pernah ada promo minuman Starbucks di bandara untuk pemegang kartu",
-      "Masa berlaku kartu 7 tahun",
-    ],
-    cons: [
-      "Limit minimum naik menjadi Rp50 juta sejak 4 Juni 2026 — persetujuan lebih selektif",
-      "Jaringan private label: cek penerimaan untuk transaksi online internasional dan di luar negeri",
-      "Tidak ada akses lounge bandara",
-      "Fungsi Flazz (tol & parkir) sudah tidak ada di kartu keluaran sekarang",
-      "Reward 0,3% masih kalah dari kartu cashback khusus kategori",
-    ],
-    body: [
-      "## Sekilas BCA Card Platinum Batik",
-      "BCA Card Platinum adalah kartu kredit private label milik BCA — bukan berlogo Visa atau Mastercard. Versi yang banyak dikenal memakai desain batik karya desainer Iwan Tirta, dengan motif burung Phoenix dan Mega Mendung. Buat yang ingin kartu dengan identitas Indonesia, desainnya jadi nilai tambah tersendiri.",
-      "## Biaya",
-      "Menurut Halo BCA, iuran tahunan kartu utama Rp250.000 dan kartu tambahan Rp175.000 — ringan untuk kelas Platinum. Beberapa media menyebut iuran bisa dibebaskan dengan syarat pemakaian tertentu; ketentuannya tidak dipublikasikan secara jelas, jadi tanyakan langsung ke Halo BCA 1500888.",
-      "Seperti kartu kredit lain, bayar tagihan penuh sebelum jatuh tempo agar tidak terkena bunga dan denda. Rincian biaya terbaru ada di RIPLAY Kartu Kredit BCA.",
-      "## Reward BCA",
-      "Setiap transaksi menghasilkan Reward BCA sekitar 0,3% (tidak berlaku untuk tarik tunai dan biaya-biaya kartu kredit). Reward berupa Rupiah yang bisa dipakai di merchant yang menerima penukaran Reward BCA. Angka 0,3% ini lebih tinggi daripada transaksi harian BCA JCB Black (±0,2%).",
-      "## Limit minimum naik jadi Rp50 juta",
-      "Ini perubahan terpenting: sejak 4 Juni 2026, limit minimum kartu utama BCA Card Platinum menjadi Rp50 juta (kartu tambahan Rp5 juta). Banyak artikel lama masih menyebut Rp20 juta — angka itu sudah tidak berlaku. Artinya, kartu ini kini menyasar nasabah dengan profil keuangan yang lebih mapan, dan limit akhir tetap ditentukan analisis BCA.",
-      "## Bagaimana dengan Flazz?",
-      "Kartu Platinum Batik keluaran lama memuat logo dan fungsi Flazz, sehingga bisa dipakai untuk bayar tol dan parkir. Kartu yang diterbitkan sekarang sudah tidak lagi memiliki fungsi Flazz — kalau Anda membaca artikel lama yang menyebutnya, informasi itu berlaku untuk kartu generasi sebelumnya. Untuk tol dan parkir, siapkan kartu Flazz atau uang elektronik terpisah.",
-      "## Fasilitas lain",
-      "BCA pernah menjalankan promo minuman Starbucks di gerai bandara tertentu untuk pemegang kartu Platinum (periode 2025, dengan boarding pass atas nama yang sama). Promo semacam ini berganti-ganti, jadi cek halaman promo BCA sebelum berangkat. Masa berlaku kartu kredit BCA kini 7 tahun.",
-      "## Cocok untuk siapa?",
-      "Cocok untuk nasabah BCA yang belanja terutama di Indonesia, ingin iuran ringan dengan reward yang sedikit lebih baik, dan menyukai desain batiknya. Kalau Anda sering bertransaksi di luar negeri atau di situs internasional, pasangkan dengan kartu berjaringan Visa, Mastercard, atau JCB.",
-    ],
-    verdict: "BCA Card Platinum Batik adalah kartu harian yang hemat: iuran Rp250.000 dengan reward 0,3%. Kekurangannya, limit minimum Rp50 juta membuatnya lebih sulit didapat, dan jaringannya paling pas untuk transaksi di Indonesia.",
-    checked: "November 2026",
-    sources: [
-      ["BCA — Halaman produk BCA Card Platinum", "https://www.bca.co.id/id/Individu/produk/Kartu-Kredit/Card-Platinum"],
-      ["Halo BCA (X) — Iuran tahunan BCA Card Platinum", "https://x.com/HaloBCA/status/1988760499014758500"],
-      ["BCA — RIPLAY Kartu Kredit", "https://pustaka.bca.co.id/individu/produk/Kartu-Kredit/kartu-kredit-indonesia/20260819-riplay-kartu-kredit-bca.pdf"],
-      ["BCA — Promo Starbucks bandara", "https://www.bca.co.id/id/promo-bca/2022/06/13/07/49/starbucks-airport"],
-      ["SWA — Kartu Private Label BCA Card Platinum Diluncurkan", "https://swa.co.id/read/24844/kartu-private-label-bca-card-platinum-diluncurkan"],
-    ],
-  },
-  {
-    slug: "kartu-kredit-bca-jcb-black",
-    category: "kartu-kredit",
-    title: "Review Kartu Kredit BCA JCB Black: Kartu Andalan untuk Liburan ke Jepang",
-    product: "BCA JCB Black",
-    image: "bca-jcb-black.jpg",
-    imageCaption: "Kartu BCA JCB Black milik penulis",
-    date: "2026-11-23",
-    price: "Iuran tahunan Rp450.000",
-    summary: "Kartu premium BCA dengan iuran terjangkau, reward dobel di Jepang, Korea Selatan, dan Singapura, plus akses lounge bandara lewat LoungeKey dan JCB Lounge. Reward untuk belanja harian di Indonesia tergolong kecil.",
-    specs: {
-      "Jaringan": "JCB + BCA Card",
-      "Iuran tahunan": "Rp450.000 (kartu tambahan Rp250.000)",
-      "Cashback": "Reward ±0,2% (±0,4% di JP/KR/SG)",
-      "Batas cashback": "—",
-      "Minimal penghasilan": "Berbeda antar sumber — konfirmasi ke BCA",
-      "Cicilan 0%": "Cek promo BCA yang berlaku",
-      "Limit minimum": "Rp20 juta (kartu tambahan Rp5 juta), sejak 4 Juni 2026",
-      "Lounge bandara": "LoungeKey 8×/tahun; JCB Lounge Jepang & Hawaii 6×/tahun",
-      "Masa berlaku kartu": "7 tahun",
-    },
-    pros: [
-      "Iuran tahunan Rp450.000 — murah untuk kelas kartu Black",
-      "Reward dobel (±0,4%) saat transaksi di Jepang, Korea Selatan, dan Singapura",
-      "Akses lounge bandara: LoungeKey dan JCB Lounge di Jepang & Hawaii",
-      "Ada logo BCA Card, sehingga bisa dijadikan kartu induk di BCA",
-      "Masa berlaku kartu 7 tahun; penggantian kartu dan biaya overlimit gratis",
-    ],
-    cons: [
-      "Reward transaksi harian hanya ±0,2% (Rp500 = Rp1 Reward BCA)",
-      "Jaringan JCB tidak seluas Visa/Mastercard di luar Asia",
-      "Kuota lounge terbatas; kunjungan berikutnya dikenakan biaya sekitar US$32 per orang",
-      "Sejak 4 Juni 2026 ada limit minimum Rp20 juta — sebelumnya tanpa minimum, kini persetujuan lebih selektif",
-    ],
-    body: [
-      "## Sekilas BCA JCB Black",
-      "BCA JCB Black adalah kartu kredit kelas premium dari BCA dengan jaringan JCB. Karena juga berlogo BCA Card, kartu ini bisa dipakai di jaringan BCA di dalam negeri sekaligus di merchant JCB di luar negeri — terutama kuat di Jepang dan kawasan Asia.",
-      "## Biaya",
-      "Iuran tahunan kartu utama Rp450.000 dan kartu tambahan Rp250.000. Untuk kartu berlabel Black, angka ini termasuk ramah. Penggantian kartu (misalnya karena hilang atau rusak) gratis untuk semua versi Black BCA, dan tidak ada biaya overlimit.",
-      "Biaya lain yang perlu diketahui: denda keterlambatan 1% dari total tagihan (maksimal Rp100.000), biaya meterai Rp10.000 untuk pembayaran tagihan di atas Rp5 juta, dan biaya Rp100.000 jika Anda meminta ringkasan transaksi satu tahun.",
-      "## Reward BCA",
-      "Untuk transaksi umum, setiap Rp500 menghasilkan Rp1 Reward BCA — kira-kira setara 0,2%. Di Jepang, Korea Selatan, dan Singapura nilainya naik menjadi Rp250 = Rp1 Reward BCA (±0,4%). Reward tidak diberikan untuk tarik tunai dan biaya-biaya kartu kredit.",
-      "Jujur saja, untuk belanja harian di Indonesia, reward 0,2% tergolong kecil. Kekuatan kartu ini ada di fasilitas perjalanan dan pemakaian di Asia Timur.",
-      "## Lounge bandara",
-      "Pemegang kartu mendapat akses LoungeKey hingga 8 kali per tahun, serta akses JCB Lounge di Jepang dan Hawaii hingga 6 kali per tahun. Kunjungan di atas kuota dikenakan biaya sekitar US$32 per orang. Siapkan boarding pass dan paspor — nama di keduanya harus sama dengan nama di kartu.",
-      "## Masa berlaku dan penggantian kartu",
-      "Kartu kredit BCA kini berlaku 7 tahun — sebelumnya 4 tahun — sehingga Anda tidak perlu sering menunggu kartu perpanjangan. Jika kartu diganti bukan karena kedaluwarsa (misalnya hilang), nomor kartu dan CVV berubah, tetapi tanggal kedaluwarsanya tetap.",
-      "## Syarat dan limit",
-      "Awalnya BCA JCB Black tidak punya limit minimum. Sejak 4 Juni 2026, BCA menetapkan limit minimum kartu utama Rp20 juta dan kartu tambahan Rp5 juta; limit akhir tetap ditentukan dari analisis BCA. Sebagai pembanding, BCA Card Platinum kini minimum Rp50 juta. Informasi syarat penghasilan minimum berbeda-beda di berbagai media, jadi sebaiknya konfirmasi langsung ke BCA atau Halo BCA 1500888 sebelum mengajukan.",
-      "## Cocok untuk siapa?",
-      "Kartu ini paling pas untuk Anda yang sering berlibur atau bepergian ke Jepang, Korea Selatan, atau Singapura, dan ingin akses lounge dengan iuran yang tidak terlalu mahal. Kalau prioritas Anda adalah cashback belanja harian di dalam negeri, kartu cashback biasanya memberi nilai lebih besar.",
-    ],
-    verdict: "BCA JCB Black adalah kartu Black yang paling masuk akal dari sisi iuran, dan menjadi teman perjalanan yang sangat baik ke Jepang dan Asia Timur. Untuk transaksi harian di Indonesia, rewardnya biasa saja — jadikan kartu ini kartu perjalanan, bukan satu-satunya kartu.",
-    checked: "November 2026",
-    sources: [
-      ["BCA — Halaman produk BCA JCB Black", "https://www.bca.co.id/id/Individu/produk/Kartu-Kredit/JCB-Black"],
-      ["BCA — RIPLAY Kartu Kredit", "https://pustaka.bca.co.id/individu/produk/Kartu-Kredit/kartu-kredit-indonesia/20260819-riplay-kartu-kredit-bca.pdf"],
-      ["IDN Times — Mengenal BCA JCB Black", "https://www.idntimes.com/business/finance/bca-jcb-black-c1c2-01-7w7dj-xbz5k1"],
-      ["PinterPoin — Review Kartu Kredit BCA JCB Black", "https://pinterpoin.com/review-kartu-kredit-bca-jcb-black/"],
-    ],
-  },
-  {
-    slug: "kartu-kredit-cashback-plus",
-    category: "kartu-kredit",
-    title: "Review Kartu Kredit Cashback Plus: Cashback Belanja Harian Tanpa Ribet",
-    product: "Kartu Cashback Plus (contoh)",
-    sample: true,
-    date: "2026-11-18",
-    price: "Iuran tahunan Rp0 tahun pertama",
-    summary: "Cashback flat untuk supermarket dan e-commerce, iuran gratis tahun pertama. Cocok untuk pengguna yang ingin hadiah sederhana tanpa mengumpulkan poin.",
-    specs: {
-      "Iuran tahunan": "Gratis th. 1, lalu Rp300.000",
-      "Cashback": "Hingga 5% (kategori tertentu)",
-      "Batas cashback": "Rp150.000 / bulan",
-      "Minimal penghasilan": "Rp5 juta / bulan",
-      "Cicilan 0%": "Ya, merchant tertentu",
-    },
-    pros: ["Cashback langsung masuk tagihan", "Tidak perlu tukar poin", "Aplikasi pengelolaan yang mudah"],
-    cons: ["Batas cashback bulanan cukup rendah", "Iuran tahunan berlaku mulai tahun kedua", "Lounge bandara tidak termasuk"],
-    body: [
-      "## Untuk siapa kartu ini?",
-      "Kartu ini paling pas untuk Anda yang rutin belanja kebutuhan rumah tangga dan belanja online, dan ingin manfaatnya terasa langsung di tagihan bulanan.",
-      "## Cara kerja cashback",
-      "Cashback dihitung per transaksi pada kategori yang ditentukan penerbit, lalu dikreditkan ke tagihan berikutnya. Perhatikan batas maksimal per bulan agar ekspektasi Anda realistis.",
-      "## Biaya yang perlu diperhatikan",
-      "Selalu bayar tagihan penuh sebelum jatuh tempo. Bunga dan denda keterlambatan dengan cepat menghapus semua keuntungan cashback.",
-    ],
-    verdict: "Pilihan aman untuk kartu kredit pertama atau kartu harian kedua. Kalau Anda sering bepergian, pertimbangkan kartu travel dengan akses lounge.",
-  },
-  {
-    slug: "kartu-kredit-travel-miles",
-    category: "kartu-kredit",
-    title: "Review Kartu Travel Miles: Kumpulkan Miles untuk Tiket Pesawat",
-    product: "Kartu Travel Miles (contoh)",
-    sample: true,
-    date: "2026-11-05",
-    price: "Iuran tahunan Rp750.000",
-    summary: "Miles untuk setiap transaksi, akses lounge bandara, dan asuransi perjalanan. Iurannya tinggi, jadi hanya worth it untuk yang sering terbang.",
-    specs: {
-      "Iuran tahunan": "Rp750.000",
-      "Cashback": "— (miles)",
-      "Batas cashback": "—",
-      "Minimal penghasilan": "Rp10 juta / bulan",
-      "Cicilan 0%": "Ya",
-    },
-    pros: ["Akses lounge bandara", "Miles tidak hangus selama kartu aktif", "Asuransi perjalanan otomatis"],
-    cons: ["Iuran tahunan tinggi", "Nilai tukar miles bervariasi", "Syarat penghasilan lebih tinggi"],
-    body: [
-      "## Hitung dulu nilainya",
-      "Bandingkan perkiraan miles yang Anda kumpulkan dalam setahun dengan iuran tahunan. Jika total belanja Anda kecil, kartu cashback biasanya lebih menguntungkan.",
-      "## Fasilitas perjalanan",
-      "Akses lounge dan asuransi perjalanan adalah nilai tambah nyata bagi yang terbang beberapa kali dalam setahun.",
-    ],
-    verdict: "Bagus untuk frequent flyer. Untuk pengguna biasa, iurannya sulit dibenarkan.",
-  },
-  {
-    slug: "reksa-dana-pasar-uang-stabil",
-    category: "reksa-dana",
-    title: "Review Reksa Dana Pasar Uang Stabil: Tempat Parkir Dana Darurat",
-    product: "RDPU Stabil (contoh)",
-    sample: true,
-    date: "2026-11-15",
-    price: "Minimal pembelian Rp10.000",
-    summary: "Reksa dana pasar uang dengan fluktuasi rendah dan pencairan cepat. Cocok untuk dana darurat dan tujuan jangka pendek.",
-    specs: {
-      "Jenis": "Pasar uang",
-      "Profil risiko": "Rendah",
-      "Minimal pembelian": "Rp10.000",
-      "Biaya pembelian/penjualan": "0%",
-      "Biaya pengelolaan": "Maks. 1% per tahun",
-      "Horizon ideal": "< 1 tahun",
-    },
-    pros: ["Fluktuasi nilai rendah", "Bisa mulai dari nominal kecil", "Pencairan biasanya H+1 kerja"],
-    cons: ["Imbal hasil terbatas", "Tidak dijamin LPS seperti deposito", "Kinerja masa lalu tidak menjamin masa depan"],
-    body: [
-      "## Apa itu reksa dana pasar uang?",
-      "Reksa dana pasar uang menempatkan dana pada instrumen jangka pendek seperti deposito dan obligasi bertenor di bawah satu tahun, sehingga nilainya relatif stabil.",
-      "## Cara memilih",
-      "Periksa ukuran dana kelolaan (AUM), konsistensi kinerja, biaya pengelolaan, dan reputasi manajer investasi. Pastikan produk dan agen penjual terdaftar dan diawasi OJK.",
-      "## Risiko",
-      "Meski rendah, risiko tetap ada: risiko kredit, likuiditas, dan perubahan regulasi. Baca prospektus dan fund fact sheet sebelum berinvestasi.",
-    ],
-    verdict: "Pilihan yang masuk akal untuk dana darurat atau investasi pertama. Bukan untuk tujuan jangka panjang yang butuh pertumbuhan tinggi.",
-  },
-  {
-    slug: "reksa-dana-indeks-saham",
-    category: "reksa-dana",
-    title: "Review Reksa Dana Indeks Saham: Investasi Jangka Panjang Berbiaya Rendah",
-    product: "RD Indeks Saham (contoh)",
-    sample: true,
-    date: "2026-10-28",
-    price: "Minimal pembelian Rp100.000",
-    summary: "Mengikuti indeks saham utama dengan biaya pengelolaan rendah. Fluktuasi tinggi, cocok untuk horizon 5 tahun ke atas.",
-    specs: {
-      "Jenis": "Indeks saham",
-      "Profil risiko": "Tinggi",
-      "Minimal pembelian": "Rp100.000",
-      "Biaya pembelian/penjualan": "0%",
-      "Biaya pengelolaan": "Maks. 1% per tahun",
-      "Horizon ideal": "> 5 tahun",
-    },
-    pros: ["Biaya lebih rendah dari reksa dana saham aktif", "Diversifikasi ke banyak saham", "Strategi sederhana dan transparan"],
-    cons: ["Nilai bisa turun tajam saat pasar jatuh", "Tidak bisa mengalahkan indeks", "Butuh kesabaran jangka panjang"],
-    body: [
-      "## Mengapa reksa dana indeks?",
-      "Daripada memilih saham sendiri, reksa dana indeks membeli sekeranjang saham sesuai komposisi indeks. Biayanya umumnya lebih rendah karena pengelolaannya pasif.",
-      "## Strategi investasi rutin",
-      "Investasi bulanan dengan nominal tetap (dollar-cost averaging) membantu mengurangi dampak volatilitas jangka pendek.",
-    ],
-    verdict: "Fondasi yang baik untuk portofolio jangka panjang, asalkan Anda siap menghadapi naik-turun pasar.",
-  },
-  {
-    slug: "ponsel-nova-x-pro",
-    category: "ponsel",
-    title: "Review Nova X Pro: Kamera Flagship di Harga Menengah",
-    product: "Nova X Pro (contoh)",
-    image: "contoh-nova-x-pro.svg",
-    imageCaption: "Ilustrasi Nova X Pro (contoh)",
-    sample: true,
-    date: "2026-11-20",
-    price: "Rp6,5 juta",
-    summary: "Kamera utama 50 MP yang tajam, layar AMOLED 120 Hz, dan baterai 5.000 mAh. Performa gaming bagus tapi agak panas saat sesi panjang.",
-    specs: {
-      "Layar": "6,7\" AMOLED 120 Hz",
-      "Chipset": "Kelas menengah atas",
-      "RAM / Memori": "12 GB / 256 GB",
-      "Kamera": "50 MP + 12 MP UW + 8 MP tele",
-      "Baterai": "5.000 mAh, 67 W",
-      "Bobot": "195 g",
-    },
-    pros: ["Kamera siang dan malam sangat baik", "Layar terang dan halus", "Pengisian daya cepat"],
-    cons: ["Agak panas saat gaming lama", "Tidak ada slot microSD", "Bloatware bawaan"],
-    body: [
-      "## Desain dan layar",
-      "Bodi terasa premium dengan panel belakang matte yang tidak mudah meninggalkan sidik jari. Layar AMOLED-nya terang dan nyaman dipakai di luar ruangan.",
-      "## Kamera",
-      "![Contoh gambar di tengah artikel — ganti dengan foto hasil kamera](contoh-nova-x-pro.svg)",
-      "Kamera utama menghasilkan foto tajam dengan warna natural. Mode malam efektif, meski lensa telefoto 8 MP kurang detail saat cahaya minim.",
-      "## Baterai dan performa",
-      "Dengan pemakaian campuran, baterai bertahan seharian penuh. Pengisian 67 W mengisi dari 0 ke 100% sekitar 45 menit.",
-    ],
-    verdict: "Salah satu ponsel paling seimbang di kelasnya, terutama bagi yang mengutamakan kamera.",
-  },
-  {
-    slug: "ponsel-lite-a5",
-    category: "ponsel",
-    title: "Review Lite A5: Ponsel Rp2 Jutaan yang Awet Baterai",
-    product: "Lite A5 (contoh)",
-    sample: true,
-    date: "2026-10-30",
-    price: "Rp2,2 juta",
-    summary: "Baterai besar dan layar 90 Hz di harga terjangkau. Kamera dan performa sekadar cukup untuk kebutuhan dasar.",
-    specs: {
-      "Layar": "6,6\" LCD 90 Hz",
-      "Chipset": "Kelas entry",
-      "RAM / Memori": "6 GB / 128 GB",
-      "Kamera": "50 MP + 2 MP",
-      "Baterai": "6.000 mAh, 18 W",
-      "Bobot": "205 g",
-    },
-    pros: ["Baterai tahan hingga dua hari", "Ada slot microSD dan jack audio", "Harga terjangkau"],
-    cons: ["Pengisian daya lambat", "Kamera lemah di cahaya rendah", "Agak berat"],
-    body: [
-      "## Untuk siapa?",
-      "Lite A5 cocok untuk pelajar, orang tua, atau sebagai ponsel kedua yang dipakai untuk chat, media sosial, dan video.",
-      "## Kekurangan utama",
-      "Pengisian 18 W terasa lama untuk baterai 6.000 mAh, dan kamera kesulitan di kondisi cahaya kurang.",
-    ],
-    verdict: "Ponsel harian yang jujur: tidak istimewa, tapi baterainya juara di kelasnya.",
-  },
-  {
-    slug: "router-mesh-home-ax3000",
-    category: "router",
-    title: "Review Mesh Home AX3000: Wi-Fi 6 Merata ke Seluruh Rumah",
-    product: "Mesh Home AX3000 (contoh)",
-    sample: true,
-    date: "2026-11-10",
-    price: "Rp2,8 juta (paket 2 unit)",
-    summary: "Sistem mesh Wi-Fi 6 yang mudah dipasang lewat aplikasi, menghilangkan titik mati di rumah dua lantai.",
-    specs: {
-      "Standar": "Wi-Fi 6 (802.11ax)",
-      "Kecepatan teoretis": "AX3000",
-      "Jangkauan": "Hingga ±250 m² (2 unit)",
-      "Port": "3× Gigabit LAN/WAN per unit",
-      "Fitur": "Kontrol orang tua, jaringan tamu",
-    },
-    pros: ["Setup lewat aplikasi kurang dari 10 menit", "Perpindahan antar-node mulus", "Kontrol orang tua yang lengkap"],
-    cons: ["Fitur keamanan lanjutan berlangganan", "Tidak ada port USB", "Harga paket tiga unit cukup mahal"],
-    body: [
-      "## Pengujian di rumah dua lantai",
-      "Kami menempatkan unit utama di lantai satu dan satu node di lantai dua. Sinyal di kamar paling ujung yang sebelumnya putus-putus menjadi stabil.",
-      "## Tips penempatan",
-      "Letakkan node di area terbuka, tidak di dalam lemari, dan kira-kira di tengah antara router utama dan area yang lemah sinyalnya.",
-    ],
-    verdict: "Rekomendasi utama untuk rumah dengan banyak sekat atau dua lantai.",
-  },
-  {
-    slug: "router-4g-portable-mifi",
-    category: "router",
-    title: "Review MiFi Portable 4G: Internet Cadangan Saat Bepergian",
-    product: "MiFi Portable 4G (contoh)",
-    sample: true,
-    date: "2026-10-22",
-    price: "Rp650 ribu",
-    summary: "Modem portabel berbasis kartu SIM untuk hingga 10 perangkat. Praktis untuk mudik dan kerja dari mana saja.",
-    specs: {
-      "Standar": "Wi-Fi 4 (802.11n)",
-      "Kecepatan teoretis": "4G LTE Cat 4",
-      "Jangkauan": "Satu ruangan",
-      "Port": "USB-C",
-      "Fitur": "Baterai 3.000 mAh, maks 10 perangkat",
-    },
-    pros: ["Ringkas dan ringan", "Baterai tahan ±8 jam", "Kompatibel dengan banyak operator"],
-    cons: ["Wi-Fi 2,4 GHz saja", "Kecepatan tergantung sinyal operator", "Panel admin kurang intuitif"],
-    body: [
-      "## Pemakaian harian",
-      "Cocok sebagai internet cadangan saat Wi-Fi rumah bermasalah atau saat bepergian. Kecepatan sangat ditentukan oleh kualitas sinyal operator di lokasi Anda.",
-    ],
-    verdict: "Perangkat cadangan yang berguna, bukan pengganti internet rumah.",
-  },
-  {
-    slug: "laptop-workbook-14",
-    category: "laptop",
-    title: "Review WorkBook 14: Laptop Kerja Ringan dengan Baterai Seharian",
-    product: "WorkBook 14 (contoh)",
-    sample: true,
-    date: "2026-11-01",
-    price: "Rp11,9 juta",
-    summary: "Bobot 1,2 kg, layar 14\" yang tajam, dan baterai lebih dari 12 jam. Ideal untuk pekerja mobile dan mahasiswa.",
-    specs: {
-      "Layar": "14\" 2,2K IPS",
-      "Prosesor": "Kelas hemat daya generasi terbaru",
-      "RAM / SSD": "16 GB / 512 GB",
-      "Baterai": "± 12 jam pemakaian kantor",
-      "Bobot": "1,2 kg",
-    },
-    pros: ["Sangat ringan", "Keyboard nyaman", "Baterai awet"],
-    cons: ["GPU terintegrasi, kurang untuk gaming", "Port terbatas", "RAM tidak bisa di-upgrade"],
-    body: [
-      "## Performa harian",
-      "Untuk dokumen, browsing puluhan tab, dan rapat video, laptop ini lancar dan senyap.",
-    ],
-    verdict: "Teman kerja yang mudah dibawa ke mana saja.",
-  },
-  {
-    slug: "audio-earbuds-anc-s2",
-    category: "audio",
-    title: "Review Earbuds ANC S2: Peredam Bising Bagus di Bawah Rp1 Juta",
-    product: "Earbuds ANC S2 (contoh)",
-    sample: true,
-    date: "2026-10-18",
-    price: "Rp899 ribu",
-    summary: "ANC efektif untuk suara kendaraan, baterai total 30 jam, dan aplikasi EQ. Mikrofon kurang baik di tempat ramai.",
-    specs: {
-      "Driver": "11 mm",
-      "ANC": "Ya, hybrid",
-      "Baterai": "7 jam (30 jam dengan case)",
-      "Ketahanan": "IPX4",
-      "Konektivitas": "Bluetooth 5.3, multipoint",
-    },
-    pros: ["ANC efektif di kelas harganya", "Multipoint dua perangkat", "Case ringkas"],
-    cons: ["Mikrofon lemah di tempat ramai", "Bass agak berlebihan secara default", "Tidak ada pengisian nirkabel"],
-    body: [
-      "## Kualitas suara",
-      "Karakter suara cenderung bass-heavy. Gunakan EQ di aplikasi untuk hasil yang lebih seimbang.",
-    ],
-    verdict: "Nilai yang sangat baik untuk komuter yang butuh ANC dengan budget terbatas.",
-  },
-];
+// Gambar dari admin tersimpan sebagai "/img/nama.jpg"; situs memakai nama filenya saja.
+const imgName = (v) => (v ? String(v).replace(/^\/?img\//, "").replace(/^\/?content\/images\//, "") : "");
 
-// Artikel panduan
-export const guides = [
-  {
-    slug: "cara-memilih-kartu-kredit-pertama",
-    category: "kartu-kredit",
-    title: "Cara Memilih Kartu Kredit Pertama: 6 Hal yang Wajib Dicek",
-    date: "2026-11-12",
-    summary: "Iuran, bunga, limit, reward, dan kebiasaan belanja Anda — panduan ringkas sebelum mengajukan kartu kredit.",
-    body: [
-      "## 1. Kenali kebiasaan belanja",
-      "Catat ke mana uang Anda paling banyak keluar: supermarket, belanja online, bensin, atau perjalanan. Pilih kartu yang reward-nya sesuai.",
-      "## 2. Iuran tahunan",
-      "Banyak kartu menawarkan iuran gratis di tahun pertama. Cek berapa iuran tahun berikutnya dan apakah bisa dibebaskan dengan syarat tertentu.",
-      "## 3. Bunga dan denda",
-      "Suku bunga dan denda keterlambatan diatur regulator, tetapi tetap baca lembar ringkasan informasi produk (RIPLAY) dari penerbit.",
-      "## 4. Limit kredit",
-      "Limit tinggi bukan target. Gunakan maksimal sekitar 30% dari limit agar keuangan tetap sehat.",
-      "## 5. Kemudahan aplikasi",
-      "Aplikasi yang baik memudahkan Anda memantau transaksi, memblokir kartu, dan membayar tagihan tepat waktu.",
-      "## 6. Bayar penuh setiap bulan",
-      "Kunci utama: bayar tagihan penuh sebelum jatuh tempo. Reward apa pun tidak sebanding dengan bunga yang menumpuk.",
-    ],
-  },
-  {
-    slug: "reksa-dana-untuk-pemula",
-    category: "reksa-dana",
-    title: "Reksa Dana untuk Pemula: Jenis, Risiko, dan Cara Mulai",
-    date: "2026-11-03",
-    summary: "Kenali empat jenis reksa dana dan cara mencocokkannya dengan tujuan keuangan Anda.",
-    body: [
-      "## Empat jenis utama",
-      "**Pasar uang** (risiko rendah, jangka pendek), **pendapatan tetap** (obligasi, menengah), **campuran** (kombinasi), dan **saham** (risiko tinggi, jangka panjang).",
-      "## Cocokkan dengan tujuan",
-      "Dana darurat → pasar uang. Tujuan 1–3 tahun → pendapatan tetap. Tujuan di atas 5 tahun → saham atau indeks.",
-      "## Pastikan legal",
-      "Belilah hanya melalui manajer investasi atau agen penjual yang terdaftar dan diawasi OJK.",
-    ],
-  },
-  {
-    slug: "tips-wifi-rumah-lebih-kencang",
-    category: "router",
-    title: "7 Tips Agar Wi-Fi Rumah Lebih Kencang Tanpa Beli Router Baru",
-    date: "2026-10-25",
-    summary: "Penempatan router, pilihan kanal, dan pengaturan sederhana yang sering terlupakan.",
-    body: [
-      "## Letakkan router di tengah rumah",
-      "Hindari menaruh router di lantai, di dalam lemari, atau dekat microwave.",
-      "## Gunakan pita 5 GHz",
-      "Untuk perangkat yang dekat dengan router, 5 GHz memberi kecepatan lebih tinggi dan lebih sedikit gangguan.",
-      "## Perbarui firmware",
-      "Pembaruan firmware sering memperbaiki stabilitas dan keamanan.",
-    ],
-  },
-];
+const siteJson = read("site.json");
+export const { shortDomain = "https://michaelasia.com", ...site } = siteJson;
+export const categories = read("categories.json").categories;
+
+export const reviews = folder("reviews").map((r) => ({
+  ...r,
+  image: imgName(r.image) || undefined,
+  imageCaption: r.imageCaption || undefined,
+  specs: Object.fromEntries((r.specs || []).filter((s) => s.label).map((s) => [s.label, s.value ?? ""])),
+  pros: r.pros || [],
+  cons: r.cons || [],
+  body: blocks(r.body),
+  gallery: (r.gallery || []).filter((g) => g.file).map((g) => [imgName(g.file), g.caption || ""]),
+  sources: (r.sources || []).filter((s) => s.url).map((s) => [s.title || s.url, s.url]),
+  checked: r.checked || undefined,
+  sample: !!r.sample,
+}));
+
+export const guides = folder("guides").map((g) => ({ ...g, body: blocks(g.body) }));
+
+// Cek sederhana agar kesalahan isi cepat ketahuan saat build
+const catSlugs = new Set(categories.map((c) => c.slug));
+for (const x of [...reviews, ...guides]) {
+  if (!catSlugs.has(x.category)) throw new Error(`Kategori "${x.category}" di "${x.slug}" tidak ada di categories.json`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(String(x.date))) throw new Error(`Tanggal "${x.date}" di "${x.slug}" harus berformat YYYY-MM-DD`);
+}

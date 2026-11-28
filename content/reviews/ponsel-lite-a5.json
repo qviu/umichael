@@ -1,0 +1,52 @@
+{
+  "title": "Review Lite A5: Ponsel Rp2 Jutaan yang Awet Baterai",
+  "product": "Lite A5 (contoh)",
+  "category": "ponsel",
+  "date": "2026-10-30",
+  "price": "Rp2,2 juta",
+  "image": "",
+  "imageCaption": "",
+  "summary": "Baterai besar dan layar 90 Hz di harga terjangkau. Kamera dan performa sekadar cukup untuk kebutuhan dasar.",
+  "specs": [
+    {
+      "label": "Layar",
+      "value": "6,6\" LCD 90 Hz"
+    },
+    {
+      "label": "Chipset",
+      "value": "Kelas entry"
+    },
+    {
+      "label": "RAM / Memori",
+      "value": "6 GB / 128 GB"
+    },
+    {
+      "label": "Kamera",
+      "value": "50 MP + 2 MP"
+    },
+    {
+      "label": "Baterai",
+      "value": "6.000 mAh, 18 W"
+    },
+    {
+      "label": "Bobot",
+      "value": "205 g"
+    }
+  ],
+  "pros": [
+    "Baterai tahan hingga dua hari",
+    "Ada slot microSD dan jack audio",
+    "Harga terjangkau"
+  ],
+  "cons": [
+    "Pengisian daya lambat",
+    "Kamera lemah di cahaya rendah",
+    "Agak berat"
+  ],
+  "body": "## Untuk siapa?\n\nLite A5 cocok untuk pelajar, orang tua, atau sebagai ponsel kedua yang dipakai untuk chat, media sosial, dan video.\n\n## Kekurangan utama\n\nPengisian 18 W terasa lama untuk baterai 6.000 mAh, dan kamera kesulitan di kondisi cahaya kurang.",
+  "gallery": [],
+  "verdict": "Ponsel harian yang jujur: tidak istimewa, tapi baterainya juara di kelasnya.",
+  "checked": "",
+  "sources": [],
+  "sample": true
+}

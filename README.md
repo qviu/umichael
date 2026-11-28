@@ -9,19 +9,34 @@ npm run dev        # build + preview di http://localhost:8080
 npm run build      # hasil di folder dist/
 ```
 
-## Menambah konten
+## Menambah & mengedit konten
 
-Semua konten ada di `content/data.mjs`:
+**Cara termudah: halaman admin di https://michael.asia/admin/** (lihat bagian *Halaman admin* di bawah).
 
-- `categories` — daftar kategori (tambah kategori baru cukup dengan menambah satu objek).
-- `reviews` — review produk: harga, kelebihan/kekurangan, spesifikasi, isi, kesimpulan.
-  Kunci `specs` dipakai untuk **tabel perbandingan** otomatis di halaman kategori, jadi gunakan nama kunci yang sama untuk produk sekategori.
-- `guides` — artikel panduan.
+Semua konten berupa file JSON di folder `content/`:
 
-Di isi artikel (`body`), baris yang diawali `## ` menjadi subjudul, dan `**teks**` menjadi tebal.
+- `reviews/<slug>.json` — satu file per review. Nama file = alamat halaman (`/review/<slug>/`).
+  Baris `specs` dipakai untuk **tabel perbandingan**, jadi gunakan nama baris yang sama untuk produk sekategori.
+- `guides/<slug>.json` — artikel panduan.
+- `categories.json`, `links.json` (link pendek), `site.json` (info situs).
 
-> ⚠️ Review bawaan adalah **konten contoh dengan produk fiktif** (`sample: true`, tampil dengan label "Contoh").
-> Ganti dengan review asli sebelum online. Data terstruktur (schema.org Review) hanya dikeluarkan untuk review dengan `sample` bukan `true`.
+Isi artikel (`body`) ditulis dalam Markdown: `## Subjudul`, `### Subjudul kecil`, `**tebal**`, `*miring*`,
+`[link](https://...)`, daftar `- butir`, dan gambar `![keterangan](/img/nama-file.jpg)`.
+
+> Review dengan `"sample": true` adalah **konten contoh dengan produk fiktif** (tampil dengan label "Contoh").
+
+## Halaman admin
+
+`/admin/` memakai [Sveltia CMS](https://github.com/sveltia/sveltia-cms). Setiap kali disimpan, perubahan menjadi
+commit di repo ini dan situs ter-deploy ulang otomatis (±1–2 menit).
+
+Login (sekali per perangkat):
+1. Buat token di GitHub → Settings → Developer settings → **Fine-grained tokens** → *Generate new token*.
+   - Repository access: **Only select repositories** → `qviu/umichael`
+   - Permissions → Repository → **Contents: Read and write**
+2. Buka https://michael.asia/admin/ → **Sign In Using Access Token** → tempel token.
+
+Jangan bagikan token. Kalau bocor, hapus di halaman token GitHub lalu buat yang baru.
 
 ## Halaman yang dihasilkan
 
@@ -47,14 +62,16 @@ Workflow itu jalan otomatis setiap jam; untuk langsung memperbarui, buka tab **A
 
 ## Gambar
 
-1. Taruh file di `content/images/` (JPG, PNG, WebP, AVIF, GIF, atau SVG). Nama file sebaiknya huruf kecil tanpa spasi, mis. `bca-jcb-black.jpg`.
-2. Di review (`content/data.mjs`):
-   ```js
-   image: "bca-jcb-black.jpg",                 // gambar utama: kartu, header review, perbandingan, preview WhatsApp/Facebook
-   imageCaption: "Kartu BCA JCB Black",         // opsional
-   gallery: [["lounge.jpg", "JCB Lounge di Narita"], ["kartu-belakang.jpg", "Bagian belakang"]], // opsional
-   ```
-3. Gambar di tengah artikel: tambahkan baris `"![Keterangan gambar](nama-file.jpg)"` di `body`.
+Lewat admin: kolom **Foto utama**, **Galeri**, atau tombol gambar di editor **Isi artikel** — file otomatis
+tersimpan di `content/images/`.
+
+Manual: taruh file di `content/images/` (huruf kecil tanpa spasi, mis. `bca-jcb-black.jpg`), lalu di file review:
+```json
+"image": "bca-jcb-black.jpg",
+"imageCaption": "Kartu BCA JCB Black",
+"gallery": [{ "file": "lounge.jpg", "caption": "JCB Lounge di Narita" }]
+```
+Gambar di tengah artikel: tulis `![Keterangan](/img/nama-file.jpg)` sebagai paragraf tersendiri di `body`.
 
 Build memberi peringatan bila file tidak ditemukan atau lebih dari 600 KB. Ukuran ideal: lebar 1200–1600 px, < 300 KB.
 Untuk preview link di WhatsApp/Facebook, gunakan JPG/PNG (SVG tidak didukung di sana).
@@ -66,4 +83,4 @@ Upload dari HP: buka repo di github.com → folder `content/images` → **Add fi
 node instagram.mjs kartu-kredit-bca-jcb-black
 ```
 Membuat 5 slide persegi 1080×1080 (tambahkan `--portrait` untuk 1080×1350) (sampul, fakta utama, kelebihan, kekurangan, kesimpulan + link pendek), `story.jpg` 1080×1920, `caption.txt`, serta `whatsapp-status.jpg` + `whatsapp-status.txt` untuk Status WhatsApp
-di `instagram/<slug>/`. Sumbernya data review yang sama, jadi cukup perbarui `content/data.mjs`.
+di `instagram/<slug>/`. Sumbernya file review yang sama di `content/reviews/`.

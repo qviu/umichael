@@ -1,0 +1,52 @@
+{
+  "title": "Review Reksa Dana Pasar Uang Stabil: Tempat Parkir Dana Darurat",
+  "product": "RDPU Stabil (contoh)",
+  "category": "reksa-dana",
+  "date": "2026-11-15",
+  "price": "Minimal pembelian Rp10.000",
+  "image": "",
+  "imageCaption": "",
+  "summary": "Reksa dana pasar uang dengan fluktuasi rendah dan pencairan cepat. Cocok untuk dana darurat dan tujuan jangka pendek.",
+  "specs": [
+    {
+      "label": "Jenis",
+      "value": "Pasar uang"
+    },
+    {
+      "label": "Profil risiko",
+      "value": "Rendah"
+    },
+    {
+      "label": "Minimal pembelian",
+      "value": "Rp10.000"
+    },
+    {
+      "label": "Biaya pembelian/penjualan",
+      "value": "0%"
+    },
+    {
+      "label": "Biaya pengelolaan",
+      "value": "Maks. 1% per tahun"
+    },
+    {
+      "label": "Horizon ideal",
+      "value": "< 1 tahun"
+    }
+  ],
+  "pros": [
+    "Fluktuasi nilai rendah",
+    "Bisa mulai dari nominal kecil",
+    "Pencairan biasanya H+1 kerja"
+  ],
+  "cons": [
+    "Imbal hasil terbatas",
+    "Tidak dijamin LPS seperti deposito",
+    "Kinerja masa lalu tidak menjamin masa depan"
+  ],
+  "body": "## Apa itu reksa dana pasar uang?\n\nReksa dana pasar uang menempatkan dana pada instrumen jangka pendek seperti deposito dan obligasi bertenor di bawah satu tahun, sehingga nilainya relatif stabil.\n\n## Cara memilih\n\nPeriksa ukuran dana kelolaan (AUM), konsistensi kinerja, biaya pengelolaan, dan reputasi manajer investasi. Pastikan produk dan agen penjual terdaftar dan diawasi OJK.\n\n## Risiko\n\nMeski rendah, risiko tetap ada: risiko kredit, likuiditas, dan perubahan regulasi. Baca prospektus dan fund fact sheet sebelum berinvestasi.",
+  "gallery": [],
+  "verdict": "Pilihan yang masuk akal untuk dana darurat atau investasi pertama. Bukan untuk tujuan jangka panjang yang butuh pertumbuhan tinggi.",
+  "checked": "",
+  "sources": [],
+  "sample": true
+}

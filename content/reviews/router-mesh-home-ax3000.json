@@ -1,0 +1,48 @@
+{
+  "title": "Review Mesh Home AX3000: Wi-Fi 6 Merata ke Seluruh Rumah",
+  "product": "Mesh Home AX3000 (contoh)",
+  "category": "router",
+  "date": "2026-11-10",
+  "price": "Rp2,8 juta (paket 2 unit)",
+  "image": "",
+  "imageCaption": "",
+  "summary": "Sistem mesh Wi-Fi 6 yang mudah dipasang lewat aplikasi, menghilangkan titik mati di rumah dua lantai.",
+  "specs": [
+    {
+      "label": "Standar",
+      "value": "Wi-Fi 6 (802.11ax)"
+    },
+    {
+      "label": "Kecepatan teoretis",
+      "value": "AX3000"
+    },
+    {
+      "label": "Jangkauan",
+      "value": "Hingga ±250 m² (2 unit)"
+    },
+    {
+      "label": "Port",
+      "value": "3× Gigabit LAN/WAN per unit"
+    },
+    {
+      "label": "Fitur",
+      "value": "Kontrol orang tua, jaringan tamu"
+    }
+  ],
+  "pros": [
+    "Setup lewat aplikasi kurang dari 10 menit",
+    "Perpindahan antar-node mulus",
+    "Kontrol orang tua yang lengkap"
+  ],
+  "cons": [
+    "Fitur keamanan lanjutan berlangganan",
+    "Tidak ada port USB",
+    "Harga paket tiga unit cukup mahal"
+  ],
+  "body": "## Pengujian di rumah dua lantai\n\nKami menempatkan unit utama di lantai satu dan satu node di lantai dua. Sinyal di kamar paling ujung yang sebelumnya putus-putus menjadi stabil.\n\n## Tips penempatan\n\nLetakkan node di area terbuka, tidak di dalam lemari, dan kira-kira di tengah antara router utama dan area yang lemah sinyalnya.",
+  "gallery": [],
+  "verdict": "Rekomendasi utama untuk rumah dengan banyak sekat atau dua lantai.",
+  "checked": "",
+  "sources": [],
+  "sample": true
+}

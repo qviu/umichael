@@ -1,0 +1,46 @@
+{
+  "categories": [
+    {
+      "slug": "kartu-kredit",
+      "name": "Kartu Kredit",
+      "icon": "💳",
+      "group": "Keuangan",
+      "intro": "Bandingkan iuran tahunan, bunga, cashback, dan poin reward sebelum memilih kartu kredit."
+    },
+    {
+      "slug": "reksa-dana",
+      "name": "Reksa Dana",
+      "icon": "📈",
+      "group": "Keuangan",
+      "intro": "Ulasan reksa dana pasar uang, pendapatan tetap, campuran, dan saham — lengkap dengan biaya dan profil risikonya."
+    },
+    {
+      "slug": "ponsel",
+      "name": "Ponsel",
+      "icon": "📱",
+      "group": "Teknologi",
+      "intro": "Review ponsel dari kelas entry hingga flagship: kamera, baterai, performa, dan nilai untuk uang."
+    },
+    {
+      "slug": "router",
+      "name": "Router & Wi-Fi",
+      "icon": "📶",
+      "group": "Teknologi",
+      "intro": "Router, mesh Wi-Fi, dan modem: jangkauan, kecepatan nyata, dan kemudahan setup di rumah."
+    },
+    {
+      "slug": "laptop",
+      "name": "Laptop",
+      "icon": "💻",
+      "group": "Teknologi",
+      "intro": "Laptop untuk kerja, kuliah, dan gaming — kami uji layar, baterai, dan performa harian."
+    },
+    {
+      "slug": "audio",
+      "name": "Audio",
+      "icon": "🎧",
+      "group": "Teknologi",
+      "intro": "Earbuds, headphone, dan speaker: kualitas suara, ANC, dan kenyamanan pemakaian."
+    }
+  ]
+}
