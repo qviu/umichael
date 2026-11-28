@@ -60,6 +60,7 @@ const fmtDate = (d) =>
   new Date(d + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
 
 const sortedReviews = [...reviews].sort(byDate);
+const BUILD = Date.now().toString(36); // berubah setiap deploy → browser tidak memakai data lama
 const groups = [...new Set(categories.map((c) => c.group))];
 const sortedGuides = [...guides].sort(byDate);
 
@@ -92,7 +93,7 @@ ${image ? `<meta property="og:image" content="${image.startsWith("http") ? image
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap">
 ${noindex ? '<meta name="robots" content="noindex">' : ""}
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v=${BUILD}">
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ""}
 </head>
 <body>
@@ -128,7 +129,8 @@ ${body}
   </div>
   <div class="wrap fine">© ${YEAR} ${esc(site.name)}. Konten bersifat informasi, bukan nasihat keuangan.</div>
 </footer>
-<script src="/assets/app.js" defer></script>
+<script>window.MA_BUILD = "${BUILD}";</script>
+<script src="/assets/app.js?v=${BUILD}" defer></script>
 </body>
 </html>`;
 }

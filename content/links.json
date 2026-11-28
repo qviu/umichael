@@ -25,10 +25,6 @@
       "target": "/bandingkan/?p=kartu-kredit-bca-jcb-black,kartu-kredit-bca-card-platinum-batik"
     },
     {
-      "code": "cashback",
-      "target": "/review/kartu-kredit-cashback-plus/"
-    },
-    {
       "code": "kk",
       "target": "/kategori/kartu-kredit/"
     },

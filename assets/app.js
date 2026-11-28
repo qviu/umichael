@@ -16,7 +16,7 @@ if (results) {
   const esc = (s = "") => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 
-  fetch("/search.json").then((r) => r.json()).then((items) => {
+  fetch(`/search.json?v=${window.MA_BUILD || ""}`).then((r) => r.json()).then((items) => {
     const run = (query) => {
       const terms = norm(query).split(/\s+/).filter(Boolean);
       if (!terms.length) { results.innerHTML = ""; status.textContent = "Ketik kata kunci untuk mencari."; return; }
@@ -96,10 +96,19 @@ document.addEventListener("click", (e) => {
 });
 cmpRender();
 
+// Buang produk yang sudah dihapus dari pilihan "Bandingkan" yang tersimpan di browser
+if (cmpSel.length && !document.getElementById("cmp-app")) {
+  fetch(`/compare.json?v=${window.MA_BUILD || ""}`).then((r) => r.json()).then(({ products }) => {
+    const ok = new Set(products.map((p) => p.slug));
+    const kept = cmpSel.filter((x) => ok.has(x.s));
+    if (kept.length !== cmpSel.length) { cmpSel = kept; cmpSave(cmpSel); cmpRender(); }
+  }).catch(() => {});
+}
+
 // ---------- halaman /bandingkan/ ----------
 const app = document.getElementById("cmp-app");
 if (app) {
-  fetch("/compare.json").then((r) => r.json()).then(({ categories, products }) => {
+  fetch(`/compare.json?v=${window.MA_BUILD || ""}`).then((r) => r.json()).then(({ categories, products }) => {
     const bySlug = Object.fromEntries(products.map((p) => [p.slug, p]));
     const catOf = Object.fromEntries(categories.map((c) => [c.slug, c]));
     const fromUrl = (new URLSearchParams(location.search).get("p") || "").split(",").filter((s) => bySlug[s]);
