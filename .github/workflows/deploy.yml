@@ -36,22 +36,3 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
-
-  # Pemendek link michaelasia.com → di-push ke repo terpisah (lihat README).
-  deploy-short:
-    needs: build
-    runs-on: ubuntu-latest
-    if: ${{ vars.SHORT_REPO != '' }}
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-      - run: node build-short.mjs
-      - uses: peaceiris/actions-gh-pages@v4
-        with:
-          personal_token: ${{ secrets.SHORT_DEPLOY_TOKEN }}
-          external_repository: ${{ vars.SHORT_REPO }}
-          publish_branch: gh-pages
-          publish_dir: dist-short
-          cname: michaelasia.com

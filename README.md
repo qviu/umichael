@@ -35,19 +35,15 @@ Build command: `npm run build`, output directory: `dist`. Arahkan domain `michae
 ## Pemendek link (michaelasia.com)
 
 Tulis link di `content/links.mjs`, contoh `"bca-jcb": "/review/kartu-kredit-bca-jcb-black/"`
-→ `michaelasia.com/bca-jcb` mengarah ke halaman review itu. `npm run build` juga membangun `dist-short/`,
+→ `michaelasia.com/bca-jcb` mengarah ke halaman review itu. `npm run build` juga membangun `dist-short/`
 dan memberi peringatan bila halaman tujuan belum ada. Huruf besar/kecil dan `_` diabaikan (`/BCA_JCB` tetap jalan).
 
 Preview: `npm run serve:short` → http://localhost:8081/bca-jcb
 
-Deploy (satu kali setup):
-1. Buat repo kedua, misalnya `michaelasia-short` (boleh kosong).
-2. Buat *fine-grained personal access token* dengan akses **Contents: Read and write** ke repo kedua itu saja.
-3. Di repo utama → Settings → Secrets and variables → Actions:
-   - Secret `SHORT_DEPLOY_TOKEN` = token tadi
-   - Variable `SHORT_REPO` = `USERNAME/michaelasia-short`
-4. Di repo kedua → Settings → Pages → Source: *Deploy from a branch* → `gh-pages`. Custom domain: `michaelasia.com`.
-5. DNS michaelasia.com: 4 record A ke 185.199.108.153 / .109.153 / .110.153 / .111.153.
+Hosting: repo terpisah `qviu/michaelasia` berisi satu workflow yang mengambil repo ini (publik, tanpa token),
+menjalankan `build-short.mjs`, dan menerbitkannya ke GitHub Pages dengan domain `michaelasia.com`.
+Workflow itu jalan otomatis setiap jam; untuk langsung memperbarui, buka tab **Actions** di repo
+`qviu/michaelasia` → *Deploy link pendek* → **Run workflow**.
 
 ## Gambar
 
