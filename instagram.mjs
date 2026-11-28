@@ -1,6 +1,7 @@
 // Generator carousel Instagram dari data review.
-// Pakai:  node instagram.mjs <slug-review>
-// Hasil:  instagram/<slug>/slide-1.jpg … slide-5.jpg (1080×1350, 4:5), story.jpg (1080×1920, 9:16), caption.txt
+// Pakai:  node instagram.mjs <slug-review>            → slide persegi 1080×1080 (default)
+//         node instagram.mjs <slug-review> --portrait → slide 1080×1350 (4:5)
+// Hasil:  instagram/<slug>/slide-1.jpg … slide-5.jpg, story.jpg (1080×1920, 9:16), caption.txt
 import { mkdir, writeFile, readFile } from "node:fs/promises";
 import { join, dirname, extname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -9,7 +10,9 @@ import { site, categories, reviews } from "./content/data.mjs";
 import { links, shortDomain } from "./content/links.mjs";
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
-const slug = process.argv[2];
+const slug = process.argv.slice(2).find((a) => !a.startsWith("--"));
+const PORTRAIT = process.argv.includes("--portrait");
+const H = PORTRAIT ? 1350 : 1080;
 const r = reviews.find((x) => x.slug === slug);
 if (!r) {
   console.error(`Pakai: node instagram.mjs <slug>\nSlug tersedia:\n  ${reviews.map((x) => x.slug).join("\n  ")}`);
@@ -37,10 +40,10 @@ const TOTAL = 5;
 const css = `
 @import url("https://fonts.googleapis.com/css2?family=Lilita+One&family=Inter:wght@400;500;600;700;800&display=swap");
 * { box-sizing: border-box; margin: 0; }
-html, body { width: 1080px; height: 1350px; }
+html, body { width: 1080px; height: ${H}px; }
 body { font-family: Inter, system-ui, sans-serif; color: #f3f1e6; overflow: hidden;
   background: radial-gradient(120% 90% at 90% 0%, #3b7354 0%, #264d38 42%, #1a3626 100%); }
-.slide { position: relative; width: 1080px; height: 1350px; padding: 92px 88px 0; display: flex; flex-direction: column; }
+.slide { position: relative; width: 1080px; height: ${H}px; padding: 92px 88px 0; display: flex; flex-direction: column; }
 .top { display: flex; justify-content: space-between; align-items: center; }
 .logo { font: 400 46px/1 "Lilita One"; color: #ddd65c; letter-spacing: .5px; }
 .logo b { color: #e35fb8; font-weight: 400; } .logo i { color: #f3f1e6; font-style: normal; }
@@ -77,12 +80,32 @@ h2 { font: 400 92px/1.05 "Lilita One"; color: #ddd65c; margin-top: 22px; }
 .swipe { color: #ddd65c; }
 .tight .list { margin-top: 40px; gap: 18px; } .tight .list li { font-size: 33px; padding: 22px 28px; }
 .tight .facts div { padding: 24px 32px; font-size: 31px; } .tight .quote { font-size: 40px; }
+/* format persegi 1080×1080 */
+.sq .slide { padding: 64px 72px 0; }
+.sq .eyebrow { margin-top: 40px; font-size: 24px; }
+.sq h1 { font-size: 92px; margin-top: 14px; }
+.sq h2 { font-size: 70px; margin-top: 14px; }
+.sq .hero { height: 400px; margin-top: 28px; }
+.sq .price { font-size: 30px; padding: 12px 20px; }
+.sq .sub-cover { display: none; }
+.sq .list { margin-top: 30px; gap: 14px; }
+.sq .list li { font-size: 30px; padding: 18px 24px; gap: 20px; border-radius: 22px; }
+.sq .list .ic { width: 46px; height: 46px; font-size: 26px; }
+.sq .facts { margin-top: 30px; border-radius: 24px; }
+.sq .facts div { padding: 18px 28px; font-size: 28px; }
+.sq .quote { margin-top: 30px; font-size: 34px; padding-left: 32px; border-left-width: 8px; }
+.sq .cta { padding: 26px 34px; margin-bottom: 20px; border-radius: 26px; }
+.sq .cta p { font-size: 26px; } .sq .cta strong { font-size: 48px; }
+.sq .disc { font-size: 19px; margin-bottom: 86px; }
+.sq .foot { left: 72px; right: 72px; bottom: 38px; font-size: 23px; }
+.sq.tight .list { margin-top: 24px; gap: 10px; } .sq.tight .list li { font-size: 27px; padding: 14px 22px; }
+.sq.tight .facts div { padding: 14px 26px; font-size: 25px; } .sq.tight .quote { font-size: 30px; }
 .glow { position: absolute; width: 700px; height: 700px; border-radius: 50%; right: -260px; top: -260px; background: #ddd65c; opacity: .07; }
 `;
 
 const top = (label) => `<div class="glow"></div><div class="top"><div class="logo">michael<b>.</b><i>asia</i></div><div class="pill">${label}</div></div>`;
 const foot = (n) => `<div class="foot"><span>@michaelasia</span><div class="dots">${Array.from({ length: TOTAL }, (_, i) => `<i class="${i + 1 === n ? "on" : ""}"></i>`).join("")}</div><span class="swipe">${n < TOTAL ? "Geser →" : "Simpan 🔖"}</span></div>`;
-const page = (body) => `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body><div class="slide">${body}</div></body></html>`;
+const page = (body) => `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body class="${PORTRAIT ? "" : "sq"}"><div class="slide">${body}</div></body></html>`;
 const shortItem = (t) => esc(t.replace(/\s*\(.*?\)\s*/g, " ").replace(/\s+—\s+.*/, "").trim());
 
 const slides = [
@@ -92,7 +115,7 @@ const slides = [
     <h1>${esc(r.product)}</h1>
     ${img ? `<div class="hero"><img src="${img}"></div>` : `<p class="sub">${esc(r.summary)}</p>`}
     <div style="margin-top:44px"><span class="price">${esc(r.price)}</span></div>
-    ${img ? `<p class="sub" style="font-size:36px">${esc(r.summary.split(/(?<=\.)\s/)[0])}</p>` : ""}
+    ${img ? `<p class="sub sub-cover" style="font-size:36px">${esc(r.summary.split(/(?<=\.)\s/)[0])}</p>` : ""}
     ${foot(1)}`),
   // 2. Fakta utama
   page(`${top("Fakta utama")}
@@ -148,7 +171,7 @@ Simpan 🔖 & bagikan ke teman yang butuh!
 
 // ---------- Story 1080×1920 ----------
 // Area aman: ±250 px atas & bawah dibiarkan untuk tampilan Instagram (nama akun, kolom balas).
-const storyCss = css.replace("html, body { width: 1080px; height: 1350px; }", "html, body { width: 1080px; height: 1920px; }") + `
+const storyCss = css.replace(`html, body { width: 1080px; height: ${H}px; }`, "html, body { width: 1080px; height: 1920px; }") + `
 .story { position: relative; width: 1080px; height: 1920px; padding: 250px 88px 0; display: flex; flex-direction: column; }
 .story h1 { font-size: 120px; margin-top: 18px; }
 .story .eyebrow { margin-top: 48px; }
@@ -178,7 +201,7 @@ const { chromium } = require("playwright");
 const OUT = join(ROOT, "instagram", r.slug);
 await mkdir(OUT, { recursive: true });
 const browser = await chromium.launch();
-const p = await browser.newPage({ viewport: { width: 1080, height: 1350 } });
+const p = await browser.newPage({ viewport: { width: 1080, height: H } });
 for (const [i, html] of slides.entries()) {
   await p.setContent(html, { waitUntil: "networkidle" });
   await p.evaluate(() => document.fonts.ready);
