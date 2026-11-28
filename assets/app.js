@@ -228,3 +228,12 @@ if (rvGrid) {
   real?.addEventListener("change", apply);
   apply();
 }
+
+// ================= Salin kode referral =================
+document.addEventListener("click", async (e) => {
+  const b = e.target.closest(".promo-copy");
+  if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = "Tersalin ✓"; }
+  catch { prompt("Salin kode ini:", b.dataset.copy); }
+  setTimeout(() => (b.textContent = "Salin"), 2000);
+});

@@ -300,3 +300,14 @@ body.has-tray { padding-bottom: 76px; }
 .btn-buy { background: var(--pink); color: #fff; }
 .btn-buy:hover { filter: brightness(1.05); }
 .note-aff { background: var(--brand-soft); border-color: var(--border); }
+
+/* ---------- kotak promo / referral ---------- */
+.promo { background: var(--forest); color: var(--on-forest); border-radius: var(--radius); padding: 20px 24px; margin: 22px 0; border-left: 6px solid var(--lime); }
+.promo h2 { font: 400 1.5rem/1.2 "Lilita One", var(--font); color: var(--lime); margin: 0 0 8px; letter-spacing: .01em; }
+.promo p { margin: 0 0 12px; color: rgb(243 241 230 / .9); }
+.promo .btn { background: var(--lime); color: var(--forest-2); }
+.promo-code { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; background: rgb(0 0 0 / .2); border-radius: 12px; padding: 10px 12px; margin: 0 0 14px; }
+.promo-label { font-size: .85rem; opacity: .8; width: 100%; }
+.promo-code code { font: 700 1.35rem/1 ui-monospace, SFMono-Regular, Menlo, monospace; background: none; color: var(--lime); padding: 0; letter-spacing: .04em; }
+.promo-copy { margin-left: auto; font: 600 .9rem var(--font); background: transparent; color: var(--on-forest); border: 1.5px solid rgb(255 255 255 / .4); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+.promo-disc { font-size: .8rem; opacity: .7; margin-bottom: 0 !important; }

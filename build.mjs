@@ -160,6 +160,18 @@ const guideCard = (g) => `<article class="card card-guide">
 </article>`;
 const isFinance = (slug) => cat(slug).group === "Keuangan";
 const isAffiliate = (slug) => cat(slug).group === "Produk Affiliate";
+// Kotak promo/referral per kategori (diatur di admin → Pengaturan → Kategori)
+const promoBox = (slug) => {
+  const c = cat(slug);
+  if (!c || !(c.promoText || c.promoCode)) return "";
+  return `<aside class="promo">
+  ${c.promoTitle ? `<h2>${esc(c.promoTitle)}</h2>` : ""}
+  ${c.promoText ? `<p>${inline(c.promoText)}</p>` : ""}
+  ${c.promoCode ? `<div class="promo-code"><span class="promo-label">${esc(c.promoLabel || "Kode referral")}</span><code>${esc(c.promoCode)}</code><button type="button" class="promo-copy" data-copy="${esc(c.promoCode)}">Salin</button></div>` : ""}
+  ${c.promoUrl ? `<p><a class="btn btn-sm" href="${esc(c.promoUrl)}" rel="sponsored noopener" target="_blank">${esc(c.promoButton || "Kunjungi")} ↗</a></p>` : ""}
+  <p class="promo-disc">Ini adalah kode/link referral: jika Anda mendaftar dengannya, ${esc(site.name)} dapat menerima bonus dari penyedia. Bukan rekomendasi untuk membeli produk tertentu.</p>
+</aside>`;
+};
 const affiliateNote = `<aside class="note note-aff"><strong>Pengungkapan:</strong> halaman ini memuat link afiliasi. Jika Anda membeli lewat link tersebut, ${esc(site.name)} bisa mendapat komisi tanpa biaya tambahan untuk Anda. Penilaian tetap independen.</aside>`;
 const buyBtn = (r) => r.buyUrl ? `<a class="btn btn-buy" href="${esc(r.buyUrl)}" rel="sponsored nofollow noopener" target="_blank">${esc(r.buyLabel || "Beli sekarang")} ↗</a>` : "";
 const financeNote = `<aside class="note"><strong>Penting:</strong> informasi ini bersifat edukasi dan bukan rekomendasi untuk membeli produk keuangan tertentu. Biaya, bunga, dan syarat dapat berubah; selalu cek dokumen resmi (RIPLAY, prospektus, fund fact sheet) dan pastikan produk diawasi OJK. Kinerja masa lalu tidak menjamin kinerja masa depan.</aside>`;
@@ -234,6 +246,7 @@ function categoryPage(c) {
     <h1>${c.icon} ${c.name}</h1>
     <p class="lead">${esc(c.intro)}</p>
   </header>
+  ${promoBox(c.slug)}
   ${isFinance(c.slug) ? financeNote : ""}${isAffiliate(c.slug) ? affiliateNote : ""}
   ${table}
   <section class="section">
@@ -286,6 +299,7 @@ function reviewPage(r) {
   </section>
   <section class="verdict"><h2>Kesimpulan</h2><p>${esc(r.verdict)}</p>${r.buyUrl ? `<p>${buyBtn(r)}</p>` : ""}</section>
   ${r.sources?.length ? `<section class="sources"><h2>Sumber</h2>${r.checked ? `<p class="muted">Data dicek per ${esc(r.checked)}. Biaya dan fasilitas dapat berubah — selalu cek situs resmi penerbit.</p>` : ""}<ul>${r.sources.map(([t, u]) => `<li><a href="${esc(u)}" rel="nofollow noopener" target="_blank">${esc(t)}</a></li>`).join("")}</ul></section>` : ""}
+  ${promoBox(r.category)}
   ${isFinance(r.category) ? financeNote : ""}${isAffiliate(r.category) || r.buyUrl ? affiliateNote : ""}
 </article>
 ${related.length ? `<section class="wrap section"><h2 class="section-title">Review ${c.name.toLowerCase()} lainnya</h2><div class="grid">${related.map(card).join("")}</div></section>` : ""}`,
@@ -306,6 +320,7 @@ function guidePage(g) {
   </header>
   <p class="lead">${esc(g.summary)}</p>
   <div class="prose">${md(g.body, g.slug)}</div>
+  ${promoBox(g.category)}
   ${isFinance(g.category) ? financeNote : ""}${isAffiliate(g.category) ? affiliateNote : ""}
   <p><a class="btn" href="/kategori/${c.slug}/">Lihat semua review ${c.name.toLowerCase()} →</a></p>
 </article>`,
@@ -525,6 +540,12 @@ const cmsConfig = {
               str("name", "Nama"), str("icon", "Ikon (emoji)"),
               { name: "group", label: "Kelompok", widget: "select", options: ["Keuangan", "Teknologi", "Produk Affiliate"] },
               { name: "intro", label: "Deskripsi", widget: "text" },
+              str("promoTitle", "Promo/referral: judul", { ...opt, hint: "Opsional. Kotak promo tampil di halaman kategori, review, dan panduan kategori ini." }),
+              { name: "promoText", label: "Promo/referral: teks", widget: "text", ...opt },
+              str("promoLabel", "Promo/referral: label kode", { ...opt, hint: "Misalnya “Kode referral Bibit”." }),
+              str("promoCode", "Promo/referral: kode", opt),
+              str("promoUrl", "Promo/referral: link", opt),
+              str("promoButton", "Promo/referral: teks tombol", opt),
             ] }] },
         { name: "site", label: "Info situs", file: "content/site.json", format: "json",
           fields: [str("name", "Nama situs"), str("url", "Alamat situs"), str("tagline", "Slogan"),

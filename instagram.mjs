@@ -165,7 +165,7 @@ ${r.cons.slice(0, 3).map((p) => `• ${p}`).join("\n")}
 
 Review lengkap + tabel perbandingan: ${shortUrl} (link di bio)
 ${finance ? `\nInfo ini bersifat edukasi, bukan rekomendasi. Biaya & fasilitas dapat berubah — selalu cek situs resmi penerbit.${r.checked ? ` Data per ${r.checked}.` : ""}\n` : ""}
-${affiliate ? "Mengandung link afiliasi — komisi tidak menambah harga untuk Anda.\n\n" : ""}Simpan 🔖 & bagikan ke teman yang butuh!
+${cat.promoCode ? `🎁 ${cat.promoLabel || "Kode referral"}: ${cat.promoCode}\n\n` : ""}${affiliate ? "Mengandung link afiliasi — komisi tidak menambah harga untuk Anda.\n\n" : ""}Simpan 🔖 & bagikan ke teman yang butuh!
 
 #michaelasia ${brandTag} ${tags} #review #reviewjujur
 `;

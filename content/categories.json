@@ -12,7 +12,13 @@
       "name": "Reksa Dana",
       "icon": "📈",
       "group": "Keuangan",
-      "intro": "Ulasan reksa dana pasar uang, pendapatan tetap, campuran, dan saham — lengkap dengan biaya dan profil risikonya."
+      "intro": "Ulasan reksa dana pasar uang, pendapatan tetap, campuran, dan saham — lengkap dengan biaya dan profil risikonya.",
+      "promoTitle": "Mulai investasi reksa dana di Bibit",
+      "promoText": "Belum punya akun Bibit? Saat mendaftar di aplikasi Bibit, masukkan kode referral di bawah ini.",
+      "promoCode": "umichael",
+      "promoLabel": "Kode referral Bibit",
+      "promoUrl": "https://bibit.id",
+      "promoButton": "Buka Bibit"
     },
     {
       "slug": "ponsel",
