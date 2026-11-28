@@ -2,8 +2,8 @@
   "title": "Review BCA Card Platinum Batik: Iuran Ringan, Reward 0,3%, Desain Paling Indonesia",
   "product": "BCA Card Platinum Batik",
   "category": "kartu-kredit",
-  "date": "2026-11-23",
-  "price": "Iuran tahunan Rp250.000",
+  "date": "2026-11-28",
+  "price": "Iuran tahunan Rp250.000 (Gratis 1 tahun pertama)",
   "image": "",
   "imageCaption": "",
   "summary": "Kartu kredit private label BCA dengan desain batik karya Iwan Tirta. Iurannya ringan dan reward 0,3% lebih tinggi dari banyak kartu BCA lain, tetapi limit minimumnya kini Rp50 juta dan jaringannya tidak seluas Visa/Mastercard.",
@@ -14,7 +14,7 @@
     },
     {
       "label": "Iuran tahunan",
-      "value": "Rp250.000 (kartu tambahan Rp175.000)"
+      "value": "Gratis tahun pertama, lalu Rp250.000 (kartu tambahan Rp175.000)"
     },
     {
       "label": "Cashback",
@@ -41,8 +41,8 @@
       "value": "—"
     },
     {
-      "label": "Flazz",
-      "value": "Tidak ada di kartu keluaran sekarang"
+      "label": "Welcome Bonus",
+      "value": "Tidak ada"
     },
     {
       "label": "Masa berlaku kartu",
