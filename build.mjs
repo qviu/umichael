@@ -168,12 +168,24 @@ const waNumber = (v = "") => {
   if (n.startsWith("8")) n = "62" + n;
   return /^62\d{8,13}$/.test(n) ? n : "";
 };
-const contactBox = (slug, product = "") => {
+// Relevansi marketing untuk sebuah review:
+//  1) kolom "Tampil di review" diisi → hanya review yang dipilih
+//  2) kolom bank diisi → review yang nama produk/judulnya memuat nama bank itu
+//  3) keduanya kosong → marketing umum, tampil di semua review kategori ini
+const reEsc = (t) => String(t).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const relevantTo = (k, r) => {
+  const picked = (k.reviews || []).filter(Boolean);
+  if (picked.length) return picked.includes(r.slug);
+  if (k.company) return new RegExp(`(^|[^\\p{L}\\p{N}])${reEsc(k.company.trim())}($|[^\\p{L}\\p{N}])`, "iu").test(`${r.product} ${r.title}`);
+  return true;
+};
+const contactBox = (slug, review = null) => {
   const c = cat(slug);
-  const list = (c?.contacts || []).filter((k) => k && k.name && waNumber(k.whatsapp));
+  const product = review ? review.product : "";
+  const all = (c?.contacts || []).filter((k) => k && k.name && waNumber(k.whatsapp));
+  const list = review ? all.filter((k) => relevantTo(k, review)) : all;
   if (!list.length) return "";
-  const p = product.toLowerCase();
-  const rank = (k) => (p && k.company && p.includes(String(k.company).toLowerCase()) ? 0 : 1);
+  const rank = (k) => (review && k.company && relevantTo({ company: k.company }, review) ? 0 : 1);
   const sorted = [...list].sort((a, b) => rank(a) - rank(b));
   const msg = (k) => {
     const what = `${c.name.toLowerCase()}${k.company ? ` ${k.company}` : ""}`;
@@ -337,7 +349,7 @@ function reviewPage(r) {
   <section class="verdict"><h2>Kesimpulan</h2><p>${esc(r.verdict)}</p>${r.buyUrl ? `<p>${buyBtn(r)}</p>` : ""}</section>
   ${r.sources?.length ? `<section class="sources"><h2>Sumber</h2>${r.checked ? `<p class="muted">Data dicek per ${esc(r.checked)}. Biaya dan fasilitas dapat berubah — selalu cek situs resmi penerbit.</p>` : ""}<ul>${r.sources.map(([t, u]) => `<li><a href="${esc(u)}" rel="nofollow noopener" target="_blank">${esc(t)}</a></li>`).join("")}</ul></section>` : ""}
   ${promoBox(r.category)}
-  ${contactBox(r.category, r.product)}
+  ${contactBox(r.category, r)}
   ${isFinance(r.category) ? financeNote : ""}${isAffiliate(r.category) || r.buyUrl ? affiliateNote : ""}
 </article>
 ${related.length ? `<section class="wrap section"><h2 class="section-title">Review ${c.name.toLowerCase()} lainnya</h2><div class="grid">${related.map(card).join("")}</div></section>` : ""}`,
@@ -594,6 +606,9 @@ const cmsConfig = {
                   str("area", "Area / kota", opt),
                   str("whatsapp", "Nomor WhatsApp", { hint: "Contoh: 0812xxxx atau +62812xxxx" }),
                   str("note", "Catatan singkat", { ...opt, hint: "Misalnya “Melayani seluruh Indonesia”." }),
+                  { name: "reviews", label: "Tampil di review", widget: "select", multiple: true, ...opt,
+                    options: sortedReviews.map((r) => ({ label: `${cat(r.category)?.icon || ""} ${r.product}`, value: r.slug })),
+                    hint: "Opsional. Jika dipilih, marketing hanya tampil di review ini. Jika kosong: dicocokkan dari nama bank; jika bank juga kosong, tampil di semua review kategori." },
                 ] },
             ] }] },
         { name: "site", label: "Info situs", file: "content/site.json", format: "json",
