@@ -3,7 +3,7 @@
   "product": "BCA JCB Black",
   "category": "kartu-kredit",
   "date": "2026-11-28",
-  "price": "Iuran tahunan Rp450.000 (Gratis 1 tahun Pertama)",
+  "price": "Iuran tahunan Rp450.000 (Gratis 1 tahun pertama)",
   "image": "bca-jcb-black.jpg",
   "imageCaption": "Kartu BCA JCB Black milik penulis",
   "summary": "Kartu premium BCA dengan iuran terjangkau, reward dobel di Jepang, Korea Selatan, dan Singapura, plus akses lounge bandara lewat LoungeKey dan JCB Lounge. Reward untuk belanja harian di Indonesia tergolong kecil.",
@@ -14,7 +14,7 @@
     },
     {
       "label": "Iuran tahunan",
-      "value": "Rp450.000 (kartu tambahan Rp250.000) - Gratis 1 tahun pertama"
+      "value": "Gratis 1 tahun pertama, lalu Rp450.000 (kartu tambahan Rp250.000)"
     },
     {
       "label": "Cashback",
