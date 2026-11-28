@@ -9,6 +9,10 @@
       "target": "/review/kartu-kredit-bca-card-platinum-batik/"
     },
     {
+      "code": "bca-unionpay",
+      "target": "/review/kartu-kredit-bca-unionpay/"
+    },
+    {
       "code": "bca-jcb-vs-batik",
       "target": "/bandingkan/?p=kartu-kredit-bca-jcb-black,kartu-kredit-bca-card-platinum-batik"
     },
