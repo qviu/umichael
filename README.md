@@ -18,7 +18,12 @@ Semua konten berupa file JSON di folder `content/`:
 - `reviews/<slug>.json` — satu file per review. Nama file = alamat halaman (`/review/<slug>/`).
   Baris `specs` dipakai untuk **tabel perbandingan**, jadi gunakan nama baris yang sama untuk produk sekategori.
 - `guides/<slug>.json` — artikel panduan.
+- `pages/<slug>.json` — halaman statis seperti Tentang dan Disclaimer, tampil di `/<slug>/` dan di footer.
 - `categories.json`, `links.json` (link pendek), `site.json` (info situs).
+
+Build bersifat **toleran**: konten yang rusak (JSON tidak valid, kategori sudah dihapus, tanggal salah,
+nama halaman bentrok dengan sistem) dilewati dengan peringatan, bukan menggagalkan seluruh situs.
+Peringatan tampil sebagai kotak kuning di tab **Actions** GitHub.
 
 Isi artikel (`body`) ditulis dalam Markdown: `## Subjudul`, `### Subjudul kecil`, `**tebal**`, `*miring*`,
 `[link](https://...)`, daftar `- butir`, dan gambar `![keterangan](/img/nama-file.jpg)`.

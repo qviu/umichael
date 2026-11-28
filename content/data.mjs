@@ -6,20 +6,49 @@
 //    content/categories.json   — daftar kategori
 //    content/reviews/*.json    — satu file per review (nama file = slug/URL)
 //    content/guides/*.json     — satu file per panduan
+//    content/pages/*.json      — halaman statis (Tentang, Disclaimer, …)
 //    content/links.json        — link pendek michaelasia.com
 //  File ini hanya membaca JSON tersebut; tidak perlu diedit.
+//
+//  Toleran terhadap kesalahan: konten yang rusak (JSON tidak valid,
+//  kategori sudah dihapus, tanggal salah) DILEWATI dengan peringatan,
+//  bukan menggagalkan seluruh situs. Peringatan tampil di log build
+//  (GitHub → Actions).
 // ============================================================
-import { readFileSync, readdirSync } from "node:fs";
+import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const DIR = dirname(fileURLToPath(import.meta.url));
-const read = (f) => JSON.parse(readFileSync(join(DIR, f), "utf8"));
+export const warnings = [];
+const seen = globalThis.__michaelWarned || (globalThis.__michaelWarned = new Set());
+const warn = (m) => {
+  warnings.push(m);
+  if (seen.has(m)) return;
+  seen.add(m);
+  // Di GitHub Actions, tampil sebagai kotak peringatan kuning di halaman hasil workflow
+  console.warn(process.env.GITHUB_ACTIONS ? `::warning title=Konten dilewati::${m}` : `⚠ ${m}`);
+};
+
+const read = (f, fallback) => {
+  try { return JSON.parse(readFileSync(join(DIR, f), "utf8")); }
+  catch (e) {
+    if (fallback === undefined) throw new Error(`File ${f} tidak bisa dibaca: ${e.message}`);
+    warn(`File ${f} tidak bisa dibaca (${e.message}) — dilewati.`);
+    return fallback;
+  }
+};
 const folder = (d) =>
-  readdirSync(join(DIR, d))
-    .filter((f) => f.endsWith(".json"))
-    .sort()
-    .map((f) => ({ slug: f.replace(/\.json$/, ""), ...read(join(d, f)) }));
+  existsSync(join(DIR, d))
+    ? readdirSync(join(DIR, d))
+        .filter((f) => f.endsWith(".json"))
+        .sort()
+        .map((f) => {
+          const o = read(join(d, f), null);
+          return o && { slug: f.replace(/\.json$/, ""), file: `${d}/${f}`, ...o };
+        })
+        .filter(Boolean)
+    : [];
 
 // Isi artikel ditulis dalam Markdown; dipecah per blok (dipisah baris kosong).
 const blocks = (md = "") =>
@@ -30,27 +59,54 @@ const imgName = (v) => (v ? String(v).replace(/^\/?img\//, "").replace(/^\/?cont
 
 const siteJson = read("site.json");
 export const { shortDomain = "https://michaelasia.com", ...site } = siteJson;
-export const categories = read("categories.json").categories;
-
-export const reviews = folder("reviews").map((r) => ({
-  ...r,
-  image: imgName(r.image) || undefined,
-  imageCaption: r.imageCaption || undefined,
-  specs: Object.fromEntries((r.specs || []).filter((s) => s.label).map((s) => [s.label, s.value ?? ""])),
-  pros: r.pros || [],
-  cons: r.cons || [],
-  body: blocks(r.body),
-  gallery: (r.gallery || []).filter((g) => g.file).map((g) => [imgName(g.file), g.caption || ""]),
-  sources: (r.sources || []).filter((s) => s.url).map((s) => [s.title || s.url, s.url]),
-  checked: r.checked || undefined,
-  sample: !!r.sample,
-}));
-
-export const guides = folder("guides").map((g) => ({ ...g, body: blocks(g.body) }));
-
-// Cek sederhana agar kesalahan isi cepat ketahuan saat build
+export const categories = (read("categories.json", { categories: [] }).categories || []).filter((c) => {
+  if (!c.slug || !c.name) { warn(`Kategori tanpa kode/nama di categories.json — dilewati.`); return false; }
+  return true;
+});
 const catSlugs = new Set(categories.map((c) => c.slug));
-for (const x of [...reviews, ...guides]) {
-  if (!catSlugs.has(x.category)) throw new Error(`Kategori "${x.category}" di "${x.slug}" tidak ada di categories.json`);
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(String(x.date))) throw new Error(`Tanggal "${x.date}" di "${x.slug}" harus berformat YYYY-MM-DD`);
-}
+
+const valid = (x, required) => {
+  for (const k of required) if (!x[k]) { warn(`${x.file}: kolom "${k}" kosong — dilewati.`); return false; }
+  if (x.category !== undefined && !catSlugs.has(x.category)) {
+    warn(`${x.file}: kategori "${x.category}" tidak ada (mungkin sudah dihapus) — dilewati. Pilih kategori lain lewat admin.`);
+    return false;
+  }
+  if (x.date !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(String(x.date))) {
+    warn(`${x.file}: tanggal "${x.date}" harus berformat YYYY-MM-DD — dilewati.`);
+    return false;
+  }
+  return true;
+};
+
+export const reviews = folder("reviews")
+  .filter((r) => valid(r, ["title", "product", "category", "date"]))
+  .map((r) => ({
+    ...r,
+    price: r.price || "",
+    summary: r.summary || "",
+    verdict: r.verdict || "",
+    image: imgName(r.image) || undefined,
+    imageCaption: r.imageCaption || undefined,
+    specs: Object.fromEntries((r.specs || []).filter((s) => s && s.label).map((s) => [s.label, s.value ?? ""])),
+    pros: (r.pros || []).filter(Boolean),
+    cons: (r.cons || []).filter(Boolean),
+    body: blocks(r.body),
+    gallery: (r.gallery || []).filter((g) => g && g.file).map((g) => [imgName(g.file), g.caption || ""]),
+    sources: (r.sources || []).filter((s) => s && s.url).map((s) => [s.title || s.url, s.url]),
+    checked: r.checked || undefined,
+    sample: !!r.sample,
+  }));
+
+export const guides = folder("guides")
+  .filter((g) => valid(g, ["title", "category", "date"]))
+  .map((g) => ({ ...g, summary: g.summary || "", body: blocks(g.body) }));
+
+// Halaman statis: alamatnya /<nama-file>/. Nama yang dipakai sistem tidak boleh dipakai.
+const RESERVED = new Set(["review", "panduan", "kategori", "bandingkan", "cari", "admin", "img", "assets", "404"]);
+export const pages = folder("pages")
+  .filter((p) => {
+    if (RESERVED.has(p.slug)) { warn(`${p.file}: nama "${p.slug}" dipakai sistem — ganti nama halaman.`); return false; }
+    return valid(p, ["title"]);
+  })
+  .map((p) => ({ ...p, body: blocks(p.body), order: Number(p.order) || 99, showInFooter: p.showInFooter !== false }))
+  .sort((a, b) => a.order - b.order || a.title.localeCompare(b.title));

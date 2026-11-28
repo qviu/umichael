@@ -3,7 +3,7 @@
 import { mkdir, writeFile, rm } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { site, categories, reviews, guides } from "./content/data.mjs";
+import { site, categories, reviews, guides, pages } from "./content/data.mjs";
 import { links, shortDomain } from "./content/links.mjs";
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
@@ -19,7 +19,7 @@ const titles = new Map([
   ...categories.map((c) => [`/kategori/${c.slug}/`, c.name]),
   ...reviews.map((r) => [`/review/${r.slug}/`, r.title]),
   ...guides.map((g) => [`/panduan/${g.slug}/`, g.title]),
-  ["/bandingkan/", "Bandingkan produk"], ["/review/", "Semua review"], ["/panduan/", "Panduan"], ["/tentang/", "Tentang"], ["/disclaimer/", "Disclaimer"],
+  ["/bandingkan/", "Bandingkan produk"], ["/review/", "Semua review"], ["/panduan/", "Panduan"], ...pages.map((pg) => [`/${pg.slug}/`, pg.title]),
 ]);
 
 // ---------- validasi ----------

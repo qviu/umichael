@@ -3,7 +3,7 @@
 import { mkdir, writeFile, rm, cp, readdir, stat } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { site, categories, reviews, guides } from "./content/data.mjs";
+import { site, categories, reviews, guides, pages } from "./content/data.mjs";
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const OUT = join(ROOT, "dist");
@@ -17,7 +17,7 @@ const inline = (s) =>
   esc(s)
     .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
     .replace(/(^|[^*])\*(?!\s)([^*]+?)\*(?!\*)/g, "$1<em>$2</em>")
-    .replace(/\[([^\]]+)\]\(((?:https?:\/\/|\/)[^\s)]+)\)/g, (_, t, u) =>
+    .replace(/\[([^\]]+)\]\(((?:https?:\/\/|\/|mailto:)[^\s)]+)\)/g, (_, t, u) =>
       `<a href="${u}"${u.startsWith("http") ? ' rel="noopener" target="_blank"' : ""}>${t}</a>`);
 // ---------- gambar (folder content/images → /img/) ----------
 const IMG_DIR = join(ROOT, "content", "images");
@@ -123,7 +123,7 @@ ${body}
     </div>`).join("")}
     <div>
       <h3>Michael.asia</h3>
-      <a href="/bandingkan/">Bandingkan produk</a><a href="/tentang/">Tentang</a><a href="/disclaimer/">Disclaimer</a><a href="mailto:${site.email}">Kontak</a>
+      <a href="/bandingkan/">Bandingkan produk</a>${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}
     </div>
   </div>
   <div class="wrap fine">© ${YEAR} ${esc(site.name)}. Konten bersifat informasi, bukan nasihat keuangan.</div>
@@ -369,23 +369,9 @@ await out("panduan/index.html", layout({
 </div>`,
 }));
 
-await out("tentang/index.html", simplePage("/tentang/", "Tentang Michael.asia", `
-<p>${esc(site.name)} adalah situs info dan review produk untuk pembaca Indonesia — mulai dari produk keuangan seperti kartu kredit dan reksa dana, gadget seperti ponsel, router, dan laptop, sampai makanan dan produk pilihan lainnya.</p>
-<h2>Prinsip kami</h2>
-<p><strong>Independen.</strong> Penilaian tidak dipengaruhi oleh pihak mana pun. Jika ada tautan afiliasi atau produk pinjaman dari produsen, kami akan menyebutkannya dengan jelas di artikel.</p>
-<p><strong>Jelas.</strong> Bahasa sederhana, tabel yang mudah dibandingkan, serta kelebihan dan kekurangan yang jujur.</p>
-<p><strong>Diperbarui.</strong> Harga dan syarat produk berubah; kami mencantumkan tanggal di setiap review.</p>
-<h2>Kontak</h2>
-<p>Saran, koreksi, atau kerja sama: <a href="mailto:${site.email}">${site.email}</a>.</p>`));
-
-await out("disclaimer/index.html", simplePage("/disclaimer/", "Disclaimer", `
-<p>Seluruh konten di ${esc(site.name)} disediakan untuk tujuan informasi dan edukasi, dan <strong>bukan merupakan nasihat keuangan, investasi, hukum, atau pajak</strong>.</p>
-<h2>Produk keuangan</h2>
-<p>Informasi tentang kartu kredit, reksa dana, dan produk keuangan lain dapat berubah sewaktu-waktu. Selalu periksa dokumen resmi penerbit atau manajer investasi (RIPLAY, prospektus, fund fact sheet) dan pastikan produk serta penjualnya terdaftar dan diawasi Otoritas Jasa Keuangan (OJK). Investasi mengandung risiko; kinerja masa lalu tidak menjamin kinerja masa depan.</p>
-<h2>Harga & spesifikasi</h2>
-<p>Harga dan spesifikasi produk teknologi bersifat perkiraan pada tanggal artikel ditulis dan dapat berbeda di toko.</p>
-<h2>Tautan afiliasi</h2>
-<p>Beberapa tautan mungkin merupakan tautan afiliasi. Kami dapat menerima komisi tanpa biaya tambahan bagi Anda, dan hal ini tidak memengaruhi penilaian kami.</p>`));
+for (const pg of pages) {
+  await out(`${pg.slug}/index.html`, simplePage(`/${pg.slug}/`, esc(pg.title), md(pg.body, pg.slug)));
+}
 
 await out("cari/index.html", layout({
   title: "Cari", path: "/cari/", noindex: true,
@@ -432,7 +418,7 @@ const index = [
 await out("search.json", JSON.stringify(index));
 
 // sitemap & robots
-const urls = ["/", "/review/", "/panduan/", "/bandingkan/", "/tentang/", "/disclaimer/",
+const urls = ["/", "/review/", "/panduan/", "/bandingkan/", ...pages.map((pg) => `/${pg.slug}/`),
   ...categories.map((c) => `/kategori/${c.slug}/`),
   ...reviews.map((r) => `/review/${r.slug}/`),
   ...guides.map((g) => `/panduan/${g.slug}/`)];
@@ -509,6 +495,18 @@ const cmsConfig = {
         { name: "date", label: "Tanggal", widget: "datetime", format: "YYYY-MM-DD", time_format: false, default: "{{now}}" },
         { name: "summary", label: "Ringkasan", widget: "text" },
         { name: "body", label: "Isi", widget: "markdown" },
+      ],
+    },
+    {
+      name: "pages", label: "Halaman", label_singular: "halaman",
+      folder: "content/pages", extension: "json", format: "json", create: true, delete: true,
+      identifier_field: "title", slug: "{{slug}}", summary: "{{title}}",
+      fields: [
+        str("title", "Judul", { hint: "Alamat halaman dibuat dari judul saat halaman baru dibuat, misalnya /kebijakan-privasi/." }),
+        { name: "body", label: "Isi", widget: "markdown" },
+        { name: "showInFooter", label: "Tampilkan di footer", widget: "boolean", default: true },
+        str("footerLabel", "Teks di footer", { ...opt, hint: "Kosongkan untuk memakai judul." }),
+        { name: "order", label: "Urutan di footer", widget: "number", value_type: "int", default: 10, ...opt },
       ],
     },
     {
