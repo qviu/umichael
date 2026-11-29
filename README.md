@@ -48,13 +48,9 @@ Counter sendiri di Cloudflare (folder `worker-counter/`): Worker + database D1, 
 menyimpan IP. Satu kunjungan per halaman per sesi browser; bot dan halaman pencarian/404 tidak dihitung.
 Review & panduan menampilkan "👁 X kali dilihat", footer menampilkan total kunjungan.
 
-Deploy (sekali):
-```bash
-cd worker-counter && npm install
-npx wrangler d1 create michael-asia-counter        # salin database_id ke wrangler.toml
-npx wrangler d1 execute michael-asia-counter --remote --file=schema.sql
-npx wrangler deploy                                 # catat URL *.workers.dev
-```
+Deploy otomatis lewat GitHub Actions (`.github/workflows/deploy-counter.yml`) setiap ada perubahan di
+`worker-counter/`, atau manual dari tab Actions. Butuh secret repo `CLOUDFLARE_API_TOKEN` (template
+"Edit Cloudflare Workers" + izin D1 Edit) dan `CLOUDFLARE_ACCOUNT_ID`. URL Worker tampil di ringkasan job.
 Lalu isi URL Worker di admin → Pengaturan → Info situs → **URL counter pengunjung**.
 
 ## Halaman admin
