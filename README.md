@@ -42,6 +42,13 @@ periode baru dengan tanggal "Berlaku mulai".
 Bagian **"Punya beberapa kartu?"** memilihkan kartu terbaik untuk tiap kategori belanja dari kartu yang
 dicentang pembaca, dengan tujuan nilai Rupiah atau KrisFlyer miles (memakai "Konversi ke KrisFlyer miles").
 
+## Counter pengunjung
+
+Memakai [GoatCounter](https://www.goatcounter.com/) (tanpa cookie). Buat akun, aktifkan
+*Settings → "Allow adding visitor counts on your website"*, lalu isi kodenya di admin →
+Pengaturan → Info situs → **Kode GoatCounter**. Review & panduan menampilkan "👁 X kali dilihat",
+footer menampilkan total kunjungan. Kosongkan kode untuk mematikan.
+
 ## Halaman admin
 
 `/admin/` memakai [Sveltia CMS](https://github.com/sveltia/sveltia-cms). Setiap kali disimpan, perubahan menjadi

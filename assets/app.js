@@ -372,3 +372,14 @@ if (calcForm) {
     document.querySelector(".calc-focus")?.scrollIntoView({ block: "center" });
   }).catch(() => { tbody.innerHTML = `<tr><td colspan="5">Data kalkulator tidak dapat dimuat.</td></tr>`; });
 }
+
+// ================= Counter pengunjung (GoatCounter) =================
+if (window.MA_GC) {
+  const base = `https://${window.MA_GC}.goatcounter.com/counter/`;
+  const show = (el, n) => { if (n > 0) { el.querySelector("span").textContent = n.toLocaleString("id-ID"); el.hidden = false; } };
+  const get = (path) => fetch(base + encodeURIComponent(path) + ".json").then((r) => r.ok ? r.json() : null)
+    .then((d) => d ? Number(String(d.count).replace(/[^\d]/g, "")) || 0 : 0).catch(() => 0);
+  document.querySelectorAll("[data-views]").forEach((el) => get(el.dataset.views).then((n) => show(el, n)));
+  const total = document.querySelector("[data-views-total]");
+  if (total) get("TOTAL").then((n) => show(total, n));
+}

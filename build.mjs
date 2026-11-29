@@ -77,6 +77,10 @@ const SPEND = [
 ];
 const earnCards = sortedReviews.filter((r) => r.earn && Array.isArray(r.earn.rates) && r.earn.rates.length);
 
+// ---------- counter pengunjung (GoatCounter, tanpa cookie) ----------
+const gcCode = /^[a-z0-9-]+$/.test(site.goatcounter || "") ? site.goatcounter : "";
+const viewsBadge = (path) => gcCode ? `<span class="views" data-views="${path}" hidden> · 👁 <span></span> kali dilihat</span>` : "";
+
 // ---------- Threads ----------
 const threadsHandle = (site.threads || "").match(/@[\w.]+/)?.[0] || "";
 const threadsBadge = (x) => x.threadsUrl
@@ -197,9 +201,10 @@ ${body}
       <a href="/bandingkan/">Bandingkan produk</a><a href="/kalkulator/">Kalkulator poin</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}${site.threads ? `<a href="${esc(site.threads)}" rel="noopener me" target="_blank">Threads ${esc(threadsHandle)}</a>` : ""}
     </div>
   </div>
-  <div class="wrap fine">© ${YEAR} ${esc(site.name)}. Konten bersifat informasi, bukan nasihat keuangan.</div>
+  <div class="wrap fine">© ${YEAR} ${esc(site.name)}. Konten bersifat informasi, bukan nasihat keuangan.${gcCode ? `<span class="site-total" data-views-total hidden> · 👁 <span></span> kunjungan</span>` : ""}</div>
 </footer>
-<script>window.MA_BUILD = "${BUILD}";</script>
+<script>window.MA_BUILD = "${BUILD}";${gcCode ? ` window.MA_GC = "${gcCode}";` : ""}</script>
+${gcCode && !noindex ? `<script data-goatcounter="https://${gcCode}.goatcounter.com/count" async src="https://gc.zgo.at/count.v4.js"></script>` : ""}
 <script src="/assets/app.js?v=${BUILD}" defer></script>
 </body>
 </html>`;
@@ -402,7 +407,7 @@ function reviewPage(r) {
   <header class="article-head">
     <span class="chip">${c.icon} ${c.name}</span>
     <h1>${esc(r.title)}</h1>
-    <p class="byline">Oleh ${esc(site.author)} · <time datetime="${r.date}">${fmtDate(r.date)}</time>${threadsBadge(r)}</p>
+    <p class="byline">Oleh ${esc(site.author)} · <time datetime="${r.date}">${fmtDate(r.date)}</time>${threadsBadge(r)}${viewsBadge(`/review/${r.slug}/`)}</p>
   </header>
   ${r.image ? figure(r.image, r.imageCaption, r.slug, "fig-hero") : ""}
   <div class="scorebox">
@@ -445,7 +450,7 @@ function guidePage(g) {
   <header class="article-head">
     <span class="chip">📘 Panduan · ${c.name}</span>
     <h1>${esc(g.title)}</h1>
-    <p class="byline">Oleh ${esc(site.author)} · <time datetime="${g.date}">${fmtDate(g.date)}</time>${threadsBadge(g)}</p>
+    <p class="byline">Oleh ${esc(site.author)} · <time datetime="${g.date}">${fmtDate(g.date)}</time>${threadsBadge(g)}${viewsBadge(`/panduan/${g.slug}/`)}</p>
   </header>
   <p class="lead">${esc(g.summary)}</p>
   <div class="prose">${md(g.body, g.slug)}</div>
@@ -839,7 +844,8 @@ const cmsConfig = {
           fields: [str("name", "Nama situs"), str("url", "Alamat situs"), str("tagline", "Slogan"),
             { name: "description", label: "Deskripsi", widget: "text" }, str("author", "Penulis"), str("email", "Email kontak"),
             str("lang", "Bahasa"), str("shortDomain", "Domain link pendek"),
-            str("threads", "Profil Threads", { ...opt, hint: "Misalnya https://www.threads.com/@michaelasia" })] },
+            str("threads", "Profil Threads", { ...opt, hint: "Misalnya https://www.threads.com/@michaelasia" }),
+            str("goatcounter", "Kode GoatCounter (counter pengunjung)", { ...opt, hint: "Kode akun di goatcounter.com, misalnya “michaelasia” untuk michaelasia.goatcounter.com. Kosongkan untuk mematikan counter." })] },
       ],
     },
   ],
