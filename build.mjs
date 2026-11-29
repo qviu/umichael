@@ -90,6 +90,9 @@ const badgesHtml = (() => {
   }).join("")}</div>` : "";
 })();
 
+// ---------- Trakteer (dukungan pembaca) ----------
+const trakteerUrl = /^https:\/\/(www\.)?trakteer\.id\/[A-Za-z0-9_.-]+\/?(\?.*)?$/.test(site.trakteerUrl || "") && !/trakteer\.id\/info\//.test(site.trakteerUrl) ? site.trakteerUrl : "";
+
 // ---------- Threads ----------
 const threadsHandle = (site.threads || "").match(/@[\w.]+/)?.[0] || "";
 const threadsBadge = (x) => x.threadsUrl
@@ -330,7 +333,8 @@ function homePage() {
       potentialAction: { "@type": "SearchAction", target: `${site.url}/cari/?q={q}`, "query-input": "required name=q" } },
     body: `
 <section class="hero">
-  <div class="wrap">
+  <div class="wrap${trakteerUrl ? " hero-with-aside" : ""}">
+    <div class="hero-main">
     <p class="eyebrow">Review independen untuk pembaca Indonesia</p>
     <h1>Pilih produk yang tepat, tanpa bingung.</h1>
     <p class="lead">${esc(site.description)}</p>
@@ -338,6 +342,14 @@ function homePage() {
       <input type="search" name="q" placeholder="Contoh: kartu kredit cashback, router mesh…" aria-label="Cari">
       <button type="submit">Cari</button>
     </form>
+    </div>
+    ${trakteerUrl ? `<aside class="support-card" aria-label="Dukung ${esc(site.name)}">
+      <div class="support-icon" aria-hidden="true">☕</div>
+      <h2>Suka dengan review di sini?</h2>
+      <p>Semua review ${esc(site.name)} gratis dan independen. Dukung penulis dengan mentraktir secangkir kopi.</p>
+      <a class="btn support-btn" href="${esc(trakteerUrl)}" rel="noopener" target="_blank">Traktir di Trakteer ↗</a>
+      <small>Bisa pakai QRIS, e-wallet, dan transfer bank.</small>
+    </aside>` : ""}
   </div>
 </section>
 <section class="wrap section">
@@ -943,6 +955,7 @@ const cmsConfig = {
             { name: "badges", label: "Lencana di footer", label_singular: "lencana", widget: "list", ...opt, summary: "{{fields.alt}}",
               hint: "Tampil di pojok kiri bawah footer, di atas garis copyright.",
               fields: [{ name: "image", label: "Gambar", widget: "image" }, str("url", "Link", opt), str("alt", "Nama / teks alternatif")] },
+            str("trakteerUrl", "Halaman Trakteer", { ...opt, hint: "Misalnya https://trakteer.id/michaelasia — menampilkan banner dukungan di beranda (desktop). Kosongkan untuk menyembunyikan." }),
             str("counterUrl", "URL counter pengunjung", { ...opt, hint: "Alamat Cloudflare Worker counter, misalnya https://michael-asia-counter.<akun>.workers.dev. Kosongkan untuk mematikan counter." })] },
       ],
     },

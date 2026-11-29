@@ -443,3 +443,14 @@ body.has-tray { padding-bottom: 76px; }
 .rss-row { display: flex; gap: 8px; }
 .rss-row input { flex: 1; min-width: 0; font: 500 .95rem ui-monospace, Menlo, monospace; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 8px 10px; }
 .rss-row .promo-copy { margin: 0; background: var(--brand); color: var(--brand-ink); border: 0; flex: none; }
+
+/* ---------- banner Trakteer di hero (desktop) ---------- */
+.hero-with-aside { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 48px; align-items: center; }
+.support-card { background: rgb(255 255 255 / .08); border: 1px solid rgb(255 255 255 / .16); border-top: 4px solid var(--pink); border-radius: 20px; padding: 24px 22px; text-align: center; backdrop-filter: blur(4px); }
+.support-icon { font-size: 2.4rem; line-height: 1; }
+.support-card h2 { font: 400 1.5rem/1.2 "Lilita One", var(--font); color: var(--lime); margin: 10px 0 8px; letter-spacing: .01em; }
+.support-card p { margin: 0 0 16px; color: rgb(243 241 230 / .85); font-size: .95rem; }
+.support-btn { background: #be1e2d !important; color: #fff !important; width: 100%; }
+.support-btn:hover { filter: brightness(1.08); }
+.support-card small { display: block; margin-top: 10px; color: rgb(243 241 230 / .65); font-size: .8rem; }
+@media (max-width: 900px) { .hero-with-aside { display: block; } .hero-with-aside .support-card { display: none; } }
