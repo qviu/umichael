@@ -29,6 +29,10 @@
       "value": "Minimal 5 transaksi offline per bulan"
     },
     {
+      "label": "Verifikasi cashback",
+      "value": "Wajib tiap bulan lewat tautan email (dikirim ±tgl 11–13), paling lambat tgl 20 bulan berikutnya"
+    },
+    {
       "label": "Minimal penghasilan",
       "value": "Rp3 juta / bulan"
     },
@@ -55,13 +59,14 @@
   "cons": [
     "Batas cashback Rp300.000/bulan untuk kartu utama (Rp500.000 bila ada kartu tambahan)",
     "Cashback hanya cair jika ada minimal 5 transaksi offline per bulan",
+    "Cashback wajib diverifikasi setiap bulan lewat tautan email — lewat batas waktu, cashback hangus",
     "Transaksi offline tidak mendapat cashback 5%",
     "Iuran Rp400.000 mulai tahun kedua",
     "Ketentuan cashback cukup sering berubah"
   ],
-  "body": "## Sekilas digibank Live Fresh\n\nLive Fresh adalah kartu kredit cashback dari DBS Indonesia yang kini dipasarkan dengan merek **digibank Live Fresh**. Fokusnya sederhana: **cashback 5% untuk transaksi online** — belanja di e-commerce, langganan digital, pesan tiket, atau pesan makanan lewat aplikasi.\n\n## Cara kerja cashback\n\nCashback 5% dihitung dari transaksi online (berdasarkan data jaringan kartu) dan diberikan sebagai potongan tagihan. Agar cashback cair, wajib ada **minimal 5 transaksi offline** (belanja langsung di toko) dalam satu periode tagihan.\n\nBatas cashback per bulan:\n\n- **Tanpa kartu tambahan:** maksimal **Rp300.000**\n- **Dengan kartu tambahan** atas nama anggota keluarga: total maksimal **Rp500.000** — Rp300.000 dari kartu utama dan Rp200.000 dari kartu tambahan. Transaksi online dari semua kartu tambahan digabungkan ke dalam satu akumulasi.\n\nHitungannya: batas Rp300.000 tercapai pada belanja online Rp6 juta per bulan di kartu utama. Dengan kartu tambahan, belanja online Rp4 juta lagi di kartu tambahan bisa menghasilkan cashback Rp200.000 tambahan. Di atas itu, persentase efektifnya turun.\n\n## Biaya dan syarat\n\nIuran tahunan **GRATIS SATU TAHUN PERTAMA** untuk kartu baru yang bertransaksi dalam 60 hari pertama. Mulai tahun kedua, iurannya Rp400.000 untuk kartu utama dan Rp150.000 untuk kartu tambahan, atau bisa dibebaskan dengan menukar Poin Rewards DBS. Syarat penghasilan minimal Rp3 juta per bulan. Denda keterlambatan 1% dari total tagihan, maksimal Rp100.000.\n\n## Cocok untuk siapa?\n\nCocok untuk yang belanja online rutin sekitar Rp2–6 juta per bulan dan tetap sesekali bertransaksi offline. Kurang cocok jika sebagian besar belanja Anda di toko fisik, atau jika Anda mengejar miles dan fasilitas perjalanan.",
+  "body": "## Sekilas digibank Live Fresh\n\nLive Fresh adalah kartu kredit cashback dari DBS Indonesia yang kini dipasarkan dengan merek **digibank Live Fresh**. Fokusnya sederhana: **cashback 5% untuk transaksi online** — belanja di e-commerce, langganan digital, pesan tiket, atau pesan makanan lewat aplikasi.\n\n## Cara kerja cashback\n\nCashback 5% dihitung dari transaksi online (berdasarkan data jaringan kartu) dan diberikan sebagai potongan tagihan. Agar cashback cair, wajib ada **minimal 5 transaksi offline** (belanja langsung di toko) dalam satu periode tagihan.\n\nBatas cashback per bulan:\n\n- **Tanpa kartu tambahan:** maksimal **Rp300.000**\n- **Dengan kartu tambahan** atas nama anggota keluarga: total maksimal **Rp500.000** — Rp300.000 dari kartu utama dan Rp200.000 dari kartu tambahan. Transaksi online dari semua kartu tambahan digabungkan ke dalam satu akumulasi.\n\nHitungannya: batas Rp300.000 tercapai pada belanja online Rp6 juta per bulan di kartu utama. Dengan kartu tambahan, belanja online Rp4 juta lagi di kartu tambahan bisa menghasilkan cashback Rp200.000 tambahan. Di atas itu, persentase efektifnya turun.\n\n## Jangan lupa verifikasi cashback\n\nIni yang sering terlewat: cashback **tidak otomatis** masuk. Setiap bulan, nasabah yang memenuhi syarat akan menerima **email berisi tautan verifikasi** sekitar **tanggal 11–13**. Verifikasi wajib dilakukan **sebelum tanggal 20 bulan berikutnya** dengan memasukkan **4 digit terakhir kartu fisik** dan **tanggal lahir pemegang kartu**. Jika tidak diverifikasi, **cashback hangus**.\n\nTips: pasang pengingat bulanan di kalender sekitar tanggal 14, dan pastikan email dari DBS tidak masuk ke folder spam. Selalu periksa bahwa tautan berasal dari domain resmi DBS, dan jangan pernah memasukkan nomor kartu lengkap, CVV, PIN, atau OTP.\n\n## Biaya dan syarat\n\nIuran tahunan **GRATIS SATU TAHUN PERTAMA** untuk kartu baru yang bertransaksi dalam 60 hari pertama. Mulai tahun kedua, iurannya Rp400.000 untuk kartu utama dan Rp150.000 untuk kartu tambahan, atau bisa dibebaskan dengan menukar Poin Rewards DBS. Syarat penghasilan minimal Rp3 juta per bulan. Denda keterlambatan 1% dari total tagihan, maksimal Rp100.000.\n\n## Cocok untuk siapa?\n\nCocok untuk yang belanja online rutin sekitar Rp2–6 juta per bulan dan tetap sesekali bertransaksi offline. Kurang cocok jika sebagian besar belanja Anda di toko fisik, atau jika Anda mengejar miles dan fasilitas perjalanan.",
   "gallery": [],
-  "verdict": "digibank Live Fresh adalah kartu cashback online yang simpel: 5% langsung jadi potongan tagihan, GRATIS SATU TAHUN PERTAMA, dan syarat penghasilan ringan. Penuhi minimal 5 transaksi offline per bulan, dan manfaatkan kartu tambahan untuk keluarga agar batas cashback naik menjadi Rp500.000.",
+  "verdict": "digibank Live Fresh adalah kartu cashback online yang simpel: 5% langsung jadi potongan tagihan, GRATIS SATU TAHUN PERTAMA, dan syarat penghasilan ringan. Penuhi minimal 5 transaksi offline per bulan, dan manfaatkan kartu tambahan untuk keluarga agar batas cashback naik menjadi Rp500.000, dan jangan lupa memverifikasi cashback lewat email setiap bulan sebelum tanggal 20 agar tidak hangus.",
   "checked": "November 2026",
   "sources": [
     {
@@ -98,7 +103,7 @@
     "fee": 400000,
     "milesPerUnit": 0,
     "monthlyCap": 300000,
-    "note": "Cashback 5% untuk transaksi online. Maksimal Rp300.000/bulan, atau Rp500.000 dengan kartu tambahan (+Rp200.000). Transaksi offline tidak mendapat cashback; wajib minimal 5 transaksi offline per bulan agar cashback cair.",
+    "note": "Cashback 5% untuk transaksi online. Maksimal Rp300.000/bulan, atau Rp500.000 dengan kartu tambahan (+Rp200.000). Transaksi offline tidak mendapat cashback; wajib minimal 5 transaksi offline per bulan agar cashback cair. Cashback wajib diverifikasi tiap bulan lewat tautan email (sebelum tgl 20 bulan berikutnya); jika tidak, hangus.",
     "rates": [
       {
         "from": "",
