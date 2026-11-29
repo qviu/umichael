@@ -1,6 +1,6 @@
 {
   "kind": "welcome",
-  "eligibility": "ntb",
+  "eligibility": "ntc",
   "eligibilityNote": "Khusus pengajuan lewat Aplikasi Online BCA (menu “Layanan Aplikasi Online” di website BCA atau aplikasi myBCA). Tidak berlaku untuk pengajuan lewat Direct Sales dan Telemarketing, dan tidak dapat digabungkan dengan promo lain.",
   "title": "Cashback Rp500 ribu (pengajuan online)",
   "merchant": "Pengajuan via myBCA / webform BCA",
@@ -16,6 +16,7 @@
   "end": "2026-12-31",
   "summary": "Nasabah yang belum pernah punya kartu kredit BCA dan mengajukan secara online mendapat cashback Rp500 ribu setelah transaksi retail minimal Rp1 juta dalam 1 bulan pertama sejak kartu disetujui — plus bebas iuran tahun pertama.",
   "body": "## Cashback Rp500 ribu\n\n- Untuk pengajuan BCA Everyday Card, BCA Card Platinum, BCA JCB Black, BCA UnionPay, BCA Blibli Tiket Mastercard, BCA Mastercard Globe, BCA Visa Batman, BCA Visa Black, dan BCA Visa Singapore Airlines\n- Wajib transaksi retail (offline dan online) minimal **Rp1 juta** dalam 1 bulan pertama sejak kartu disetujui\n- Tidak berlaku untuk tarik tunai, pembayaran bunga, dan biaya lainnya\n\n## Cashback Rp1 juta\n\n- Untuk pengajuan BCA Mastercard Black dan BCA Mastercard World\n- Wajib transaksi retail (offline dan online) minimal **Rp2 juta** dalam 1 bulan pertama sejak kartu disetujui\n- Tidak berlaku untuk tarik tunai, pembayaran bunga, dan biaya lainnya\n\n## Bebas iuran 1 tahun pertama\n\n- Untuk kartu utama yang baru disetujui, maksimal 2 kartu, berlaku sejak kartu disetujui\n- Semua jenis kartu kredit BCA, kecuali BCA Mastercard World, BCA Singapore Airlines Visa Infinite, dan BCA American Express Platinum\n- Khusus BCA Singapore Airlines Visa Infinite: bebas iuran hanya untuk nasabah Prioritas & Solitaire BCA\n\n## Syarat lainnya\n\n- Untuk pengajuan baru (belum pernah memiliki kartu kredit BCA) melalui Aplikasi Online BCA: menu “Layanan Aplikasi Online” di website BCA atau aplikasi myBCA\n- Berlaku untuk seluruh jenis kartu kredit BCA yang tampil di menu Aplikasi Online\n- Cashback diberikan sebagai potongan tagihan kartu kredit BCA, paling lambat 2 bulan setelah semua syarat terpenuhi, dan kartu wajib aktif\n- Hanya 1× cashback sesuai jenis kartu tertinggi yang disetujui\n- Tidak berlaku untuk pengajuan lewat Direct Sales dan Telemarketing\n- Tidak dapat digabungkan dengan promo lainnya",
+  "asPro": true,
   "link": "https://www.bca.co.id/Individu/produk/Kartu-Kredit/pilihan-kartu",
   "linkLabel": "Pilih & ajukan kartu di BCA",
   "image": ""
