@@ -25,6 +25,10 @@
       "target": "/review/kartu-kredit-bca-kki/"
     },
     {
+      "code": "dbs-live-fresh",
+      "target": "/review/kartu-kredit-dbs-live-fresh/"
+    },
+    {
       "code": "bca-jcb-vs-batik",
       "target": "/bandingkan/?p=kartu-kredit-bca-jcb-black,kartu-kredit-bca-card-platinum-batik"
     },
