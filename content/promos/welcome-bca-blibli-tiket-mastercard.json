@@ -11,5 +11,7 @@
   "summary": "Dapatkan 600.000 Blibli Tiket Points setelah belanja minimal Rp3 juta di tiket.com dalam 90 hari sejak kartu disetujui. Pengajuan lewat Blibli.com juga bisa mendapat e-voucher Blibli.",
   "body": "Total benefit sambutan disebut mencapai sekitar Rp1,8 juta. Syarat dan periode dapat berubah — cek halaman resmi BCA sebelum mengajukan.",
   "link": "https://www.bca.co.id/id/Individu/produk/Kartu-Kredit/bca-blibli-tiket-mastercard",
-  "linkLabel": "Ketentuan di BCA"
+  "linkLabel": "Ketentuan di BCA",
+  "eligibility": "ntc",
+  "eligibilityNote": "Hanya untuk pengajuan kartu utama — tidak berlaku untuk kartu tambahan atas nama anggota keluarga lain yang tagihannya menginduk ke kartu utama."
 }

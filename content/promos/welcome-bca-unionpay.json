@@ -11,5 +11,7 @@
   "summary": "Dapatkan 5.000 UnionPay Point setelah total belanja Rp5 juta dalam 3 bulan sejak kartu diterbitkan.",
   "body": "Ketentuan dapat berubah — cek halaman resmi BCA sebelum mengajukan.",
   "link": "https://www.bca.co.id/unionpay",
-  "linkLabel": "Ketentuan di BCA"
+  "linkLabel": "Ketentuan di BCA",
+  "eligibility": "ntc",
+  "eligibilityNote": "Hanya untuk pengajuan kartu utama — tidak berlaku untuk kartu tambahan atas nama anggota keluarga lain yang tagihannya menginduk ke kartu utama."
 }
