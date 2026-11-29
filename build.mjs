@@ -81,6 +81,15 @@ const earnCards = sortedReviews.filter((r) => r.earn && Array.isArray(r.earn.rat
 const counterUrl = /^https:\/\/[a-z0-9.-]+(\/[\w\-./]*)?$/i.test(site.counterUrl || "") ? site.counterUrl.replace(/\/$/, "") : "";
 const viewsBadge = (path) => counterUrl ? `<span class="views" data-views="${path}" hidden> · 👁 <span></span> kali dilihat</span>` : "";
 
+// ---------- lencana footer (komunitas dll.) ----------
+const badgesHtml = (() => {
+  const list = (site.badges || []).map((b) => ({ ...b, src: imgSrc(String(b.image || "").replace(/^\/?img\//, ""), "lencana footer") })).filter((b) => b.src);
+  return list.length ? `<div class="wrap footer-badges">${list.map((b) => {
+    const img = `<img src="${b.src}" alt="${esc(b.alt || "")}" width="72" height="72" loading="lazy">`;
+    return b.url ? `<a href="${esc(b.url)}" rel="noopener" target="_blank" title="${esc(b.alt || "")}">${img}</a>` : img;
+  }).join("")}</div>` : "";
+})();
+
 // ---------- Threads ----------
 const threadsHandle = (site.threads || "").match(/@[\w.]+/)?.[0] || "";
 const threadsBadge = (x) => x.threadsUrl
@@ -208,6 +217,7 @@ ${body}
       <a href="/bandingkan/">Bandingkan produk</a><a href="/kalkulator/">Kalkulator poin</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}${site.threads ? `<a href="${esc(site.threads)}" rel="noopener me" target="_blank">Threads ${esc(threadsHandle)}</a>` : ""}
     </div>
   </div>
+  ${badgesHtml}
   <div class="wrap fine">© ${YEAR} ${esc(site.name)}. Konten bersifat informasi, bukan nasihat keuangan.${counterUrl ? `<span class="site-total" data-views-total hidden> · 👁 <span></span> kunjungan</span>` : ""}</div>
 </footer>
 <script>window.MA_BUILD = "${BUILD}";${counterUrl ? ` window.MA_COUNTER = "${counterUrl}"; window.MA_COUNT_HIT = ${noindex ? "false" : "true"};` : ""}</script>
@@ -853,6 +863,9 @@ const cmsConfig = {
             { name: "description", label: "Deskripsi", widget: "text" }, str("author", "Penulis"), str("email", "Email kontak"),
             str("lang", "Bahasa"), str("shortDomain", "Domain link pendek"),
             str("threads", "Profil Threads", { ...opt, hint: "Misalnya https://www.threads.com/@michaelasia" }),
+            { name: "badges", label: "Lencana di footer", label_singular: "lencana", widget: "list", ...opt, summary: "{{fields.alt}}",
+              hint: "Tampil di pojok kiri bawah footer, di atas garis copyright.",
+              fields: [{ name: "image", label: "Gambar", widget: "image" }, str("url", "Link", opt), str("alt", "Nama / teks alternatif")] },
             str("counterUrl", "URL counter pengunjung", { ...opt, hint: "Alamat Cloudflare Worker counter, misalnya https://michael-asia-counter.<akun>.workers.dev. Kosongkan untuk mematikan counter." })] },
       ],
     },

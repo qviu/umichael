@@ -8,5 +8,12 @@
   "lang": "id",
   "shortDomain": "https://michaelasia.com",
   "threads": "https://www.threads.com/@michaelasia",
-  "counterUrl": "https://michael-asia-counter.umichael.workers.dev"
+  "counterUrl": "https://michael-asia-counter.umichael.workers.dev",
+  "badges": [
+    {
+      "image": "/img/blogfam.webp",
+      "url": "https://www.blogfam.com/",
+      "alt": "Blogfam.com"
+    }
+  ]
 }
