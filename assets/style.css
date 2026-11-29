@@ -185,6 +185,7 @@ code { background: var(--surface-2); padding: 1px 6px; border-radius: 6px; font-
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .footer-grid > :first-child { grid-column: 1 / -1; text-align: center; }
   .footer-grid > :first-child .footer-badges { justify-content: center; }
+  .site-footer .fine { text-align: center; }
 }
 
 .sources h2 { font: 600 1.2rem/1.3 var(--serif); margin-bottom: 4px; }
