@@ -85,7 +85,7 @@
     "unit": "Reward BCA (Rp)",
     "valueRp": 1,
     "fee": 250000,
-    "note": "±0,3% Reward BCA. Jaringan BCA Card (private label) — penggunaan di luar negeri terbatas, tidak dihitung.",
+    "note": "±0,3% Reward BCA. Jaringan BCA Card (private label) — penggunaan di luar negeri terbatas, tidak dihitung. Reward BCA bisa ditukar ke KrisFlyer: Rp20.000 = 100 miles.",
     "rates": [
       {
         "from": "",
@@ -96,6 +96,7 @@
         "hkcntw": null,
         "lain": null
       }
-    ]
+    ],
+    "milesPerUnit": 0.005
   }
 }

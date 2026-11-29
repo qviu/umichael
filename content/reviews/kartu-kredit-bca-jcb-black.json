@@ -86,7 +86,7 @@
     "unit": "Reward BCA (Rp)",
     "valueRp": 1,
     "fee": 450000,
-    "note": "Rp500 = Rp1 Reward BCA; Rp250 = Rp1 di Jepang, Korea Selatan, Singapura.",
+    "note": "Rp500 = Rp1 Reward BCA; Rp250 = Rp1 di Jepang, Korea Selatan, Singapura. Reward BCA bisa ditukar ke KrisFlyer: Rp20.000 = 100 miles.",
     "rates": [
       {
         "from": "",
@@ -97,6 +97,7 @@
         "hkcntw": 2000,
         "lain": 2000
       }
-    ]
+    ],
+    "milesPerUnit": 0.005
   }
 }
