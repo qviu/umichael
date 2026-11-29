@@ -49,8 +49,10 @@ jobs:
           npx wrangler d1 execute michael-asia-counter --remote --file=schema.sql
       - name: Deploy Worker
         run: |
-          npx wrangler deploy | tee deploy.log
+          set -o pipefail
+          npx wrangler deploy 2>&1 | tee deploy.log || { echo "::error::Deploy gagal. Pastikan token punya izin Account → Workers Scripts → Write (Edit)."; exit 1; }
           URL=$(grep -oE 'https://[a-z0-9.-]+\.workers\.dev' deploy.log | head -1)
+          [ -n "$URL" ] || echo "::warning::URL workers.dev tidak ditemukan. Aktifkan subdomain workers.dev di Cloudflare → Workers & Pages."
           echo "### Counter pengunjung ter-deploy" >> "$GITHUB_STEP_SUMMARY"
           echo "" >> "$GITHUB_STEP_SUMMARY"
           echo "URL Worker: **$URL**" >> "$GITHUB_STEP_SUMMARY"
