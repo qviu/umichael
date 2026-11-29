@@ -18,6 +18,7 @@ Semua konten berupa file JSON di folder `content/`:
 - `reviews/<slug>.json` — satu file per review. Nama file = alamat halaman (`/review/<slug>/`).
   Baris `specs` dipakai untuk **tabel perbandingan**, jadi gunakan nama baris yang sama untuk produk sekategori.
 - `guides/<slug>.json` — artikel panduan.
+- `news/<tanggal>-<judul>.json` — berita terkini: tampil di news ticker di bawah header (10 terbaru) dan di `/berita/`.
 - `pages/<slug>.json` — halaman statis seperti Tentang dan Disclaimer, tampil di `/<slug>/` dan di footer.
 - `categories.json`, `links.json` (link pendek), `site.json` (info situs).
 

@@ -7,7 +7,8 @@
       "group": "Keuangan",
       "intro": "Bandingkan iuran tahunan, bunga, cashback, dan poin reward sebelum memilih kartu kredit.",
       "contactsTitle": "Ingin mengajukan kartu kredit? Hubungi marketing",
-      "contacts": []
+      "contacts": [],
+      "affiliate": true
     },
     {
       "slug": "reksa-dana",
@@ -20,7 +21,8 @@
       "promoCode": "umichael",
       "promoLabel": "Kode referral Bibit",
       "promoUrl": "https://bibit.id",
-      "promoButton": "Buka Bibit"
+      "promoButton": "Buka Bibit",
+      "affiliate": true
     },
     {
       "slug": "ponsel",
@@ -47,8 +49,9 @@
       "slug": "makanan",
       "name": "Makanan",
       "icon": "🍜",
-      "group": "Produk Affiliate",
-      "intro": "Review makanan dan camilan yang bisa dibeli online — rasa, porsi, harga, dan apakah layak dibeli lagi."
+      "group": "Lainnya",
+      "intro": "Review makanan dan camilan yang bisa dibeli online — rasa, porsi, harga, dan apakah layak dibeli lagi.",
+      "affiliate": true
     }
   ]
 }

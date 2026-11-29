@@ -7,6 +7,7 @@
 //    content/reviews/*.json    — satu file per review (nama file = slug/URL)
 //    content/guides/*.json     — satu file per panduan
 //    content/pages/*.json      — halaman statis (Tentang, Disclaimer, …)
+//    content/news/*.json       — berita terkini untuk news ticker & halaman /berita/
 //    content/links.json        — link pendek michaelasia.com
 //  File ini hanya membaca JSON tersebut; tidak perlu diedit.
 //
@@ -110,3 +111,15 @@ export const pages = folder("pages")
   })
   .map((p) => ({ ...p, body: blocks(p.body), order: Number(p.order) || 99, showInFooter: p.showInFooter !== false }))
   .sort((a, b) => a.order - b.order || a.title.localeCompare(b.title));
+
+// Berita terkini (news ticker). Kategori opsional; berita yang lewat tanggal "until" tidak tampil.
+const today = new Date().toISOString().slice(0, 10);
+export const news = folder("news")
+  .filter((n) => {
+    if (!n.title || !/^\d{4}-\d{2}-\d{2}$/.test(String(n.date))) { warn(`${n.file}: judul/tanggal (YYYY-MM-DD) wajib diisi — dilewati.`); return false; }
+    if (n.category && !catSlugs.has(n.category)) { warn(`${n.file}: kategori "${n.category}" tidak ada — ditampilkan sebagai berita umum.`); n.category = ""; }
+    return true;
+  })
+  .map((n) => ({ ...n, link: String(n.link || "").trim(), until: String(n.until || "").slice(0, 10) }))
+  .filter((n) => !n.until || n.until >= today)
+  .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));

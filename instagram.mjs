@@ -21,7 +21,7 @@ if (!r) {
 }
 const cat = categories.find((c) => c.slug === r.category);
 const finance = cat.group === "Keuangan";
-const affiliate = cat.group === "Produk Affiliate" || !!r.buyUrl;
+const affiliate = !!cat.affiliate || !!r.buyUrl;
 const esc = (s = "") => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
 // link pendek ke review ini (kalau ada di content/links.mjs)

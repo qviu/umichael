@@ -3,7 +3,7 @@
 import { mkdir, writeFile, rm, cp, readdir, stat } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { site, categories, reviews, guides, pages } from "./content/data.mjs";
+import { site, categories, reviews, guides, pages, news } from "./content/data.mjs";
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const OUT = join(ROOT, "dist");
@@ -60,6 +60,22 @@ const fmtDate = (d) =>
   new Date(d + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
 
 const sortedReviews = [...reviews].sort(byDate);
+// ---------- news ticker ----------
+const shortDate = (d) => new Date(d + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "short" });
+const newsLink = (n, inner) => n.link
+  ? `<a href="${esc(n.link)}"${/^https?:/.test(n.link) ? ' rel="noopener" target="_blank"' : ""}>${inner}</a>`
+  : `<span>${inner}</span>`;
+const tickerItems = news.slice(0, 10);
+const tickerHtml = tickerItems.length ? (() => {
+  const items = tickerItems.map((n) => `<li>${newsLink(n, `<time datetime="${n.date}">${shortDate(n.date)}</time> ${esc(n.title)}`)}</li>`).join("");
+  const dur = Math.max(30, Math.round(tickerItems.reduce((t, n) => t + n.title.length + 10, 0) * 0.16));
+  return `<div class="ticker" role="region" aria-label="Berita terkini">
+  <div class="wrap ticker-row">
+    <a class="ticker-label" href="/berita/">Terkini</a>
+    <div class="ticker-viewport"><div class="ticker-track" style="--dur:${dur}s"><ul>${items}</ul><ul aria-hidden="true">${items.replace(/<a /g, '<a tabindex="-1" ')}</ul></div></div>
+  </div>
+</div>`;
+})() : "";
 const BUILD = Date.now().toString(36); // berubah setiap deploy → browser tidak memakai data lama
 const groups = [...new Set(categories.map((c) => c.group))];
 const sortedGuides = [...guides].sort(byDate);
@@ -108,6 +124,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script
   </div>
   <nav id="nav" class="wrap nav"><a href="/review/"${path === "/review/" ? ' aria-current="page"' : ""}>⭐ Semua Review</a>${nav}<a href="/bandingkan/"${path.startsWith("/bandingkan") ? ' aria-current="page"' : ""}>⚖️ Bandingkan</a></nav>
 </header>
+${tickerHtml}
 <main id="main">
 ${body}
 </main>
@@ -124,7 +141,7 @@ ${body}
     </div>`).join("")}
     <div>
       <h3>Michael.asia</h3>
-      <a href="/bandingkan/">Bandingkan produk</a>${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}
+      <a href="/bandingkan/">Bandingkan produk</a>${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}
     </div>
   </div>
   <div class="wrap fine">© ${YEAR} ${esc(site.name)}. Konten bersifat informasi, bukan nasihat keuangan.</div>
@@ -161,7 +178,7 @@ const guideCard = (g) => `<article class="card card-guide">
   </a>
 </article>`;
 const isFinance = (slug) => cat(slug).group === "Keuangan";
-const isAffiliate = (slug) => cat(slug).group === "Produk Affiliate";
+const isAffiliate = (slug) => !!cat(slug)?.affiliate;
 // Kotak promo/referral per kategori (diatur di admin → Pengaturan → Kategori)
 // Kontak marketing per kategori (admin → Pengaturan → Kategori → Kontak marketing)
 const waNumber = (v = "") => {
@@ -440,6 +457,27 @@ for (const pg of pages) {
   await out(`${pg.slug}/index.html`, simplePage(`/${pg.slug}/`, esc(pg.title), md(pg.body, pg.slug)));
 }
 
+await out("berita/index.html", layout({
+  title: "Berita Terkini",
+  description: `Kabar terbaru seputar ${categories.map((c) => c.name.toLowerCase()).join(", ")} yang dibahas di ${site.name}.`,
+  path: "/berita/",
+  body: `<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <span>Berita terkini</span></nav>
+  <header class="page-head"><h1>📰 Berita terkini</h1><p class="lead">Perubahan biaya, reward, dan produk baru yang berkaitan dengan review di ${esc(site.name)}.</p></header>
+  ${news.length ? `<ol class="news-list">${news.map((n) => {
+    const c = n.category ? cat(n.category) : null;
+    return `<li class="news-item">
+      <time datetime="${n.date}">${fmtDate(n.date)}</time>
+      <div>
+        ${c ? `<span class="chip">${c.icon} ${esc(c.name)}</span>` : ""}
+        <h2>${newsLink(n, esc(n.title))}</h2>
+        ${n.source ? `<p class="muted">Sumber: ${esc(n.source)}</p>` : ""}
+      </div>
+    </li>`;
+  }).join("")}</ol>` : `<p class="empty">Belum ada berita.</p>`}
+</div>`,
+}));
+
 await out("cari/index.html", layout({
   title: "Cari", path: "/cari/", noindex: true,
   body: `<div class="wrap">
@@ -485,7 +523,7 @@ const index = [
 await out("search.json", JSON.stringify(index));
 
 // sitemap & robots
-const urls = ["/", "/review/", "/panduan/", "/bandingkan/", ...pages.map((pg) => `/${pg.slug}/`),
+const urls = ["/", "/review/", "/panduan/", "/bandingkan/", ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
   ...categories.map((c) => `/kategori/${c.slug}/`),
   ...reviews.map((r) => `/review/${r.slug}/`),
   ...guides.map((g) => `/panduan/${g.slug}/`)];
@@ -565,6 +603,22 @@ const cmsConfig = {
       ],
     },
     {
+      name: "news", label: "Berita terkini", label_singular: "berita",
+      folder: "content/news", extension: "json", format: "json", create: true, delete: true,
+      identifier_field: "title", slug: "{{fields.date}}-{{slug}}", summary: "{{date}} · {{title}}",
+      sortable_fields: ["date", "title"],
+      description: "Tampil di news ticker di bawah header (10 terbaru) dan di halaman /berita/.",
+      fields: [
+        str("title", "Judul berita", { hint: "Singkat, maksimal ±100 karakter." }),
+        { name: "date", label: "Tanggal", widget: "datetime", format: "YYYY-MM-DD", time_format: false, default: "{{now}}" },
+        { name: "category", label: "Kategori", widget: "select", options: catOptions, ...opt },
+        str("link", "Link", { ...opt, hint: "Path di situs (misalnya /review/kartu-kredit-bca-unionpay/) atau URL berita lengkap." }),
+        str("source", "Sumber", { ...opt, hint: "Misalnya “BCA” atau “Kontan”." }),
+        { name: "until", label: "Tampil sampai", widget: "datetime", format: "YYYY-MM-DD", time_format: false, ...opt,
+          hint: "Opsional. Setelah tanggal ini berita tidak tampil lagi (berlaku saat situs di-deploy ulang)." },
+      ],
+    },
+    {
       name: "pages", label: "Halaman", label_singular: "halaman",
       folder: "content/pages", extension: "json", format: "json", create: true, delete: true,
       identifier_field: "title", slug: "{{slug}}", summary: "{{title}}",
@@ -590,7 +644,9 @@ const cmsConfig = {
             fields: [
               str("slug", "Kode (URL)", { hint: "Jangan diubah untuk kategori yang sudah punya review." }),
               str("name", "Nama"), str("icon", "Ikon (emoji)"),
-              { name: "group", label: "Kelompok", widget: "select", options: ["Keuangan", "Teknologi", "Produk Affiliate"] },
+              { name: "group", label: "Kelompok", widget: "select", options: ["Keuangan", "Teknologi", "Lainnya"] },
+              { name: "affiliate", label: "Mengandung link afiliasi", widget: "boolean", default: false,
+                hint: "Jika aktif, catatan pengungkapan afiliasi tampil di halaman kategori, review, dan panduan kategori ini." },
               { name: "intro", label: "Deskripsi", widget: "text" },
               str("promoTitle", "Promo/referral: judul", { ...opt, hint: "Opsional. Kotak promo tampil di halaman kategori, review, dan panduan kategori ini." }),
               { name: "promoText", label: "Promo/referral: teks", widget: "text", ...opt },
