@@ -162,7 +162,7 @@ export const promos = folder("promos")
 const longDate = (d) => new Date(d + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
 for (const r of reviews) {
   const live = promos.filter((p) => !p.ended && !p.upcoming && (p.reviews.includes(r.slug) || (!p.reviews.length && p.category === r.category)));
-  r.promoPros = live.map((p) => p.kind === "welcome"
+  r.promoPros = live.filter((p) => p.asPro !== false).map((p) => p.kind === "welcome"
     ? `Welcome Bonus${p.eligibility ? ` (${p.eligibility.toUpperCase()})` : ""}: ${p.title}${p.end ? ` (s.d. ${longDate(p.end)})` : ""}`
     : `Promo berlaku: ${p.title}${p.end ? ` (s.d. ${longDate(p.end)})` : ""}`);
   r.pros = [...r.pros, ...r.promoPros];

@@ -105,7 +105,7 @@ const promoFor = (r) => activePromos.filter((p) => p.reviews.includes(r.slug) ||
 const promoForCat = (slug) => activePromos.filter((p) => p.category === slug || p.reviews.some((s) => reviews.find((r) => r.slug === s)?.category === slug));
 const promoStatus = (p) => p.ended ? `Berakhir ${fmtDate(p.end)}`
   : p.upcoming ? `Mulai ${fmtDate(p.start)}`
-  : !p.end ? "Berlaku hingga diubah penerbit"
+  : !p.end ? (p.start ? `Sejak ${fmtDate(p.start)} · berlaku hingga diubah penerbit` : "Berlaku hingga diubah penerbit")
   : `Berlaku s.d. ${fmtDate(p.end)}${p.daysLeft <= 14 ? ` · <strong>sisa ${p.daysLeft === 0 ? "hari ini" : p.daysLeft + " hari"}</strong>` : ""}`;
 const promoCard = (p, { full = false } = {}) => {
   const c = p.category ? cat(p.category) : null;
@@ -122,7 +122,14 @@ const promoCard = (p, { full = false } = {}) => {
 </article>`;
 };
 const promoSection = (list, title = list.every((p) => p.kind === "welcome") ? "🎉 Welcome Bonus" : list.some((p) => p.kind === "welcome") ? "🎁 Promo & Welcome Bonus" : "🎁 Promo berlaku") => list.length
-  ? `<section class="promos-inline"><h2>${title}</h2><div class="promo-grid">${list.map((p) => promoCard(p)).join("")}</div></section>` : "";
+  ? list.length <= 2
+    ? `<section class="promos-inline"><h2>${title}</h2><div class="promo-grid">${list.map((p) => promoCard(p)).join("")}</div></section>`
+    : `<section class="promos-inline"><h2>${title} <span class="promo-count">${list.length}</span></h2>
+      <ul class="promo-mini">${[...list].sort((a, b) => (a.kind === "welcome" ? 0 : a.asPro !== false ? 1 : 2) - (b.kind === "welcome" ? 0 : b.asPro !== false ? 1 : 2)).map((p) => `<li>
+        <a href="/promo/#promo-${esc(p.slug)}"><span class="promo-mini-tag${p.kind === "welcome" ? " is-welcome" : ""}">${p.kind === "welcome" ? `🎉 Welcome Bonus${p.eligibility ? ` · ${ELIGIBILITY[p.eligibility].short}` : ""}` : "🎁 Promo"}</span>
+        <strong>${esc(p.title)}</strong><small>${promoStatus(p)}</small></a></li>`).join("")}</ul>
+      <p><a class="more" href="/promo/">Lihat detail & syarat semua promo →</a></p></section>`
+  : "";
 const tickerHtml = tickerItems.length ? (() => {
   const items = tickerItems.map((n) => `<li>${newsLink(n, `<time datetime="${n.date}">${shortDate(n.date)}</time> ${esc(n.title)}`)}</li>`).join("");
   const dur = Math.max(30, Math.round(tickerItems.reduce((t, n) => t + n.title.length + 10, 0) * 0.16));
@@ -768,6 +775,8 @@ const cmsConfig = {
           hint: "Kosongkan jika berlaku hingga diubah penerbit (umum untuk Welcome Bonus)." },
         { name: "summary", label: "Ringkasan", widget: "text" },
         { name: "body", label: "Cara & syarat", widget: "markdown", ...opt },
+        { name: "asPro", label: "Tampilkan sebagai kelebihan di review", widget: "boolean", default: true,
+          hint: "Matikan untuk benefit kecil agar daftar kelebihan tidak terlalu panjang. Promo tetap tampil di kotak promo review." },
         str("link", "Link syarat & ketentuan resmi", opt),
         str("linkLabel", "Teks link", { ...opt, hint: "Misalnya “Syarat & ketentuan di BCA”." }),
       ],

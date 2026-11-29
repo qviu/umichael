@@ -422,3 +422,12 @@ body.has-tray { padding-bottom: 76px; }
 .calc-h2 { margin-top: 8px; }
 @media (max-width: 720px) { .plan-list li { grid-template-columns: 1fr; gap: 2px; } }
 .views { white-space: nowrap; }
+.promo-count { display: inline-grid; place-items: center; min-width: 1.6em; height: 1.6em; padding: 0 .4em; border-radius: 999px; background: var(--pink); color: #fff; font: 700 .8rem/1 var(--font); vertical-align: middle; }
+.promo-mini { list-style: none; margin: 0 0 8px; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.promo-mini a { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; align-items: baseline; text-decoration: none; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--pink); border-radius: 12px; padding: 10px 14px; }
+.promo-mini a:hover { border-color: var(--brand); }
+.promo-mini strong { font-weight: 600; }
+.promo-mini small { grid-column: 2; color: var(--muted); }
+.promo-mini-tag { grid-row: span 2; font-size: .75rem; font-weight: 600; background: var(--surface-2); color: var(--muted); padding: 3px 8px; border-radius: 6px; white-space: nowrap; }
+.promo-mini-tag.is-welcome { background: var(--lime); color: var(--forest-2); }
+@media (max-width: 720px) { .promo-mini a { grid-template-columns: 1fr; } .promo-mini-tag { grid-row: auto; justify-self: start; } .promo-mini small { grid-column: 1; } }
