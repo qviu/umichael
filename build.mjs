@@ -490,6 +490,14 @@ if (imgFiles.size) await cp(IMG_DIR, join(OUT, "img"), { recursive: true, filter
 await out("index.html", homePage());
 for (const c of categories) await out(`kategori/${c.slug}/index.html`, categoryPage(c));
 for (const r of reviews) await out(`review/${r.slug}/index.html`, reviewPage(r));
+// Alamat lama (oldSlugs) → halaman pengalih ke alamat baru, agar link lama tetap berfungsi
+for (const r of reviews) for (const old of (r.oldSlugs || []).filter((o) => o && o !== r.slug)) {
+  const to = `${site.url}/review/${r.slug}/`;
+  await out(`review/${old}/index.html`, `<!doctype html><html lang="id"><head><meta charset="utf-8">
+<title>${esc(r.title)}</title><link rel="canonical" href="${to}"><meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=/review/${r.slug}/"><script>location.replace("/review/${r.slug}/" + location.search + location.hash)</script>
+</head><body><p>Halaman ini pindah ke <a href="/review/${r.slug}/">${esc(r.product)}</a>.</p></body></html>`);
+}
 for (const g of guides) await out(`panduan/${g.slug}/index.html`, guidePage(g));
 
 // ---------- indeks review & panduan ----------
@@ -812,6 +820,8 @@ const cmsConfig = {
         { name: "sources", label: "Sumber", label_singular: "sumber", widget: "list", ...opt, summary: "{{fields.title}}",
           fields: [str("title", "Judul sumber"), str("url", "Link")] },
         { name: "sample", label: "Konten contoh (produk fiktif)", widget: "boolean", default: false },
+        { name: "oldSlugs", label: "Alamat lama (pengalihan)", label_singular: "alamat", widget: "list", ...opt, field: str("slug", "Alamat lama"),
+          hint: "Diisi otomatis saat alamat review diganti. Link lama /review/<alamat-lama>/ dialihkan ke halaman ini. Jangan dihapus." },
       ],
     },
     {

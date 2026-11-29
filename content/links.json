@@ -17,8 +17,12 @@
       "target": "/review/kartu-kredit-bca-blibli-tiket-mastercard/"
     },
     {
+      "code": "bca-sia-krisflyer",
+      "target": "/review/kartu-kredit-bca-singapore-airlines-krisflyer-visa-signature/"
+    },
+    {
       "code": "bca-krisflyer",
-      "target": "/review/kartu-kredit-bca-krisflyer-visa-signature/"
+      "target": "/review/kartu-kredit-bca-singapore-airlines-krisflyer-visa-signature/"
     },
     {
       "code": "bca-kki",
