@@ -261,6 +261,16 @@ if (calcForm) {
   const focus = qs.get("kartu");
   // nilai awal dari URL (bisa dibagikan)
   for (const i of calcForm.querySelectorAll("input")) if (qs.has(i.name)) i.value = nf(parse(qs.get(i.name)));
+  const txBox = document.getElementById("calc-tx");
+  for (const i of txBox.querySelectorAll("input")) if (qs.has(i.name)) i.value = String(parse(qs.get(i.name)));
+  const tx = () => ({ online: parse(txBox.querySelector('[name="txOnline"]').value), offline: parse(txBox.querySelector('[name="txOffline"]').value) });
+  // syarat minimal transaksi: "kurang X transaksi offline"
+  const txShort = (c) => {
+    const t = tx(), m = c.minTx || {}, out = [];
+    if (m.offline && t.offline < m.offline) out.push(`${m.offline - t.offline} transaksi offline`);
+    if (m.online && t.online < m.online) out.push(`${m.online - t.online} transaksi online`);
+    return out;
+  };
 
   const rateNow = (rates, date) => [...rates].filter((x) => !x.from || x.from <= date).sort((a, b) => (a.from || "").localeCompare(b.from || "")).pop() || rates[0];
 
@@ -282,7 +292,10 @@ if (calcForm) {
     const fmtWorth = (n) => goal() === "miles" ? `${nf(n)} miles` : rp(n);
 
     const plan = (spend, label) => {
-      const mine = cards.filter((c) => owned.has(c.slug));
+      const ownedAll = cards.filter((c) => owned.has(c.slug));
+      const blocked = ownedAll.filter((c) => txShort(c).length);
+      const mine = ownedAll.filter((c) => !txShort(c).length);
+      if (!mine.length && ownedAll.length) { planEl.innerHTML = `<p class="muted">Syarat minimal transaksi kartu Anda belum terpenuhi dengan frekuensi transaksi saat ini.</p>`; return; }
       if (!mine.length) { planEl.innerHTML = ""; return; }
       const cats = keys.filter((k) => spend[k] > 0);
       if (!cats.length) { planEl.innerHTML = `<p class="muted">Isi perkiraan belanja di atas untuk melihat rekomendasi.</p>`; return; }
@@ -322,11 +335,13 @@ if (calcForm) {
           : `<li><span class="plan-cat">${escH(label[l.k])}</span>
              <span class="plan-card-name"><a href="/review/${l.best.c.slug}/">${escH(l.best.c.name)}</a>${l.tie ? ` <small class="muted">(sama dengan ${escH(l.tie.c.name)})</small>` : ""}</span>
              <span class="plan-val">${l.zero ? `<span class="muted">${goal() === "miles" ? "tidak menghasilkan miles" : "tanpa reward"}</span>` : `${fmtWorth(l.year)}/tahun${l.capped ? " (kena batas)" : ""}`}</span></li>`).join("")}</ul>
+        ${lines.filter((l) => !l.none && !l.zero && (l.best.c.minTx?.offline || l.best.c.minTx?.online)).map((l) => l.best.c).filter((c, i, a) => a.indexOf(c) === i).map((c) => `<p class="plan-req">📌 Agar cashback ${escH(c.name)} cair, lakukan minimal ${[c.minTx.offline ? `${c.minTx.offline} transaksi offline` : "", c.minTx.online ? `${c.minTx.online} transaksi online` : ""].filter(Boolean).join(" dan ")} per bulan dengan kartu ini.</p>`).join("")}
+        ${blocked.map((c) => `<p class="plan-req is-blocked">⚠️ ${escH(c.name)} tidak dipakai: syarat belum terpenuhi (kurang ${txShort(c).join(" dan ")} per bulan).</p>`).join("")}
         <p class="plan-total">Total estimasi: <strong>${fmtWorth(total)}</strong> per tahun</p>
         ${mine.length > 1 && gain > 0.5 ? `<p class="plan-gain">👍 Lebih banyak <strong>${fmtWorth(gain)}</strong> per tahun dibanding hanya memakai ${escH(single.c.name)} untuk semua belanja.</p>` : ""}
         ${mine.length > 1 && gain <= 0.5 ? `<p class="muted">Dengan pola belanja ini, cukup pakai <strong>${escH(single.c.name)}</strong> untuk semua kategori.</p>` : ""}
         ${goal() === "miles" && total === 0 ? `<p class="muted">Kartu Anda tidak menghasilkan KrisFlyer miles. Ganti tujuan ke “Nilai Rupiah”.</p>` : ""}
-        <p class="muted plan-fee">Iuran tahun ke-2 kartu yang dipilih: ${rp(mine.reduce((t, c) => t + c.fee, 0))} per tahun (belum dikurangkan).</p>
+        <p class="muted plan-fee">Iuran tahun ke-2 kartu yang dipilih: ${rp(ownedAll.reduce((t, c) => t + c.fee, 0))} per tahun (belum dikurangkan).</p>
       </div>`;
     };
     ownBox.addEventListener("change", (e) => { const v = e.target.value; e.target.checked ? owned.add(v) : owned.delete(v); run(); });
@@ -350,6 +365,8 @@ if (calcForm) {
           return { units: (capped ? c.monthlyCap : monthly) * 12, skipped, capped };
         };
         const now = calc(cur);
+        now.short = txShort(c);
+        if (now.short.length) now.units = 0;
         const value = c.valueRp === null || c.valueRp === undefined ? null : now.units * c.valueRp;
         return { c, now, value, next: next ? { from: next.from, ...calc(next) } : null };
       });
@@ -357,7 +374,8 @@ if (calcForm) {
       const label = Object.fromEntries([...calcForm.querySelectorAll("label")].map((l) => [l.querySelector("input").name, l.querySelector("span").textContent]));
       tbody.innerHTML = rows.map(({ c, now, value, next }) => {
         const notes = [];
-        if (now.capped) notes.push(`Mencapai batas ${nf(c.monthlyCap)} ${escH(c.unit)}/bulan.`);
+        if (now.short.length) notes.push(`<strong>Syarat belum terpenuhi:</strong> kurang ${now.short.join(" dan ")} per bulan.`);
+        if (now.capped && !now.short.length) notes.push(`Mencapai batas ${nf(c.monthlyCap)} ${escH(c.unit)}/bulan.`);
         if (now.skipped.length) notes.push(`Tidak dihitung: ${now.skipped.map((k) => label[k]).join(", ")}.`);
         if (next) notes.push(`Mulai ${new Date(next.from + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" })}: ±${nf(next.units)} ${escH(c.unit)}/tahun.`);
         if (c.note) notes.push(escH(c.note));
@@ -375,6 +393,7 @@ if (calcForm) {
       for (const k of keys) if (spend[k]) p.set(k, spend[k]);
       if (owned.size) p.set("punya", [...owned].join(","));
       if (goal() === "miles") p.set("tujuan", "miles");
+      const t = tx(); if (t.online !== 10) p.set("txOnline", t.online); if (t.offline !== 10) p.set("txOffline", t.offline);
       history.replaceState(null, "", `?${p}`);
     };
     calcForm.addEventListener("input", (e) => {
@@ -383,6 +402,7 @@ if (calcForm) {
       i.setSelectionRange(Math.max(0, i.value.length - pos), Math.max(0, i.value.length - pos));
       run();
     });
+    txBox.addEventListener("input", (e) => { e.target.value = String(parse(e.target.value) || ""); run(); });
     run();
     document.querySelector(".calc-focus")?.scrollIntoView({ block: "center" });
   }).catch(() => { tbody.innerHTML = `<tr><td colspan="5">Data kalkulator tidak dapat dimuat.</td></tr>`; });

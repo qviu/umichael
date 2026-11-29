@@ -98,7 +98,7 @@
     "fee": 400000,
     "milesPerUnit": 0,
     "monthlyCap": 300000,
-    "note": "Cashback 5% untuk transaksi online, maksimal Rp300.000/bulan (sebagian sumber menyebut Rp500.000). Transaksi offline tidak mendapat cashback, dan wajib ada beberapa transaksi offline agar cashback cair.",
+    "note": "Cashback 5% untuk transaksi online, maksimal Rp300.000/bulan (sebagian sumber menyebut Rp500.000). Transaksi offline tidak mendapat cashback. Wajib minimal 3 transaksi offline per bulan dengan kartu ini agar cashback cair (sebagian sumber menyebut 5).",
     "rates": [
       {
         "from": "",
@@ -110,6 +110,9 @@
         "hkcntw": 0,
         "lain": 0
       }
-    ]
+    ],
+    "minTx": {
+      "offline": 3
+    }
   }
 }
