@@ -32,9 +32,15 @@ jobs:
             exit 1
           fi
       - run: npm ci
+      - name: Cek token Cloudflare (akun & izin)
+        run: |
+          npx wrangler whoami || true
+          echo "Pastikan token punya izin: Account → Workers Scripts → Edit dan Account → D1 → Edit,"
+          echo "dan CLOUDFLARE_ACCOUNT_ID sama dengan Account ID di daftar di atas."
       - name: Siapkan database D1 (dibuat sekali, dipakai ulang)
         run: |
-          ID=$(npx wrangler d1 list --json | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const db=JSON.parse(s).find(d=>d.name==="michael-asia-counter");process.stdout.write(db?db.uuid:"")})')
+          npx wrangler d1 list --json > d1.json || { echo "::error::Token tidak bisa mengakses D1. Tambahkan izin Account → D1 → Edit pada token, dan pastikan CLOUDFLARE_ACCOUNT_ID adalah Account ID (bukan Zone ID)."; exit 1; }
+          ID=$(cat d1.json | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const db=JSON.parse(s).find(d=>d.name==="michael-asia-counter");process.stdout.write(db?db.uuid:"")})')
           if [ -z "$ID" ]; then
             npx wrangler d1 create michael-asia-counter
             ID=$(npx wrangler d1 list --json | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{process.stdout.write(JSON.parse(s).find(d=>d.name==="michael-asia-counter").uuid)})')
