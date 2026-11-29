@@ -431,7 +431,6 @@ body.has-tray { padding-bottom: 76px; }
 .promo-mini-tag { grid-row: span 2; font-size: .75rem; font-weight: 600; background: var(--surface-2); color: var(--muted); padding: 3px 8px; border-radius: 6px; white-space: nowrap; }
 .promo-mini-tag.is-welcome { background: var(--lime); color: var(--forest-2); }
 @media (max-width: 720px) { .promo-mini a { grid-template-columns: 1fr; } .promo-mini-tag { grid-row: auto; justify-self: start; } .promo-mini small { grid-column: 1; } }
-.footer-badges { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 20px; }
+.footer-badges { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 18px; }
 .footer-badges img { display: block; width: 72px; height: 72px; border-radius: 50%; box-shadow: 0 2px 8px rgb(0 0 0 / .25); transition: transform .15s; }
 .footer-badges a:hover img { transform: scale(1.05); }
-.footer-badges + .fine { margin-top: 16px; }

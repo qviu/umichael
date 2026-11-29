@@ -84,7 +84,7 @@ const viewsBadge = (path) => counterUrl ? `<span class="views" data-views="${pat
 // ---------- lencana footer (komunitas dll.) ----------
 const badgesHtml = (() => {
   const list = (site.badges || []).map((b) => ({ ...b, src: imgSrc(String(b.image || "").replace(/^\/?img\//, ""), "lencana footer") })).filter((b) => b.src);
-  return list.length ? `<div class="wrap footer-badges">${list.map((b) => {
+  return list.length ? `<div class="footer-badges">${list.map((b) => {
     const img = `<img src="${b.src}" alt="${esc(b.alt || "")}" width="72" height="72" loading="lazy">`;
     return b.url ? `<a href="${esc(b.url)}" rel="noopener" target="_blank" title="${esc(b.alt || "")}">${img}</a>` : img;
   }).join("")}</div>` : "";
@@ -207,6 +207,7 @@ ${body}
     <div>
       <a class="logo" href="/">michael<span class="tld">asia</span></a>
       <p>${esc(site.tagline)}</p>
+      ${badgesHtml}
     </div>
     ${groups.map((g) => `<div>
       <h3>${esc(g)}</h3>
@@ -217,7 +218,6 @@ ${body}
       <a href="/bandingkan/">Bandingkan produk</a><a href="/kalkulator/">Kalkulator poin</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}${site.threads ? `<a href="${esc(site.threads)}" rel="noopener me" target="_blank">Threads ${esc(threadsHandle)}</a>` : ""}
     </div>
   </div>
-  ${badgesHtml}
   <div class="wrap fine">© ${YEAR} ${esc(site.name)}. Konten bersifat informasi, bukan nasihat keuangan.${counterUrl ? `<span class="site-total" data-views-total hidden> · 👁 <span></span> kunjungan</span>` : ""}</div>
 </footer>
 <script>window.MA_BUILD = "${BUILD}";${counterUrl ? ` window.MA_COUNTER = "${counterUrl}"; window.MA_COUNT_HIT = ${noindex ? "false" : "true"};` : ""}</script>
