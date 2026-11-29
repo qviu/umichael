@@ -4,7 +4,7 @@ import { readFile, stat } from "node:fs/promises";
 import { join, extname, normalize } from "node:path";
 
 const DIST = join(import.meta.dirname, process.env.DIST || "dist");
-const TYPES = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".json": "application/json", ".svg": "image/svg+xml", ".xml": "application/xml", ".txt": "text/plain" };
+const TYPES = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".json": "application/json", ".svg": "image/svg+xml", ".xml": "application/xml", ".xsl": "text/xsl", ".txt": "text/plain" };
 const PORT = process.env.PORT || 8080;
 
 createServer(async (req, res) => {

@@ -171,6 +171,7 @@ function layout({ title, description = site.description, path = "/", body, jsonl
 <title>${esc(full)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${site.url}${path}">
+<link rel="alternate" type="application/rss+xml" title="Review ${esc(site.name)}" href="${site.url}/review/feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="${esc(site.name)}">
 <meta property="og:title" content="${esc(full)}">
@@ -215,7 +216,7 @@ ${body}
     </div>`).join("")}
     <div>
       <h3>Michael.asia</h3>
-      <a href="/bandingkan/">Bandingkan produk</a><a href="/kalkulator/">Kalkulator poin</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}${site.threads ? `<a href="${esc(site.threads)}" rel="noopener me" target="_blank">Threads ${esc(threadsHandle)}</a>` : ""}
+      <a href="/bandingkan/">Bandingkan produk</a><a href="/kalkulator/">Kalkulator poin</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}${site.threads ? `<a href="${esc(site.threads)}" rel="noopener me" target="_blank">Threads ${esc(threadsHandle)}</a>` : ""}<a href="/rss/">RSS review</a>
     </div>
   </div>
   <div class="wrap fine">© ${YEAR} ${esc(site.name)}. Konten bersifat informasi, bukan nasihat keuangan.${counterUrl ? `<span class="site-total" data-views-total hidden> · 👁 <span></span> kunjungan</span>` : ""}</div>
@@ -500,7 +501,7 @@ await out("review/index.html", layout({
   body: `<div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <span>Review</span></nav>
   <header class="page-head">
-    <h1>⭐ Semua review</h1>
+    <h1>⭐ Semua review <a class="rss-link" href="/rss/" title="Langganan RSS review">RSS</a></h1>
     <p class="lead">${reviews.length} review dari ${categories.length} kategori. Saring berdasarkan kategori atau urutkan sesuai kebutuhan Anda.</p>
   </header>
   <div class="rv-tools" id="rv-tools">
@@ -662,10 +663,76 @@ const index = [
 await out("search.json", JSON.stringify(index));
 
 // sitemap & robots
-const urls = ["/", "/review/", "/panduan/", "/bandingkan/", "/kalkulator/", ...(promos.length ? ["/promo/"] : []), ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
+const urls = ["/", "/review/", "/rss/", "/panduan/", "/bandingkan/", "/kalkulator/", ...(promos.length ? ["/promo/"] : []), ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
   ...categories.map((c) => `/kategori/${c.slug}/`),
   ...reviews.map((r) => `/review/${r.slug}/`),
   ...guides.map((g) => `/panduan/${g.slug}/`)];
+// ---------- RSS feed khusus review ----------
+const xml = (t = "") => String(t).replace(/[<>&'"]/g, (c) => ({ "<": "&lt;", ">": "&gt;", "&": "&amp;", "'": "&apos;", '"': "&quot;" }[c]));
+const rfc822 = (d) => new Date(d + "T08:00:00+07:00").toUTCString();
+const feedItems = sortedReviews.filter((r) => !r.sample).slice(0, 30);
+const feedItem = (r) => {
+  const c = cat(r.category), url = `${site.url}/review/${r.slug}/`, img = imgSrc(r.image, r.slug);
+  const html = `${img ? `<p><img src="${img.startsWith("http") ? img : site.url + img}" alt="${esc(r.product)}"></p>` : ""}
+<p>${esc(r.summary)}</p>
+${r.price ? `<p><strong>${esc(r.price)}</strong></p>` : ""}
+<p><strong>Kelebihan:</strong></p><ul>${r.pros.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+<p><strong>Kekurangan:</strong></p><ul>${r.cons.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+<p><strong>Kesimpulan:</strong> ${esc(r.verdict)}</p>
+<p><a href="${url}">Baca review lengkap di ${esc(site.name)} →</a></p>`;
+  return `  <item>
+    <title>${xml(r.title)}</title>
+    <link>${url}</link>
+    <guid isPermaLink="true">${url}</guid>
+    <pubDate>${rfc822(r.date)}</pubDate>
+    <category>${xml(c.name)}</category>
+    <dc:creator>${xml(site.author)}</dc:creator>
+    <description>${xml(r.summary)}</description>
+    <content:encoded><![CDATA[${html.replace(/]]>/g, "]]]]><![CDATA[>")}]]></content:encoded>${img ? `
+    <enclosure url="${xml(img.startsWith("http") ? img : site.url + img)}" type="image/${/\.png$/i.test(img) ? "png" : /\.webp$/i.test(img) ? "webp" : "jpeg"}" length="0"/>` : ""}
+  </item>`;
+};
+await out("review/feed.xml", `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>Review ${xml(site.name)}</title>
+  <link>${site.url}/review/</link>
+  <atom:link href="${site.url}/review/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>${xml(`Review produk terbaru dari ${site.name}: ${categories.map((c) => c.name.toLowerCase()).join(", ")}.`)}</description>
+  <language>${xml(site.lang || "id")}</language>
+  <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
+  ${feedItems[0] ? `<pubDate>${rfc822(feedItems[0].date)}</pubDate>` : ""}
+${feedItems.map(feedItem).join("\n")}
+</channel>
+</rss>
+`);
+
+const feedUrl = `${site.url}/review/feed.xml`;
+await out("rss/index.html", layout({
+  title: "Langganan RSS Review", path: "/rss/",
+  description: `Dapatkan review terbaru ${site.name} otomatis lewat aplikasi pembaca RSS.`,
+  body: `<article class="wrap article">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <a href="/review/">Review</a> › <span>RSS</span></nav>
+  <header class="article-head"><h1>📡 Langganan RSS review</h1>
+    <p class="lead">Dapatkan setiap review baru ${esc(site.name)} secara otomatis di aplikasi pembaca RSS — tanpa perlu membuka situs.</p></header>
+  <div class="rss-box">
+    <label for="rss-url">Alamat feed</label>
+    <div class="rss-row"><input id="rss-url" readonly value="${feedUrl}"><button type="button" class="btn btn-sm promo-copy" data-copy="${feedUrl}">Salin</button></div>
+  </div>
+  <div class="prose">
+    <h2>Cara berlangganan</h2>
+    <ol>
+      <li>Salin alamat feed di atas.</li>
+      <li>Buka aplikasi pembaca RSS, misalnya <a href="https://feedly.com/" rel="noopener" target="_blank">Feedly</a>, <a href="https://www.inoreader.com/" rel="noopener" target="_blank">Inoreader</a>, atau NetNewsWire.</li>
+      <li>Pilih <strong>Tambah / Follow / Subscribe</strong>, lalu tempel alamat feed.</li>
+    </ol>
+    <p>Feed berisi ${feedItems.length} review terbaru lengkap dengan ringkasan, kelebihan, kekurangan, dan kesimpulan. Konten contoh tidak ikut dimasukkan.</p>
+  </div>
+  <p><a class="btn btn-sm" href="https://feedly.com/i/subscription/feed/${encodeURIComponent(feedUrl)}" rel="noopener" target="_blank">Ikuti di Feedly ↗</a>
+     <a class="btn btn-sm btn-ghost" href="https://www.inoreader.com/?add_feed=${encodeURIComponent(feedUrl)}" rel="noopener" target="_blank">Ikuti di Inoreader ↗</a></p>
+</article>`,
+}));
+
 await out("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => `  <url><loc>${site.url}${u}</loc></url>`).join("\n")}
