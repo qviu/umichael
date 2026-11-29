@@ -263,6 +263,9 @@ if (calcForm) {
   for (const i of calcForm.querySelectorAll("input")) if (qs.has(i.name)) i.value = nf(parse(qs.get(i.name)));
   const txBox = document.getElementById("calc-tx");
   for (const i of txBox.querySelectorAll("input")) if (qs.has(i.name)) i.value = String(parse(qs.get(i.name)));
+  const suppBox = txBox.querySelector('[name="supp"]');
+  if (qs.get("tambahan") === "1") suppBox.checked = true;
+  const capOf = (c) => c.monthlyCap ? c.monthlyCap + (suppBox.checked ? (c.supplementaryCap || 0) : 0) : 0;
   const tx = () => ({ online: parse(txBox.querySelector('[name="txOnline"]').value), offline: parse(txBox.querySelector('[name="txOffline"]').value) });
   // syarat minimal transaksi: "kurang X transaksi offline"
   const txShort = (c) => {
@@ -300,7 +303,7 @@ if (calcForm) {
       const cats = keys.filter((k) => spend[k] > 0);
       if (!cats.length) { planEl.innerHTML = `<p class="muted">Isi perkiraan belanja di atas untuk melihat rekomendasi.</p>`; return; }
       // batas bulanan per kartu (dalam nilai sesuai tujuan)
-      const capW = (c) => c.monthlyCap ? (goal() === "miles" ? c.monthlyCap * (c.milesPerUnit || 0) : c.monthlyCap * (c.valueRp || 0)) * 12 : Infinity;
+      const capW = (c) => capOf(c) ? (goal() === "miles" ? capOf(c) * (c.milesPerUnit || 0) : capOf(c) * (c.valueRp || 0)) * 12 : Infinity;
       const used = new Map();
       let total = 0;
       // kategori dengan nilai terbesar dialokasikan dulu agar batas terpakai optimal
@@ -318,8 +321,16 @@ if (calcForm) {
         const best = opts[0];
         used.set(best.c.slug, (used.get(best.c.slug) || 0) + best.year);
         total += best.year;
-        byK[k] = { k, best, year: best.year, tie: opts.length > 1 && opts[1].year === best.year ? opts[1] : null, zero: best.year === 0,
-          capped: best.year < (spend[k] * 12 / 1e6) * best.w - 0.5 };
+        const capped = best.year < (spend[k] * 12 / 1e6) * best.w - 0.5;
+        // sisa belanja setelah batas habis → kartu terbaik berikutnya
+        let rest = null;
+        if (capped && best.w > 0) {
+          const usedSpend = best.year * 1e6 / (12 * best.w), left = spend[k] - usedSpend;
+          const alt = opts.slice(1).map((o) => ({ ...o, year: Math.min((left * 12 / 1e6) * o.w, Math.max(0, capW(o.c) - (used.get(o.c.slug) || 0))) }))
+            .filter((o) => o.year > 0).sort((a, b) => b.year - a.year)[0];
+          if (alt) { used.set(alt.c.slug, (used.get(alt.c.slug) || 0) + alt.year); total += alt.year; rest = { c: alt.c, year: alt.year, spend: left }; }
+        }
+        byK[k] = { k, best, year: best.year, tie: opts.length > 1 && opts[1].year === best.year ? opts[1] : null, zero: best.year === 0, capped, rest };
       }
       const lines = cats.map((k) => byK[k]);
       // pembanding: satu kartu saja
@@ -334,7 +345,7 @@ if (calcForm) {
           ? `<li><span class="plan-cat">${escH(label[l.k])}</span><span class="plan-card-name muted">Tidak ada kartu Anda yang bisa dipakai</span></li>`
           : `<li><span class="plan-cat">${escH(label[l.k])}</span>
              <span class="plan-card-name"><a href="/review/${l.best.c.slug}/">${escH(l.best.c.name)}</a>${l.tie ? ` <small class="muted">(sama dengan ${escH(l.tie.c.name)})</small>` : ""}</span>
-             <span class="plan-val">${l.zero ? `<span class="muted">${goal() === "miles" ? "tidak menghasilkan miles" : "tanpa reward"}</span>` : `${fmtWorth(l.year)}/tahun${l.capped ? " (kena batas)" : ""}`}</span></li>`).join("")}</ul>
+             <span class="plan-val">${l.zero ? `<span class="muted">${goal() === "miles" ? "tidak menghasilkan miles" : "tanpa reward"}</span>` : `${fmtWorth(l.year)}/tahun${l.capped ? " (kena batas)" : ""}`}</span>${l.rest ? `<span class="plan-rest">↳ sisa ±${rp(l.rest.spend)}/bulan pakai <a href="/review/${l.rest.c.slug}/">${escH(l.rest.c.name)}</a>: ${fmtWorth(l.rest.year)}/tahun</span>` : ""}</li>`).join("")}</ul>
         ${lines.filter((l) => !l.none && !l.zero && (l.best.c.minTx?.offline || l.best.c.minTx?.online)).map((l) => l.best.c).filter((c, i, a) => a.indexOf(c) === i).map((c) => `<p class="plan-req">📌 Agar cashback ${escH(c.name)} cair, lakukan minimal ${[c.minTx.offline ? `${c.minTx.offline} transaksi offline` : "", c.minTx.online ? `${c.minTx.online} transaksi online` : ""].filter(Boolean).join(" dan ")} per bulan dengan kartu ini.</p>`).join("")}
         ${blocked.map((c) => `<p class="plan-req is-blocked">⚠️ ${escH(c.name)} tidak dipakai: syarat belum terpenuhi (kurang ${txShort(c).join(" dan ")} per bulan).</p>`).join("")}
         <p class="plan-total">Total estimasi: <strong>${fmtWorth(total)}</strong> per tahun</p>
@@ -361,8 +372,8 @@ if (calcForm) {
             const v = rate[k];
             if (v === null || v === undefined || v === "") skipped.push(k); else monthly += (spend[k] / 1e6) * Number(v);
           }
-          const capped = c.monthlyCap && monthly > c.monthlyCap;
-          return { units: (capped ? c.monthlyCap : monthly) * 12, skipped, capped };
+          const cap = capOf(c), capped = cap && monthly > cap;
+          return { units: (capped ? cap : monthly) * 12, skipped, capped, cap };
         };
         const now = calc(cur);
         now.short = txShort(c);
@@ -375,7 +386,7 @@ if (calcForm) {
       tbody.innerHTML = rows.map(({ c, now, value, next }) => {
         const notes = [];
         if (now.short.length) notes.push(`<strong>Syarat belum terpenuhi:</strong> kurang ${now.short.join(" dan ")} per bulan.`);
-        if (now.capped && !now.short.length) notes.push(`Mencapai batas ${nf(c.monthlyCap)} ${escH(c.unit)}/bulan.`);
+        if (now.capped && !now.short.length) notes.push(`Mencapai batas ${nf(now.cap)} ${escH(c.unit)}/bulan${suppBox.checked && c.supplementaryCap ? " (termasuk kartu tambahan)" : ""}.`);
         if (now.skipped.length) notes.push(`Tidak dihitung: ${now.skipped.map((k) => label[k]).join(", ")}.`);
         if (next) notes.push(`Mulai ${new Date(next.from + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" })}: ±${nf(next.units)} ${escH(c.unit)}/tahun.`);
         if (c.note) notes.push(escH(c.note));
@@ -393,6 +404,7 @@ if (calcForm) {
       for (const k of keys) if (spend[k]) p.set(k, spend[k]);
       if (owned.size) p.set("punya", [...owned].join(","));
       if (goal() === "miles") p.set("tujuan", "miles");
+      if (suppBox.checked) p.set("tambahan", "1");
       const t = tx(); if (t.online !== 10) p.set("txOnline", t.online); if (t.offline !== 10) p.set("txOffline", t.offline);
       history.replaceState(null, "", `?${p}`);
     };
@@ -402,7 +414,7 @@ if (calcForm) {
       i.setSelectionRange(Math.max(0, i.value.length - pos), Math.max(0, i.value.length - pos));
       run();
     });
-    txBox.addEventListener("input", (e) => { e.target.value = String(parse(e.target.value) || ""); run(); });
+    txBox.addEventListener("input", (e) => { if (e.target.type !== "checkbox") e.target.value = String(parse(e.target.value) || ""); run(); });
     run();
     document.querySelector(".calc-focus")?.scrollIntoView({ block: "center" });
   }).catch(() => { tbody.innerHTML = `<tr><td colspan="5">Data kalkulator tidak dapat dimuat.</td></tr>`; });

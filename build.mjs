@@ -569,7 +569,7 @@ for (const pg of pages) {
 
 await out("kalkulator.json", JSON.stringify(earnCards.map((r) => ({
   slug: r.slug, name: r.product, unit: r.earn.unit, valueRp: r.earn.valueRp ?? null, fee: Number(r.earn.fee) || 0,
-  milesPerUnit: Number(r.earn.milesPerUnit) || 0, monthlyCap: Number(r.earn.monthlyCap) || 0,
+  milesPerUnit: Number(r.earn.milesPerUnit) || 0, monthlyCap: Number(r.earn.monthlyCap) || 0, supplementaryCap: Number(r.earn.supplementaryCap) || 0,
   minTx: { online: Number(r.earn.minTx?.online) || 0, offline: Number(r.earn.minTx?.offline) || 0 },
   note: r.earn.note || "", rates: r.earn.rates, sample: !!r.sample,
 }))));
@@ -589,6 +589,7 @@ await out("kalkulator/index.html", layout({
     <span class="calc-tx-title">Frekuensi transaksi per bulan</span>
     <label><span>🛒 Online</span><input inputmode="numeric" name="txOnline" value="10" aria-label="Jumlah transaksi online per bulan"><small>kali</small></label>
     <label><span>🏪 Offline</span><input inputmode="numeric" name="txOffline" value="10" aria-label="Jumlah transaksi offline per bulan"><small>kali</small></label>
+    <label class="calc-supp"><input type="checkbox" name="supp"> Saya juga memakai kartu tambahan untuk anggota keluarga</label>
     <small class="muted">Dipakai untuk syarat minimal transaksi, misalnya cashback yang baru cair setelah beberapa transaksi offline.</small>
   </div>
   <p class="calc-total muted" id="calc-total" aria-live="polite"></p>
@@ -834,6 +835,8 @@ const cmsConfig = {
             { name: "fee", label: "Iuran tahunan mulai tahun ke-2 (Rp)", widget: "number", value_type: "int", ...opt },
             { name: "monthlyCap", label: "Batas perolehan per bulan (satuan)", widget: "number", value_type: "int", ...opt,
               hint: "Misalnya 300000 untuk cashback maksimal Rp300.000/bulan. Kosongkan jika tanpa batas." },
+            { name: "supplementaryCap", label: "Tambahan batas jika ada kartu tambahan (satuan/bulan)", widget: "number", value_type: "int", ...opt,
+              hint: "Misalnya 200000 jika kartu tambahan menambah batas cashback Rp200.000/bulan." },
             { name: "minTx", label: "Syarat minimal transaksi per bulan", widget: "object", ...opt, collapsed: true,
               hint: "Jika tidak terpenuhi, perolehan dianggap 0 di kalkulator.",
               fields: [{ name: "online", label: "Online (kali)", widget: "number", value_type: "int", ...opt },

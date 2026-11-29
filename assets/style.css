@@ -468,3 +468,6 @@ body.has-tray { padding-bottom: 76px; }
 .calc-tx > small { width: 100%; }
 .plan-req { margin: 10px 0 0; font-size: .9rem; background: var(--brand-soft); border-radius: 8px; padding: 8px 10px; }
 .plan-req.is-blocked { background: var(--warn-bg); }
+.calc-tx .calc-supp { width: 100%; font-size: .92rem; cursor: pointer; }
+.calc-tx .calc-supp input { width: 18px; height: 18px; padding: 0; accent-color: var(--brand); }
+.plan-rest { grid-column: 1 / -1; font-size: .85rem; color: var(--muted); }
