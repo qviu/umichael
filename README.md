@@ -39,6 +39,9 @@ Aturannya diambil dari kolom **Aturan perolehan poin** di setiap review (admin â
 per satuan, iuran, dan perolehan per Rp1 juta belanja per kategori. Perubahan terjadwal ditambahkan sebagai
 periode baru dengan tanggal "Berlaku mulai".
 
+Bagian **"Punya beberapa kartu?"** memilihkan kartu terbaik untuk tiap kategori belanja dari kartu yang
+dicentang pembaca, dengan tujuan nilai Rupiah atau KrisFlyer miles (memakai "Konversi ke KrisFlyer miles").
+
 ## Halaman admin
 
 `/admin/` memakai [Sveltia CMS](https://github.com/sveltia/sveltia-cms). Setiap kali disimpan, perubahan menjadi

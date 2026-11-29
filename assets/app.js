@@ -265,6 +265,60 @@ if (calcForm) {
   const rateNow = (rates, date) => [...rates].filter((x) => !x.from || x.from <= date).sort((a, b) => (a.from || "").localeCompare(b.from || "")).pop() || rates[0];
 
   fetch(`/kalkulator.json?v=${window.MA_BUILD || ""}`).then((r) => r.json()).then((cards) => {
+    // ---- kartu yang dimiliki & tujuan ----
+    const ownBox = document.getElementById("calc-own");
+    const planEl = document.getElementById("calc-plan");
+    const owned = new Set((qs.get("punya") || "").split(",").filter((s) => cards.some((c) => c.slug === s)));
+    if (qs.get("tujuan") === "miles") document.querySelector('input[name="calc-goal"][value="miles"]').checked = true;
+    ownBox.innerHTML = cards.map((c) => `<label class="own-chip"><input type="checkbox" value="${c.slug}"${owned.has(c.slug) ? " checked" : ""}> ${escH(c.name)}</label>`).join("");
+    const goal = () => document.querySelector('input[name="calc-goal"]:checked').value;
+    // nilai per Rp1 juta belanja untuk sebuah kartu & kategori sesuai tujuan
+    const worth = (c, rate, k) => {
+      const v = rate[k];
+      if (v === null || v === undefined || v === "") return null;
+      if (goal() === "miles") return c.milesPerUnit ? Number(v) * c.milesPerUnit : 0;
+      return c.valueRp === null || c.valueRp === undefined ? 0 : Number(v) * c.valueRp;
+    };
+    const fmtWorth = (n) => goal() === "miles" ? `${nf(n)} miles` : rp(n);
+
+    const plan = (spend, label) => {
+      const mine = cards.filter((c) => owned.has(c.slug));
+      if (!mine.length) { planEl.innerHTML = ""; return; }
+      const cats = keys.filter((k) => spend[k] > 0);
+      if (!cats.length) { planEl.innerHTML = `<p class="muted">Isi perkiraan belanja di atas untuk melihat rekomendasi.</p>`; return; }
+      let total = 0;
+      const lines = cats.map((k) => {
+        const opts = mine.map((c) => ({ c, w: worth(c, rateNow(c.rates, today), k) })).filter((o) => o.w !== null);
+        if (!opts.length) return { k, none: true };
+        opts.sort((a, b) => b.w - a.w || a.c.fee - b.c.fee);
+        const best = opts[0];
+        const year = (spend[k] * 12 / 1e6) * best.w;
+        total += year;
+        return { k, best, year, tie: opts.length > 1 && opts[1].w === best.w ? opts[1] : null, zero: best.w === 0 };
+      });
+      // pembanding: satu kartu saja
+      const single = mine.map((c) => {
+        const r = rateNow(c.rates, today);
+        return { c, t: cats.reduce((t, k) => { const w = worth(c, r, k); return t + (w === null ? 0 : (spend[k] * 12 / 1e6) * w); }, 0) };
+      }).sort((a, b) => b.t - a.t)[0];
+      const gain = total - single.t;
+      planEl.innerHTML = `<div class="plan-card">
+        <h3>Rekomendasi pemakaian kartu</h3>
+        <ul class="plan-list">${lines.map((l) => l.none
+          ? `<li><span class="plan-cat">${escH(label[l.k])}</span><span class="plan-card-name muted">Tidak ada kartu Anda yang bisa dipakai</span></li>`
+          : `<li><span class="plan-cat">${escH(label[l.k])}</span>
+             <span class="plan-card-name"><a href="/review/${l.best.c.slug}/">${escH(l.best.c.name)}</a>${l.tie ? ` <small class="muted">(sama dengan ${escH(l.tie.c.name)})</small>` : ""}</span>
+             <span class="plan-val">${l.zero ? `<span class="muted">${goal() === "miles" ? "tidak menghasilkan miles" : "tanpa reward"}</span>` : `${fmtWorth(l.year)}/tahun`}</span></li>`).join("")}</ul>
+        <p class="plan-total">Total estimasi: <strong>${fmtWorth(total)}</strong> per tahun</p>
+        ${mine.length > 1 && gain > 0.5 ? `<p class="plan-gain">👍 Lebih banyak <strong>${fmtWorth(gain)}</strong> per tahun dibanding hanya memakai ${escH(single.c.name)} untuk semua belanja.</p>` : ""}
+        ${mine.length > 1 && gain <= 0.5 ? `<p class="muted">Dengan pola belanja ini, cukup pakai <strong>${escH(single.c.name)}</strong> untuk semua kategori.</p>` : ""}
+        ${goal() === "miles" && total === 0 ? `<p class="muted">Kartu Anda tidak menghasilkan KrisFlyer miles. Ganti tujuan ke “Nilai Rupiah”.</p>` : ""}
+        <p class="muted plan-fee">Iuran tahun ke-2 kartu yang dipilih: ${rp(mine.reduce((t, c) => t + c.fee, 0))} per tahun (belum dikurangkan).</p>
+      </div>`;
+    };
+    ownBox.addEventListener("change", (e) => { const v = e.target.value; e.target.checked ? owned.add(v) : owned.delete(v); run(); });
+    document.querySelectorAll('input[name="calc-goal"]').forEach((i) => i.addEventListener("change", () => run()));
+
     const run = () => {
       const spend = Object.fromEntries(keys.map((k) => [k, parse(calcForm.elements[k].value)]));
       const monthly = keys.reduce((t, k) => t + spend[k], 0);
@@ -300,9 +354,12 @@ if (calcForm) {
           <td class="calc-note">${notes.join("<br>")}</td>
         </tr>`;
       }).join("") || `<tr><td colspan="5" class="muted">Belum ada kartu dengan data perolehan.</td></tr>`;
+      plan(spend, label);
       const p = new URLSearchParams();
       if (focus) p.set("kartu", focus);
       for (const k of keys) if (spend[k]) p.set(k, spend[k]);
+      if (owned.size) p.set("punya", [...owned].join(","));
+      if (goal() === "miles") p.set("tujuan", "miles");
       history.replaceState(null, "", `?${p}`);
     };
     calcForm.addEventListener("input", (e) => {

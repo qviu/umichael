@@ -520,6 +520,7 @@ for (const pg of pages) {
 
 await out("kalkulator.json", JSON.stringify(earnCards.map((r) => ({
   slug: r.slug, name: r.product, unit: r.earn.unit, valueRp: r.earn.valueRp ?? null, fee: Number(r.earn.fee) || 0,
+  milesPerUnit: Number(r.earn.milesPerUnit) || 0,
   note: r.earn.note || "", rates: r.earn.rates, sample: !!r.sample,
 }))));
 await out("kalkulator/index.html", layout({
@@ -535,6 +536,18 @@ await out("kalkulator/index.html", layout({
       <span class="calc-input"><em>Rp</em><input inputmode="numeric" name="${k}" data-default="${def}" value="${def ? def.toLocaleString("id-ID") : ""}" placeholder="0"></span><small>per bulan</small></label>`).join("")}
   </form>
   <p class="calc-total muted" id="calc-total" aria-live="polite"></p>
+  <section class="calc-own">
+    <h2>💳 Punya beberapa kartu? Cari strategi terbaik</h2>
+    <p class="muted">Centang kartu yang Anda punya. Kami pilihkan kartu terbaik untuk setiap kategori belanja.</p>
+    <div class="calc-own-cards" id="calc-own" role="group" aria-label="Kartu yang saya punya"></div>
+    <div class="calc-goal" role="radiogroup" aria-label="Tujuan">
+      <span>Tujuan:</span>
+      <label><input type="radio" name="calc-goal" value="rp" checked> Nilai Rupiah (Reward, poin, cashback)</label>
+      <label><input type="radio" name="calc-goal" value="miles"> KrisFlyer miles</label>
+    </div>
+    <div id="calc-plan" aria-live="polite"></div>
+  </section>
+  <h2 class="section-title calc-h2">Perbandingan semua kartu</h2>
   <div class="table-scroll"><table class="compare calc-table" id="calc-table">
     <thead><tr><th scope="col">Kartu</th><th scope="col">Perolehan / tahun</th><th scope="col">Estimasi nilai</th><th scope="col">Iuran mulai tahun ke-2</th><th scope="col">Catatan</th></tr></thead>
     <tbody><tr><td colspan="5" class="muted">Memuat…</td></tr></tbody>
@@ -697,6 +710,8 @@ const cmsConfig = {
             str("unit", "Satuan", { hint: "Misalnya “Reward BCA (Rp)”, “UnionPay Point”, “KrisFlyer miles”." }),
             { name: "valueRp", label: "Nilai 1 satuan dalam Rupiah", widget: "number", value_type: "float", ...opt, hint: "Kosongkan untuk miles (tidak dikonversi)." },
             { name: "fee", label: "Iuran tahunan mulai tahun ke-2 (Rp)", widget: "number", value_type: "int", ...opt },
+            { name: "milesPerUnit", label: "Konversi ke KrisFlyer miles per 1 satuan", widget: "number", value_type: "float", ...opt,
+              hint: "Untuk mode “KrisFlyer miles” di kalkulator. Contoh: KrisFlyer card = 1; UnionPay = 0,1 (10 poin = 1 mile). Kosongkan jika tidak bisa." },
             { name: "note", label: "Catatan", widget: "text", ...opt },
             { name: "rates", label: "Perolehan per Rp1 juta belanja", label_singular: "periode", widget: "list",
               hint: "Isi satuan yang didapat per Rp1.000.000 belanja. Kosongkan kategori jika kartu tidak bisa dipakai di sana. Tambah periode baru untuk perubahan terjadwal.",

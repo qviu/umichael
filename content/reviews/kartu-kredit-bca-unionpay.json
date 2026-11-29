@@ -122,6 +122,7 @@
         "hkcntw": 200,
         "lain": 100
       }
-    ]
+    ],
+    "milesPerUnit": 0.1
   }
 }
