@@ -114,6 +114,7 @@ h2 { font: 400 92px/1.05 "Lilita One"; color: #ddd65c; margin-top: 22px; }
 .sq .foot { left: 72px; right: 72px; bottom: 38px; font-size: 23px; }
 .sq.tight .list { margin-top: 24px; gap: 10px; } .sq.tight .list li { font-size: 27px; padding: 14px 22px; }
 .sq.tight .facts div { padding: 14px 26px; font-size: 25px; } .sq.tight .quote { font-size: 30px; }
+.sq.tight h1 { font-size: 80px; } .sq.tight .hero-card { height: 360px; margin-top: 22px; } .sq.tight .hero { height: 340px; }
 .glow { position: absolute; width: 700px; height: 700px; border-radius: 50%; right: -260px; top: -260px; background: #ddd65c; opacity: .07; }
 `;
 
