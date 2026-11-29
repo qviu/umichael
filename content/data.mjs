@@ -129,13 +129,15 @@ export const news = folder("news")
   })
   .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
 
-// Promo. Wajib: judul dan tanggal berakhir. Promo yang lewat tanggal berakhir pindah ke "Promo berakhir".
+// Promo & welcome bonus. Wajib: judul. Tanggal berakhir opsional (kosong = berlaku hingga diubah penerbit).
+// Yang lewat tanggal berakhir pindah ke "Promo berakhir".
 const reviewSlugs = new Set(reviews.map((r) => r.slug));
 const isDate = (d) => /^\d{4}-\d{2}-\d{2}$/.test(String(d || ""));
 const dayDiff = (a, b) => Math.round((Date.parse(b + "T00:00:00Z") - Date.parse(a + "T00:00:00Z")) / 86400000);
 export const promos = folder("promos")
   .filter((p) => {
-    if (!p.title || !isDate(p.end)) { warn(`${p.file}: judul dan tanggal berakhir (YYYY-MM-DD) wajib diisi — dilewati.`); return false; }
+    if (!p.title) { warn(`${p.file}: judul wajib diisi — dilewati.`); return false; }
+    if (p.end && !isDate(p.end)) { warn(`${p.file}: tanggal berakhir harus YYYY-MM-DD — dianggap tanpa batas waktu.`); p.end = ""; }
     if (p.start && !isDate(p.start)) { warn(`${p.file}: tanggal mulai harus YYYY-MM-DD — diabaikan.`); p.start = ""; }
     if (p.category && !catSlugs.has(p.category)) { warn(`${p.file}: kategori "${p.category}" tidak ada — diabaikan.`); p.category = ""; }
     const missing = (p.reviews || []).filter((s) => s && !reviewSlugs.has(s));
@@ -143,21 +145,29 @@ export const promos = folder("promos")
     return true;
   })
   .map((p) => {
-    const start = String(p.start || "").slice(0, 10), end = String(p.end).slice(0, 10);
+    const start = String(p.start || "").slice(0, 10), end = String(p.end || "").slice(0, 10);
     return {
       ...p, start, end,
       reviews: (p.reviews || []).filter((s) => reviewSlugs.has(s)),
       body: blocks(p.body), image: imgName(p.image) || undefined, link: String(p.link || "").trim(),
-      ended: end < today, upcoming: !!start && start > today, daysLeft: dayDiff(today, end),
+      kind: p.kind === "welcome" ? "welcome" : "promo",
+      ended: !!end && end < today, upcoming: !!start && start > today, daysLeft: end ? dayDiff(today, end) : null,
     };
   })
-  .sort((a, b) => a.end.localeCompare(b.end) || a.title.localeCompare(b.title));
+  .sort((a, b) => (a.end || "9999").localeCompare(b.end || "9999") || a.title.localeCompare(b.title));
 
-// Kelebihan otomatis dari promo yang sedang berlaku: muncul di review, perbandingan, dan
+// Kelebihan otomatis dari promo & welcome bonus yang sedang berlaku: muncul di review, perbandingan, dan
 // konten Instagram produk terkait, lalu hilang sendiri setelah promo berakhir (deploy harian).
 const longDate = (d) => new Date(d + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
 for (const r of reviews) {
   const live = promos.filter((p) => !p.ended && !p.upcoming && (p.reviews.includes(r.slug) || (!p.reviews.length && p.category === r.category)));
-  r.promoPros = live.map((p) => `Promo berlaku: ${p.title} (s.d. ${longDate(p.end)})`);
+  r.promoPros = live.map((p) => p.kind === "welcome"
+    ? `Welcome bonus: ${p.title}${p.end ? ` (s.d. ${longDate(p.end)})` : ""}`
+    : `Promo berlaku: ${p.title}${p.end ? ` (s.d. ${longDate(p.end)})` : ""}`);
   r.pros = [...r.pros, ...r.promoPros];
+  // Baris "Welcome bonus" di spesifikasi/perbandingan diisi otomatis dari promo jenis welcome bonus
+  for (const k of Object.keys(r.specs)) if (k.toLowerCase() === "welcome bonus") delete r.specs[k];
+  const wb = live.filter((p) => p.kind === "welcome");
+  if (wb.length) r.specs["Welcome bonus"] = wb.map((p) => p.title).join("; ");
+  else if (reviews.some((x) => x !== r && x.category === r.category)) r.specs["Welcome bonus"] = "Tidak ada saat ini";
 }

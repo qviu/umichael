@@ -18,7 +18,7 @@ Semua konten berupa file JSON di folder `content/`:
 - `reviews/<slug>.json` — satu file per review. Nama file = alamat halaman (`/review/<slug>/`).
   Baris `specs` dipakai untuk **tabel perbandingan**, jadi gunakan nama baris yang sama untuk produk sekategori.
 - `guides/<slug>.json` — artikel panduan.
-- `promos/<berakhir>-<judul>.json` — promo: tampil di `/promo/`, di review produk terkait, kategori, dan beranda; setelah tanggal berakhir pindah ke "Promo berakhir".
+- `promos/<judul>.json` — promo & welcome bonus: tampil di `/promo/`, di review produk terkait, kategori, dan beranda, serta menjadi kelebihan otomatis. Welcome bonus juga mengisi baris "Welcome bonus" di spesifikasi/perbandingan. Tanggal berakhir opsional; setelah lewat, pindah ke "Promo berakhir".
 - `news/<tanggal>-<judul>.json` — berita terkini: tampil di news ticker di bawah header (10 terbaru) dan di `/berita/`.
 - `pages/<slug>.json` — halaman statis seperti Tentang dan Disclaimer, tampil di `/<slug>/` dan di footer.
 - `categories.json`, `links.json` (link pendek), `site.json` (info situs).

@@ -72,12 +72,13 @@ const promoFor = (r) => activePromos.filter((p) => p.reviews.includes(r.slug) ||
 const promoForCat = (slug) => activePromos.filter((p) => p.category === slug || p.reviews.some((s) => reviews.find((r) => r.slug === s)?.category === slug));
 const promoStatus = (p) => p.ended ? `Berakhir ${fmtDate(p.end)}`
   : p.upcoming ? `Mulai ${fmtDate(p.start)}`
+  : !p.end ? "Berlaku hingga diubah penerbit"
   : `Berlaku s.d. ${fmtDate(p.end)}${p.daysLeft <= 14 ? ` · <strong>sisa ${p.daysLeft === 0 ? "hari ini" : p.daysLeft + " hari"}</strong>` : ""}`;
 const promoCard = (p, { full = false } = {}) => {
   const c = p.category ? cat(p.category) : null;
   const prods = p.reviews.map((s) => reviews.find((r) => r.slug === s)).filter(Boolean);
   return `<article class="promo-card${p.ended ? " is-ended" : ""}" id="promo-${esc(p.slug)}">
-  <div class="promo-card-top">${c ? `<span class="chip">${c.icon} ${esc(c.name)}</span>` : ""}<span class="promo-when">${promoStatus(p)}</span></div>
+  <div class="promo-card-top"><span>${p.kind === "welcome" ? `<span class="chip chip-welcome">🎉 Welcome bonus</span> ` : ""}${c ? `<span class="chip">${c.icon} ${esc(c.name)}</span>` : ""}</span><span class="promo-when">${promoStatus(p)}</span></div>
   <h3>${esc(p.title)}</h3>
   ${p.merchant ? `<p class="promo-merchant">📍 ${esc(p.merchant)}</p>` : ""}
   ${p.summary ? `<p>${inline(p.summary)}</p>` : ""}
@@ -86,7 +87,7 @@ const promoCard = (p, { full = false } = {}) => {
   <p class="promo-actions">${!full ? `<a class="btn btn-sm" href="/promo/#promo-${esc(p.slug)}">Lihat promo →</a>` : ""}${p.link ? `<a class="btn btn-sm btn-ghost" href="${esc(p.link)}" rel="noopener" target="_blank">${esc(p.linkLabel || "Detail resmi")} ↗</a>` : ""}</p>
 </article>`;
 };
-const promoSection = (list, title = "🎁 Promo berlaku") => list.length
+const promoSection = (list, title = list.every((p) => p.kind === "welcome") ? "🎉 Welcome bonus" : list.some((p) => p.kind === "welcome") ? "🎁 Promo & welcome bonus" : "🎁 Promo berlaku") => list.length
   ? `<section class="promos-inline"><h2>${title}</h2><div class="promo-grid">${list.map((p) => promoCard(p)).join("")}</div></section>` : "";
 const tickerHtml = tickerItems.length ? (() => {
   const items = tickerItems.map((n) => `<li>${newsLink(n, `<time datetime="${n.date}">${shortDate(n.date)}</time> ${esc(n.title)}`)}</li>`).join("");
@@ -487,12 +488,13 @@ for (const pg of pages) {
 
 await out("promo/index.html", layout({
   title: "Promo Berlaku",
-  description: `Promo kartu kredit, reksa dana, dan produk lain yang sedang berlaku, dikurasi oleh ${site.name}.`,
+  description: `Promo dan welcome bonus kartu kredit, reksa dana, dan produk lain yang sedang berlaku, dikurasi oleh ${site.name}.`,
   path: "/promo/",
   body: `<div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <span>Promo</span></nav>
   <header class="page-head"><h1>🎁 Promo berlaku</h1><p class="lead">Promo yang sedang berjalan untuk produk yang kami review. Selalu cek syarat & ketentuan resmi sebelum memakai promo.</p></header>
-  ${activePromos.length ? `<div class="promo-grid">${activePromos.map((p) => promoCard(p, { full: true })).join("")}</div>` : `<p class="empty">Belum ada promo yang berlaku.</p>`}
+  ${activePromos.some((p) => p.kind === "promo") ? `<div class="promo-grid">${activePromos.filter((p) => p.kind === "promo").map((p) => promoCard(p, { full: true })).join("")}</div>` : `<p class="empty">Belum ada promo yang berlaku.</p>`}
+  ${activePromos.some((p) => p.kind === "welcome") ? `<section class="section"><h2 class="section-title">🎉 Welcome bonus kartu baru</h2><p class="muted">Bonus untuk nasabah baru. Ketentuan sering berubah — cek syarat resmi sebelum mengajukan.</p><div class="promo-grid">${activePromos.filter((p) => p.kind === "welcome").map((p) => promoCard(p, { full: true })).join("")}</div></section>` : ""}
   ${promos.some((p) => p.upcoming) ? `<section class="section"><h2 class="section-title">⏳ Segera hadir</h2><div class="promo-grid">${promos.filter((p) => p.upcoming).map((p) => promoCard(p, { full: true })).join("")}</div></section>` : ""}
   ${promos.some((p) => p.ended) ? `<section class="section"><h2 class="section-title">🗄️ Promo berakhir</h2><p class="muted">Promo yang sudah lewat masa berlakunya, sebagai arsip.</p><div class="promo-grid">${promos.filter((p) => p.ended).reverse().slice(0, 30).map((p) => promoCard(p, { full: true })).join("")}</div></section>` : ""}
 </div>`,
@@ -650,18 +652,22 @@ const cmsConfig = {
     {
       name: "promos", label: "Promo", label_singular: "promo",
       folder: "content/promos", extension: "json", format: "json", create: true, delete: true,
-      identifier_field: "title", slug: "{{fields.end}}-{{slug}}", summary: "s.d. {{end}} · {{title}}",
+      identifier_field: "title", slug: "{{slug}}", summary: "{{kind}} · {{title}} · s.d. {{end}}",
       sortable_fields: ["end", "title"],
       description: "Tampil di /promo/, di review produk terkait, dan di halaman kategorinya. Setelah tanggal berakhir, otomatis pindah ke “Promo berakhir”.",
       fields: [
-        str("title", "Judul promo", { hint: "Misalnya “Bayar Rp1 untuk minuman Starbucks di bandara”." }),
+        { name: "kind", label: "Jenis", widget: "select", default: "promo",
+          options: [{ label: "🎁 Promo", value: "promo" }, { label: "🎉 Welcome bonus (nasabah baru)", value: "welcome" }],
+          hint: "Welcome bonus otomatis mengisi baris “Welcome bonus” di spesifikasi & tabel perbandingan produk terkait." },
+        str("title", "Judul", { hint: "Singkat. Contoh promo: “Bayar Rp1 untuk minuman Starbucks di bandara”. Contoh welcome bonus: “Hingga 10.000 KrisFlyer miles”." }),
         str("merchant", "Merchant / tempat", opt),
         { name: "category", label: "Kategori", widget: "select", options: catOptions, ...opt },
         { name: "reviews", label: "Produk terkait", widget: "select", multiple: true, ...opt,
           options: sortedReviews.map((r) => ({ label: `${cat(r.category)?.icon || ""} ${r.product}`, value: r.slug })),
           hint: "Promo tampil di review produk yang dipilih. Jika kosong, tampil di semua review kategori di atas." },
         { name: "start", label: "Mulai", widget: "datetime", format: "YYYY-MM-DD", time_format: false, ...opt, hint: "Opsional. Sebelum tanggal ini promo tampil sebagai “Segera hadir”." },
-        { name: "end", label: "Berakhir", widget: "datetime", format: "YYYY-MM-DD", time_format: false },
+        { name: "end", label: "Berakhir", widget: "datetime", format: "YYYY-MM-DD", time_format: false, ...opt,
+          hint: "Kosongkan jika berlaku hingga diubah penerbit (umum untuk welcome bonus)." },
         { name: "summary", label: "Ringkasan", widget: "text" },
         { name: "body", label: "Cara & syarat", widget: "markdown", ...opt },
         str("link", "Link syarat & ketentuan resmi", opt),
