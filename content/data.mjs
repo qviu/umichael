@@ -152,3 +152,12 @@ export const promos = folder("promos")
     };
   })
   .sort((a, b) => a.end.localeCompare(b.end) || a.title.localeCompare(b.title));
+
+// Kelebihan otomatis dari promo yang sedang berlaku: muncul di review, perbandingan, dan
+// konten Instagram produk terkait, lalu hilang sendiri setelah promo berakhir (deploy harian).
+const longDate = (d) => new Date(d + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
+for (const r of reviews) {
+  const live = promos.filter((p) => !p.ended && !p.upcoming && (p.reviews.includes(r.slug) || (!p.reviews.length && p.category === r.category)));
+  r.promoPros = live.map((p) => `Promo berlaku: ${p.title} (s.d. ${longDate(p.end)})`);
+  r.pros = [...r.pros, ...r.promoPros];
+}
