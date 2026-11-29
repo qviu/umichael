@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: "7 17 * * *"   # setiap hari ±00.07 WIB: berita yang lewat "Tampil sampai" pindah ke arsip
 
 permissions:
   contents: read

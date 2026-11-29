@@ -112,7 +112,8 @@ export const pages = folder("pages")
   .map((p) => ({ ...p, body: blocks(p.body), order: Number(p.order) || 99, showInFooter: p.showInFooter !== false }))
   .sort((a, b) => a.order - b.order || a.title.localeCompare(b.title));
 
-// Berita terkini (news ticker). Kategori opsional; berita yang lewat tanggal "until" tidak tampil.
+// Berita terkini (news ticker). Kategori opsional; berita yang lewat tanggal "until" diarsipkan:
+// tidak tampil di ticker, tetapi tetap ada di bagian Arsip halaman /berita/.
 const today = new Date().toISOString().slice(0, 10);
 export const news = folder("news")
   .filter((n) => {
@@ -120,6 +121,8 @@ export const news = folder("news")
     if (n.category && !catSlugs.has(n.category)) { warn(`${n.file}: kategori "${n.category}" tidak ada — ditampilkan sebagai berita umum.`); n.category = ""; }
     return true;
   })
-  .map((n) => ({ ...n, link: String(n.link || "").trim(), until: String(n.until || "").slice(0, 10) }))
-  .filter((n) => !n.until || n.until >= today)
+  .map((n) => {
+    const until = String(n.until || "").slice(0, 10);
+    return { ...n, link: String(n.link || "").trim(), until, archived: !!until && until < today };
+  })
   .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));

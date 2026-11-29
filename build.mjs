@@ -65,7 +65,7 @@ const shortDate = (d) => new Date(d + "T00:00:00").toLocaleDateString("id-ID", {
 const newsLink = (n, inner) => n.link
   ? `<a href="${esc(n.link)}"${/^https?:/.test(n.link) ? ' rel="noopener" target="_blank"' : ""}>${inner}</a>`
   : `<span>${inner}</span>`;
-const tickerItems = news.slice(0, 10);
+const tickerItems = news.filter((n) => !n.archived).slice(0, 10);
 const tickerHtml = tickerItems.length ? (() => {
   const items = tickerItems.map((n) => `<li>${newsLink(n, `<time datetime="${n.date}">${shortDate(n.date)}</time> ${esc(n.title)}`)}</li>`).join("");
   const dur = Math.max(30, Math.round(tickerItems.reduce((t, n) => t + n.title.length + 10, 0) * 0.16));
@@ -457,6 +457,17 @@ for (const pg of pages) {
   await out(`${pg.slug}/index.html`, simplePage(`/${pg.slug}/`, esc(pg.title), md(pg.body, pg.slug)));
 }
 
+const newsList = (list) => list.length ? `<ol class="news-list">${list.map((n) => {
+  const c = n.category ? cat(n.category) : null;
+  return `<li class="news-item${n.archived ? " is-archived" : ""}">
+    <time datetime="${n.date}">${fmtDate(n.date)}</time>
+    <div>
+      ${c ? `<span class="chip">${c.icon} ${esc(c.name)}</span>` : ""}${n.archived ? ` <span class="chip">Arsip</span>` : ""}
+      <h2>${newsLink(n, esc(n.title))}</h2>
+      ${n.source ? `<p class="muted">Sumber: ${esc(n.source)}</p>` : ""}
+    </div>
+  </li>`;
+}).join("")}</ol>` : "";
 await out("berita/index.html", layout({
   title: "Berita Terkini",
   description: `Kabar terbaru seputar ${categories.map((c) => c.name.toLowerCase()).join(", ")} yang dibahas di ${site.name}.`,
@@ -464,17 +475,10 @@ await out("berita/index.html", layout({
   body: `<div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <span>Berita terkini</span></nav>
   <header class="page-head"><h1>📰 Berita terkini</h1><p class="lead">Perubahan biaya, reward, dan produk baru yang berkaitan dengan review di ${esc(site.name)}.</p></header>
-  ${news.length ? `<ol class="news-list">${news.map((n) => {
-    const c = n.category ? cat(n.category) : null;
-    return `<li class="news-item">
-      <time datetime="${n.date}">${fmtDate(n.date)}</time>
-      <div>
-        ${c ? `<span class="chip">${c.icon} ${esc(c.name)}</span>` : ""}
-        <h2>${newsLink(n, esc(n.title))}</h2>
-        ${n.source ? `<p class="muted">Sumber: ${esc(n.source)}</p>` : ""}
-      </div>
-    </li>`;
-  }).join("")}</ol>` : `<p class="empty">Belum ada berita.</p>`}
+  ${newsList(news.filter((n) => !n.archived)) || `<p class="empty">Belum ada berita terkini.</p>`}
+  ${news.some((n) => n.archived) ? `<section class="section news-archive"><h2 class="section-title">🗄️ Arsip</h2>
+  <p class="muted">Berita yang sudah melewati masa tampil. Informasinya mungkin sudah tidak berlaku.</p>
+  ${newsList(news.filter((n) => n.archived))}</section>` : ""}
 </div>`,
 }));
 
@@ -615,7 +619,7 @@ const cmsConfig = {
         str("link", "Link", { ...opt, hint: "Path di situs (misalnya /review/kartu-kredit-bca-unionpay/) atau URL berita lengkap." }),
         str("source", "Sumber", { ...opt, hint: "Misalnya “BCA” atau “Kontan”." }),
         { name: "until", label: "Tampil sampai", widget: "datetime", format: "YYYY-MM-DD", time_format: false, ...opt,
-          hint: "Opsional. Setelah tanggal ini berita tidak tampil lagi (berlaku saat situs di-deploy ulang)." },
+          hint: "Opsional. Setelah tanggal ini berita tidak tampil di ticker dan pindah ke bagian Arsip di /berita/ (dicek otomatis setiap hari)." },
       ],
     },
     {

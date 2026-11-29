@@ -351,3 +351,5 @@ body.has-tray { padding-bottom: 76px; }
 .news-item h2 a:hover { color: var(--brand); text-decoration: underline; }
 .news-item .muted { margin: 0; font-size: .85rem; }
 @media (max-width: 720px) { .news-item { grid-template-columns: 1fr; gap: 4px; } }
+.news-archive { margin-top: 24px; }
+.news-item.is-archived { opacity: .75; }
