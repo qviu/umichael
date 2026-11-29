@@ -106,5 +106,22 @@
   ],
   "buyUrl": "",
   "buyLabel": "",
-  "sample": false
+  "sample": false,
+  "earn": {
+    "unit": "UnionPay Point",
+    "valueRp": 20,
+    "fee": 125000,
+    "note": "1 poin per Rp10.000; 2 poin di Singapura, Hong Kong, China, Taiwan. 1 poin ≈ Rp20 Reward BCA; ke KrisFlyer 10 poin = 1 mile (sejak 1 Nov 2026).",
+    "rates": [
+      {
+        "from": "",
+        "umum": 100,
+        "ekosistem": 100,
+        "jpkr": 100,
+        "sg": 200,
+        "hkcntw": 200,
+        "lain": 100
+      }
+    ]
+  }
 }

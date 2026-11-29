@@ -94,5 +94,31 @@
   ],
   "buyUrl": "",
   "buyLabel": "",
-  "sample": false
+  "sample": false,
+  "earn": {
+    "unit": "KrisFlyer miles",
+    "valueRp": null,
+    "fee": 500000,
+    "note": "Rp13.500 = 1 mile; mulai 5 Januari 2027 Rp17.500 = 1 mile.",
+    "rates": [
+      {
+        "from": "",
+        "umum": 74.07,
+        "ekosistem": 74.07,
+        "jpkr": 74.07,
+        "sg": 74.07,
+        "hkcntw": 74.07,
+        "lain": 74.07
+      },
+      {
+        "from": "2027-01-05",
+        "umum": 57.14,
+        "ekosistem": 57.14,
+        "jpkr": 57.14,
+        "sg": 57.14,
+        "hkcntw": 57.14,
+        "lain": 57.14
+      }
+    ]
+  }
 }

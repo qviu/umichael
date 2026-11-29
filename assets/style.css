@@ -382,3 +382,19 @@ body.has-tray { padding-bottom: 76px; }
 .threads-text h2 { font: 600 1.15rem/1.3 var(--font); margin: 0 0 4px; }
 .threads-text p { margin: 0; color: var(--muted); font-size: .95rem; }
 .btn-threads { background: var(--text); color: var(--bg); }
+
+/* ---------- kalkulator poin ---------- */
+.calc-form { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; margin: 8px 0 10px; }
+.calc-field { display: flex; flex-direction: column; gap: 4px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px; }
+.calc-field > span:first-child { font-weight: 600; font-size: .92rem; }
+.calc-field small { color: var(--muted); font-size: .8rem; }
+.calc-input { display: flex; align-items: center; gap: 6px; border: 1px solid var(--border); border-radius: 10px; padding: 6px 10px; background: var(--bg); }
+.calc-input:focus-within { outline: 2px solid var(--brand); outline-offset: 1px; }
+.calc-input em { font-style: normal; color: var(--muted); }
+.calc-input input { border: 0; background: none; font: 600 1.05rem var(--font); color: var(--text); width: 100%; outline: none; }
+.calc-total { margin: 4px 0 12px; }
+.calc-table { min-width: 760px; }
+.calc-table td { white-space: nowrap; }
+.calc-table td.calc-note { white-space: normal; font-size: .85rem; color: var(--muted); min-width: 260px; }
+.calc-table tr.calc-focus > * { background: var(--brand-soft); }
+.calc-link { text-decoration: none; display: inline-flex; align-items: center; }

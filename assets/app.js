@@ -246,3 +246,72 @@ document.addEventListener("click", async (e) => {
   catch { prompt("Salin kode ini:", b.dataset.copy); }
   setTimeout(() => (b.textContent = "Salin"), 2000);
 });
+
+// ================= Kalkulator estimasi poin =================
+const calcForm = document.getElementById("calc-form");
+if (calcForm) {
+  const tbody = document.querySelector("#calc-table tbody");
+  const totalEl = document.getElementById("calc-total");
+  const nf = (n, d = 0) => n.toLocaleString("id-ID", { maximumFractionDigits: d, minimumFractionDigits: 0 });
+  const rp = (n) => "Rp" + nf(Math.round(n));
+  const parse = (v) => Number(String(v).replace(/[^\d]/g, "")) || 0;
+  const today = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Jakarta" });
+  const keys = [...calcForm.querySelectorAll("input")].map((i) => i.name);
+  const qs = new URLSearchParams(location.search);
+  const focus = qs.get("kartu");
+  // nilai awal dari URL (bisa dibagikan)
+  for (const i of calcForm.querySelectorAll("input")) if (qs.has(i.name)) i.value = nf(parse(qs.get(i.name)));
+
+  const rateNow = (rates, date) => [...rates].filter((x) => !x.from || x.from <= date).sort((a, b) => (a.from || "").localeCompare(b.from || "")).pop() || rates[0];
+
+  fetch(`/kalkulator.json?v=${window.MA_BUILD || ""}`).then((r) => r.json()).then((cards) => {
+    const run = () => {
+      const spend = Object.fromEntries(keys.map((k) => [k, parse(calcForm.elements[k].value)]));
+      const monthly = keys.reduce((t, k) => t + spend[k], 0);
+      totalEl.textContent = `Total belanja: ${rp(monthly)} per bulan · ${rp(monthly * 12)} per tahun`;
+      const rows = cards.map((c) => {
+        const cur = rateNow(c.rates, today);
+        const next = c.rates.filter((x) => x.from && x.from > today).sort((a, b) => a.from.localeCompare(b.from))[0];
+        const calc = (rate) => {
+          let units = 0; const skipped = [];
+          for (const k of keys) {
+            if (!spend[k]) continue;
+            const v = rate[k];
+            if (v === null || v === undefined || v === "") skipped.push(k); else units += (spend[k] * 12 / 1e6) * Number(v);
+          }
+          return { units, skipped };
+        };
+        const now = calc(cur);
+        const value = c.valueRp === null || c.valueRp === undefined ? null : now.units * c.valueRp;
+        return { c, now, value, next: next ? { from: next.from, ...calc(next) } : null };
+      });
+      rows.sort((a, b) => (b.value ?? -1) - (a.value ?? -1) || b.now.units - a.now.units);
+      const label = Object.fromEntries([...calcForm.querySelectorAll("label")].map((l) => [l.querySelector("input").name, l.querySelector("span").textContent]));
+      tbody.innerHTML = rows.map(({ c, now, value, next }) => {
+        const notes = [];
+        if (now.skipped.length) notes.push(`Tidak dihitung: ${now.skipped.map((k) => label[k]).join(", ")}.`);
+        if (next) notes.push(`Mulai ${new Date(next.from + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" })}: ±${nf(next.units)} ${escH(c.unit)}/tahun.`);
+        if (c.note) notes.push(escH(c.note));
+        return `<tr${focus === c.slug ? ' class="calc-focus"' : ""}>
+          <th scope="row"><a href="/review/${c.slug}/">${escH(c.name)}</a>${c.sample ? ' <span class="badge badge-sample">Contoh</span>' : ""}</th>
+          <td><strong>${nf(now.units)}</strong> ${escH(c.unit)}</td>
+          <td>${value === null ? "<span class=\"muted\">— (miles)</span>" : `<strong>${rp(value)}</strong>`}</td>
+          <td>${c.fee ? rp(c.fee) : "Gratis"}</td>
+          <td class="calc-note">${notes.join("<br>")}</td>
+        </tr>`;
+      }).join("") || `<tr><td colspan="5" class="muted">Belum ada kartu dengan data perolehan.</td></tr>`;
+      const p = new URLSearchParams();
+      if (focus) p.set("kartu", focus);
+      for (const k of keys) if (spend[k]) p.set(k, spend[k]);
+      history.replaceState(null, "", `?${p}`);
+    };
+    calcForm.addEventListener("input", (e) => {
+      const i = e.target; const pos = i.value.length - i.selectionStart;
+      i.value = parse(i.value) ? nf(parse(i.value)) : "";
+      i.setSelectionRange(Math.max(0, i.value.length - pos), Math.max(0, i.value.length - pos));
+      run();
+    });
+    run();
+    document.querySelector(".calc-focus")?.scrollIntoView({ block: "center" });
+  }).catch(() => { tbody.innerHTML = `<tr><td colspan="5">Data kalkulator tidak dapat dimuat.</td></tr>`; });
+}

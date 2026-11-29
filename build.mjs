@@ -66,6 +66,17 @@ const newsLink = (n, inner) => n.link
   ? `<a href="${esc(n.link)}"${/^https?:/.test(n.link) ? ' rel="noopener" target="_blank"' : ""}>${inner}</a>`
   : `<span>${inner}</span>`;
 const tickerItems = news.filter((n) => !n.archived).slice(0, 10);
+// ---------- kalkulator poin ----------
+const SPEND = [
+  ["umum", "Belanja umum di Indonesia", 5000000],
+  ["ekosistem", "Blibli, tiket.com, Ranch Market & Farmers Market", 1000000],
+  ["jpkr", "Jepang & Korea Selatan", 0],
+  ["sg", "Singapura", 0],
+  ["hkcntw", "Hong Kong, China & Taiwan", 0],
+  ["lain", "Luar negeri lainnya", 0],
+];
+const earnCards = sortedReviews.filter((r) => r.earn && Array.isArray(r.earn.rates) && r.earn.rates.length);
+
 // ---------- Threads ----------
 const threadsHandle = (site.threads || "").match(/@[\w.]+/)?.[0] || "";
 const threadsBadge = (x) => x.threadsUrl
@@ -164,7 +175,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script
     </form>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Menu">☰</button>
   </div>
-  <nav id="nav" class="wrap nav"><a href="/review/"${path === "/review/" ? ' aria-current="page"' : ""}>⭐ Semua Review</a>${nav}${activePromos.length ? `<a href="/promo/"${path.startsWith("/promo") ? ' aria-current="page"' : ""}>🎁 Promo</a>` : ""}<a href="/bandingkan/"${path.startsWith("/bandingkan") ? ' aria-current="page"' : ""}>⚖️ Bandingkan</a></nav>
+  <nav id="nav" class="wrap nav"><a href="/review/"${path === "/review/" ? ' aria-current="page"' : ""}>⭐ Semua Review</a>${nav}${activePromos.length ? `<a href="/promo/"${path.startsWith("/promo") ? ' aria-current="page"' : ""}>🎁 Promo</a>` : ""}<a href="/bandingkan/"${path.startsWith("/bandingkan") ? ' aria-current="page"' : ""}>⚖️ Bandingkan</a>${earnCards.length ? `<a href="/kalkulator/"${path.startsWith("/kalkulator") ? ' aria-current="page"' : ""}>🧮 Kalkulator</a>` : ""}</nav>
 </header>
 ${tickerHtml}
 <main id="main">
@@ -183,7 +194,7 @@ ${body}
     </div>`).join("")}
     <div>
       <h3>Michael.asia</h3>
-      <a href="/bandingkan/">Bandingkan produk</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}${site.threads ? `<a href="${esc(site.threads)}" rel="noopener me" target="_blank">Threads ${esc(threadsHandle)}</a>` : ""}
+      <a href="/bandingkan/">Bandingkan produk</a><a href="/kalkulator/">Kalkulator poin</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}${site.threads ? `<a href="${esc(site.threads)}" rel="noopener me" target="_blank">Threads ${esc(threadsHandle)}</a>` : ""}
     </div>
   </div>
   <div class="wrap fine">© ${YEAR} ${esc(site.name)}. Konten bersifat informasi, bukan nasihat keuangan.</div>
@@ -399,7 +410,7 @@ function reviewPage(r) {
       <p class="product-name">${esc(r.product)}</p>
       <p class="price">${esc(r.price)}</p>
       <p>${esc(r.summary)}</p>
-      <div class="buy-row">${buyBtn(r)}${cmpBtn(r, "cmp-btn-lg")}</div>
+      <div class="buy-row">${buyBtn(r)}${cmpBtn(r, "cmp-btn-lg")}${r.earn ? `<a class="cmp-btn cmp-btn-lg calc-link" href="/kalkulator/?kartu=${r.slug}">🧮 Hitung poin</a>` : ""}</div>
     </div>
   </div>
   ${promoSection(promoFor(r))}
@@ -507,6 +518,32 @@ for (const pg of pages) {
   await out(`${pg.slug}/index.html`, simplePage(`/${pg.slug}/`, esc(pg.title), md(pg.body, pg.slug)));
 }
 
+await out("kalkulator.json", JSON.stringify(earnCards.map((r) => ({
+  slug: r.slug, name: r.product, unit: r.earn.unit, valueRp: r.earn.valueRp ?? null, fee: Number(r.earn.fee) || 0,
+  note: r.earn.note || "", rates: r.earn.rates, sample: !!r.sample,
+}))));
+await out("kalkulator/index.html", layout({
+  title: "Kalkulator Estimasi Poin Kartu Kredit",
+  description: "Hitung perkiraan poin, Reward, dan miles per tahun dari kartu kredit berdasarkan pola belanja Anda.",
+  path: "/kalkulator/",
+  body: `<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <span>Kalkulator poin</span></nav>
+  <header class="page-head"><h1>🧮 Kalkulator estimasi poin</h1>
+    <p class="lead">Isi perkiraan belanja per bulan, lalu bandingkan perolehan poin, Reward, atau miles per tahun dari setiap kartu kredit.</p></header>
+  <form id="calc-form" class="calc-form" autocomplete="off">
+    ${SPEND.map(([k, label, def]) => `<label class="calc-field"><span>${esc(label)}</span>
+      <span class="calc-input"><em>Rp</em><input inputmode="numeric" name="${k}" data-default="${def}" value="${def ? def.toLocaleString("id-ID") : ""}" placeholder="0"></span><small>per bulan</small></label>`).join("")}
+  </form>
+  <p class="calc-total muted" id="calc-total" aria-live="polite"></p>
+  <div class="table-scroll"><table class="compare calc-table" id="calc-table">
+    <thead><tr><th scope="col">Kartu</th><th scope="col">Perolehan / tahun</th><th scope="col">Estimasi nilai</th><th scope="col">Iuran mulai tahun ke-2</th><th scope="col">Catatan</th></tr></thead>
+    <tbody><tr><td colspan="5" class="muted">Memuat…</td></tr></tbody>
+  </table></div>
+  <aside class="note"><strong>Catatan:</strong> ini estimasi kasar. Belum memperhitungkan transaksi yang dikecualikan (tarik tunai, biaya kartu, kategori tertentu), batas maksimum, pembulatan per transaksi, maupun Welcome Bonus. Aturan perolehan bisa berubah — cek review dan situs resmi penerbit. Miles tidak dikonversi ke Rupiah karena nilainya bergantung pada cara penukaran.</aside>
+  <noscript><p>Kalkulator memerlukan JavaScript.</p></noscript>
+</div>`,
+}));
+
 await out("promo/index.html", layout({
   title: "Promo Berlaku",
   description: `Promo dan Welcome Bonus kartu kredit, reksa dana, dan produk lain yang sedang berlaku, dikurasi oleh ${site.name}.`,
@@ -591,7 +628,7 @@ const index = [
 await out("search.json", JSON.stringify(index));
 
 // sitemap & robots
-const urls = ["/", "/review/", "/panduan/", "/bandingkan/", ...(promos.length ? ["/promo/"] : []), ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
+const urls = ["/", "/review/", "/panduan/", "/bandingkan/", "/kalkulator/", ...(promos.length ? ["/promo/"] : []), ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
   ...categories.map((c) => `/kategori/${c.slug}/`),
   ...reviews.map((r) => `/review/${r.slug}/`),
   ...guides.map((g) => `/panduan/${g.slug}/`)];
@@ -654,6 +691,21 @@ const cmsConfig = {
         str("buyLabel", "Teks tombol beli", { ...opt, hint: "Misalnya “Beli di Shopee”. Kosongkan untuk “Beli sekarang”." }),
         str("checked", "Data dicek per", { ...opt, hint: "Misalnya “November 2026”." }),
         str("threadsUrl", "Link postingan Threads", { ...opt, hint: "Link postingan Threads yang mempromosikan review ini. Pembaca diajak berdiskusi di sana." }),
+        { name: "earn", label: "Aturan perolehan poin (kalkulator)", widget: "object", ...opt, collapsed: true,
+          hint: "Opsional. Jika diisi, kartu ikut di /kalkulator/.",
+          fields: [
+            str("unit", "Satuan", { hint: "Misalnya “Reward BCA (Rp)”, “UnionPay Point”, “KrisFlyer miles”." }),
+            { name: "valueRp", label: "Nilai 1 satuan dalam Rupiah", widget: "number", value_type: "float", ...opt, hint: "Kosongkan untuk miles (tidak dikonversi)." },
+            { name: "fee", label: "Iuran tahunan mulai tahun ke-2 (Rp)", widget: "number", value_type: "int", ...opt },
+            { name: "note", label: "Catatan", widget: "text", ...opt },
+            { name: "rates", label: "Perolehan per Rp1 juta belanja", label_singular: "periode", widget: "list",
+              hint: "Isi satuan yang didapat per Rp1.000.000 belanja. Kosongkan kategori jika kartu tidak bisa dipakai di sana. Tambah periode baru untuk perubahan terjadwal.",
+              summary: "mulai {{fields.from}}",
+              fields: [
+                { name: "from", label: "Berlaku mulai", widget: "datetime", format: "YYYY-MM-DD", time_format: false, ...opt, hint: "Kosongkan untuk periode awal." },
+                ...SPEND.map(([k, label]) => ({ name: k, label, widget: "number", value_type: "float", ...opt })),
+              ] },
+          ] },
         { name: "sources", label: "Sumber", label_singular: "sumber", widget: "list", ...opt, summary: "{{fields.title}}",
           fields: [str("title", "Judul sumber"), str("url", "Link")] },
         { name: "sample", label: "Konten contoh (produk fiktif)", widget: "boolean", default: false },

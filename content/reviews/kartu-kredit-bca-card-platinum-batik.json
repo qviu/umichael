@@ -80,5 +80,22 @@
       "url": "https://swa.co.id/read/24844/kartu-private-label-bca-card-platinum-diluncurkan"
     }
   ],
-  "sample": false
+  "sample": false,
+  "earn": {
+    "unit": "Reward BCA (Rp)",
+    "valueRp": 1,
+    "fee": 250000,
+    "note": "±0,3% Reward BCA. Jaringan BCA Card (private label) — penggunaan di luar negeri terbatas, tidak dihitung.",
+    "rates": [
+      {
+        "from": "",
+        "umum": 3000,
+        "ekosistem": 3000,
+        "jpkr": null,
+        "sg": null,
+        "hkcntw": null,
+        "lain": null
+      }
+    ]
+  }
 }

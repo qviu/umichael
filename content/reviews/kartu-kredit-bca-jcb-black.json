@@ -81,5 +81,22 @@
     }
   ],
   "sample": false,
-  "threadsUrl": "https://www.threads.com/@michaelasia/post/DO2W0_oE9QF"
+  "threadsUrl": "https://www.threads.com/@michaelasia/post/DO2W0_oE9QF",
+  "earn": {
+    "unit": "Reward BCA (Rp)",
+    "valueRp": 1,
+    "fee": 450000,
+    "note": "Rp500 = Rp1 Reward BCA; Rp250 = Rp1 di Jepang, Korea Selatan, Singapura.",
+    "rates": [
+      {
+        "from": "",
+        "umum": 2000,
+        "ekosistem": 2000,
+        "jpkr": 4000,
+        "sg": 4000,
+        "hkcntw": 2000,
+        "lain": 2000
+      }
+    ]
+  }
 }

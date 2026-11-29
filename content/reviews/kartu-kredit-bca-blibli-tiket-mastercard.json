@@ -89,5 +89,22 @@
   ],
   "buyUrl": "",
   "buyLabel": "",
-  "sample": false
+  "sample": false,
+  "earn": {
+    "unit": "Blibli Tiket Points",
+    "valueRp": 1,
+    "fee": 125000,
+    "note": "1% di ekosistem Blibli Tiket, ±0,25% di merchant lain. Diasumsikan 1 poin = Rp1 saat dipakai di ekosistem Blibli Tiket.",
+    "rates": [
+      {
+        "from": "",
+        "umum": 2500,
+        "ekosistem": 10000,
+        "jpkr": 2500,
+        "sg": 2500,
+        "hkcntw": 2500,
+        "lain": 2500
+      }
+    ]
+  }
 }

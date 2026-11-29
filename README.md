@@ -32,6 +32,13 @@ Isi artikel (`body`) ditulis dalam Markdown: `## Subjudul`, `### Subjudul kecil`
 
 > Review dengan `"sample": true` adalah **konten contoh dengan produk fiktif** (tampil dengan label "Contoh").
 
+## Kalkulator poin
+
+`/kalkulator/` membandingkan estimasi perolehan poin/Reward/miles per tahun berdasarkan belanja per bulan.
+Aturannya diambil dari kolom **Aturan perolehan poin** di setiap review (admin → Review): satuan, nilai Rupiah
+per satuan, iuran, dan perolehan per Rp1 juta belanja per kategori. Perubahan terjadwal ditambahkan sebagai
+periode baru dengan tanggal "Berlaku mulai".
+
 ## Halaman admin
 
 `/admin/` memakai [Sveltia CMS](https://github.com/sveltia/sveltia-cms). Setiap kali disimpan, perubahan menjadi

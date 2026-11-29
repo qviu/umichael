@@ -95,5 +95,22 @@
   ],
   "buyUrl": "",
   "buyLabel": "",
-  "sample": false
+  "sample": false,
+  "earn": {
+    "unit": "Reward",
+    "valueRp": 0,
+    "fee": 0,
+    "note": "Tidak ada reward. Hanya bisa dipakai lewat QRIS di Indonesia.",
+    "rates": [
+      {
+        "from": "",
+        "umum": 0,
+        "ekosistem": 0,
+        "jpkr": null,
+        "sg": null,
+        "hkcntw": null,
+        "lain": null
+      }
+    ]
+  }
 }
