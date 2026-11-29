@@ -59,7 +59,7 @@
   "cons": [
     "Batas cashback Rp300.000/bulan untuk kartu utama (Rp500.000 bila ada kartu tambahan)",
     "Cashback hanya cair jika ada minimal 5 transaksi offline per bulan",
-    "Cashback wajib diverifikasi setiap bulan lewat tautan email — lewat batas waktu, cashback hangus",
+    "Wajib verifikasi data (4 digit terakhir kartu fisik & tanggal lahir) lewat tautan email setiap bulan untuk mendapatkan cashback — paling lambat tgl 20, jika terlewat cashback hangus",
     "Transaksi offline tidak mendapat cashback 5%",
     "Iuran Rp400.000 mulai tahun kedua",
     "Ketentuan cashback cukup sering berubah"
