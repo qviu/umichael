@@ -91,7 +91,7 @@ const badgesHtml = (() => {
 })();
 
 // ---------- Trakteer (dukungan pembaca) ----------
-const trakteerUrl = /^https:\/\/(www\.)?trakteer\.id\/[A-Za-z0-9_.-]+\/?(\?.*)?$/.test(site.trakteerUrl || "") && !/trakteer\.id\/info\//.test(site.trakteerUrl) ? site.trakteerUrl : "";
+const trakteerUrl = /^https:\/\/(www\.)?trakteer\.id\/[A-Za-z0-9_.-]+(\/tip)?\/?(\?.*)?$/.test(site.trakteerUrl || "") ? site.trakteerUrl : "";
 
 // ---------- Threads ----------
 const threadsHandle = (site.threads || "").match(/@[\w.]+/)?.[0] || "";
@@ -955,7 +955,7 @@ const cmsConfig = {
             { name: "badges", label: "Lencana di footer", label_singular: "lencana", widget: "list", ...opt, summary: "{{fields.alt}}",
               hint: "Tampil di pojok kiri bawah footer, di atas garis copyright.",
               fields: [{ name: "image", label: "Gambar", widget: "image" }, str("url", "Link", opt), str("alt", "Nama / teks alternatif")] },
-            str("trakteerUrl", "Halaman Trakteer", { ...opt, hint: "Misalnya https://trakteer.id/michaelasia — menampilkan banner dukungan di beranda (desktop). Kosongkan untuk menyembunyikan." }),
+            str("trakteerUrl", "Halaman Trakteer", { ...opt, hint: "Misalnya https://trakteer.id/namaanda/tip — menampilkan banner dukungan di beranda (desktop). Kosongkan untuk menyembunyikan." }),
             str("counterUrl", "URL counter pengunjung", { ...opt, hint: "Alamat Cloudflare Worker counter, misalnya https://michael-asia-counter.<akun>.workers.dev. Kosongkan untuk mematikan counter." })] },
       ],
     },
