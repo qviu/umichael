@@ -44,10 +44,18 @@ dicentang pembaca, dengan tujuan nilai Rupiah atau KrisFlyer miles (memakai "Kon
 
 ## Counter pengunjung
 
-Memakai [GoatCounter](https://www.goatcounter.com/) (tanpa cookie). Buat akun, aktifkan
-*Settings → "Allow adding visitor counts on your website"*, lalu isi kodenya di admin →
-Pengaturan → Info situs → **Kode GoatCounter**. Review & panduan menampilkan "👁 X kali dilihat",
-footer menampilkan total kunjungan. Kosongkan kode untuk mematikan.
+Counter sendiri di Cloudflare (folder `worker-counter/`): Worker + database D1, tanpa cookie dan tanpa
+menyimpan IP. Satu kunjungan per halaman per sesi browser; bot dan halaman pencarian/404 tidak dihitung.
+Review & panduan menampilkan "👁 X kali dilihat", footer menampilkan total kunjungan.
+
+Deploy (sekali):
+```bash
+cd worker-counter && npm install
+npx wrangler d1 create michael-asia-counter        # salin database_id ke wrangler.toml
+npx wrangler d1 execute michael-asia-counter --remote --file=schema.sql
+npx wrangler deploy                                 # catat URL *.workers.dev
+```
+Lalu isi URL Worker di admin → Pengaturan → Info situs → **URL counter pengunjung**.
 
 ## Halaman admin
 

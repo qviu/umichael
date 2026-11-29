@@ -1,0 +1,14 @@
+# Counter pengunjung michael.asia — Cloudflare Worker + D1
+name = "michael-asia-counter"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[vars]
+# Asal (origin) yang boleh menambah hitungan, dipisah koma
+ALLOWED_ORIGINS = "https://michael.asia,https://www.michael.asia"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "michael-asia-counter"
+database_id = "ISI_SETELAH_D1_DIBUAT"

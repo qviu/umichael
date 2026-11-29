@@ -373,13 +373,21 @@ if (calcForm) {
   }).catch(() => { tbody.innerHTML = `<tr><td colspan="5">Data kalkulator tidak dapat dimuat.</td></tr>`; });
 }
 
-// ================= Counter pengunjung (GoatCounter) =================
-if (window.MA_GC) {
-  const base = `https://${window.MA_GC}.goatcounter.com/counter/`;
-  const show = (el, n) => { if (n > 0) { el.querySelector("span").textContent = n.toLocaleString("id-ID"); el.hidden = false; } };
-  const get = (path) => fetch(base + encodeURIComponent(path) + ".json").then((r) => r.ok ? r.json() : null)
-    .then((d) => d ? Number(String(d.count).replace(/[^\d]/g, "")) || 0 : 0).catch(() => 0);
-  document.querySelectorAll("[data-views]").forEach((el) => get(el.dataset.views).then((n) => show(el, n)));
-  const total = document.querySelector("[data-views-total]");
-  if (total) get("TOTAL").then((n) => show(total, n));
+// ================= Counter pengunjung (Cloudflare Worker) =================
+// Satu kunjungan per halaman per sesi browser; tanpa cookie.
+if (window.MA_COUNTER) {
+  const base = window.MA_COUNTER, path = location.pathname;
+  const key = "ma-seen:" + path;
+  let seen = !window.MA_COUNT_HIT;
+  try { seen = seen || !!sessionStorage.getItem(key); } catch {}
+  const req = seen
+    ? fetch(`${base}/count?path=${encodeURIComponent(path)}`)
+    : fetch(`${base}/hit`, { method: "POST", headers: { "Content-Type": "text/plain" }, body: JSON.stringify({ path }) });
+  req.then((r) => (r.ok ? r.json() : null)).then((d) => {
+    if (!d) return;
+    if (!seen) try { sessionStorage.setItem(key, "1"); } catch {}
+    const show = (el, n) => { if (el && n > 0) { el.querySelector("span").textContent = Number(n).toLocaleString("id-ID"); el.hidden = false; } };
+    document.querySelectorAll("[data-views]").forEach((el) => { if (el.dataset.views === d.path) show(el, d.count); });
+    show(document.querySelector("[data-views-total]"), d.total);
+  }).catch(() => {});
 }

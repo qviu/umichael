@@ -77,9 +77,9 @@ const SPEND = [
 ];
 const earnCards = sortedReviews.filter((r) => r.earn && Array.isArray(r.earn.rates) && r.earn.rates.length);
 
-// ---------- counter pengunjung (GoatCounter, tanpa cookie) ----------
-const gcCode = /^[a-z0-9-]+$/.test(site.goatcounter || "") ? site.goatcounter : "";
-const viewsBadge = (path) => gcCode ? `<span class="views" data-views="${path}" hidden> · 👁 <span></span> kali dilihat</span>` : "";
+// ---------- counter pengunjung (Cloudflare Worker + D1, tanpa cookie) ----------
+const counterUrl = /^https:\/\/[a-z0-9.-]+(\/[\w\-./]*)?$/i.test(site.counterUrl || "") ? site.counterUrl.replace(/\/$/, "") : "";
+const viewsBadge = (path) => counterUrl ? `<span class="views" data-views="${path}" hidden> · 👁 <span></span> kali dilihat</span>` : "";
 
 // ---------- Threads ----------
 const threadsHandle = (site.threads || "").match(/@[\w.]+/)?.[0] || "";
@@ -201,10 +201,9 @@ ${body}
       <a href="/bandingkan/">Bandingkan produk</a><a href="/kalkulator/">Kalkulator poin</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}${site.threads ? `<a href="${esc(site.threads)}" rel="noopener me" target="_blank">Threads ${esc(threadsHandle)}</a>` : ""}
     </div>
   </div>
-  <div class="wrap fine">© ${YEAR} ${esc(site.name)}. Konten bersifat informasi, bukan nasihat keuangan.${gcCode ? `<span class="site-total" data-views-total hidden> · 👁 <span></span> kunjungan</span>` : ""}</div>
+  <div class="wrap fine">© ${YEAR} ${esc(site.name)}. Konten bersifat informasi, bukan nasihat keuangan.${counterUrl ? `<span class="site-total" data-views-total hidden> · 👁 <span></span> kunjungan</span>` : ""}</div>
 </footer>
-<script>window.MA_BUILD = "${BUILD}";${gcCode ? ` window.MA_GC = "${gcCode}";` : ""}</script>
-${gcCode && !noindex ? `<script data-goatcounter="https://${gcCode}.goatcounter.com/count" async src="https://gc.zgo.at/count.v4.js"></script>` : ""}
+<script>window.MA_BUILD = "${BUILD}";${counterUrl ? ` window.MA_COUNTER = "${counterUrl}"; window.MA_COUNT_HIT = ${noindex ? "false" : "true"};` : ""}</script>
 <script src="/assets/app.js?v=${BUILD}" defer></script>
 </body>
 </html>`;
@@ -845,7 +844,7 @@ const cmsConfig = {
             { name: "description", label: "Deskripsi", widget: "text" }, str("author", "Penulis"), str("email", "Email kontak"),
             str("lang", "Bahasa"), str("shortDomain", "Domain link pendek"),
             str("threads", "Profil Threads", { ...opt, hint: "Misalnya https://www.threads.com/@michaelasia" }),
-            str("goatcounter", "Kode GoatCounter (counter pengunjung)", { ...opt, hint: "Kode akun di goatcounter.com, misalnya “michaelasia” untuk michaelasia.goatcounter.com. Kosongkan untuk mematikan counter." })] },
+            str("counterUrl", "URL counter pengunjung", { ...opt, hint: "Alamat Cloudflare Worker counter, misalnya https://michael-asia-counter.<akun>.workers.dev. Kosongkan untuk mematikan counter." })] },
       ],
     },
   ],
