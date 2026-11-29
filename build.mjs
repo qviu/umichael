@@ -66,6 +66,24 @@ const newsLink = (n, inner) => n.link
   ? `<a href="${esc(n.link)}"${/^https?:/.test(n.link) ? ' rel="noopener" target="_blank"' : ""}>${inner}</a>`
   : `<span>${inner}</span>`;
 const tickerItems = news.filter((n) => !n.archived).slice(0, 10);
+// ---------- Threads ----------
+const threadsHandle = (site.threads || "").match(/@[\w.]+/)?.[0] || "";
+const threadsBadge = (x) => x.threadsUrl
+  ? ` · <a class="threads-badge" href="${esc(x.threadsUrl)}" rel="noopener" target="_blank">🧵 Dibagikan di Threads</a>` : "";
+const threadsBox = (x) => {
+  if (!x.threadsUrl && !site.threads) return "";
+  return `<aside class="threads-box">
+  <div class="threads-icon" aria-hidden="true">🧵</div>
+  <div class="threads-text">
+    <h2>Diskusikan di Threads</h2>
+    <p>${x.threadsUrl
+      ? `Tulisan ini juga dibagikan di Threads. Punya pengalaman, pertanyaan, atau koreksi? Balas langsung di postingannya — saya baca dan jawab di sana.`
+      : `Punya pengalaman atau pertanyaan soal topik ini? Ikuti ${esc(threadsHandle || "kami")} di Threads dan mulai diskusi di sana.`}</p>
+  </div>
+  <a class="btn btn-sm btn-threads" href="${esc(x.threadsUrl || site.threads)}" rel="noopener" target="_blank">${x.threadsUrl ? "Buka diskusi di Threads" : `Ikuti ${esc(threadsHandle || "di Threads")}`} ↗</a>
+</aside>`;
+};
+
 // ---------- promo ----------
 const activePromos = promos.filter((p) => !p.ended && !p.upcoming);
 const promoFor = (r) => activePromos.filter((p) => p.reviews.includes(r.slug) || (!p.reviews.length && p.category === r.category));
@@ -165,7 +183,7 @@ ${body}
     </div>`).join("")}
     <div>
       <h3>Michael.asia</h3>
-      <a href="/bandingkan/">Bandingkan produk</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}
+      <a href="/bandingkan/">Bandingkan produk</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}${site.threads ? `<a href="${esc(site.threads)}" rel="noopener me" target="_blank">Threads ${esc(threadsHandle)}</a>` : ""}
     </div>
   </div>
   <div class="wrap fine">© ${YEAR} ${esc(site.name)}. Konten bersifat informasi, bukan nasihat keuangan.</div>
@@ -373,7 +391,7 @@ function reviewPage(r) {
   <header class="article-head">
     <span class="chip">${c.icon} ${c.name}</span>
     <h1>${esc(r.title)}</h1>
-    <p class="byline">Oleh ${esc(site.author)} · <time datetime="${r.date}">${fmtDate(r.date)}</time></p>
+    <p class="byline">Oleh ${esc(site.author)} · <time datetime="${r.date}">${fmtDate(r.date)}</time>${threadsBadge(r)}</p>
   </header>
   ${r.image ? figure(r.image, r.imageCaption, r.slug, "fig-hero") : ""}
   <div class="scorebox">
@@ -396,6 +414,7 @@ function reviewPage(r) {
     <table><tbody>${Object.entries(r.specs).map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join("")}</tbody></table>
   </section>
   <section class="verdict"><h2>Kesimpulan</h2><p>${esc(r.verdict)}</p>${r.buyUrl ? `<p>${buyBtn(r)}</p>` : ""}</section>
+  ${threadsBox(r)}
   ${r.sources?.length ? `<section class="sources"><h2>Sumber</h2>${r.checked ? `<p class="muted">Data dicek per ${esc(r.checked)}. Biaya dan fasilitas dapat berubah — selalu cek situs resmi penerbit.</p>` : ""}<ul>${r.sources.map(([t, u]) => `<li><a href="${esc(u)}" rel="nofollow noopener" target="_blank">${esc(t)}</a></li>`).join("")}</ul></section>` : ""}
   ${promoBox(r.category)}
   ${contactBox(r.category, r)}
@@ -415,10 +434,11 @@ function guidePage(g) {
   <header class="article-head">
     <span class="chip">📘 Panduan · ${c.name}</span>
     <h1>${esc(g.title)}</h1>
-    <p class="byline">Oleh ${esc(site.author)} · <time datetime="${g.date}">${fmtDate(g.date)}</time></p>
+    <p class="byline">Oleh ${esc(site.author)} · <time datetime="${g.date}">${fmtDate(g.date)}</time>${threadsBadge(g)}</p>
   </header>
   <p class="lead">${esc(g.summary)}</p>
   <div class="prose">${md(g.body, g.slug)}</div>
+  ${threadsBox(g)}
   ${promoBox(g.category)}
   ${isFinance(g.category) ? financeNote : ""}${isAffiliate(g.category) ? affiliateNote : ""}
   <p><a class="btn" href="/kategori/${c.slug}/">Lihat semua review ${c.name.toLowerCase()} →</a></p>
@@ -633,6 +653,7 @@ const cmsConfig = {
         str("buyUrl", "Link beli (affiliate)", { ...opt, hint: "Opsional. Link Shopee/Tokopedia/dll. Menampilkan tombol beli + catatan afiliasi." }),
         str("buyLabel", "Teks tombol beli", { ...opt, hint: "Misalnya “Beli di Shopee”. Kosongkan untuk “Beli sekarang”." }),
         str("checked", "Data dicek per", { ...opt, hint: "Misalnya “November 2026”." }),
+        str("threadsUrl", "Link postingan Threads", { ...opt, hint: "Link postingan Threads yang mempromosikan review ini. Pembaca diajak berdiskusi di sana." }),
         { name: "sources", label: "Sumber", label_singular: "sumber", widget: "list", ...opt, summary: "{{fields.title}}",
           fields: [str("title", "Judul sumber"), str("url", "Link")] },
         { name: "sample", label: "Konten contoh (produk fiktif)", widget: "boolean", default: false },
@@ -648,6 +669,7 @@ const cmsConfig = {
         { name: "date", label: "Tanggal", widget: "datetime", format: "YYYY-MM-DD", time_format: false, default: "{{now}}" },
         { name: "summary", label: "Ringkasan", widget: "text" },
         { name: "body", label: "Isi", widget: "markdown" },
+        str("threadsUrl", "Link postingan Threads", opt),
       ],
     },
     {
@@ -749,7 +771,8 @@ const cmsConfig = {
         { name: "site", label: "Info situs", file: "content/site.json", format: "json",
           fields: [str("name", "Nama situs"), str("url", "Alamat situs"), str("tagline", "Slogan"),
             { name: "description", label: "Deskripsi", widget: "text" }, str("author", "Penulis"), str("email", "Email kontak"),
-            str("lang", "Bahasa"), str("shortDomain", "Domain link pendek")] },
+            str("lang", "Bahasa"), str("shortDomain", "Domain link pendek"),
+            str("threads", "Profil Threads", { ...opt, hint: "Misalnya https://www.threads.com/@michaelasia" })] },
       ],
     },
   ],

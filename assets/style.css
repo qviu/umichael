@@ -372,3 +372,13 @@ body.has-tray { padding-bottom: 76px; }
 .promos-inline h2 { font: 600 1.25rem/1.3 var(--serif); margin: 0 0 12px; }
 .chip-welcome { background: var(--lime); color: var(--forest-2); font-weight: 600; }
 .promo-elig { font-size: .88rem; background: var(--brand-soft); border-radius: 8px; padding: 6px 10px; }
+
+/* ---------- Threads ---------- */
+.threads-badge { color: var(--brand); text-decoration: none; font-weight: 600; white-space: nowrap; }
+.threads-badge:hover { text-decoration: underline; }
+.threads-box { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--text); border-radius: var(--radius); padding: 18px 20px; margin: 24px 0; }
+.threads-icon { font-size: 1.8rem; line-height: 1; }
+.threads-text { flex: 1 1 260px; }
+.threads-text h2 { font: 600 1.15rem/1.3 var(--font); margin: 0 0 4px; }
+.threads-text p { margin: 0; color: var(--muted); font-size: .95rem; }
+.btn-threads { background: var(--text); color: var(--bg); }
