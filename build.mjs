@@ -460,6 +460,12 @@ function reviewPage(r) {
   </section>
   <section class="verdict"><h2>Kesimpulan</h2><p>${esc(r.verdict)}</p>${r.buyUrl ? `<p>${buyBtn(r)}</p>` : ""}</section>
   ${threadsBox(r)}
+  ${trakteerUrl ? `<aside class="support-inline">
+    <div class="support-icon" aria-hidden="true">☕</div>
+    <div class="support-text"><h2>Review ini membantu?</h2>
+      <p>${esc(site.name)} gratis dan independen. Kalau review ini berguna, Anda bisa mentraktir penulis lewat Trakteer.</p></div>
+    <a class="btn btn-sm support-btn" href="${esc(trakteerUrl)}" rel="noopener" target="_blank">Traktir di Trakteer ↗</a>
+  </aside>` : ""}
   ${r.sources?.length ? `<section class="sources"><h2>Sumber</h2>${r.checked ? `<p class="muted">Data dicek per ${esc(r.checked)}. Biaya dan fasilitas dapat berubah — selalu cek situs resmi penerbit.</p>` : ""}<ul>${r.sources.map(([t, u]) => `<li><a href="${esc(u)}" rel="nofollow noopener" target="_blank">${esc(t)}</a></li>`).join("")}</ul></section>` : ""}
   ${promoBox(r.category)}
   ${contactBox(r.category, r)}
