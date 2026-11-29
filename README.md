@@ -96,6 +96,9 @@ Upload dari HP: buka repo di github.com → folder `content/images` → **Add fi
 
 ## Carousel Instagram
 
+Jika ada versi kartu berlatar transparan bernama `<nama-foto>-card.webp` (atau `.png`) di `content/images/`,
+sampul, Story, dan Status WhatsApp memakai versi itu agar kartu tampil rapi tanpa kotak latar.
+
 ```bash
 node instagram.mjs kartu-kredit-bca-jcb-black
 ```

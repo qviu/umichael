@@ -35,6 +35,15 @@ if (r.image && !/^https?:/.test(r.image)) {
   const mime = { jpg: "jpeg", jpeg: "jpeg", png: "png", webp: "webp", svg: "svg+xml", avif: "avif", gif: "gif" }[ext];
   img = `data:image/${mime};base64,${(await readFile(join(ROOT, "content", "images", r.image))).toString("base64")}`;
 }
+// Versi kartu berlatar transparan (nama-file-card.webp/png) → kartu "mengambang" tanpa kotak
+let cutout = "";
+if (r.image && !/^https?:/.test(r.image)) {
+  const base = r.image.replace(/\.[^.]+$/, "");
+  for (const ext of ["webp", "png"]) {
+    try { cutout = `data:image/${ext};base64,${(await readFile(join(ROOT, "content", "images", `${base}-card.${ext}`))).toString("base64")}`; break; } catch {}
+  }
+}
+const heroHtml = cutout ? `<div class="hero-card"><img src="${cutout}" alt=""></div>` : img ? `<div class="hero"><img src="${img}"></div>` : "";
 
 const specs = Object.entries(r.specs).filter(([, v]) => v && !/^—/.test(v.trim()) && !/konfirmasi|cek promo/i.test(v)).slice(0, 6);
 const TOTAL = 5;
@@ -57,6 +66,8 @@ h2 { font: 400 92px/1.05 "Lilita One"; color: #ddd65c; margin-top: 22px; }
 .sub { font: 500 40px/1.35 Inter; color: rgb(243 241 230 / .88); margin-top: 26px; }
 .hero { margin-top: 44px; border-radius: 36px; overflow: hidden; height: 470px; box-shadow: 0 30px 60px rgb(0 0 0 / .35); }
 .hero img { width: 100%; height: 100%; object-fit: cover; }
+.hero-card { margin-top: 40px; height: 500px; display: flex; align-items: center; justify-content: center; }
+.hero-card img { max-width: 94%; max-height: 100%; object-fit: contain; filter: drop-shadow(0 28px 36px rgb(0 0 0 / .45)) drop-shadow(0 4px 8px rgb(0 0 0 / .25)); }
 .score { display: flex; align-items: center; gap: 22px; margin-top: 40px; }
 .score .big { font: 400 92px/1 "Lilita One"; color: #ddd65c; } .score .big small { font-size: 40px; color: rgb(243 241 230 / .7); }
 .stars { font-size: 46px; letter-spacing: 6px; position: relative; color: rgb(255 255 255 / .2); }
@@ -88,6 +99,7 @@ h2 { font: 400 92px/1.05 "Lilita One"; color: #ddd65c; margin-top: 22px; }
 .sq h1 { font-size: 92px; margin-top: 14px; }
 .sq h2 { font-size: 70px; margin-top: 14px; }
 .sq .hero { height: 400px; margin-top: 28px; }
+.sq .hero-card { height: 430px; margin-top: 34px; }
 .sq .price { font-size: 30px; padding: 12px 20px; }
 .sq .sub-cover { display: none; }
 .sq .list { margin-top: 30px; gap: 14px; }
@@ -115,7 +127,7 @@ const slides = [
   page(`${top(`${cat.icon} ${esc(cat.name)}`)}
     <div class="eyebrow">Review jujur</div>
     <h1>${esc(r.product)}</h1>
-    ${img ? `<div class="hero"><img src="${img}"></div>` : `<p class="sub">${esc(r.summary)}</p>`}
+    ${heroHtml || `<p class="sub">${esc(r.summary)}</p>`}
     <div style="margin-top:44px"><span class="price">${esc(r.price)}</span></div>
     ${img ? `<p class="sub sub-cover" style="font-size:36px">${esc(r.summary.split(/(?<=\.)\s/)[0])}</p>` : ""}
     ${foot(1)}`),
@@ -178,6 +190,7 @@ const storyCss = css.replace(`html, body { width: 1080px; height: ${H}px; }`, "h
 .story h1 { font-size: 120px; margin-top: 18px; }
 .story .eyebrow { margin-top: 48px; }
 .story .hero { height: 440px; margin-top: 40px; }
+.story .hero-card { height: 470px; margin-top: 30px; }
 .story .hl { list-style: none; padding: 0; margin-top: 44px; display: flex; flex-direction: column; gap: 18px; }
 .story .hl li { font: 600 35px/1.25 Inter; display: flex; gap: 22px; align-items: center; }
 .story .hl li::before { content: "✓"; flex: none; width: 56px; height: 56px; border-radius: 50%; background: #ddd65c; color: #1a3626; display: grid; place-items: center; font: 800 30px/1 Inter; }
@@ -185,7 +198,7 @@ const storyCss = css.replace(`html, body { width: 1080px; height: ${H}px; }`, "h
 .story .tap p { font: 600 34px/1.3 Inter; color: rgb(243 241 230 / .85); }
 .story .tap strong { display: block; font: 400 64px/1.1 "Lilita One"; color: #ddd65c; margin-top: 10px; }
 .story .tap .arrow { font-size: 64px; color: #e35fb8; margin-top: 8px; line-height: 1; }
-.tight .story h1 { font-size: 96px; } .tight .story .hero { height: 360px; margin-top: 30px; }
+.tight .story h1 { font-size: 96px; } .tight .story .hero { height: 360px; margin-top: 30px; } .tight .story .hero-card { height: 400px; margin-top: 20px; }
 .tight .story .hl { margin-top: 32px; gap: 14px; } .tight .story .hl li { font-size: 31px; }
 .tight .story .sub { font-size: 34px; }
 `;
@@ -195,7 +208,7 @@ const storyPage = (tap, extraCss = "") => `<!doctype html><html><head><meta char
   <div class="top"><div class="logo">michael<i>asia</i></div><div class="pill">Review baru</div></div>
   <div class="eyebrow">${cat.icon} ${esc(cat.name)}</div>
   <h1>${esc(r.product)}</h1>
-  ${img ? `<div class="hero"><img src="${img}"></div>` : `<p class="sub">${esc(r.summary)}</p>`}
+  ${heroHtml || `<p class="sub">${esc(r.summary)}</p>`}
   <ul class="hl">${highlights.map((h) => `<li>${h}</li>`).join("")}</ul>
   ${tap}
 </div></body></html>`;
