@@ -3,7 +3,7 @@
 import { mkdir, writeFile, rm, cp, readdir, stat } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { site, categories, reviews, guides, pages, news } from "./content/data.mjs";
+import { site, categories, reviews, guides, pages, news, promos } from "./content/data.mjs";
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const OUT = join(ROOT, "dist");
@@ -66,6 +66,28 @@ const newsLink = (n, inner) => n.link
   ? `<a href="${esc(n.link)}"${/^https?:/.test(n.link) ? ' rel="noopener" target="_blank"' : ""}>${inner}</a>`
   : `<span>${inner}</span>`;
 const tickerItems = news.filter((n) => !n.archived).slice(0, 10);
+// ---------- promo ----------
+const activePromos = promos.filter((p) => !p.ended && !p.upcoming);
+const promoFor = (r) => activePromos.filter((p) => p.reviews.includes(r.slug) || (!p.reviews.length && p.category === r.category));
+const promoForCat = (slug) => activePromos.filter((p) => p.category === slug || p.reviews.some((s) => reviews.find((r) => r.slug === s)?.category === slug));
+const promoStatus = (p) => p.ended ? `Berakhir ${fmtDate(p.end)}`
+  : p.upcoming ? `Mulai ${fmtDate(p.start)}`
+  : `Berlaku s.d. ${fmtDate(p.end)}${p.daysLeft <= 14 ? ` · <strong>sisa ${p.daysLeft === 0 ? "hari ini" : p.daysLeft + " hari"}</strong>` : ""}`;
+const promoCard = (p, { full = false } = {}) => {
+  const c = p.category ? cat(p.category) : null;
+  const prods = p.reviews.map((s) => reviews.find((r) => r.slug === s)).filter(Boolean);
+  return `<article class="promo-card${p.ended ? " is-ended" : ""}" id="promo-${esc(p.slug)}">
+  <div class="promo-card-top">${c ? `<span class="chip">${c.icon} ${esc(c.name)}</span>` : ""}<span class="promo-when">${promoStatus(p)}</span></div>
+  <h3>${esc(p.title)}</h3>
+  ${p.merchant ? `<p class="promo-merchant">📍 ${esc(p.merchant)}</p>` : ""}
+  ${p.summary ? `<p>${inline(p.summary)}</p>` : ""}
+  ${prods.length ? `<p class="promo-prods">Kartu/produk: ${prods.map((r) => `<a href="/review/${r.slug}/">${esc(r.product)}</a>`).join(", ")}</p>` : ""}
+  ${full && p.body.length ? `<details><summary>Cara & syarat</summary><div class="prose">${md(p.body, p.slug)}</div></details>` : ""}
+  <p class="promo-actions">${!full ? `<a class="btn btn-sm" href="/promo/#promo-${esc(p.slug)}">Lihat promo →</a>` : ""}${p.link ? `<a class="btn btn-sm btn-ghost" href="${esc(p.link)}" rel="noopener" target="_blank">${esc(p.linkLabel || "Detail resmi")} ↗</a>` : ""}</p>
+</article>`;
+};
+const promoSection = (list, title = "🎁 Promo berlaku") => list.length
+  ? `<section class="promos-inline"><h2>${title}</h2><div class="promo-grid">${list.map((p) => promoCard(p)).join("")}</div></section>` : "";
 const tickerHtml = tickerItems.length ? (() => {
   const items = tickerItems.map((n) => `<li>${newsLink(n, `<time datetime="${n.date}">${shortDate(n.date)}</time> ${esc(n.title)}`)}</li>`).join("");
   const dur = Math.max(30, Math.round(tickerItems.reduce((t, n) => t + n.title.length + 10, 0) * 0.16));
@@ -122,7 +144,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script
     </form>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Menu">☰</button>
   </div>
-  <nav id="nav" class="wrap nav"><a href="/review/"${path === "/review/" ? ' aria-current="page"' : ""}>⭐ Semua Review</a>${nav}<a href="/bandingkan/"${path.startsWith("/bandingkan") ? ' aria-current="page"' : ""}>⚖️ Bandingkan</a></nav>
+  <nav id="nav" class="wrap nav"><a href="/review/"${path === "/review/" ? ' aria-current="page"' : ""}>⭐ Semua Review</a>${nav}${activePromos.length ? `<a href="/promo/"${path.startsWith("/promo") ? ' aria-current="page"' : ""}>🎁 Promo</a>` : ""}<a href="/bandingkan/"${path.startsWith("/bandingkan") ? ' aria-current="page"' : ""}>⚖️ Bandingkan</a></nav>
 </header>
 ${tickerHtml}
 <main id="main">
@@ -141,7 +163,7 @@ ${body}
     </div>`).join("")}
     <div>
       <h3>Michael.asia</h3>
-      <a href="/bandingkan/">Bandingkan produk</a>${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}
+      <a href="/bandingkan/">Bandingkan produk</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}
     </div>
   </div>
   <div class="wrap fine">© ${YEAR} ${esc(site.name)}. Konten bersifat informasi, bukan nasihat keuangan.</div>
@@ -269,6 +291,10 @@ function homePage() {
   <h2 class="section-title">Kategori</h2>
   <div class="tiles">${catTiles}</div>
 </section>
+${activePromos.length ? `<section class="wrap section">
+  <div class="section-head"><h2 class="section-title">🎁 Promo berlaku</h2><a class="more" href="/promo/">Semua promo →</a></div>
+  <div class="promo-grid">${activePromos.slice(0, 3).map((p) => promoCard(p)).join("")}</div>
+</section>` : ""}
 <section class="wrap section">
   <div class="section-head"><h2 class="section-title">Review terbaru</h2><a class="more" href="/review/">Semua review (${reviews.length}) →</a></div>
   <div class="grid">${sortedReviews.slice(0, 6).map(card).join("")}</div>
@@ -315,6 +341,7 @@ function categoryPage(c) {
   </header>
   ${promoBox(c.slug)}
   ${contactBox(c.slug)}
+  ${promoSection(promoForCat(c.slug))}
   ${isFinance(c.slug) ? financeNote : ""}${isAffiliate(c.slug) ? affiliateNote : ""}
   ${table}
   <section class="section">
@@ -355,6 +382,7 @@ function reviewPage(r) {
       <div class="buy-row">${buyBtn(r)}${cmpBtn(r, "cmp-btn-lg")}</div>
     </div>
   </div>
+  ${promoSection(promoFor(r))}
   <div class="proscons">
     <div class="pros"><h2>👍 Kelebihan</h2><ul>${r.pros.map((p) => `<li>${esc(p)}</li>`).join("")}</ul></div>
     <div class="cons"><h2>👎 Kekurangan</h2><ul>${r.cons.map((p) => `<li>${esc(p)}</li>`).join("")}</ul></div>
@@ -457,6 +485,19 @@ for (const pg of pages) {
   await out(`${pg.slug}/index.html`, simplePage(`/${pg.slug}/`, esc(pg.title), md(pg.body, pg.slug)));
 }
 
+await out("promo/index.html", layout({
+  title: "Promo Berlaku",
+  description: `Promo kartu kredit, reksa dana, dan produk lain yang sedang berlaku, dikurasi oleh ${site.name}.`,
+  path: "/promo/",
+  body: `<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <span>Promo</span></nav>
+  <header class="page-head"><h1>🎁 Promo berlaku</h1><p class="lead">Promo yang sedang berjalan untuk produk yang kami review. Selalu cek syarat & ketentuan resmi sebelum memakai promo.</p></header>
+  ${activePromos.length ? `<div class="promo-grid">${activePromos.map((p) => promoCard(p, { full: true })).join("")}</div>` : `<p class="empty">Belum ada promo yang berlaku.</p>`}
+  ${promos.some((p) => p.upcoming) ? `<section class="section"><h2 class="section-title">⏳ Segera hadir</h2><div class="promo-grid">${promos.filter((p) => p.upcoming).map((p) => promoCard(p, { full: true })).join("")}</div></section>` : ""}
+  ${promos.some((p) => p.ended) ? `<section class="section"><h2 class="section-title">🗄️ Promo berakhir</h2><p class="muted">Promo yang sudah lewat masa berlakunya, sebagai arsip.</p><div class="promo-grid">${promos.filter((p) => p.ended).reverse().slice(0, 30).map((p) => promoCard(p, { full: true })).join("")}</div></section>` : ""}
+</div>`,
+}));
+
 const newsList = (list) => list.length ? `<ol class="news-list">${list.map((n) => {
   const c = n.category ? cat(n.category) : null;
   return `<li class="news-item${n.archived ? " is-archived" : ""}">
@@ -527,7 +568,7 @@ const index = [
 await out("search.json", JSON.stringify(index));
 
 // sitemap & robots
-const urls = ["/", "/review/", "/panduan/", "/bandingkan/", ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
+const urls = ["/", "/review/", "/panduan/", "/bandingkan/", ...(promos.length ? ["/promo/"] : []), ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
   ...categories.map((c) => `/kategori/${c.slug}/`),
   ...reviews.map((r) => `/review/${r.slug}/`),
   ...guides.map((g) => `/panduan/${g.slug}/`)];
@@ -604,6 +645,27 @@ const cmsConfig = {
         { name: "date", label: "Tanggal", widget: "datetime", format: "YYYY-MM-DD", time_format: false, default: "{{now}}" },
         { name: "summary", label: "Ringkasan", widget: "text" },
         { name: "body", label: "Isi", widget: "markdown" },
+      ],
+    },
+    {
+      name: "promos", label: "Promo", label_singular: "promo",
+      folder: "content/promos", extension: "json", format: "json", create: true, delete: true,
+      identifier_field: "title", slug: "{{fields.end}}-{{slug}}", summary: "s.d. {{end}} · {{title}}",
+      sortable_fields: ["end", "title"],
+      description: "Tampil di /promo/, di review produk terkait, dan di halaman kategorinya. Setelah tanggal berakhir, otomatis pindah ke “Promo berakhir”.",
+      fields: [
+        str("title", "Judul promo", { hint: "Misalnya “Bayar Rp1 untuk minuman Starbucks di bandara”." }),
+        str("merchant", "Merchant / tempat", opt),
+        { name: "category", label: "Kategori", widget: "select", options: catOptions, ...opt },
+        { name: "reviews", label: "Produk terkait", widget: "select", multiple: true, ...opt,
+          options: sortedReviews.map((r) => ({ label: `${cat(r.category)?.icon || ""} ${r.product}`, value: r.slug })),
+          hint: "Promo tampil di review produk yang dipilih. Jika kosong, tampil di semua review kategori di atas." },
+        { name: "start", label: "Mulai", widget: "datetime", format: "YYYY-MM-DD", time_format: false, ...opt, hint: "Opsional. Sebelum tanggal ini promo tampil sebagai “Segera hadir”." },
+        { name: "end", label: "Berakhir", widget: "datetime", format: "YYYY-MM-DD", time_format: false },
+        { name: "summary", label: "Ringkasan", widget: "text" },
+        { name: "body", label: "Cara & syarat", widget: "markdown", ...opt },
+        str("link", "Link syarat & ketentuan resmi", opt),
+        str("linkLabel", "Teks link", { ...opt, hint: "Misalnya “Syarat & ketentuan di BCA”." }),
       ],
     },
     {

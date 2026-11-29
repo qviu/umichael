@@ -353,3 +353,20 @@ body.has-tray { padding-bottom: 76px; }
 @media (max-width: 720px) { .news-item { grid-template-columns: 1fr; gap: 4px; } }
 .news-archive { margin-top: 24px; }
 .news-item.is-archived { opacity: .75; }
+
+/* ---------- promo ---------- */
+.promo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.promo-card { background: var(--surface); border: 1px solid var(--border); border-top: 4px solid var(--pink); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+.promo-card.is-ended { opacity: .7; border-top-color: var(--border); }
+.promo-card-top { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; }
+.promo-when { font-size: .85rem; color: var(--muted); }
+.promo-when strong { color: var(--pink); }
+.promo-card h3 { font-size: 1.1rem; line-height: 1.35; margin: 10px 0 6px; }
+.promo-card p { margin: 0 0 8px; }
+.promo-merchant, .promo-prods { font-size: .9rem; color: var(--muted); }
+.promo-card details { margin: 6px 0 10px; border-top: 1px dashed var(--border); padding-top: 8px; }
+.promo-card summary { cursor: pointer; font-weight: 600; color: var(--brand); }
+.promo-card .prose h2 { font-size: 1.05rem; margin: 14px 0 6px; }
+.promo-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto !important; padding-top: 6px; }
+.promos-inline { margin: 22px 0; }
+.promos-inline h2 { font: 600 1.25rem/1.3 var(--serif); margin: 0 0 12px; }

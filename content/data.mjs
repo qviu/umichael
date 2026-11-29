@@ -8,6 +8,7 @@
 //    content/guides/*.json     — satu file per panduan
 //    content/pages/*.json      — halaman statis (Tentang, Disclaimer, …)
 //    content/news/*.json       — berita terkini untuk news ticker & halaman /berita/
+//    content/promos/*.json     — promo yang sedang berlaku (halaman /promo/)
 //    content/links.json        — link pendek michaelasia.com
 //  File ini hanya membaca JSON tersebut; tidak perlu diedit.
 //
@@ -114,7 +115,8 @@ export const pages = folder("pages")
 
 // Berita terkini (news ticker). Kategori opsional; berita yang lewat tanggal "until" diarsipkan:
 // tidak tampil di ticker, tetapi tetap ada di bagian Arsip halaman /berita/.
-const today = new Date().toISOString().slice(0, 10);
+// Tanggal hari ini menurut WIB (deploy harian berjalan ±00.07 WIB)
+export const today = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Jakarta" });
 export const news = folder("news")
   .filter((n) => {
     if (!n.title || !/^\d{4}-\d{2}-\d{2}$/.test(String(n.date))) { warn(`${n.file}: judul/tanggal (YYYY-MM-DD) wajib diisi — dilewati.`); return false; }
@@ -126,3 +128,27 @@ export const news = folder("news")
     return { ...n, link: String(n.link || "").trim(), until, archived: !!until && until < today };
   })
   .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
+
+// Promo. Wajib: judul dan tanggal berakhir. Promo yang lewat tanggal berakhir pindah ke "Promo berakhir".
+const reviewSlugs = new Set(reviews.map((r) => r.slug));
+const isDate = (d) => /^\d{4}-\d{2}-\d{2}$/.test(String(d || ""));
+const dayDiff = (a, b) => Math.round((Date.parse(b + "T00:00:00Z") - Date.parse(a + "T00:00:00Z")) / 86400000);
+export const promos = folder("promos")
+  .filter((p) => {
+    if (!p.title || !isDate(p.end)) { warn(`${p.file}: judul dan tanggal berakhir (YYYY-MM-DD) wajib diisi — dilewati.`); return false; }
+    if (p.start && !isDate(p.start)) { warn(`${p.file}: tanggal mulai harus YYYY-MM-DD — diabaikan.`); p.start = ""; }
+    if (p.category && !catSlugs.has(p.category)) { warn(`${p.file}: kategori "${p.category}" tidak ada — diabaikan.`); p.category = ""; }
+    const missing = (p.reviews || []).filter((s) => s && !reviewSlugs.has(s));
+    if (missing.length) warn(`${p.file}: review ${missing.join(", ")} tidak ada — diabaikan.`);
+    return true;
+  })
+  .map((p) => {
+    const start = String(p.start || "").slice(0, 10), end = String(p.end).slice(0, 10);
+    return {
+      ...p, start, end,
+      reviews: (p.reviews || []).filter((s) => reviewSlugs.has(s)),
+      body: blocks(p.body), image: imgName(p.image) || undefined, link: String(p.link || "").trim(),
+      ended: end < today, upcoming: !!start && start > today, daysLeft: dayDiff(today, end),
+    };
+  })
+  .sort((a, b) => a.end.localeCompare(b.end) || a.title.localeCompare(b.title));
