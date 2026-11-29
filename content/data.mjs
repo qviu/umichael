@@ -129,7 +129,7 @@ export const news = folder("news")
   })
   .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
 
-// Promo & welcome bonus. Wajib: judul. Tanggal berakhir opsional (kosong = berlaku hingga diubah penerbit).
+// Promo & Welcome Bonus. Wajib: judul. Tanggal berakhir opsional (kosong = berlaku hingga diubah penerbit).
 // Yang lewat tanggal berakhir pindah ke "Promo berakhir".
 const reviewSlugs = new Set(reviews.map((r) => r.slug));
 const isDate = (d) => /^\d{4}-\d{2}-\d{2}$/.test(String(d || ""));
@@ -151,23 +151,30 @@ export const promos = folder("promos")
       reviews: (p.reviews || []).filter((s) => reviewSlugs.has(s)),
       body: blocks(p.body), image: imgName(p.image) || undefined, link: String(p.link || "").trim(),
       kind: p.kind === "welcome" ? "welcome" : "promo",
+      eligibility: ["ntb", "ntc"].includes(p.eligibility) ? p.eligibility : "",
       ended: !!end && end < today, upcoming: !!start && start > today, daysLeft: end ? dayDiff(today, end) : null,
     };
   })
   .sort((a, b) => (a.end || "9999").localeCompare(b.end || "9999") || a.title.localeCompare(b.title));
 
-// Kelebihan otomatis dari promo & welcome bonus yang sedang berlaku: muncul di review, perbandingan, dan
+// Kelebihan otomatis dari promo & Welcome Bonus yang sedang berlaku: muncul di review, perbandingan, dan
 // konten Instagram produk terkait, lalu hilang sendiri setelah promo berakhir (deploy harian).
 const longDate = (d) => new Date(d + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
 for (const r of reviews) {
   const live = promos.filter((p) => !p.ended && !p.upcoming && (p.reviews.includes(r.slug) || (!p.reviews.length && p.category === r.category)));
   r.promoPros = live.map((p) => p.kind === "welcome"
-    ? `Welcome bonus: ${p.title}${p.end ? ` (s.d. ${longDate(p.end)})` : ""}`
+    ? `Welcome Bonus${p.eligibility ? ` (${p.eligibility.toUpperCase()})` : ""}: ${p.title}${p.end ? ` (s.d. ${longDate(p.end)})` : ""}`
     : `Promo berlaku: ${p.title}${p.end ? ` (s.d. ${longDate(p.end)})` : ""}`);
   r.pros = [...r.pros, ...r.promoPros];
-  // Baris "Welcome bonus" di spesifikasi/perbandingan diisi otomatis dari promo jenis welcome bonus
+  // Baris "Welcome Bonus" di spesifikasi/perbandingan diisi otomatis dari promo jenis welcome bonus
   for (const k of Object.keys(r.specs)) if (k.toLowerCase() === "welcome bonus") delete r.specs[k];
   const wb = live.filter((p) => p.kind === "welcome");
-  if (wb.length) r.specs["Welcome bonus"] = wb.map((p) => p.title).join("; ");
-  else if (reviews.some((x) => x !== r && x.category === r.category)) r.specs["Welcome bonus"] = "Tidak ada saat ini";
+  if (wb.length) r.specs["Welcome Bonus"] = wb.map((p) => `${p.title}${p.eligibility ? ` (${p.eligibility.toUpperCase()})` : ""}`).join("; ");
+  else if (reviews.some((x) => x !== r && x.category === r.category)) r.specs["Welcome Bonus"] = "Tidak ada saat ini";
 }
+
+// Penjelasan kelayakan Welcome Bonus
+export const ELIGIBILITY = {
+  ntb: { short: "NTB", label: "NTB (New to Bank)", desc: "khusus yang belum pernah punya kartu kredit di bank penerbit sama sekali" },
+  ntc: { short: "NTC", label: "NTC (New to Card)", desc: "khusus yang belum pernah punya kartu kredit jenis ini" },
+};
