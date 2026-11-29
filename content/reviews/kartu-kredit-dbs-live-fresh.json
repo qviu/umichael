@@ -91,5 +91,25 @@
   ],
   "buyUrl": "",
   "buyLabel": "",
-  "sample": false
+  "sample": false,
+  "earn": {
+    "unit": "Cashback (Rp)",
+    "valueRp": 1,
+    "fee": 400000,
+    "milesPerUnit": 0,
+    "monthlyCap": 300000,
+    "note": "Cashback 5% untuk transaksi online, maksimal Rp300.000/bulan (sebagian sumber menyebut Rp500.000). Transaksi offline tidak mendapat cashback, dan wajib ada beberapa transaksi offline agar cashback cair.",
+    "rates": [
+      {
+        "from": "",
+        "online": 50000,
+        "umum": 0,
+        "ekosistem": 50000,
+        "jpkr": 0,
+        "sg": 0,
+        "hkcntw": 0,
+        "lain": 0
+      }
+    ]
+  }
 }

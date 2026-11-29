@@ -95,7 +95,8 @@
         "jpkr": 4000,
         "sg": 4000,
         "hkcntw": 2000,
-        "lain": 2000
+        "lain": 2000,
+        "online": 2000
       }
     ],
     "milesPerUnit": 0.005

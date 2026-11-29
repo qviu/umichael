@@ -68,7 +68,8 @@ const newsLink = (n, inner) => n.link
 const tickerItems = news.filter((n) => !n.archived).slice(0, 10);
 // ---------- kalkulator poin ----------
 const SPEND = [
-  ["umum", "Belanja umum di Indonesia", 5000000],
+  ["online", "Belanja online (e-commerce, aplikasi, langganan)", 2000000],
+  ["umum", "Belanja offline di Indonesia", 3000000],
   ["ekosistem", "Blibli, tiket.com, Ranch Market & Farmers Market", 1000000],
   ["jpkr", "Jepang & Korea Selatan", 0],
   ["sg", "Singapura", 0],
@@ -568,7 +569,7 @@ for (const pg of pages) {
 
 await out("kalkulator.json", JSON.stringify(earnCards.map((r) => ({
   slug: r.slug, name: r.product, unit: r.earn.unit, valueRp: r.earn.valueRp ?? null, fee: Number(r.earn.fee) || 0,
-  milesPerUnit: Number(r.earn.milesPerUnit) || 0,
+  milesPerUnit: Number(r.earn.milesPerUnit) || 0, monthlyCap: Number(r.earn.monthlyCap) || 0,
   note: r.earn.note || "", rates: r.earn.rates, sample: !!r.sample,
 }))));
 await out("kalkulator/index.html", layout({
@@ -824,6 +825,8 @@ const cmsConfig = {
             str("unit", "Satuan", { hint: "Misalnya “Reward BCA (Rp)”, “UnionPay Point”, “KrisFlyer miles”." }),
             { name: "valueRp", label: "Nilai 1 satuan dalam Rupiah", widget: "number", value_type: "float", ...opt, hint: "Kosongkan untuk miles (tidak dikonversi)." },
             { name: "fee", label: "Iuran tahunan mulai tahun ke-2 (Rp)", widget: "number", value_type: "int", ...opt },
+            { name: "monthlyCap", label: "Batas perolehan per bulan (satuan)", widget: "number", value_type: "int", ...opt,
+              hint: "Misalnya 300000 untuk cashback maksimal Rp300.000/bulan. Kosongkan jika tanpa batas." },
             { name: "milesPerUnit", label: "Konversi ke KrisFlyer miles per 1 satuan", widget: "number", value_type: "float", ...opt,
               hint: "Untuk mode “KrisFlyer miles” di kalkulator. Contoh: KrisFlyer card = 1; UnionPay = 0,1 (10 poin = 1 mile). Kosongkan jika tidak bisa." },
             { name: "note", label: "Catatan", widget: "text", ...opt },

@@ -94,7 +94,8 @@
         "jpkr": null,
         "sg": null,
         "hkcntw": null,
-        "lain": null
+        "lain": null,
+        "online": 3000
       }
     ],
     "milesPerUnit": 0.005

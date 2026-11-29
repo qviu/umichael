@@ -286,20 +286,33 @@ if (calcForm) {
       if (!mine.length) { planEl.innerHTML = ""; return; }
       const cats = keys.filter((k) => spend[k] > 0);
       if (!cats.length) { planEl.innerHTML = `<p class="muted">Isi perkiraan belanja di atas untuk melihat rekomendasi.</p>`; return; }
+      // batas bulanan per kartu (dalam nilai sesuai tujuan)
+      const capW = (c) => c.monthlyCap ? (goal() === "miles" ? c.monthlyCap * (c.milesPerUnit || 0) : c.monthlyCap * (c.valueRp || 0)) * 12 : Infinity;
+      const used = new Map();
       let total = 0;
-      const lines = cats.map((k) => {
-        const opts = mine.map((c) => ({ c, w: worth(c, rateNow(c.rates, today), k) })).filter((o) => o.w !== null);
-        if (!opts.length) return { k, none: true };
-        opts.sort((a, b) => b.w - a.w || a.c.fee - b.c.fee);
+      // kategori dengan nilai terbesar dialokasikan dulu agar batas terpakai optimal
+      const order = [...cats].sort((a, b) => spend[b] - spend[a]);
+      const byK = {};
+      for (const k of order) {
+        const opts = mine.map((c) => {
+          const w = worth(c, rateNow(c.rates, today), k);
+          if (w === null) return null;
+          const left = capW(c) - (used.get(c.slug) || 0);
+          return { c, w, year: Math.min((spend[k] * 12 / 1e6) * w, Math.max(0, left)) };
+        }).filter(Boolean);
+        if (!opts.length) { byK[k] = { k, none: true }; continue; }
+        opts.sort((a, b) => b.year - a.year || a.c.fee - b.c.fee);
         const best = opts[0];
-        const year = (spend[k] * 12 / 1e6) * best.w;
-        total += year;
-        return { k, best, year, tie: opts.length > 1 && opts[1].w === best.w ? opts[1] : null, zero: best.w === 0 };
-      });
+        used.set(best.c.slug, (used.get(best.c.slug) || 0) + best.year);
+        total += best.year;
+        byK[k] = { k, best, year: best.year, tie: opts.length > 1 && opts[1].year === best.year ? opts[1] : null, zero: best.year === 0,
+          capped: best.year < (spend[k] * 12 / 1e6) * best.w - 0.5 };
+      }
+      const lines = cats.map((k) => byK[k]);
       // pembanding: satu kartu saja
       const single = mine.map((c) => {
         const r = rateNow(c.rates, today);
-        return { c, t: cats.reduce((t, k) => { const w = worth(c, r, k); return t + (w === null ? 0 : (spend[k] * 12 / 1e6) * w); }, 0) };
+        return { c, t: Math.min(capW(c), cats.reduce((t, k) => { const w = worth(c, r, k); return t + (w === null ? 0 : (spend[k] * 12 / 1e6) * w); }, 0)) };
       }).sort((a, b) => b.t - a.t)[0];
       const gain = total - single.t;
       planEl.innerHTML = `<div class="plan-card">
@@ -308,7 +321,7 @@ if (calcForm) {
           ? `<li><span class="plan-cat">${escH(label[l.k])}</span><span class="plan-card-name muted">Tidak ada kartu Anda yang bisa dipakai</span></li>`
           : `<li><span class="plan-cat">${escH(label[l.k])}</span>
              <span class="plan-card-name"><a href="/review/${l.best.c.slug}/">${escH(l.best.c.name)}</a>${l.tie ? ` <small class="muted">(sama dengan ${escH(l.tie.c.name)})</small>` : ""}</span>
-             <span class="plan-val">${l.zero ? `<span class="muted">${goal() === "miles" ? "tidak menghasilkan miles" : "tanpa reward"}</span>` : `${fmtWorth(l.year)}/tahun`}</span></li>`).join("")}</ul>
+             <span class="plan-val">${l.zero ? `<span class="muted">${goal() === "miles" ? "tidak menghasilkan miles" : "tanpa reward"}</span>` : `${fmtWorth(l.year)}/tahun${l.capped ? " (kena batas)" : ""}`}</span></li>`).join("")}</ul>
         <p class="plan-total">Total estimasi: <strong>${fmtWorth(total)}</strong> per tahun</p>
         ${mine.length > 1 && gain > 0.5 ? `<p class="plan-gain">👍 Lebih banyak <strong>${fmtWorth(gain)}</strong> per tahun dibanding hanya memakai ${escH(single.c.name)} untuk semua belanja.</p>` : ""}
         ${mine.length > 1 && gain <= 0.5 ? `<p class="muted">Dengan pola belanja ini, cukup pakai <strong>${escH(single.c.name)}</strong> untuk semua kategori.</p>` : ""}
@@ -327,13 +340,14 @@ if (calcForm) {
         const cur = rateNow(c.rates, today);
         const next = c.rates.filter((x) => x.from && x.from > today).sort((a, b) => a.from.localeCompare(b.from))[0];
         const calc = (rate) => {
-          let units = 0; const skipped = [];
+          let monthly = 0; const skipped = [];
           for (const k of keys) {
             if (!spend[k]) continue;
             const v = rate[k];
-            if (v === null || v === undefined || v === "") skipped.push(k); else units += (spend[k] * 12 / 1e6) * Number(v);
+            if (v === null || v === undefined || v === "") skipped.push(k); else monthly += (spend[k] / 1e6) * Number(v);
           }
-          return { units, skipped };
+          const capped = c.monthlyCap && monthly > c.monthlyCap;
+          return { units: (capped ? c.monthlyCap : monthly) * 12, skipped, capped };
         };
         const now = calc(cur);
         const value = c.valueRp === null || c.valueRp === undefined ? null : now.units * c.valueRp;
@@ -343,6 +357,7 @@ if (calcForm) {
       const label = Object.fromEntries([...calcForm.querySelectorAll("label")].map((l) => [l.querySelector("input").name, l.querySelector("span").textContent]));
       tbody.innerHTML = rows.map(({ c, now, value, next }) => {
         const notes = [];
+        if (now.capped) notes.push(`Mencapai batas ${nf(c.monthlyCap)} ${escH(c.unit)}/bulan.`);
         if (now.skipped.length) notes.push(`Tidak dihitung: ${now.skipped.map((k) => label[k]).join(", ")}.`);
         if (next) notes.push(`Mulai ${new Date(next.from + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" })}: ±${nf(next.units)} ${escH(c.unit)}/tahun.`);
         if (c.note) notes.push(escH(c.note));
