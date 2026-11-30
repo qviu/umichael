@@ -127,7 +127,7 @@ const promoCard = (p, { full = false } = {}) => {
   <div class="promo-card-top"><span>${p.kind === "welcome" ? `<span class="chip chip-welcome">🎉 Welcome Bonus${p.eligibility ? ` · ${ELIGIBILITY[p.eligibility].short}` : ""}</span> ` : ""}${c ? `<span class="chip">${c.icon} ${esc(c.name)}</span>` : ""}</span><span class="promo-when">${promoStatus(p)}</span></div>
   <h3>${esc(p.title)}</h3>
   ${p.merchant ? `<p class="promo-merchant">📍 ${esc(p.merchant)}</p>` : ""}
-  ${p.kind === "welcome" ? `<p class="promo-elig">${p.eligibility ? `👤 <strong>${ELIGIBILITY[p.eligibility].label}</strong>: ${ELIGIBILITY[p.eligibility].desc}.` : "👤 Kelayakan (NTB/NTC) tidak disebutkan — cek syarat resmi."}${p.eligibilityNote ? `<br><small>${esc(p.eligibilityNote)}</small>` : ""}</p>` : ""}
+  ${p.kind === "welcome" ? `<p class="promo-elig">${p.eligibility ? `👤 <strong>${ELIGIBILITY[p.eligibility].label}</strong>: ${ELIGIBILITY[p.eligibility].desc}.` : "👤 Kelayakan tidak disebutkan — cek syarat resmi."}${p.eligibilityNote ? `<br><small>${esc(p.eligibilityNote)}</small>` : ""}</p>` : ""}
   ${p.summary ? `<p>${inline(p.summary)}</p>` : ""}
   ${prods.length ? `<p class="promo-prods">Kartu/produk: ${prods.map((r) => `<a href="/review/${r.slug}/">${esc(r.product)}</a>`).join(", ")}</p>` : ""}
   ${full && p.body.length ? `<details><summary>Cara & syarat</summary><div class="prose">${md(p.body, p.slug)}</div></details>` : ""}
@@ -885,7 +885,7 @@ const cmsConfig = {
           options: [{ label: "🎁 Promo", value: "promo" }, { label: "🎉 Welcome Bonus (pemohon kartu baru)", value: "welcome" }],
           hint: "Welcome Bonus otomatis mengisi baris “Welcome Bonus” di spesifikasi & tabel perbandingan produk terkait." },
         { name: "eligibility", label: "Kelayakan Welcome Bonus", widget: "select", ...opt,
-          options: [{ label: "NTB — belum punya hubungan apa pun dengan bank (tabungan, pinjaman, kartu kredit)", value: "ntb" }, { label: "NTC — belum pernah punya kartu kredit dari bank ini (boleh sudah punya tabungan)", value: "ntc" }],
+          options: [{ label: "NTB — belum punya hubungan apa pun dengan bank (tabungan, pinjaman, kartu kredit)", value: "ntb" }, { label: "NTC — belum pernah punya kartu kredit dari bank ini (boleh sudah punya tabungan)", value: "ntc" }, { label: "Pemohon pertama kartu ini — boleh sudah punya kartu kredit lain dari bank yang sama", value: "first" }],
           hint: "Hanya untuk jenis Welcome Bonus. Kosongkan jika tidak disebutkan penerbit." },
         str("eligibilityNote", "Catatan kelayakan", { ...opt, hint: "Misalnya “Hanya untuk pengajuan kartu utama — tidak berlaku untuk kartu tambahan …”." }),
         str("title", "Judul", { hint: "Singkat. Contoh promo: “Bayar Rp1 untuk minuman Starbucks di bandara”. Contoh Welcome Bonus: “Hingga 10.000 KrisFlyer miles”." }),

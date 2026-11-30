@@ -131,6 +131,13 @@ export const news = folder("news")
   })
   .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
 
+// Penjelasan kelayakan Welcome Bonus
+export const ELIGIBILITY = {
+  ntb: { short: "NTB", label: "NTB (New to Bank)", desc: "khusus yang belum punya hubungan apa pun dengan bank penerbit — tanpa tabungan, pinjaman, maupun kartu kredit. Yang sudah punya tabungan di bank tersebut lalu mengajukan kartu kredit pertama biasanya tidak termasuk NTB" },
+  ntc: { short: "NTC", label: "NTC (New to Card)", desc: "khusus yang belum pernah punya kartu kredit dari bank penerbit, meskipun sudah punya tabungan atau produk lain di bank tersebut" },
+  first: { short: "Pemohon pertama", label: "Pemohon pertama kartu ini", desc: "untuk pengajuan pertama jenis kartu ini sebagai kartu utama — tetap berlaku meskipun sudah punya kartu kredit lain dari bank yang sama, tetapi tidak berlaku untuk kartu tambahan, re-open, atau pengajuan kedua kartu yang sama" },
+};
+
 // Promo & Welcome Bonus. Wajib: judul. Tanggal berakhir opsional (kosong = berlaku hingga diubah penerbit).
 // Yang lewat tanggal berakhir pindah ke "Promo berakhir".
 const reviewSlugs = new Set(reviews.map((r) => r.slug));
@@ -153,7 +160,7 @@ export const promos = folder("promos")
       reviews: (p.reviews || []).filter((s) => reviewSlugs.has(s)),
       body: blocks(p.body), image: imgName(p.image) || undefined, link: String(p.link || "").trim(),
       kind: p.kind === "welcome" ? "welcome" : "promo",
-      eligibility: ["ntb", "ntc"].includes(p.eligibility) ? p.eligibility : "",
+      eligibility: Object.hasOwn(ELIGIBILITY, p.eligibility) ? p.eligibility : "",
       ended: !!end && end < today, upcoming: !!start && start > today, daysLeft: end ? dayDiff(today, end) : null,
     };
   })
@@ -165,18 +172,12 @@ const longDate = (d) => new Date(d + "T00:00:00").toLocaleDateString("id-ID", { 
 for (const r of reviews) {
   const live = promos.filter((p) => !p.ended && !p.upcoming && (p.reviews.includes(r.slug) || (!p.reviews.length && p.category === r.category)));
   r.promoPros = live.filter((p) => p.asPro !== false).map((p) => p.kind === "welcome"
-    ? `Welcome Bonus${p.eligibility ? ` (${p.eligibility.toUpperCase()})` : ""}: ${p.title}${p.end ? ` (s.d. ${longDate(p.end)})` : ""}`
+    ? `Welcome Bonus${p.eligibility ? ` (${ELIGIBILITY[p.eligibility].short})` : ""}: ${p.title}${p.end ? ` (s.d. ${longDate(p.end)})` : ""}`
     : `Promo berlaku: ${p.title}${p.end ? ` (s.d. ${longDate(p.end)})` : ""}`);
   r.pros = [...r.pros, ...r.promoPros];
   // Baris "Welcome Bonus" di spesifikasi/perbandingan diisi otomatis dari promo jenis welcome bonus
   for (const k of Object.keys(r.specs)) if (k.toLowerCase() === "welcome bonus") delete r.specs[k];
   const wb = live.filter((p) => p.kind === "welcome");
-  if (wb.length) r.specs["Welcome Bonus"] = wb.map((p) => `${p.title}${p.eligibility ? ` (${p.eligibility.toUpperCase()})` : ""}`).join("; ");
+  if (wb.length) r.specs["Welcome Bonus"] = wb.map((p) => `${p.title}${p.eligibility ? ` (${ELIGIBILITY[p.eligibility].short})` : ""}`).join("; ");
   else if (reviews.some((x) => x !== r && x.category === r.category)) r.specs["Welcome Bonus"] = "Tidak ada saat ini";
 }
-
-// Penjelasan kelayakan Welcome Bonus
-export const ELIGIBILITY = {
-  ntb: { short: "NTB", label: "NTB (New to Bank)", desc: "khusus yang belum punya hubungan apa pun dengan bank penerbit — tanpa tabungan, pinjaman, maupun kartu kredit. Yang sudah punya tabungan di bank tersebut lalu mengajukan kartu kredit pertama biasanya tidak termasuk NTB" },
-  ntc: { short: "NTC", label: "NTC (New to Card)", desc: "khusus yang belum pernah punya kartu kredit dari bank penerbit, meskipun sudah punya tabungan atau produk lain di bank tersebut" },
-};

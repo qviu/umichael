@@ -12,6 +12,6 @@
   "body": "- Bonus awal: **5.000 UnionPay Points** untuk setiap akumulasi pembelanjaan senilai **Rp5.000.000** dalam **3 bulan sejak kartu diterbitkan**\n- Hanya untuk pengajuan kartu **pertama kali** — tidak berlaku untuk kartu tambahan dan/atau re-open/pengajuan kedua\n- Selain bonus awal, BCA juga menyebut ada tambahan bonus reward setiap bulannya\n\nKetentuan dapat berubah — cek halaman resmi BCA sebelum mengajukan.",
   "link": "https://www.bca.co.id/unionpay",
   "linkLabel": "Ketentuan di BCA",
-  "eligibility": "ntc",
-  "eligibilityNote": "Hanya untuk pengajuan kartu BCA UnionPay pertama kali sebagai kartu utama — tidak berlaku untuk kartu tambahan atas nama anggota keluarga lain yang tagihannya menginduk ke kartu utama, maupun re-open/pengajuan kedua. Dapat digabungkan dengan Welcome Bonus cashback pengajuan online (NTC, untuk yang belum pernah punya kartu kredit BCA), yang berlaku hingga 31 Desember 2026."
+  "eligibility": "first",
+  "eligibilityNote": "Untuk pengajuan BCA UnionPay pertama kali sebagai kartu utama — boleh sudah punya kartu kredit BCA lain. Tidak berlaku untuk kartu tambahan atas nama anggota keluarga lain yang tagihannya menginduk ke kartu utama, maupun re-open/pengajuan kedua. Dapat digabungkan dengan Welcome Bonus cashback pengajuan online (NTC, untuk yang belum pernah punya kartu kredit BCA), yang berlaku hingga 31 Desember 2026."
 }
