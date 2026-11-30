@@ -59,6 +59,10 @@
     {
       "code": "beli-itel-power-80",
       "target": "https://s.blibli.com/GNtk/537ezfxx"
+    },
+    {
+      "code": "macbook-neo",
+      "target": "/review/laptop-macbook-neo/"
     }
   ]
 }
