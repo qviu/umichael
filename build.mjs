@@ -617,7 +617,10 @@ const feeAfterFirst = (r) => {
 const recData = recCards.map((r) => {
   const sp = r.specs, iuran = sp["Iuran tahunan"] || "";
   const lounge = sp["Lounge bandara"] || "";
-  const rates = r.earn?.rates?.length ? r.earn.rates[r.earn.rates.length - 1] : null;
+  // Rate yang berlaku hari ini (deploy harian → otomatis berganti saat periode baru mulai) + perubahan terdekat
+  const periods = [...(r.earn?.rates || [])].sort((a, b) => (a.from || "").localeCompare(b.from || ""));
+  const rates = periods.filter((x) => !x.from || x.from <= today).pop() || periods[0] || null;
+  const nextRate = periods.find((x) => x.from && x.from > today) || null;
   const issuer = (r.product.match(/\b(BCA|DBS|Maybank|Mandiri|BNI|BRI|CIMB|OCBC|UOB|HSBC|Citi|Permata|Danamon|Mega)\b/i) || [, /digibank/i.test(r.product) ? "DBS" : ""])[1];
   const welcome = promos.filter((p) => p.kind === "welcome" && !p.ended && !p.upcoming && p.reviews.includes(r.slug))
     .map((p) => ({ title: p.title, elig: p.eligibility ? ELIGIBILITY[p.eligibility].short : "", eligKey: p.eligibility || "", end: p.end }));
@@ -631,7 +634,7 @@ const recData = recCards.map((r) => {
     miles: /miles/i.test(r.earn?.unit || "") ? "native" : r.earn && Number(r.earn.milesPerUnit) > 0 ? "convert" : "",
     cashback: /cashback/i.test(r.earn?.unit || "") || /cashback/i.test(sp["Cashback"] || "") && !/poin|reward|point/i.test(sp["Cashback"] || ""),
     auto: /\bKKI\b/.test(r.product),
-    earn: r.earn ? { unit: r.earn.unit, valueRp: r.earn.valueRp ?? null, milesPerUnit: Number(r.earn.milesPerUnit) || 0, monthlyCap: Number(r.earn.monthlyCap) || 0, rates } : null,
+    earn: r.earn ? { unit: r.earn.unit, valueRp: r.earn.valueRp ?? null, milesPerUnit: Number(r.earn.milesPerUnit) || 0, monthlyCap: Number(r.earn.monthlyCap) || 0, rates, next: nextRate ? { from: nextRate.from, note: r.earn.note || "" } : null } : null,
     pros: r.pros, cons: r.cons,
     text: [r.title, r.summary, ...r.pros, ...Object.entries(sp).map(([k, v]) => `${k}: ${v}`)].join(" \n ").toLowerCase(),
     welcome,

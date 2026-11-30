@@ -107,6 +107,7 @@
     let eligible = true;
     if (q.income !== null && c.income !== null && c.income > q.income + 0.01) { eligible = false; warn.unshift(`Syarat penghasilan ${c.incomeText}`); }
     if (c.auto) warn.push("Didapat otomatis saat mengajukan kartu kredit BCA — tidak diajukan terpisah");
+    if (c.earn?.next) warn.push(`Perolehan ${c.earn.unit.replace(/\s*\(Rp\)/, "")} berubah mulai ${new Date(c.earn.next.from + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" })} — cek review`);
     // Estimasi reward bulanan
     let est = "";
     if (q.spend && c.earn?.rates) {
