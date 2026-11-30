@@ -499,3 +499,35 @@ body.has-tray { padding-bottom: 76px; }
 .update.is-latest::before { background: var(--pink); border-color: var(--pink); }
 .update h3 { font-size: 1.05rem; margin: 0 0 6px; }
 .update .badge-upd { font-size: .72rem; vertical-align: middle; }
+
+/* Rekomendasi kartu kredit */
+.rec-form { background: var(--surface); border: 1px solid var(--border); border-top: 4px solid var(--pink); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow); }
+.rec-form label { display: block; font-weight: 700; margin-bottom: 8px; }
+.rec-form textarea { width: 100%; box-sizing: border-box; font: inherit; padding: 12px 14px; border: 1px solid var(--border); border-radius: 12px; background: var(--bg); color: var(--text); resize: vertical; min-height: 110px; }
+.rec-form textarea:focus { outline: 2px solid var(--pink); outline-offset: 1px; }
+.rec-hint { margin: 12px 0 6px; font-size: .88rem; color: var(--muted); }
+.rec-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.rec-chip { font: 600 .86rem/1 var(--font); padding: 8px 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--bg); color: var(--text); cursor: pointer; }
+.rec-chip:hover { border-color: var(--pink); color: var(--pink); }
+#rec-out { scroll-margin-top: 90px; margin: 24px 0; }
+.rec-understood { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 16px; }
+.rec-understood > span:first-child { font-weight: 700; margin-right: 4px; }
+.rec-tag { font-size: .8rem; padding: 4px 10px; border-radius: 999px; background: var(--surface-2); }
+.rec-list { display: grid; gap: 16px; }
+.rec-card { display: grid; grid-template-columns: 180px 1fr; gap: 18px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow); }
+.rec-card.is-best { border: 2px solid var(--pink); }
+.rec-img img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 10px; display: block; }
+.rec-rank { font-size: .8rem; font-weight: 700; color: var(--pink); margin: 0 0 4px; text-transform: uppercase; letter-spacing: .04em; }
+.rec-card h3 { margin: 0 0 4px; font-size: 1.15rem; }
+.rec-card h3 a { color: inherit; text-decoration: none; }
+.rec-price { margin: 0 0 8px; font-size: .9rem; color: var(--muted); }
+.rec-why, .rec-warn { margin: 8px 0; padding-left: 0; list-style: none; }
+.rec-why li::before { content: "✓ "; color: var(--forest, #264d38); font-weight: 800; }
+.rec-warn li { color: #b45309; font-size: .9rem; } .rec-warn li::before { content: "⚠ "; }
+.rec-est, .rec-wb { font-size: .9rem; margin: 6px 0; }
+.rec-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.rec-more { margin-top: 14px; } .rec-more summary { cursor: pointer; font-weight: 600; }
+.rec-empty { background: var(--surface); border: 1px dashed var(--border); border-radius: var(--radius); padding: 16px; }
+@media (max-width: 640px) { .rec-card { grid-template-columns: 1fr; } .rec-img img { aspect-ratio: 16 / 9; } }
+.rec-cta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin: 18px 0; padding: 14px 18px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--pink); }
+.rec-cta p { margin: 0; }

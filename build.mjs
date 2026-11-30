@@ -216,7 +216,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script
     </form>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Menu">☰</button>
   </div>
-  <nav id="nav" class="wrap nav"><a href="/review/"${path === "/review/" ? ' aria-current="page"' : ""}>⭐ Semua Review</a>${nav}${activePromos.length ? `<a href="/promo/"${path.startsWith("/promo") ? ' aria-current="page"' : ""}>🎁 Promo</a>` : ""}<a href="/bandingkan/"${path.startsWith("/bandingkan") ? ' aria-current="page"' : ""}>⚖️ Bandingkan</a>${earnCards.length ? `<a href="/kalkulator/"${path.startsWith("/kalkulator") ? ' aria-current="page"' : ""}>🧮 Kalkulator</a>` : ""}</nav>
+  <nav id="nav" class="wrap nav"><a href="/review/"${path === "/review/" ? ' aria-current="page"' : ""}>⭐ Semua Review</a>${nav}${activePromos.length ? `<a href="/promo/"${path.startsWith("/promo") ? ' aria-current="page"' : ""}>🎁 Promo</a>` : ""}<a href="/bandingkan/"${path.startsWith("/bandingkan") ? ' aria-current="page"' : ""}>⚖️ Bandingkan</a>${earnCards.length ? `<a href="/kalkulator/"${path.startsWith("/kalkulator") ? ' aria-current="page"' : ""}>🧮 Kalkulator</a>` : ""}<a href="/rekomendasi/"${path.startsWith("/rekomendasi") ? ' aria-current="page"' : ""}>💡 Rekomendasi</a></nav>
 </header>
 ${tickerHtml}
 <main id="main">
@@ -237,7 +237,7 @@ ${body}
     </div>`).join("")}
     <div>
       <h3>Michael.asia</h3>
-      <a href="/bandingkan/">Bandingkan produk</a><a href="/kalkulator/">Kalkulator poin</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}<a href="/rss/">RSS review</a>${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}${site.threads ? `<a href="${esc(site.threads)}" rel="noopener me" target="_blank">Threads ${esc(threadsHandle)}</a>` : ""}
+      <a href="/bandingkan/">Bandingkan produk</a><a href="/kalkulator/">Kalkulator poin</a><a href="/rekomendasi/">Rekomendasi kartu</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}<a href="/rss/">RSS review</a>${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}${site.threads ? `<a href="${esc(site.threads)}" rel="noopener me" target="_blank">Threads ${esc(threadsHandle)}</a>` : ""}
     </div>
   </div>
   <div class="wrap fine">© ${YEAR} ${esc(site.name)}. Konten bersifat informasi, bukan nasihat keuangan.${counterUrl ? `<span class="site-total" data-views-total hidden> · 👁 <span></span> kunjungan</span>` : ""}</div>
@@ -308,7 +308,7 @@ const contactBox = (slug, review = null) => {
       ? `Halo ${k.name}, saya membaca review ${product} di ${site.name}. Saya ingin bertanya tentang pengajuan ${rank(k) === 0 ? product : what}.`
       : `Halo ${k.name}, saya dari ${site.name}. Saya ingin bertanya tentang pengajuan ${what}.`;
   };
-  return `<section class="contacts">
+  return `<section class="contacts" id="kontak">
   <h2>${esc(c.contactsTitle || "Hubungi marketing")}</h2>
   <div class="contact-grid">${sorted.map((k) => `
     <div class="contact">
@@ -422,6 +422,7 @@ function categoryPage(c) {
     <h1>${c.icon} ${c.name}</h1>
     <p class="lead">${esc(c.intro)}</p>
   </header>
+  ${c.slug === "kartu-kredit" ? `<div class="rec-cta"><p>💡 <strong>Bingung pilih kartu?</strong> Ketik kebutuhan Anda, kami carikan yang paling cocok.</p><a class="btn btn-sm" href="/rekomendasi/">Cari rekomendasi →</a></div>` : ""}
   ${promoBox(c.slug)}
   ${contactBox(c.slug)}
   ${promoSection(promoForCat(c.slug))}
@@ -594,6 +595,70 @@ await out("kalkulator.json", JSON.stringify(earnCards.map((r) => ({
   minTx: { online: Number(r.earn.minTx?.online) || 0, offline: Number(r.earn.minTx?.offline) || 0 },
   note: r.earn.note || "", rates: r.earn.rates, sample: !!r.sample,
 }))));
+// ---------- Rekomendasi kartu kredit dari ketikan pembaca ----------
+// Data diambil otomatis dari review kartu kredit (spesifikasi, kelebihan, kalkulator, promo).
+const recCards = sortedReviews.filter((r) => r.category === "kartu-kredit" && !r.sample);
+const jutaOf = (t) => {
+  t = String(t || "");
+  const mb = t.match(/Rp\s?(\d+(?:[.,]\d+)?)\s*(?:juta|jt)\s*\/?\s*(?:per\s*)?(?:bulan|bln)/i);
+  if (mb) return parseFloat(mb[1].replace(",", "."));
+  const my = t.match(/Rp\s?(\d+(?:[.,]\d+)?)\s*(?:juta|jt)\s*\/?\s*(?:per\s*)?(?:tahun|thn)/i);
+  if (my) return parseFloat(my[1].replace(",", ".")) / 12;
+  const m = t.match(/Rp\s?(\d+(?:[.,]\d+)?)\s*(?:juta|jt)/i);
+  return m ? parseFloat(m[1].replace(",", ".")) : null;
+};
+const feeAfterFirst = (r) => {
+  const t = r.specs["Iuran tahunan"] || r.price || "";
+  if (/gratis selamanya|bebas iuran selamanya/i.test(t)) return 0;
+  if (r.earn && Number(r.earn.fee) >= 0 && r.earn.fee !== undefined) return Number(r.earn.fee);
+  const m = t.match(/lalu\s+Rp\s?([\d.]+)/i);
+  return m ? Number(m[1].replace(/\./g, "")) : null;
+};
+const recData = recCards.map((r) => {
+  const sp = r.specs, iuran = sp["Iuran tahunan"] || "";
+  const lounge = sp["Lounge bandara"] || "";
+  const rates = r.earn?.rates?.length ? r.earn.rates[r.earn.rates.length - 1] : null;
+  const issuer = (r.product.match(/\b(BCA|DBS|Maybank|Mandiri|BNI|BRI|CIMB|OCBC|UOB|HSBC|Citi|Permata|Danamon|Mega)\b/i) || [, /digibank/i.test(r.product) ? "DBS" : ""])[1];
+  const welcome = promos.filter((p) => p.kind === "welcome" && !p.ended && !p.upcoming && p.reviews.includes(r.slug))
+    .map((p) => ({ title: p.title, elig: p.eligibility ? ELIGIBILITY[p.eligibility].short : "", eligKey: p.eligibility || "", end: p.end }));
+  return {
+    slug: r.slug, name: r.product, url: `/review/${r.slug}/`, img: imgSrc(r.image, r.slug) || "", price: r.price,
+    issuer: issuer ? issuer.toUpperCase() : "", network: sp["Jaringan"] || "",
+    income: jutaOf(sp["Minimal penghasilan"]), incomeText: sp["Minimal penghasilan"] || "",
+    fee: feeAfterFirst(r), feeText: iuran, freeFirst: /GRATIS SATU TAHUN PERTAMA/i.test(iuran + r.price),
+    feeWaiver: /bebas iuran[^.;]*transaksi/i.test(iuran) ? iuran : "",
+    lounge: !!lounge && !/^(—|-|tidak)/i.test(lounge.trim()), loungeText: lounge,
+    miles: /miles/i.test(r.earn?.unit || "") ? "native" : r.earn && Number(r.earn.milesPerUnit) > 0 ? "convert" : "",
+    cashback: /cashback/i.test(r.earn?.unit || "") || /cashback/i.test(sp["Cashback"] || "") && !/poin|reward|point/i.test(sp["Cashback"] || ""),
+    auto: /\bKKI\b/.test(r.product),
+    earn: r.earn ? { unit: r.earn.unit, valueRp: r.earn.valueRp ?? null, milesPerUnit: Number(r.earn.milesPerUnit) || 0, monthlyCap: Number(r.earn.monthlyCap) || 0, rates } : null,
+    pros: r.pros, cons: r.cons,
+    text: [r.title, r.summary, ...r.pros, ...Object.entries(sp).map(([k, v]) => `${k}: ${v}`)].join(" \n ").toLowerCase(),
+    welcome,
+    contact: (cat("kartu-kredit").contacts || []).some((k) => k.company && issuer && k.company.toLowerCase() === issuer.toLowerCase()),
+  };
+});
+await out("rekomendasi.json", JSON.stringify(recData));
+if (recData.length) await out("rekomendasi/index.html", layout({
+  title: "Rekomendasi Kartu Kredit Sesuai Kebutuhan",
+  description: "Ketik kebiasaan belanja, penghasilan, dan keinginan Anda — kami carikan kartu kredit yang paling cocok dari review di situs ini.",
+  path: "/rekomendasi/",
+  body: `<article class="wrap article rec-page">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <a href="/kategori/kartu-kredit/">Kartu Kredit</a> › <span>Rekomendasi</span></nav>
+  <header class="article-head"><h1>💡 Kartu kredit apa yang cocok untuk saya?</h1>
+    <p class="lead">Ceritakan kebiasaan belanja, penghasilan, dan keinginan Anda dengan bahasa sehari-hari. Kami cocokkan dengan ${recData.length} kartu kredit yang sudah kami review.</p></header>
+  <form id="rec-form" class="rec-form" autocomplete="off">
+    <label for="rec-text">Ketik kebutuhan Anda</label>
+    <textarea id="rec-text" rows="4" placeholder="Contoh: gaji 8 juta, sering belanja online dan tahun depan mau liburan ke Jepang. Belum punya kartu kredit BCA, maunya tanpa iuran tahunan."></textarea>
+    <p class="rec-hint">Tambahkan cepat:</p>
+    <div class="rec-chips">${[["🛒 Belanja online", "sering belanja online"], ["🇯🇵 Ke Jepang/Korea", "liburan ke Jepang"], ["🇸🇬 Ke Singapura", "sering ke Singapura"], ["✈️ Kumpulkan miles", "ingin kumpulkan miles"], ["🛋️ Lounge bandara", "butuh akses lounge bandara"], ["💸 Cashback", "suka cashback"], ["🆓 Tanpa iuran", "maunya tanpa iuran tahunan"], ["🔰 Kartu pertama", "ini kartu kredit pertama saya"], ["🛍️ Blibli & tiket.com", "sering belanja di Blibli dan pesan tiket.com"], ["🍽️ Restoran & hotel", "sering makan di restoran dan menginap di hotel"], ["⚽ Fans MU", "fans Manchester United"], ["📱 QRIS", "ingin bayar pakai QRIS"]].map(([l, t]) => `<button type="button" class="rec-chip" data-add="${esc(t)}">${l}</button>`).join("")}</div>
+    <button type="submit" class="btn">Cari kartu yang cocok</button>
+  </form>
+  <div id="rec-out" aria-live="polite"></div>
+  <aside class="note"><strong>Catatan:</strong> rekomendasi dibuat otomatis dari kata kunci ketikan Anda dan data review di ${esc(site.name)} — bersifat edukasi, bukan rekomendasi keuangan. Ketikan Anda tidak dikirim ke mana pun; semua diproses di browser Anda. Persetujuan dan limit kartu sepenuhnya keputusan bank — selalu cek syarat resmi penerbit.</aside>
+</article>
+<script src="/assets/rekomendasi.js?v=${BUILD}" defer></script>`,
+}));
 await out("kalkulator/index.html", layout({
   title: "Kalkulator Estimasi Poin Kartu Kredit",
   description: "Hitung perkiraan poin, Reward, dan miles per tahun dari kartu kredit berdasarkan pola belanja Anda.",
@@ -602,6 +667,7 @@ await out("kalkulator/index.html", layout({
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <span>Kalkulator poin</span></nav>
   <header class="page-head"><h1>🧮 Kalkulator estimasi poin</h1>
     <p class="lead">Isi perkiraan belanja per bulan, lalu bandingkan perolehan poin, Reward, atau miles per tahun dari setiap kartu kredit.</p></header>
+  <div class="rec-cta"><p>💡 Lebih suka bercerita? <strong>Ketik kebutuhan Anda</strong> dan dapatkan rekomendasi kartu.</p><a class="btn btn-sm" href="/rekomendasi/">Cari rekomendasi →</a></div>
   <form id="calc-form" class="calc-form" autocomplete="off">
     ${SPEND.map(([k, label, def]) => `<label class="calc-field"><span>${esc(label)}</span>
       <span class="calc-input"><em>Rp</em><input inputmode="numeric" name="${k}" data-default="${def}" value="${def ? def.toLocaleString("id-ID") : ""}" placeholder="0"></span><small>per bulan</small></label>`).join("")}
@@ -719,7 +785,7 @@ const index = [
 await out("search.json", JSON.stringify(index));
 
 // sitemap & robots
-const urls = ["/", "/review/", "/rss/", "/panduan/", "/bandingkan/", "/kalkulator/", ...(promos.length ? ["/promo/"] : []), ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
+const urls = ["/", "/review/", "/rss/", "/panduan/", "/bandingkan/", "/kalkulator/", "/rekomendasi/", ...(promos.length ? ["/promo/"] : []), ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
   ...categories.map((c) => `/kategori/${c.slug}/`),
   ...reviews.map((r) => `/review/${r.slug}/`),
   ...guides.map((g) => `/panduan/${g.slug}/`)];
