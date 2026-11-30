@@ -7,7 +7,15 @@
       "group": "Keuangan",
       "intro": "Bandingkan iuran tahunan, bunga, cashback, dan poin reward sebelum memilih kartu kredit.",
       "contactsTitle": "Ingin mengajukan kartu kredit? Hubungi marketing",
-      "contacts": [],
+      "contacts": [
+        {
+          "name": "Dita",
+          "company": "DBS",
+          "area": "",
+          "whatsapp": "+6282112428658",
+          "note": "Marketing kartu kredit DBS"
+        }
+      ],
       "affiliate": true
     },
     {
