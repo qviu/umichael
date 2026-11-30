@@ -460,3 +460,13 @@ if (window.MA_COUNTER) {
   addEventListener("load", queue);
   update();
 })();
+
+// Garis pink atas footer: kembali ke atas dengan halus
+document.addEventListener("click", (e) => {
+  const a = e.target.closest(".to-top");
+  if (!a) return;
+  e.preventDefault();
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+  document.querySelector(".logo")?.focus({ preventScroll: true });
+});

@@ -190,7 +190,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : ""}
 <link rel="stylesheet" href="/assets/style.css?v=${BUILD}">
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ""}
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#main">Lewati ke konten</a>
 <header class="site-header">
   <div class="wrap header-row">
@@ -208,6 +208,7 @@ ${body}
 </main>
 <div id="cmp-tray" class="cmp-tray" hidden></div>
 <footer class="site-footer">
+  <a class="to-top" href="#top" aria-label="Kembali ke atas" title="Kembali ke atas"><span aria-hidden="true">↑</span></a>
   <div class="wrap footer-grid">
     <div>
       <a class="logo" href="/">michael<span class="tld">asia</span></a>
