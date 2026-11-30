@@ -80,7 +80,7 @@ const valid = (x, required) => {
   return true;
 };
 
-export const reviews = folder("reviews")
+const allReviews = folder("reviews")
   .filter((r) => valid(r, ["title", "product", "category", "date"]))
   .map((r) => ({
     ...r,
@@ -98,6 +98,8 @@ export const reviews = folder("reviews")
     checked: r.checked || undefined,
     sample: !!r.sample,
   }));
+// Review contoh otomatis disembunyikan begitu kategorinya sudah punya review asli
+export const reviews = allReviews.filter((r) => !r.sample || !allReviews.some((x) => !x.sample && x.category === r.category));
 
 export const guides = folder("guides")
   .filter((g) => valid(g, ["title", "category", "date"]))
