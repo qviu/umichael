@@ -74,7 +74,7 @@ h2 { font: 400 92px/1.05 "Lilita One"; color: #ddd65c; margin-top: 22px; }
 .score .big { font: 400 92px/1 "Lilita One"; color: #ddd65c; } .score .big small { font-size: 40px; color: rgb(243 241 230 / .7); }
 .stars { font-size: 46px; letter-spacing: 6px; position: relative; color: rgb(255 255 255 / .2); }
 .stars span { position: absolute; left: 0; top: 0; overflow: hidden; white-space: nowrap; color: #f5c518; }
-.price { font: 700 34px/1.2 Inter; color: #f3f1e6; background: rgb(0 0 0 / .22); padding: 14px 22px; border-radius: 16px; }
+.price { font: 700 34px/1.2 Inter; color: #f3f1e6; background: rgb(0 0 0 / .22); padding: 14px 22px; border-radius: 16px; display: inline-block; max-width: 100%; }
 .list { list-style: none; padding: 0; margin-top: 56px; display: flex; flex-direction: column; gap: 26px; }
 .list li { display: flex; gap: 26px; align-items: flex-start; font: 500 38px/1.3 Inter; background: rgb(255 255 255 / .07);
   border: 2px solid rgb(255 255 255 / .1); border-radius: 28px; padding: 28px 32px; }
