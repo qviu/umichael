@@ -3,25 +3,58 @@
   "product": "MacBook Neo",
   "category": "laptop",
   "date": "2026-11-30",
-  "price": "Mulai Rp10.749.000",
+  "price": "Mulai Rp13.499.000",
   "image": "",
   "imageCaption": "",
   "summary": "MacBook paling terjangkau dari Apple, memakai chip A18 Pro milik iPhone 16 Pro. Baterai awet dan cukup kencang untuk kerja harian, tapi RAM hanya 8 GB, port terbatas, dan beberapa fitur MacBook Air dipangkas.",
   "specs": [
-    { "label": "Layar", "value": "13\" Liquid Retina 2408×1506 (tanpa True Tone & P3)" },
-    { "label": "Prosesor", "value": "Apple A18 Pro" },
-    { "label": "RAM / SSD", "value": "8 GB / 256 GB atau 512 GB" },
-    { "label": "Baterai", "value": "36,5 Wh, klaim hingga 16 jam streaming video / 11 jam browsing" },
-    { "label": "Bobot", "value": "± 1,23 kg" },
-    { "label": "Port", "value": "2× USB-C (1 port USB 3 10 Gb/s + DisplayPort, 1 port USB 2), jack audio 3,5 mm" },
-    { "label": "Layar eksternal", "value": "1 monitor, hingga 4K 60 Hz" },
-    { "label": "Konektivitas", "value": "Wi-Fi 6E, Bluetooth 6" },
-    { "label": "Kamera", "value": "FaceTime HD 1080p" },
-    { "label": "Touch ID", "value": "Hanya varian 512 GB" },
-    { "label": "Harga resmi", "value": "8/256 GB Rp10.749.000 · 8/512 GB Rp12.999.000" }
+    {
+      "label": "Layar",
+      "value": "13\" Liquid Retina 2408×1506 (tanpa True Tone & P3)"
+    },
+    {
+      "label": "Prosesor",
+      "value": "Apple A18 Pro"
+    },
+    {
+      "label": "RAM / SSD",
+      "value": "8 GB / 256 GB atau 512 GB"
+    },
+    {
+      "label": "Baterai",
+      "value": "36,5 Wh, klaim hingga 16 jam streaming video / 11 jam browsing"
+    },
+    {
+      "label": "Bobot",
+      "value": "± 1,23 kg"
+    },
+    {
+      "label": "Port",
+      "value": "2× USB-C (1 port USB 3 10 Gb/s + DisplayPort, 1 port USB 2), jack audio 3,5 mm"
+    },
+    {
+      "label": "Layar eksternal",
+      "value": "1 monitor, hingga 4K 60 Hz"
+    },
+    {
+      "label": "Konektivitas",
+      "value": "Wi-Fi 6E, Bluetooth 6"
+    },
+    {
+      "label": "Kamera",
+      "value": "FaceTime HD 1080p"
+    },
+    {
+      "label": "Touch ID",
+      "value": "Hanya varian 512 GB"
+    },
+    {
+      "label": "Harga resmi",
+      "value": "8/256 GB Rp13.499.000 · 8/512 GB Rp15.749.000 (naik sejak Juli 2026)"
+    }
   ],
   "pros": [
-    "MacBook baru termurah: mulai Rp10.749.000, sekitar separuh harga MacBook Air",
+    "MacBook baru termurah dari Apple, mulai Rp13.499.000",
     "Chip A18 Pro cukup kencang untuk kerja kantor, kuliah, browsing, dan edit ringan",
     "Baterai awet: klaim 16 jam streaming, uji independen sekitar 10–13,5 jam",
     "Ringan (± 1,23 kg) dengan desain tipis khas MacBook",
@@ -34,21 +67,52 @@
     "Tanpa Thunderbolt dan hanya mendukung 1 monitor eksternal",
     "Layar tanpa True Tone dan warna P3, kurang ideal untuk pekerjaan warna",
     "Touch ID hanya ada di varian 512 GB",
-    "Penyimpanan 256 GB cepat penuh, sedangkan upgrade ke 512 GB menambah Rp2,25 juta"
+    "Penyimpanan 256 GB cepat penuh, sedangkan upgrade ke 512 GB menambah Rp2,25 juta",
+    "Harga naik Rp2.750.000 sejak Juli 2026, sehingga tidak semurah saat peluncuran"
   ],
-  "body": "## Sekilas MacBook Neo\n\n**MacBook Neo** adalah laptop termurah Apple saat ini. Dirilis global pada Maret 2026 dengan harga mulai US$599, laptop ini resmi dijual di Indonesia sejak **Mei 2026** dengan harga mulai **Rp10.749.000**.\n\nKunci harganya ada di chip: Apple memakai **A18 Pro**, chip yang sama dengan iPhone 16 Pro dan iPhone 16 Pro Max, bukan chip seri M seperti MacBook Air dan MacBook Pro.\n\n## Pilihan varian\n\n- **8 GB / 256 GB: Rp10.749.000**\n- **8 GB / 512 GB: Rp12.999.000** (sudah dengan Touch ID)\n\nSemua varian memakai RAM 8 GB. Di beberapa reseller resmi, sering ada harga promo atau cicilan 0%, jadi bandingkan dulu sebelum membeli.\n\n## Performa\n\nA18 Pro terbukti cukup bertenaga untuk kebutuhan harian: mengetik dokumen, spreadsheet, browsing dengan banyak tab, rapat video, hingga edit foto dan video ringan. Para pengulas umumnya terkejut dengan kelincahannya untuk laptop di harga ini.\n\nBatasannya ada di **RAM 8 GB** yang tidak bisa ditambah. Untuk pekerjaan berat seperti edit video panjang, pemrograman dengan banyak aplikasi sekaligus, atau mesin virtual, MacBook Air dengan chip M dan RAM lebih besar tetap pilihan yang lebih aman.\n\n## Baterai\n\nApple mengklaim baterai **36,5 Wh** MacBook Neo tahan hingga **16 jam streaming video** atau **11 jam browsing nirkabel**. Uji independen menunjukkan hasil sekitar **10 hingga 13,5 jam**, tergantung tingkat kecerahan dan jenis pemakaian. Artinya, seharian kerja atau kuliah tanpa membawa charger sangat realistis.\n\n## Layar\n\nLayarnya **13 inci Liquid Retina** dengan resolusi 2408×1506, tajam untuk ukurannya. Namun untuk menekan harga, Apple memangkas **True Tone** dan dukungan warna **P3**. Untuk pemakaian umum, ini tidak terlalu terasa. Tapi bagi desainer atau fotografer yang butuh akurasi warna, ini kekurangan yang perlu diperhitungkan.\n\n## Port dan layar eksternal\n\nMacBook Neo hanya punya **dua port USB-C** dan jack audio 3,5 mm, tanpa Thunderbolt dan tanpa MagSafe. Kedua port itu juga tidak sama: satu mendukung **USB 3 (10 Gb/s)** dan keluaran layar, sementara yang lain hanya **berkecepatan USB 2**. Pastikan menyambungkan SSD eksternal atau monitor ke port yang tepat.\n\nLaptop ini bisa menyambung ke **satu monitor eksternal hingga 4K 60 Hz** sambil layar bawaan tetap menyala. Lebih dari satu monitor eksternal tidak didukung.\n\n## Fitur lain\n\n- **Wi-Fi 6E** dan **Bluetooth 6**.\n- Kamera **FaceTime HD 1080p** untuk rapat video.\n- **Touch ID** hanya tersedia di varian 512 GB. Di varian 256 GB, login memakai kata sandi.\n\n## Untuk siapa laptop ini?\n\nMacBook Neo cocok untuk:\n\n- **Pelajar dan mahasiswa** yang butuh laptop awet baterai untuk tugas dan kuliah.\n- **Pekerja kantoran** dengan kebutuhan dokumen, email, dan rapat video.\n- Pengguna iPhone yang ingin masuk ke ekosistem Mac dengan biaya paling rendah.\n\nKurang cocok untuk pekerjaan kreatif berat, kebutuhan banyak port, atau pengguna yang membutuhkan lebih dari satu monitor eksternal.\n\nHarga di atas adalah harga resmi per November 2026. Cek harga dan promo terbaru di reseller resmi Apple sebelum membeli.",
+  "body": "## Sekilas MacBook Neo\n\n**MacBook Neo** adalah laptop termurah Apple saat ini. Dirilis global pada Maret 2026 dengan harga mulai US$599, laptop ini resmi dijual di Indonesia sejak **Mei 2026** dengan harga awal **Rp10.749.000**.\n\nNamun pada **Juli 2026**, Apple menaikkan harga hampir semua Mac secara global karena melonjaknya harga komponen memori dan penyimpanan. Di Amerika Serikat, MacBook Neo naik US$100 menjadi US$699. Di Indonesia, harga resminya kini mulai **Rp13.499.000**, naik Rp2.750.000 dari harga peluncuran.\n\nKunci harganya ada di chip: Apple memakai **A18 Pro**, chip yang sama dengan iPhone 16 Pro dan iPhone 16 Pro Max, bukan chip seri M seperti MacBook Air dan MacBook Pro.\n\n## Pilihan varian\n\n- **8 GB / 256 GB: Rp13.499.000** (saat peluncuran Rp10.749.000)\n- **8 GB / 512 GB: Rp15.749.000** (saat peluncuran Rp12.999.000), sudah dengan Touch ID\n\nSemua varian memakai RAM 8 GB. Harga di reseller resmi bisa sedikit berbeda (misalnya iBox sempat mencantumkan Rp13.249.000 untuk varian 256 GB), dan sering ada promo atau cicilan 0%, jadi bandingkan dulu sebelum membeli.\n\n## Performa\n\nA18 Pro terbukti cukup bertenaga untuk kebutuhan harian: mengetik dokumen, spreadsheet, browsing dengan banyak tab, rapat video, hingga edit foto dan video ringan. Para pengulas umumnya terkejut dengan kelincahannya untuk laptop di harga ini.\n\nBatasannya ada di **RAM 8 GB** yang tidak bisa ditambah. Untuk pekerjaan berat seperti edit video panjang, pemrograman dengan banyak aplikasi sekaligus, atau mesin virtual, MacBook Air dengan chip M dan RAM lebih besar tetap pilihan yang lebih aman.\n\n## Baterai\n\nApple mengklaim baterai **36,5 Wh** MacBook Neo tahan hingga **16 jam streaming video** atau **11 jam browsing nirkabel**. Uji independen menunjukkan hasil sekitar **10 hingga 13,5 jam**, tergantung tingkat kecerahan dan jenis pemakaian. Artinya, seharian kerja atau kuliah tanpa membawa charger sangat realistis.\n\n## Layar\n\nLayarnya **13 inci Liquid Retina** dengan resolusi 2408×1506, tajam untuk ukurannya. Namun untuk menekan harga, Apple memangkas **True Tone** dan dukungan warna **P3**. Untuk pemakaian umum, ini tidak terlalu terasa. Tapi bagi desainer atau fotografer yang butuh akurasi warna, ini kekurangan yang perlu diperhitungkan.\n\n## Port dan layar eksternal\n\nMacBook Neo hanya punya **dua port USB-C** dan jack audio 3,5 mm, tanpa Thunderbolt dan tanpa MagSafe. Kedua port itu juga tidak sama: satu mendukung **USB 3 (10 Gb/s)** dan keluaran layar, sementara yang lain hanya **berkecepatan USB 2**. Pastikan menyambungkan SSD eksternal atau monitor ke port yang tepat.\n\nLaptop ini bisa menyambung ke **satu monitor eksternal hingga 4K 60 Hz** sambil layar bawaan tetap menyala. Lebih dari satu monitor eksternal tidak didukung.\n\n## Fitur lain\n\n- **Wi-Fi 6E** dan **Bluetooth 6**.\n- Kamera **FaceTime HD 1080p** untuk rapat video.\n- **Touch ID** hanya tersedia di varian 512 GB. Di varian 256 GB, login memakai kata sandi.\n\n## Untuk siapa laptop ini?\n\nMacBook Neo cocok untuk:\n\n- **Pelajar dan mahasiswa** yang butuh laptop awet baterai untuk tugas dan kuliah.\n- **Pekerja kantoran** dengan kebutuhan dokumen, email, dan rapat video.\n- Pengguna iPhone yang ingin masuk ke ekosistem Mac dengan biaya paling rendah.\n\nKurang cocok untuk pekerjaan kreatif berat, kebutuhan banyak port, atau pengguna yang membutuhkan lebih dari satu monitor eksternal.\n\nHarga di atas adalah harga resmi per November 2026. Cek harga dan promo terbaru di reseller resmi Apple sebelum membeli.",
   "gallery": [],
-  "verdict": "MacBook Neo adalah cara paling murah untuk memiliki MacBook baru. Chip A18 Pro cukup kencang untuk kerja dan kuliah, baterainya awet, dan bobotnya ringan. Kompromi utamanya ada di RAM 8 GB, port yang terbatas (satu masih USB 2), layar tanpa True Tone/P3, dan Touch ID yang hanya ada di varian 512 GB. Untuk kebutuhan harian, ini pilihan yang sangat menarik; untuk pekerjaan berat, pertimbangkan MacBook Air.",
+  "verdict": "MacBook Neo adalah cara paling murah untuk memiliki MacBook baru. Chip A18 Pro cukup kencang untuk kerja dan kuliah, baterainya awet, dan bobotnya ringan. Kompromi utamanya ada di RAM 8 GB, port yang terbatas (satu masih USB 2), layar tanpa True Tone/P3, dan Touch ID yang hanya ada di varian 512 GB. Meski harganya naik sejak Juli 2026, untuk kebutuhan harian ini tetap pilihan yang menarik; untuk pekerjaan berat, pertimbangkan MacBook Air.",
   "checked": "November 2026",
   "sources": [
-    { "title": "detikINET — Harga MacBook Neo di RI mulai Rp10,749 juta", "url": "https://inet.detik.com/consumer/d-8489554/harga-macbook-neo-di-ri-mulai-rp-10-749-juta-preorder-dibuka-hari-ini" },
-    { "title": "Kompas Tekno — MacBook Neo sudah bisa dipesan di Indonesia", "url": "https://tekno.kompas.com/read/2026/05/15/09273307/macbook-neo-sudah-bisa-dipesan-di-indonesia-harga-mulai-rp-10-jutaan" },
-    { "title": "CNA Indonesia — MacBook Neo dan MacBook Air M5 resmi di Indonesia", "url": "https://www.cna.id/lifestyle/macbook-neo-macbook-air-m5-resmi-indonesia-harga-specs-47451" },
-    { "title": "Macworld — MacBook Neo review", "url": "https://www.macworld.com/article/3081612/macbook-neo-a18-pro-review.html" },
-    { "title": "9to5Mac — MacBook Neo review", "url": "https://9to5mac.com/2026/03/10/macbook-neo-review/" },
-    { "title": "MacRumors — MacBook Neo: should you buy?", "url": "https://www.macrumors.com/roundup/macbook-neo/" }
+    {
+      "title": "detikINET — Harga MacBook Neo di RI mulai Rp10,749 juta",
+      "url": "https://inet.detik.com/consumer/d-8489554/harga-macbook-neo-di-ri-mulai-rp-10-749-juta-preorder-dibuka-hari-ini"
+    },
+    {
+      "title": "Kompas Tekno — MacBook Neo sudah bisa dipesan di Indonesia",
+      "url": "https://tekno.kompas.com/read/2026/05/15/09273307/macbook-neo-sudah-bisa-dipesan-di-indonesia-harga-mulai-rp-10-jutaan"
+    },
+    {
+      "title": "CNA Indonesia — MacBook Neo dan MacBook Air M5 resmi di Indonesia",
+      "url": "https://www.cna.id/lifestyle/macbook-neo-macbook-air-m5-resmi-indonesia-harga-specs-47451"
+    },
+    {
+      "title": "Macworld — MacBook Neo review",
+      "url": "https://www.macworld.com/article/3081612/macbook-neo-a18-pro-review.html"
+    },
+    {
+      "title": "9to5Mac — MacBook Neo review",
+      "url": "https://9to5mac.com/2026/03/10/macbook-neo-review/"
+    },
+    {
+      "title": "MacRumors — MacBook Neo: should you buy?",
+      "url": "https://www.macrumors.com/roundup/macbook-neo/"
+    },
+    {
+      "title": "Bloomberg Technoz — Harga produk Apple naik di Juli, MacBook Neo Rp13,5 juta",
+      "url": "https://www.bloombergtechnoz.com/detail-news/113801/harga-produk-apple-naik-drastis-di-juli-macbook-neo-rp13-5-juta"
+    },
+    {
+      "title": "Kompas Tekno — Harga laptop Apple MacBook naik di Indonesia",
+      "url": "https://tekno.kompas.com/read/2026/07/02/11220097/harga-laptop-apple-macbook-naik-hingga-rp-9-5-juta-di-indonesia-ini-daftar"
+    },
+    {
+      "title": "Katadata — MacBook Neo baru dua bulan rilis, harganya sudah naik",
+      "url": "https://katadata.co.id/digital/gadget/6a54a6caa0537/macbook-neo-baru-dua-bulan-rilis-harganya-sudah-naik-rp-2-5-juta"
+    }
   ],
-  "buyUrl": "",
-  "buyLabel": "",
+  "buyUrl": "https://michaelasia.com/beli-macbook-neo",
+  "buyLabel": "Beli di Blibli",
   "sample": false
 }
