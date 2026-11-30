@@ -8,16 +8,46 @@
   "imageCaption": "",
   "summary": "Ponsel entry-level dengan baterai 7.000 mAh, sertifikasi IP68/IP69 dan MIL-STD-810H, serta layar 120 Hz. Cocok untuk yang butuh ponsel awet dan kuat, bukan untuk pemburu kamera atau 5G.",
   "specs": [
-    { "label": "Layar", "value": "6,78\" IPS LCD HD+ 120 Hz" },
-    { "label": "Chipset", "value": "Unisoc T7250 (kelas entry)" },
-    { "label": "RAM / Memori", "value": "4 GB / 128 GB + slot microSD khusus" },
-    { "label": "Kamera", "value": "50 MP (belakang) · 8 MP (depan), video maks. 1080p 30fps" },
-    { "label": "Baterai", "value": "7.000 mAh, 18 W (USB-C)" },
-    { "label": "Ketahanan", "value": "IP68 & IP69, MIL-STD-810H, SGS 5-Star Drop Protection" },
-    { "label": "Jaringan", "value": "4G (tanpa 5G), tanpa NFC" },
-    { "label": "Sistem operasi", "value": "Android 16 (itel OS 16)" },
-    { "label": "Fitur khas", "value": "Ultralink (panggilan tanpa sinyal seluler hingga ±2 km), rekam video di dalam air" },
-    { "label": "Warna", "value": "Lava Orange, Tundra Green, Rock Black" }
+    {
+      "label": "Layar",
+      "value": "6,78\" IPS LCD HD+ 120 Hz"
+    },
+    {
+      "label": "Chipset",
+      "value": "Unisoc T7250 (kelas entry)"
+    },
+    {
+      "label": "RAM / Memori",
+      "value": "4 GB / 128 GB + slot microSD khusus"
+    },
+    {
+      "label": "Kamera",
+      "value": "50 MP (belakang) · 8 MP (depan), video maks. 1080p 30fps"
+    },
+    {
+      "label": "Baterai",
+      "value": "7.000 mAh, 18 W (USB-C)"
+    },
+    {
+      "label": "Ketahanan",
+      "value": "IP68 & IP69, MIL-STD-810H, SGS 5-Star Drop Protection"
+    },
+    {
+      "label": "Jaringan",
+      "value": "4G (tanpa 5G), tanpa NFC"
+    },
+    {
+      "label": "Sistem operasi",
+      "value": "Android 16 (itel OS 16)"
+    },
+    {
+      "label": "Fitur khas",
+      "value": "Ultralink (panggilan tanpa sinyal seluler hingga ±2 km), rekam video di dalam air"
+    },
+    {
+      "label": "Warna",
+      "value": "Lava Orange, Tundra Green, Rock Black"
+    }
   ],
   "pros": [
     "Baterai 7.000 mAh, klaim siaga hingga 67,8 hari dan putar video hingga 22,6 jam",
@@ -40,13 +70,28 @@
   "verdict": "itel Power 80 menawarkan kombinasi yang jarang ada di kelas Rp2 jutaan: baterai 7.000 mAh, sertifikasi IP68/IP69, dan standar militer MIL-STD-810H. Untuk pemakai yang butuh ponsel awet dan kuat, ini pilihan menarik. Tapi tanpa 5G, tanpa NFC, layar HD+, dan kamera seadanya, ponsel ini kurang ideal bagi yang mencari performa atau fitur lengkap. Belilah saat ada promo agar nilainya lebih sepadan.",
   "checked": "November 2026",
   "sources": [
-    { "title": "Kompas Tekno — Itel Power 80: harga dan spesifikasi di Indonesia", "url": "https://tekno.kompas.com/read/2026/07/07/16320037/itel-power-80-harga-dan-spesifikasi-di-indonesia" },
-    { "title": "GSMArena — itel Power 80 full phone specifications", "url": "https://www.gsmarena.com/itel_power_80-14814.php" },
-    { "title": "Gadgetren — 7 kelebihan dan kekurangan itel Power 80", "url": "https://gadgetren.com/2026/07/14/sorotan-fitur-itel-power-80-333478/" },
-    { "title": "Carisinyal — 8 kelebihan dan kekurangan itel Power 80", "url": "https://carisinyal.com/kelebihan-dan-kekurangan-itel-power-80/" },
-    { "title": "Gizmologi — Spesifikasi itel Power 80, kamera bisa rekam video di dalam air", "url": "https://gizmologi.id/gadget/smartphone/spesifikasi-itel-power-80-rekam-di-dalam-air/" }
+    {
+      "title": "Kompas Tekno — Itel Power 80: harga dan spesifikasi di Indonesia",
+      "url": "https://tekno.kompas.com/read/2026/07/07/16320037/itel-power-80-harga-dan-spesifikasi-di-indonesia"
+    },
+    {
+      "title": "GSMArena — itel Power 80 full phone specifications",
+      "url": "https://www.gsmarena.com/itel_power_80-14814.php"
+    },
+    {
+      "title": "Gadgetren — 7 kelebihan dan kekurangan itel Power 80",
+      "url": "https://gadgetren.com/2026/07/14/sorotan-fitur-itel-power-80-333478/"
+    },
+    {
+      "title": "Carisinyal — 8 kelebihan dan kekurangan itel Power 80",
+      "url": "https://carisinyal.com/kelebihan-dan-kekurangan-itel-power-80/"
+    },
+    {
+      "title": "Gizmologi — Spesifikasi itel Power 80, kamera bisa rekam video di dalam air",
+      "url": "https://gizmologi.id/gadget/smartphone/spesifikasi-itel-power-80-rekam-di-dalam-air/"
+    }
   ],
-  "buyUrl": "",
-  "buyLabel": "",
+  "buyUrl": "https://michaelasia.com/beli-itel-power-80",
+  "buyLabel": "Beli di Blibli",
   "sample": false
 }
