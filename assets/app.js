@@ -439,7 +439,7 @@ if (window.MA_COUNTER) {
   }).catch(() => {});
 }
 
-// Indikator baca di garis pink bawah header: penuh = sudah sampai akhir artikel / halaman tidak perlu discroll
+// Indikator baca di garis pink bawah header (kiri→kanan) dan atas footer (kanan→kiri): penuh = sudah sampai akhir artikel / halaman tidak perlu discroll
 (() => {
   const header = document.querySelector(".site-header");
   if (!header) return;
@@ -452,7 +452,7 @@ if (window.MA_COUNTER) {
     const end = article ? article.getBoundingClientRect().bottom + window.scrollY : document.documentElement.scrollHeight;
     const total = end - vh;
     const p = total <= 0 ? 1 : Math.min(1, Math.max(0, window.scrollY / total));
-    header.style.setProperty("--read", p.toFixed(4));
+    document.documentElement.style.setProperty("--read", p.toFixed(4));
   };
   const queue = () => { if (!queued) { queued = true; requestAnimationFrame(update); } };
   addEventListener("scroll", queue, { passive: true });
