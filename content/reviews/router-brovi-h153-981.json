@@ -1,0 +1,39 @@
+{
+  "title": "Review Modem Brovi H153-981: Sinyal 5G Indosat Stabil, Port Telepon Belum Berfungsi",
+  "product": "Brovi H153-981 (5G CPE)",
+  "category": "router",
+  "date": "2026-11-30",
+  "price": "Bundling dengan kartu perdana Indosat",
+  "image": "",
+  "imageCaption": "",
+  "summary": "Modem router 5G rumahan dari Indosat. Dalam pemakaian saya, modem ini terus terkunci di jaringan 5G, dengan kecepatan 174,60 Mbps unduh dan 37,91 Mbps unggah. Sayangnya, port telepon RJ11 belum bisa dipakai.",
+  "specs": [
+    { "label": "Jaringan", "value": "5G dan 4G LTE (kartu nano SIM)" },
+    { "label": "Wi-Fi", "value": "Wi-Fi 6 dual-band (2,4 GHz & 5 GHz)" },
+    { "label": "Port", "value": "1× WAN/LAN Gigabit Ethernet, 1× RJ11 (telepon)" },
+    { "label": "Hasil uji (pagi hari)", "value": "Unduh 174,60 Mbps · Unggah 37,91 Mbps" },
+    { "label": "Sinyal 5G Indosat", "value": "Stabil terus-menerus di lokasi pengujian" },
+    { "label": "Port telepon (RJ11)", "value": "Tidak ada nada panggil saat diuji" },
+    { "label": "Kartu yang diuji", "value": "IM3 Platinum (bukan kartu bawaan)" }
+  ],
+  "pros": [
+    "Bisa menangkap sinyal 5G Indosat secara terus-menerus, lebih konsisten dibanding ponsel 5G keluaran 2022",
+    "Kecepatan unduh 174,60 Mbps, lancar untuk streaming dan IPTV",
+    "Bisa memakai kartu Indosat yang sudah dimiliki (contoh: IM3 Platinum), tidak harus kartu bawaan",
+    "Ada port Ethernet untuk perangkat kabel seperti set-top box IPTV atau PC"
+  ],
+  "cons": [
+    "Kecepatan unggah jauh lebih kecil dari unduh (37,91 Mbps), tidak simetris seperti internet fiber",
+    "Port telepon RJ11 tidak mengeluarkan nada panggil, kemungkinan dikunci operator atau perlu konfigurasi khusus",
+    "Kartu bawaan butuh registrasi NIK, sehingga tidak bisa dipakai bila kuota nomor per NIK sudah penuh",
+    "Performa sangat bergantung pada cakupan 5G Indosat di lokasi Anda"
+  ],
+  "body": "## Sinyal 5G yang konsisten\n\nHal pertama yang membuat saya terkesan dari Brovi H153-981 adalah kemampuannya **menangkap sinyal 5G Indosat secara terus-menerus**. Ini berbeda jauh dengan ponsel saya, Realme 9 Pro keluaran 2022. Ponsel itu hanya dua kali mendapat sinyal 5G Indosat, yaitu pada 16 Agustus dan 12 September. Selebihnya, yang tertangkap hanya 4G+.\n\nPerbedaan ini wajar. Modem rumahan seperti H153-981 punya antena yang lebih besar dan tidak dibatasi ukuran atau daya baterai seperti ponsel, sehingga lebih mudah \"mengunci\" sinyal 5G.\n\n## Hasil uji kecepatan\n\nPada pengujian pagi hari, saya mendapatkan:\n\n- **Unduh: 174,60 Mbps**\n- **Unggah: 37,91 Mbps**\n\nMemang tidak simetris, karena kecepatan unggah jauh di bawah unduh. Bagi yang sering mengunggah file besar atau melakukan siaran langsung, ini perlu diperhatikan. Tapi untuk kebutuhan rumah tangga seperti **menonton IPTV**, streaming video, dan browsing, koneksinya terasa lancar.\n\nPerlu diingat, kecepatan internet seluler sangat dipengaruhi lokasi, jarak ke BTS, dan kepadatan pengguna pada jam tertentu. Hasil di tempat Anda bisa berbeda.\n\n## Memakai kartu yang sudah ada\n\nModem ini dibundel dengan kartu perdana Indosat. Saya tidak memakai kartu bawaan tersebut karena **kuota nomor untuk NIK saya sudah habis**. Sesuai aturan registrasi kartu prabayar, satu NIK hanya bisa mendaftarkan nomor dalam jumlah terbatas untuk tiap operator.\n\nDaripada membatalkan registrasi salah satu nomor yang saya miliki, saya memilih memakai **kartu IM3 Platinum** yang sudah ada. Hasilnya lancar, dan sinyal 5G tetap didapat.\n\n## Port telepon RJ11: belum sesuai harapan\n\nDi samping port WAN/LAN, terdapat **port RJ11** untuk menyambungkan pesawat telepon rumah. Saya mencoba menyambungkan pesawat telepon yang sebelumnya terpasang di **Huawei B818-260** milik saya.\n\nSayangnya, hasilnya tidak sesuai harapan. **Nada panggil tidak terdengar** di H153-981, berbeda dengan saat tersambung ke B818-260. Saya belum bisa memastikan apakah ini karena salah konfigurasi atau memang **dikunci oleh Indosat**.\n\nSebagai pembanding, Huawei B818-260 dulu dibundel dengan **Telkomsel Orbit**, tetapi fitur teleponnya tidak dikunci kala itu. Jadi, bagi yang berharap bisa memakai telepon rumah lewat modem ini, sebaiknya jangan terlalu berharap dulu.\n\n## Untuk siapa modem ini?\n\nBrovi H153-981 cocok untuk Anda yang:\n\n- Tinggal di area dengan **cakupan 5G Indosat** yang baik.\n- Butuh internet rumah tanpa kabel fiber, misalnya di rumah kontrakan atau lokasi yang belum terjangkau fiber.\n- Ingin koneksi kencang untuk streaming dan IPTV.\n\nKurang cocok jika Anda membutuhkan kecepatan unggah tinggi atau ingin memakai port telepon RJ11.",
+  "gallery": [],
+  "verdict": "Brovi H153-981 adalah modem 5G yang andal untuk menangkap sinyal 5G Indosat, jauh lebih konsisten dibanding ponsel 5G generasi awal. Kecepatan 174,60 Mbps unduh sudah lebih dari cukup untuk IPTV dan streaming. Catatan utamanya ada pada unggah yang tidak simetris dan port telepon RJ11 yang belum berfungsi. Jika area Anda tercakup 5G Indosat, modem ini layak dipertimbangkan sebagai internet rumah tanpa kabel.",
+  "checked": "November 2026",
+  "sources": [],
+  "buyUrl": "",
+  "buyLabel": "",
+  "sample": false
+}
