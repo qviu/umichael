@@ -134,7 +134,7 @@ const slides = [
     ${foot(1)}`),
   // 2. Fakta utama
   page(`${top("Fakta utama")}
-    <h2>Biaya &amp; fasilitas</h2>
+    <h2>${finance ? "Biaya &amp; fasilitas" : "Spesifikasi"}</h2>
     <dl class="facts">${specs.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
     ${foot(2)}`),
   // 3. Kelebihan
