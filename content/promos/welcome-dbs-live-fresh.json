@@ -1,8 +1,8 @@
 {
   "kind": "welcome",
-  "eligibility": "ntb",
-  "eligibilityNote": "Khusus nasabah baru yang belum memiliki kartu kredit DBS (termasuk eks-ANZ) yang diterbitkan di Indonesia. Tidak berlaku untuk kartu tambahan, karyawan DBS, serta nasabah Treasures, Treasures Private Client, dan digiprime (yang memiliki program sendiri). Pada halaman DBS, program ini diberi label khusus luar Jawa dan Sumatera. Tidak dapat digabungkan dengan program lain.",
-  "title": "E-voucher Rp200.000 untuk nasabah baru",
+  "eligibility": "ntc",
+  "eligibilityNote": "Khusus yang belum memiliki kartu kredit DBS (termasuk eks-ANZ) yang diterbitkan di Indonesia. Tidak berlaku untuk kartu tambahan, karyawan DBS, serta nasabah Treasures, Treasures Private Client, dan digiprime (yang memiliki program sendiri). Pada halaman DBS, program ini diberi label khusus luar Jawa dan Sumatera. Tidak dapat digabungkan dengan program lain.",
+  "title": "E-voucher Rp200.000 untuk pemegang kartu baru",
   "merchant": "Semua kanal pengajuan",
   "category": "kartu-kredit",
   "reviews": [

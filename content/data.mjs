@@ -177,6 +177,6 @@ for (const r of reviews) {
 
 // Penjelasan kelayakan Welcome Bonus
 export const ELIGIBILITY = {
-  ntb: { short: "NTB", label: "NTB (New to Bank)", desc: "khusus yang belum pernah punya kartu kredit di bank penerbit sama sekali" },
-  ntc: { short: "NTC", label: "NTC (New to Card)", desc: "khusus yang belum pernah punya kartu kredit jenis ini" },
+  ntb: { short: "NTB", label: "NTB (New to Bank)", desc: "khusus yang belum punya hubungan apa pun dengan bank penerbit — tanpa tabungan, pinjaman, maupun kartu kredit. Yang sudah punya tabungan di bank tersebut lalu mengajukan kartu kredit pertama biasanya tidak termasuk NTB" },
+  ntc: { short: "NTC", label: "NTC (New to Card)", desc: "khusus yang belum pernah punya kartu kredit dari bank penerbit, meskipun sudah punya tabungan atau produk lain di bank tersebut" },
 };

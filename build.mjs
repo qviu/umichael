@@ -885,7 +885,7 @@ const cmsConfig = {
           options: [{ label: "🎁 Promo", value: "promo" }, { label: "🎉 Welcome Bonus (pemohon kartu baru)", value: "welcome" }],
           hint: "Welcome Bonus otomatis mengisi baris “Welcome Bonus” di spesifikasi & tabel perbandingan produk terkait." },
         { name: "eligibility", label: "Kelayakan Welcome Bonus", widget: "select", ...opt,
-          options: [{ label: "NTB — belum pernah punya kartu kredit di bank penerbit", value: "ntb" }, { label: "NTC — belum pernah punya kartu kredit jenis ini", value: "ntc" }],
+          options: [{ label: "NTB — belum punya hubungan apa pun dengan bank (tabungan, pinjaman, kartu kredit)", value: "ntb" }, { label: "NTC — belum pernah punya kartu kredit dari bank ini (boleh sudah punya tabungan)", value: "ntc" }],
           hint: "Hanya untuk jenis Welcome Bonus. Kosongkan jika tidak disebutkan penerbit." },
         str("eligibilityNote", "Catatan kelayakan", { ...opt, hint: "Misalnya “Hanya untuk pengajuan kartu utama — tidak berlaku untuk kartu tambahan …”." }),
         str("title", "Judul", { hint: "Singkat. Contoh promo: “Bayar Rp1 untuk minuman Starbucks di bandara”. Contoh Welcome Bonus: “Hingga 10.000 KrisFlyer miles”." }),
