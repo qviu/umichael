@@ -166,7 +166,7 @@ const tags = {
   makanan: "#reviewmakanan #kuliner #jajanan #makananenak #rekomendasimakanan",
 }[r.category] || "#review";
 const brandTag = "#" + r.product.replace(/\(.*?\)/g, "").replace(/[^A-Za-z0-9]/g, "");
-const caption = `${r.title.replace(/^Review\s+/, "")} 💳✨
+const caption = `${r.title.replace(/^Review\s+/, "")} ${cat.icon || "✨"}✨
 
 ${r.summary}
 
