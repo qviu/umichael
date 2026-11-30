@@ -62,10 +62,12 @@ const fmtDate = (d) =>
 // Review yang punya catatan pemakaian baru (≤ 30 hari) diberi tanda "Diperbarui"
 const daysSince = (d) => Math.round((Date.parse(today + "T00:00:00Z") - Date.parse(d + "T00:00:00Z")) / 86400000);
 const freshUpdate = (r) => r.updated && daysSince(r.updated) <= 30;
+const updBanner = (r, guide = false) => r.updates.length ? `<a class="update-banner" href="#update-${r.updates[0].date}"><strong>📝 Update ${fmtDate(r.updates[0].date)}${r.updates[0].title ? `: ${esc(r.updates[0].title)}` : ""}</strong> <span>Baca ${guide ? "pembaruan" : "catatan pemakaian"} terbaru →</span></a>` : "";
+const updByline = (r) => r.updated && r.updated !== r.date ? ` · Diperbarui <time datetime="${r.updated}">${fmtDate(r.updated)}</time>` : "";
 const updBadge = (r) => (freshUpdate(r) ? `<span class="badge badge-upd" title="Catatan pemakaian baru ${fmtDate(r.updated)}">📝 Diperbarui</span>` : "");
-const updatesSection = (r) => !r.updates.length ? "" : `<section class="updates" id="catatan-pemakaian">
-    <h2>📝 Catatan pemakaian</h2>
-    <p class="muted">Pengalaman pemakaian yang terus diperbarui — catatan terbaru di paling atas. Tulisan awal review tetap utuh di atas.</p>
+const updatesSection = (r, guide = false) => !r.updates.length ? "" : `<section class="updates" id="catatan-pemakaian">
+    <h2>📝 ${guide ? "Pembaruan" : "Catatan pemakaian"}</h2>
+    <p class="muted">${guide ? "Informasi tambahan yang terus diperbarui" : "Pengalaman pemakaian yang terus diperbarui"} — catatan terbaru di paling atas. Tulisan awal ${guide ? "panduan" : "review"} tetap utuh di atas.</p>
     ${r.updates.map((u, i) => `<article class="update${i === 0 ? " is-latest" : ""}" id="update-${u.date}">
       <h3><time datetime="${u.date}">${fmtDate(u.date)}</time>${u.title ? ` · ${esc(u.title)}` : ""}${i === 0 ? ` <span class="badge badge-upd">Terbaru</span>` : ""}</h3>
       <div class="prose">${md(u.body, r.slug)}</div>
@@ -263,7 +265,7 @@ const card = (r) => {
 };
 const guideCard = (g) => `<article class="card card-guide">
   <a class="card-link" href="/panduan/${g.slug}/">
-    <div class="card-top"><span class="chip">📘 Panduan · ${cat(g.category).name}</span></div>
+    <div class="card-top"><span class="chip">📘 Panduan · ${cat(g.category).name}</span>${updBadge(g)}</div>
     <h3>${esc(g.title)}</h3>
     <p>${esc(g.summary)}</p>
     <div class="card-meta"><time datetime="${g.date}">${fmtDate(g.date)}</time></div>
@@ -450,9 +452,9 @@ function reviewPage(r) {
   <header class="article-head">
     <span class="chip">${c.icon} ${c.name}</span>
     <h1>${esc(r.title)}</h1>
-    <p class="byline">Oleh ${esc(site.author)} · <time datetime="${r.date}">${fmtDate(r.date)}</time>${r.updated && r.updated !== r.date ? ` · Diperbarui <time datetime="${r.updated}">${fmtDate(r.updated)}</time>` : ""}${threadsBadge(r)}${viewsBadge(`/review/${r.slug}/`)}</p>
+    <p class="byline">Oleh ${esc(site.author)} · <time datetime="${r.date}">${fmtDate(r.date)}</time>${updByline(r)}${threadsBadge(r)}${viewsBadge(`/review/${r.slug}/`)}</p>
   </header>
-  ${r.updates.length ? `<a class="update-banner" href="#update-${r.updates[0].date}"><strong>📝 Update ${fmtDate(r.updates[0].date)}${r.updates[0].title ? `: ${esc(r.updates[0].title)}` : ""}</strong> <span>Baca catatan pemakaian terbaru →</span></a>` : ""}
+  ${updBanner(r)}
   ${r.image ? figure(r.image, r.imageCaption, r.slug, "fig-hero") : ""}
   <div class="scorebox">
     <div class="scorebox-info">
@@ -501,10 +503,12 @@ function guidePage(g) {
   <header class="article-head">
     <span class="chip">📘 Panduan · ${c.name}</span>
     <h1>${esc(g.title)}</h1>
-    <p class="byline">Oleh ${esc(site.author)} · <time datetime="${g.date}">${fmtDate(g.date)}</time>${threadsBadge(g)}${viewsBadge(`/panduan/${g.slug}/`)}</p>
+    <p class="byline">Oleh ${esc(site.author)} · <time datetime="${g.date}">${fmtDate(g.date)}</time>${updByline(g)}${threadsBadge(g)}${viewsBadge(`/panduan/${g.slug}/`)}</p>
   </header>
+  ${updBanner(g, true)}
   <p class="lead">${esc(g.summary)}</p>
   <div class="prose">${md(g.body, g.slug)}</div>
+  ${updatesSection(g, true)}
   ${threadsBox(g)}
   ${promoBox(g.category)}
   ${isFinance(g.category) ? financeNote : ""}${isAffiliate(g.category) ? affiliateNote : ""}
@@ -801,7 +805,7 @@ await out("rss/index.html", layout({
 
 await out("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((u) => { const rv = reviews.find((r) => `/review/${r.slug}/` === u); const lm = rv ? rv.updated || rv.date : ""; return `  <url><loc>${site.url}${u}</loc>${lm ? `<lastmod>${lm}</lastmod>` : ""}</url>`; }).join("\n")}
+${urls.map((u) => { const rv = reviews.find((r) => `/review/${r.slug}/` === u) || guides.find((g) => `/panduan/${g.slug}/` === u); const lm = rv ? rv.updated || rv.date : ""; return `  <url><loc>${site.url}${u}</loc>${lm ? `<lastmod>${lm}</lastmod>` : ""}</url>`; }).join("\n")}
 </urlset>`);
 await out("robots.txt", `User-agent: *\nAllow: /\nDisallow: /admin/\nSitemap: ${site.url}/sitemap.xml\n`);
 
@@ -811,6 +815,11 @@ const CMS_VERSION = "0.265.1";
 const catOptions = categories.map((c) => ({ label: `${c.icon} ${c.name}`, value: c.slug }));
 const str = (name, label, extra = {}) => ({ name, label, widget: "string", ...extra });
 const opt = { required: false };
+const updatesField = { name: "updates", label: "Catatan pemakaian (update)", label_singular: "catatan", widget: "list", ...opt, summary: "{{fields.date}} · {{fields.title}}",
+          hint: "Tambahkan pengalaman pemakaian atau informasi terbaru tanpa menimpa tulisan awal. Tampil bertanggal (terbaru di atas), memberi banner & tanda “Diperbarui”, dan (untuk review) masuk RSS.",
+          fields: [{ name: "date", label: "Tanggal", widget: "datetime", format: "YYYY-MM-DD", time_format: false, default: "{{now}}" },
+            str("title", "Judul singkat", { ...opt, hint: "Misalnya “Sebulan pemakaian” atau “Setelah update firmware”." }),
+            { name: "body", label: "Isi catatan", widget: "markdown" }] };
 const cmsConfig = {
   backend: {
     name: "github", repo: "qviu/umichael", branch: "main",
@@ -853,11 +862,7 @@ const cmsConfig = {
         { name: "body", label: "Isi artikel", widget: "markdown", hint: "Gunakan Heading 2 untuk subjudul. Gambar bisa disisipkan di tengah artikel." },
         { name: "gallery", label: "Galeri", label_singular: "foto", widget: "list", ...opt, summary: "{{fields.caption}}",
           fields: [{ name: "file", label: "Foto", widget: "image" }, str("caption", "Keterangan", opt)] },
-        { name: "updates", label: "Catatan pemakaian (update)", label_singular: "catatan", widget: "list", ...opt, summary: "{{fields.date}} · {{fields.title}}",
-          hint: "Tambahkan pengalaman pemakaian terbaru tanpa menimpa tulisan awal. Tampil bertanggal di review (terbaru di atas), memberi tanda “Diperbarui”, dan masuk RSS.",
-          fields: [{ name: "date", label: "Tanggal", widget: "datetime", format: "YYYY-MM-DD", time_format: false, default: "{{now}}" },
-            str("title", "Judul singkat", { ...opt, hint: "Misalnya “Sebulan pemakaian” atau “Setelah update firmware”." }),
-            { name: "body", label: "Isi catatan", widget: "markdown" }] },
+        updatesField,
         { name: "verdict", label: "Kesimpulan", widget: "text" },
         str("buyUrl", "Link beli (affiliate)", { ...opt, hint: "Opsional. Link Shopee/Tokopedia/dll. Menampilkan tombol beli + catatan afiliasi." }),
         str("buyLabel", "Teks tombol beli", { ...opt, hint: "Misalnya “Beli di Shopee”. Kosongkan untuk “Beli sekarang”." }),
@@ -906,6 +911,7 @@ const cmsConfig = {
         { name: "date", label: "Tanggal", widget: "datetime", format: "YYYY-MM-DD", time_format: false, default: "{{now}}" },
         { name: "summary", label: "Ringkasan", widget: "text" },
         { name: "body", label: "Isi", widget: "markdown" },
+        updatesField,
         str("threadsUrl", "Link postingan Threads", opt),
       ],
     },

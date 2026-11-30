@@ -80,6 +80,15 @@ const valid = (x, required) => {
   return true;
 };
 
+// Catatan pemakaian / update bertanggal (review & panduan): terbaru di atas; tulisan awal tidak ditimpa
+const withUpdates = (x) => {
+  const updates = (x.updates || [])
+    .filter((u) => u && /^\d{4}-\d{2}-\d{2}$/.test(String(u.date || "").slice(0, 10)) && String(u.body || "").trim())
+    .map((u) => ({ date: String(u.date).slice(0, 10), title: String(u.title || "").trim(), body: blocks(u.body) }))
+    .sort((a, b) => b.date.localeCompare(a.date));
+  return { ...x, updates, updated: updates[0]?.date || "" };
+};
+
 const allReviews = folder("reviews")
   .filter((r) => valid(r, ["title", "product", "category", "date"]))
   .map((r) => ({
@@ -97,19 +106,14 @@ const allReviews = folder("reviews")
     sources: (r.sources || []).filter((s) => s && s.url).map((s) => [s.title || s.url, s.url]),
     checked: r.checked || undefined,
     sample: !!r.sample,
-    // Catatan pemakaian (update bertanggal): terbaru di atas; tulisan awal tidak ditimpa
-    updates: (r.updates || [])
-      .filter((u) => u && /^\d{4}-\d{2}-\d{2}$/.test(String(u.date || "").slice(0, 10)) && String(u.body || "").trim())
-      .map((u) => ({ date: String(u.date).slice(0, 10), title: String(u.title || "").trim(), body: blocks(u.body) }))
-      .sort((a, b) => b.date.localeCompare(a.date)),
   }))
-  .map((r) => ({ ...r, updated: r.updates[0]?.date || "" }));
+  .map(withUpdates);
 // Review contoh otomatis disembunyikan begitu kategorinya sudah punya review asli
 export const reviews = allReviews.filter((r) => !r.sample || !allReviews.some((x) => !x.sample && x.category === r.category));
 
 export const guides = folder("guides")
   .filter((g) => valid(g, ["title", "category", "date"]))
-  .map((g) => ({ ...g, summary: g.summary || "", body: blocks(g.body) }));
+  .map((g) => withUpdates({ ...g, summary: g.summary || "", body: blocks(g.body) }));
 
 // Halaman statis: alamatnya /<nama-file>/. Nama yang dipakai sistem tidak boleh dipakai.
 const RESERVED = new Set(["review", "panduan", "kategori", "bandingkan", "cari", "admin", "img", "assets", "404"]);
