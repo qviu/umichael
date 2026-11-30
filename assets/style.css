@@ -46,7 +46,10 @@ img { max-width: 100%; }
 code { background: var(--surface-2); padding: 1px 6px; border-radius: 6px; font-size: .9em; }
 
 /* header */
-.site-header { background: var(--forest); border-bottom: 3px solid var(--pink); position: sticky; top: 0; z-index: 5; }
+.site-header { background: var(--forest); border-bottom: 3px solid rgb(227 95 184 / .28); position: sticky; top: 0; z-index: 5; --read: 1; }
+/* Garis pink bawah header = indikator baca: bagian terang = sudah dibaca, bagian redup = masih perlu discroll */
+.site-header::after { content: ""; position: absolute; left: 0; right: 0; bottom: -3px; height: 3px; pointer-events: none;
+  background: linear-gradient(to right, var(--pink) calc(var(--read) * 100%), rgb(227 95 184 / .28) calc(var(--read) * 100%)); }
 .header-row { display: flex; align-items: center; gap: 16px; height: 64px; }
 .logo { font: 400 1.7rem/1 "Lilita One", var(--font); color: var(--lime); text-decoration: none; letter-spacing: .01em; }
 .logo .tld { color: var(--on-forest); }
