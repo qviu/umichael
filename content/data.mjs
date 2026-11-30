@@ -97,7 +97,13 @@ const allReviews = folder("reviews")
     sources: (r.sources || []).filter((s) => s && s.url).map((s) => [s.title || s.url, s.url]),
     checked: r.checked || undefined,
     sample: !!r.sample,
-  }));
+    // Catatan pemakaian (update bertanggal): terbaru di atas; tulisan awal tidak ditimpa
+    updates: (r.updates || [])
+      .filter((u) => u && /^\d{4}-\d{2}-\d{2}$/.test(String(u.date || "").slice(0, 10)) && String(u.body || "").trim())
+      .map((u) => ({ date: String(u.date).slice(0, 10), title: String(u.title || "").trim(), body: blocks(u.body) }))
+      .sort((a, b) => b.date.localeCompare(a.date)),
+  }))
+  .map((r) => ({ ...r, updated: r.updates[0]?.date || "" }));
 // Review contoh otomatis disembunyikan begitu kategorinya sudah punya review asli
 export const reviews = allReviews.filter((r) => !r.sample || !allReviews.some((x) => !x.sample && x.category === r.category));
 

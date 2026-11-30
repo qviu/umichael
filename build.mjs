@@ -3,7 +3,7 @@
 import { mkdir, writeFile, rm, cp, readdir, stat } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { site, categories, reviews, guides, pages, news, promos, ELIGIBILITY } from "./content/data.mjs";
+import { site, categories, reviews, guides, pages, news, promos, ELIGIBILITY, today } from "./content/data.mjs";
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const OUT = join(ROOT, "dist");
@@ -59,6 +59,18 @@ const cat = (slug) => categories.find((c) => c.slug === slug);
 const fmtDate = (d) =>
   new Date(d + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
 
+// Review yang punya catatan pemakaian baru (≤ 30 hari) diberi tanda "Diperbarui"
+const daysSince = (d) => Math.round((Date.parse(today + "T00:00:00Z") - Date.parse(d + "T00:00:00Z")) / 86400000);
+const freshUpdate = (r) => r.updated && daysSince(r.updated) <= 30;
+const updBadge = (r) => (freshUpdate(r) ? `<span class="badge badge-upd" title="Catatan pemakaian baru ${fmtDate(r.updated)}">📝 Diperbarui</span>` : "");
+const updatesSection = (r) => !r.updates.length ? "" : `<section class="updates" id="catatan-pemakaian">
+    <h2>📝 Catatan pemakaian</h2>
+    <p class="muted">Pengalaman pemakaian yang terus diperbarui — catatan terbaru di paling atas. Tulisan awal review tetap utuh di atas.</p>
+    ${r.updates.map((u, i) => `<article class="update${i === 0 ? " is-latest" : ""}" id="update-${u.date}">
+      <h3><time datetime="${u.date}">${fmtDate(u.date)}</time>${u.title ? ` · ${esc(u.title)}` : ""}${i === 0 ? ` <span class="badge badge-upd">Terbaru</span>` : ""}</h3>
+      <div class="prose">${md(u.body, r.slug)}</div>
+    </article>`).join("\n    ")}
+  </section>`;
 const sortedReviews = [...reviews].sort(byDate);
 // ---------- news ticker ----------
 const shortDate = (d) => new Date(d + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "short" });
@@ -241,7 +253,7 @@ const card = (r) => {
   return `<article class="card" data-cat="${r.category}" data-date="${r.date}" data-name="${esc(r.product.toLowerCase())}" data-sample="${r.sample ? 1 : 0}">
   <a class="card-link" href="/review/${r.slug}/">
     ${(() => { const src = imgSrc(r.image, r.slug); return src ? `<div class="card-img"><img src="${src}" alt="" loading="lazy" decoding="async"></div>` : ""; })()}
-    <div class="card-top"><span class="chip">${c.icon} ${c.name}</span>${sampleBadge(r)}</div>
+    <div class="card-top"><span class="chip">${c.icon} ${c.name}</span>${sampleBadge(r)}${updBadge(r)}</div>
     <h3>${esc(r.title)}</h3>
     <p>${esc(r.summary)}</p>
     <div class="card-meta"><span class="price">${esc(r.price)}</span></div>
@@ -427,7 +439,7 @@ function reviewPage(r) {
     "@context": "https://schema.org", "@type": "Review",
     itemReviewed: { "@type": "Product", name: r.product },
     author: { "@type": "Person", name: site.author },
-    datePublished: r.date, name: r.title, reviewBody: r.summary,
+    datePublished: r.date, ...(r.updated ? { dateModified: r.updated } : {}), name: r.title, reviewBody: r.summary,
   };
   return layout({
     title: r.title, description: r.summary, path: `/review/${r.slug}/`, jsonld, image: imgSrc(r.image, r.slug),
@@ -438,8 +450,9 @@ function reviewPage(r) {
   <header class="article-head">
     <span class="chip">${c.icon} ${c.name}</span>
     <h1>${esc(r.title)}</h1>
-    <p class="byline">Oleh ${esc(site.author)} · <time datetime="${r.date}">${fmtDate(r.date)}</time>${threadsBadge(r)}${viewsBadge(`/review/${r.slug}/`)}</p>
+    <p class="byline">Oleh ${esc(site.author)} · <time datetime="${r.date}">${fmtDate(r.date)}</time>${r.updated && r.updated !== r.date ? ` · Diperbarui <time datetime="${r.updated}">${fmtDate(r.updated)}</time>` : ""}${threadsBadge(r)}${viewsBadge(`/review/${r.slug}/`)}</p>
   </header>
+  ${r.updates.length ? `<a class="update-banner" href="#update-${r.updates[0].date}"><strong>📝 Update ${fmtDate(r.updates[0].date)}${r.updates[0].title ? `: ${esc(r.updates[0].title)}` : ""}</strong> <span>Baca catatan pemakaian terbaru →</span></a>` : ""}
   ${r.image ? figure(r.image, r.imageCaption, r.slug, "fig-hero") : ""}
   <div class="scorebox">
     <div class="scorebox-info">
@@ -455,6 +468,7 @@ function reviewPage(r) {
     <div class="cons"><h2>👎 Kekurangan</h2><ul>${r.cons.map((p) => `<li>${esc(p)}</li>`).join("")}</ul></div>
   </div>
   <div class="prose">${md(r.body, r.slug)}</div>
+  ${updatesSection(r)}
   ${r.gallery?.length ? `<section class="gallery"><h2>Galeri</h2><div class="gallery-grid">${r.gallery.map(([f, cap]) => figure(f, cap, r.slug)).join("")}</div></section>` : ""}
   <section class="specs">
     <h2>Spesifikasi & detail</h2>
@@ -707,6 +721,22 @@ const urls = ["/", "/review/", "/rss/", "/panduan/", "/bandingkan/", "/kalkulato
 const xml = (t = "") => String(t).replace(/[<>&'"]/g, (c) => ({ "<": "&lt;", ">": "&gt;", "&": "&amp;", "'": "&apos;", '"': "&quot;" }[c]));
 const rfc822 = (d) => new Date(d + "T08:00:00+07:00").toUTCString();
 const feedItems = sortedReviews.filter((r) => !r.sample).slice(0, 30);
+// Setiap catatan pemakaian juga jadi item RSS tersendiri, agar pelanggan lama tahu ada update
+const updateItems = reviews.filter((r) => !r.sample).flatMap((r) => r.updates.map((u) => ({ r, u }))).sort((a, b) => b.u.date.localeCompare(a.u.date)).slice(0, 30);
+const updateItem = ({ r, u }) => {
+  const c = cat(r.category), url = `${site.url}/review/${r.slug}/#update-${u.date}`;
+  const html = `${md(u.body, r.slug).replace(/src="\//g, `src="${site.url}/`)}\n<p><a href="${url}">Baca selengkapnya di ${esc(site.name)} →</a></p>`;
+  return `  <item>
+    <title>${xml(`Update ${r.product}${u.title ? `: ${u.title}` : ""}`)}</title>
+    <link>${url}</link>
+    <guid isPermaLink="true">${url}</guid>
+    <pubDate>${rfc822(u.date)}</pubDate>
+    <category>${xml(c.name)}</category>
+    <dc:creator>${xml(site.author)}</dc:creator>
+    <description>${xml(`Catatan pemakaian ${fmtDate(u.date)} untuk review ${r.title}`)}</description>
+    <content:encoded><![CDATA[${html.replace(/]]>/g, "]]]]><![CDATA[>")}]]></content:encoded>
+  </item>`;
+};
 const feedItem = (r) => {
   const c = cat(r.category), url = `${site.url}/review/${r.slug}/`, img = imgSrc(r.image, r.slug);
   const html = `${img ? `<p><img src="${img.startsWith("http") ? img : site.url + img}" alt="${esc(r.product)}"></p>` : ""}
@@ -738,7 +768,7 @@ await out("review/feed.xml", `<?xml version="1.0" encoding="UTF-8"?>
   <language>${xml(site.lang || "id")}</language>
   <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
   ${feedItems[0] ? `<pubDate>${rfc822(feedItems[0].date)}</pubDate>` : ""}
-${feedItems.map(feedItem).join("\n")}
+${[...feedItems.map((r) => [r.date, feedItem(r)]), ...updateItems.map((x) => [x.u.date, updateItem(x)])].sort((a, b) => b[0].localeCompare(a[0])).map((x) => x[1]).join("\n")}
 </channel>
 </rss>
 `);
@@ -762,7 +792,7 @@ await out("rss/index.html", layout({
       <li>Buka aplikasi pembaca RSS, misalnya <a href="https://feedly.com/" rel="noopener" target="_blank">Feedly</a>, <a href="https://www.inoreader.com/" rel="noopener" target="_blank">Inoreader</a>, atau NetNewsWire.</li>
       <li>Pilih <strong>Tambah / Follow / Subscribe</strong>, lalu tempel alamat feed.</li>
     </ol>
-    <p>Feed berisi ${feedItems.length} review terbaru lengkap dengan ringkasan, kelebihan, kekurangan, dan kesimpulan. Konten contoh tidak ikut dimasukkan.</p>
+    <p>Feed berisi ${feedItems.length} review terbaru lengkap dengan ringkasan, kelebihan, kekurangan, dan kesimpulan, ditambah setiap <strong>catatan pemakaian</strong> baru sebagai item tersendiri — jadi Anda tahu kalau review lama mendapat update. Konten contoh tidak ikut dimasukkan.</p>
   </div>
   <p><a class="btn btn-sm" href="https://feedly.com/i/subscription/feed/${encodeURIComponent(feedUrl)}" rel="noopener" target="_blank">Ikuti di Feedly ↗</a>
      <a class="btn btn-sm btn-ghost" href="https://www.inoreader.com/?add_feed=${encodeURIComponent(feedUrl)}" rel="noopener" target="_blank">Ikuti di Inoreader ↗</a></p>
@@ -771,7 +801,7 @@ await out("rss/index.html", layout({
 
 await out("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((u) => `  <url><loc>${site.url}${u}</loc></url>`).join("\n")}
+${urls.map((u) => { const rv = reviews.find((r) => `/review/${r.slug}/` === u); const lm = rv ? rv.updated || rv.date : ""; return `  <url><loc>${site.url}${u}</loc>${lm ? `<lastmod>${lm}</lastmod>` : ""}</url>`; }).join("\n")}
 </urlset>`);
 await out("robots.txt", `User-agent: *\nAllow: /\nDisallow: /admin/\nSitemap: ${site.url}/sitemap.xml\n`);
 
@@ -823,6 +853,11 @@ const cmsConfig = {
         { name: "body", label: "Isi artikel", widget: "markdown", hint: "Gunakan Heading 2 untuk subjudul. Gambar bisa disisipkan di tengah artikel." },
         { name: "gallery", label: "Galeri", label_singular: "foto", widget: "list", ...opt, summary: "{{fields.caption}}",
           fields: [{ name: "file", label: "Foto", widget: "image" }, str("caption", "Keterangan", opt)] },
+        { name: "updates", label: "Catatan pemakaian (update)", label_singular: "catatan", widget: "list", ...opt, summary: "{{fields.date}} · {{fields.title}}",
+          hint: "Tambahkan pengalaman pemakaian terbaru tanpa menimpa tulisan awal. Tampil bertanggal di review (terbaru di atas), memberi tanda “Diperbarui”, dan masuk RSS.",
+          fields: [{ name: "date", label: "Tanggal", widget: "datetime", format: "YYYY-MM-DD", time_format: false, default: "{{now}}" },
+            str("title", "Judul singkat", { ...opt, hint: "Misalnya “Sebulan pemakaian” atau “Setelah update firmware”." }),
+            { name: "body", label: "Isi catatan", widget: "markdown" }] },
         { name: "verdict", label: "Kesimpulan", widget: "text" },
         str("buyUrl", "Link beli (affiliate)", { ...opt, hint: "Opsional. Link Shopee/Tokopedia/dll. Menampilkan tombol beli + catatan afiliasi." }),
         str("buyLabel", "Teks tombol beli", { ...opt, hint: "Misalnya “Beli di Shopee”. Kosongkan untuk “Beli sekarang”." }),

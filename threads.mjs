@@ -75,6 +75,21 @@ export function threadsPosts(r) {
   return posts;
 }
 
+// Satu postingan untuk catatan pemakaian terbaru (dipakai saat review lama mendapat update)
+export function updatePost(r) {
+  const u = r.updates?.[0];
+  if (!u) return "";
+  const reviewUrl = shortFor(`/review/${r.slug}/`) || `${host(site.url)}/review/${r.slug}`;
+  const tag = TOPIC[r.category] || "#Review";
+  const date = new Date(u.date + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
+  const head = `📝 Update pemakaian ${r.product} (${date})${u.title ? `\n${u.title}` : ""}\n\n`;
+  const tail = `\n\nCatatan lengkap: ${reviewUrl}\n\n${tag}`;
+  const text = u.body.filter((b) => !/^!\[/.test(b)).map((b) => b.replace(/^#{2,3} /, "").replace(/\*\*(.+?)\*\*/g, "$1").replace(/_(.+?)_/g, "$1").replace(/^\s*[-*] /gm, "• ")).join("\n\n");
+  const room = LIMIT - head.length - tail.length;
+  const body = text.length <= room ? text : text.slice(0, room - 1).replace(/\s+\S*$/, "") + "…";
+  return head + body + tail;
+}
+
 export async function writeThreads(r) {
   const posts = threadsPosts(r);
   const n = posts.length;
@@ -83,6 +98,8 @@ export async function writeThreads(r) {
   const out = join(ROOT, "instagram", r.slug);
   await mkdir(out, { recursive: true });
   await writeFile(join(out, "threads.txt"), text + "\n");
+  const up = updatePost(r);
+  if (up) await writeFile(join(out, "threads-update.txt"), `(${up.length} karakter)\n${up}\n`);
   return n;
 }
 
