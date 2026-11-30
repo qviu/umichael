@@ -827,6 +827,7 @@ const cmsConfig = {
         str("buyUrl", "Link beli (affiliate)", { ...opt, hint: "Opsional. Link Shopee/Tokopedia/dll. Menampilkan tombol beli + catatan afiliasi." }),
         str("buyLabel", "Teks tombol beli", { ...opt, hint: "Misalnya “Beli di Shopee”. Kosongkan untuk “Beli sekarang”." }),
         str("checked", "Data dicek per", { ...opt, hint: "Misalnya “November 2026”." }),
+        { name: "threads", label: "Teks utas Threads", widget: "text", ...opt, hint: "Opsional. Pisahkan tiap postingan dengan baris berisi --- saja (maks. 500 karakter per postingan). Kosongkan agar dibuat otomatis." },
         str("threadsUrl", "Link postingan Threads", { ...opt, hint: "Link postingan Threads yang mempromosikan review ini. Pembaca diajak berdiskusi di sana." }),
         { name: "earn", label: "Aturan perolehan poin (kalkulator)", widget: "object", ...opt, collapsed: true,
           hint: "Opsional. Jika diisi, kartu ikut di /kalkulator/.",

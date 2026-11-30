@@ -90,5 +90,6 @@
   ],
   "buyUrl": "https://michaelasia.com/beli-brovi-h153",
   "buyLabel": "Beli di Blibli",
-  "sample": false
+  "sample": false,
+  "threads": "Akhirnya saya pakai modem 5G Brovi H153-981, versi bundling Indosat HiFi Air 📶\n\nYang bikin kaget: sinyal 5G Indosat nempel terus. Beda jauh dengan Realme 9 Pro saya (keluaran 2022) yang cuma 2x dapat 5G Indosat, 16 Agustus dan 12 September. Selebihnya mentok di 4G+.\n\nIni catatan pemakaian saya 🧵\n---\nHasil Speedtest pagi hari ke server Indosat Surabaya:\n\n⬇️ Unduh 174,60 Mbps\n⬆️ Unggah 37,91 Mbps\n📡 Ping 16 ms\n\nMemang tidak simetris seperti fiber, tapi untuk nonton IPTV dan streaming sudah lancar jaya.\n---\nSoal kartu: saya tidak pakai kartu bawaan karena jatah nomor untuk NIK saya sudah habis.\n\nDaripada membatalkan registrasi salah satu nomor, saya pakai IM3 Platinum yang sudah ada. Hasilnya tetap dapat 5G.\n---\nYang belum sesuai harapan: port telepon RJ11.\n\nPesawat telepon yang sebelumnya jalan di Huawei B818-260 saya, di H153-981 tidak ada nada panggil. Entah salah konfigurasi atau memang dikunci Indosat.\n\nPadahal B818-260 dulu dibundling Telkomsel Orbit, tapi fitur teleponnya tidak dikunci 🤔\n\nAda yang pernah berhasil pakai RJ11 di modem ini?\n---\nReview lengkap (spesifikasi, screenshot Speedtest & halaman admin, plus-minus):\n👉 michaelasia.com/brovi-h153\n\nMau beli modemnya:\n🛒 michaelasia.com/beli-brovi-h153 (link afiliasi)\n\n#InternetRumah"
 }

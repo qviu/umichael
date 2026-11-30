@@ -2,13 +2,15 @@
 // Pakai:  node instagram.mjs <slug-review>            → slide persegi 1080×1080 (default)
 //         node instagram.mjs <slug-review> --portrait → slide 1080×1350 (4:5)
 // Hasil:  instagram/<slug>/slide-1.jpg … slide-5.jpg, story.jpg (1080×1920, 9:16), caption.txt,
-//         whatsapp-status.jpg (1080×1920) + whatsapp-status.txt (teks keterangan status)
+//         whatsapp-status.jpg (1080×1920) + whatsapp-status.txt (teks keterangan status),
+//         threads.txt (utas Threads, lihat threads.mjs)
 import { mkdir, writeFile, readFile } from "node:fs/promises";
 import { join, dirname, extname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
 import { site, categories, reviews } from "./content/data.mjs";
 import { links, shortDomain } from "./content/links.mjs";
+import { writeThreads } from "./threads.mjs";
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const slug = process.argv.slice(2).find((a) => !a.startsWith("--"));
@@ -261,4 +263,5 @@ for (const [file, html] of [["story.jpg", storyHtml], ["whatsapp-status.jpg", wa
 await browser.close();
 await writeFile(join(OUT, "caption.txt"), caption);
 await writeFile(join(OUT, "whatsapp-status.txt"), waCaption);
-console.log(`✔ ${slides.length} slide + story IG + status WhatsApp + caption → instagram/${r.slug}/`);
+const nThreads = await writeThreads(r);
+console.log(`✔ ${slides.length} slide + story IG + status WhatsApp + caption + utas Threads (${nThreads}) → instagram/${r.slug}/`);
