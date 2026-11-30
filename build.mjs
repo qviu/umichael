@@ -54,7 +54,9 @@ const md = (blocks, where = "") =>
     if (lines.every((l) => /^\s*\d+[.)] /.test(l))) return `<ol>${lines.map((l) => `<li>${inline(l.replace(/^\s*\d+[.)] /, ""))}</li>`).join("")}</ol>`;
     return `<p>${lines.map(inline).join("<br>")}</p>`;
   }).join("\n");
-const byDate = (a, b) => b.date.localeCompare(a.date);
+// Urutan "terbaru": tanggal terbit atau tanggal catatan pemakaian/pembaruan terakhir — yang diperbarui naik ke atas
+const lastDate = (x) => (x.updated && x.updated > x.date ? x.updated : x.date);
+const byDate = (a, b) => lastDate(b).localeCompare(lastDate(a)) || b.date.localeCompare(a.date);
 const cat = (slug) => categories.find((c) => c.slug === slug);
 const fmtDate = (d) =>
   new Date(d + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
@@ -252,7 +254,7 @@ const cmpBtn = (r, cls = "") =>
 const sampleBadge = (r) => (r.sample ? `<span class="badge badge-sample" title="Konten contoh — ganti dengan review asli">Contoh</span>` : "");
 const card = (r) => {
   const c = cat(r.category);
-  return `<article class="card" data-cat="${r.category}" data-date="${r.date}" data-name="${esc(r.product.toLowerCase())}" data-sample="${r.sample ? 1 : 0}">
+  return `<article class="card" data-cat="${r.category}" data-date="${lastDate(r)}" data-name="${esc(r.product.toLowerCase())}" data-sample="${r.sample ? 1 : 0}">
   <a class="card-link" href="/review/${r.slug}/">
     ${(() => { const src = imgSrc(r.image, r.slug); return src ? `<div class="card-img"><img src="${src}" alt="" loading="lazy" decoding="async"></div>` : ""; })()}
     <div class="card-top"><span class="chip">${c.icon} ${c.name}</span>${sampleBadge(r)}${updBadge(r)}</div>
@@ -377,7 +379,7 @@ ${activePromos.length ? `<section class="wrap section">
   <div class="promo-grid">${activePromos.slice(0, 3).map((p) => promoCard(p)).join("")}</div>
 </section>` : ""}
 <section class="wrap section">
-  <div class="section-head"><h2 class="section-title">Review terbaru</h2><a class="more" href="/review/">Semua review (${reviews.length}) →</a></div>
+  <div class="section-head"><h2 class="section-title">Review terbaru & diperbarui</h2><a class="more" href="/review/">Semua review (${reviews.length}) →</a></div>
   <div class="grid">${sortedReviews.slice(0, 6).map(card).join("")}</div>
 </section>
 <section class="wrap section">
@@ -559,7 +561,7 @@ await out("review/index.html", layout({
       ${realCount && realCount < reviews.length ? `<label class="cmp-toggle"><input type="checkbox" id="rv-real"> Sembunyikan contoh</label>` : ""}
       <label class="rv-sort">Urutkan
         <select id="rv-sort">
-          <option value="date">Terbaru</option>
+          <option value="date">Terbaru / diperbarui</option>
           <option value="name">Nama A–Z</option>
         </select>
       </label>
