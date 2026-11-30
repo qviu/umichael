@@ -135,7 +135,7 @@ export const news = folder("news")
 export const ELIGIBILITY = {
   ntb: { short: "NTB", label: "NTB (New to Bank)", desc: "khusus yang belum punya hubungan apa pun dengan bank penerbit — tanpa tabungan, pinjaman, maupun kartu kredit. Yang sudah punya tabungan di bank tersebut lalu mengajukan kartu kredit pertama biasanya tidak termasuk NTB" },
   ntc: { short: "NTC", label: "NTC (New to Card)", desc: "khusus yang belum pernah punya kartu kredit dari bank penerbit, meskipun sudah punya tabungan atau produk lain di bank tersebut" },
-  first: { short: "Pemohon pertama", label: "Pemohon pertama kartu ini", desc: "untuk pengajuan pertama jenis kartu ini sebagai kartu utama — tetap berlaku meskipun sudah punya kartu kredit lain dari bank yang sama, tetapi tidak berlaku untuk kartu tambahan, re-open, atau pengajuan kedua kartu yang sama" },
+  first: { short: "Pengajuan pertama", label: "Pengajuan pertama kartu ini", desc: "untuk pengajuan pertama jenis kartu ini sebagai kartu utama — tetap berlaku meskipun sudah punya kartu kredit lain dari bank yang sama, tetapi tidak berlaku untuk kartu tambahan, re-open, atau pengajuan kedua kartu yang sama" },
 };
 
 // Promo & Welcome Bonus. Wajib: judul. Tanggal berakhir opsional (kosong = berlaku hingga diubah penerbit).
