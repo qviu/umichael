@@ -70,11 +70,14 @@
     if (c.auto && !q.intents.some((i) => i.id === "qris")) return null;
     for (const i of q.intents) {
       if (i.id === "nofee") {
-        if (c.fee === 0) { s += 3; why.push(`Bebas iuran tahunan (${c.feeText})`); }
-        else if (c.feeWaiver) { s += 2.5; why.push(c.feeWaiver.length > 110 ? "Iuran bisa dibebaskan/dihapuskan dengan syarat transaksi — lihat review" : c.feeWaiver); }
-        else if (c.fee !== null && c.fee <= 150000) { s += 1.5; why.push(`Iuran ringan: ${c.feeText}`); }
-        else if (c.fee !== null && c.fee <= 300000) { s += 0.5; }
-        else if (c.fee) { s -= 1; warn.push(`Iuran ${rp(c.fee)}/tahun setelah tahun pertama`); }
+        // Patokan: iuran TAHUN KEDUA dst (gratis tahun pertama tidak dihitung sebagai keunggulan)
+        const f = c.fee, yr2 = f ? `${rp(f)}/tahun mulai tahun kedua` : "";
+        if (f === 0) { s += 6; why.push("Bebas iuran tahunan selamanya"); }
+        else if (f === null && c.feeWaiver) { s += 4.5; why.push(c.feeWaiver.length > 110 ? "Bebas iuran tahun kedua dst dengan syarat transaksi ringan" : c.feeWaiver); }
+        else if (f !== null && f <= 150000) { s += 4; why.push(`Iuran ringan: ${yr2}`); }
+        else if (f !== null && f <= 300000) { s += 2; why.push(`Iuran cukup ringan: ${yr2}`); }
+        else if (f !== null && f <= 500000) { s += 0; warn.push(`Iuran ${yr2}`); }
+        else if (f) { s -= 4; warn.push(`Iuran ${yr2}${c.feeWaiver ? " (bisa diajukan penghapusan dengan syarat transaksi)" : ""}`); }
         continue;
       }
       if (i.id === "first") {
