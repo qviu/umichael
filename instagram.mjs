@@ -257,6 +257,8 @@ for (const [file, html] of [["story.jpg", storyHtml], ["whatsapp-status.jpg", wa
   });
   let over = await check();
   if (over) { await p.evaluate(() => document.body.classList.add("tight")); over = await check(); }
+  // Masih sesak? buang poin kelebihan terakhir satu per satu (minimal 1 tersisa)
+  while (over && await p.evaluate(() => { const l = document.querySelectorAll(".hl li"); if (l.length > 1) { l[l.length - 1].remove(); return true; } return false; })) over = await check();
   if (over) console.warn(`⚠ ${file}: konten terlalu panjang — persingkat kelebihan atau judul.`);
   await p.screenshot({ path: join(OUT, file), type: "jpeg", quality: 85 });
 }
