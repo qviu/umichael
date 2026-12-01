@@ -630,7 +630,7 @@ const recData = recCards.map((r) => {
     income: jutaOf(sp["Minimal penghasilan"]), incomeText: sp["Minimal penghasilan"] || "",
     fee: feeAfterFirst(r), feeText: iuran, freeFirst: /GRATIS SATU TAHUN PERTAMA/i.test(iuran + r.price),
     feeWaiver: /bebas iuran[^.;]*transaksi/i.test(iuran) ? iuran : "",
-    lounge: !!lounge && !/^(—|-|tidak)/i.test(lounge.trim()), loungeText: lounge,
+    lounge: !!lounge && !/^(—|-|tidak)/i.test(lounge.trim()) && !/tidak gratis|dengan menukar|redeem/i.test(lounge), loungeText: lounge,
     miles: /miles/i.test(r.earn?.unit || "") ? "native" : r.earn && Number(r.earn.milesPerUnit) > 0 ? "convert" : "",
     cashback: /cashback/i.test(r.earn?.unit || "") || /cashback/i.test(sp["Cashback"] || "") && !/poin|reward|point/i.test(sp["Cashback"] || ""),
     auto: /\bKKI\b/.test(r.product),
