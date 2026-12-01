@@ -34,7 +34,7 @@
     { id: "lounge", label: "Akses lounge bandara", re: /lounge|ruang tunggu bandara/, test: (c) => c.lounge, terms: ["lounge"], w: 2.5 },
     { id: "cashback", label: "Cashback", re: /cashback|potongan tagihan|uang kembali/, test: (c) => c.cashback, terms: ["cashback"], w: 2.5 },
     { id: "nofee", label: "Tanpa/ringan iuran", re: /tanpa iuran|bebas iuran|gratis iuran|iuran gratis|(tidak|gak|ga|nggak|ngga|enggak) (mau |ingin )?(bayar )?iuran|iuran (yang )?(murah|rendah|kecil|ringan)|no annual fee|free annual|gratis selamanya/ },
-    { id: "qris", label: "Bayar pakai QRIS", re: /qris/, terms: ["qris"], w: 2.5 },
+    { id: "qris", label: "Bayar pakai QRIS", re: /qris/, terms: ["qris"], w: 2.5, test: (c) => c.text.includes("qris") && !/(tidak|belum) (bisa|dapat)[^.\n]{0,40}qris/.test(c.text) },
     { id: "cicilan", label: "Cicilan", re: /cicilan|nyicil|installment|0 ?%/, terms: ["cicilan"], w: 1 },
     { id: "dining", label: "Restoran & hotel", re: /restoran|resto\b|makan di luar|kuliner|kafe|cafe|hotel|nginep|menginap/, terms: ["restoran", "hotel"], w: 2 },
     { id: "coffee", label: "Starbucks/kopi", re: /starbucks|ngopi|\bkopi\b/, terms: ["starbucks"], w: 2 },
@@ -71,7 +71,7 @@
     for (const i of q.intents) {
       if (i.id === "nofee") {
         if (c.fee === 0) { s += 3; why.push(`Bebas iuran tahunan (${c.feeText})`); }
-        else if (c.feeWaiver) { s += 2.5; why.push(c.feeText); }
+        else if (c.feeWaiver) { s += 2.5; why.push(c.feeWaiver.length > 110 ? "Iuran bisa dibebaskan/dihapuskan dengan syarat transaksi — lihat review" : c.feeWaiver); }
         else if (c.fee !== null && c.fee <= 150000) { s += 1.5; why.push(`Iuran ringan: ${c.feeText}`); }
         else if (c.fee !== null && c.fee <= 300000) { s += 0.5; }
         else if (c.fee) { s -= 1; warn.push(`Iuran ${rp(c.fee)}/tahun setelah tahun pertama`); }
