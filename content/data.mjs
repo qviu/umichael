@@ -167,7 +167,7 @@ export const promos = folder("promos")
     const start = String(p.start || "").slice(0, 10), end = String(p.end || "").slice(0, 10);
     return {
       ...p, start, end,
-      reviews: (p.reviews || []).filter((s) => reviewSlugs.has(s)),
+      reviews: (p.reviews || []).filter((s) => reviewSlugs.has(s)), issuer: String(p.issuer || "").trim(),
       body: blocks(p.body), image: imgName(p.image) || undefined, link: String(p.link || "").trim(),
       kind: p.kind === "welcome" ? "welcome" : "promo",
       eligibility: Object.hasOwn(ELIGIBILITY, p.eligibility) ? p.eligibility : "",
@@ -176,11 +176,15 @@ export const promos = folder("promos")
   })
   .sort((a, b) => (a.end || "9999").localeCompare(b.end || "9999") || a.title.localeCompare(b.title));
 
+// Promo menempel ke review jika dipilih langsung, atau (tanpa pilihan review) ke semua review sekategori —
+// dibatasi ke bank/penerbit yang sama bila kolom "issuer" diisi (mis. promo CIMB Niaga tidak menempel ke kartu BCA).
+export const promoMatches = (p, r) => p.reviews.includes(r.slug) || (!p.reviews.length && p.category === r.category &&
+  (!p.issuer || `${r.product} ${r.title}`.toLowerCase().includes(String(p.issuer).toLowerCase())));
 // Kelebihan otomatis dari promo & Welcome Bonus yang sedang berlaku: muncul di review, perbandingan, dan
 // konten Instagram produk terkait, lalu hilang sendiri setelah promo berakhir (deploy harian).
 const longDate = (d) => new Date(d + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
 for (const r of reviews) {
-  const live = promos.filter((p) => !p.ended && !p.upcoming && (p.reviews.includes(r.slug) || (!p.reviews.length && p.category === r.category)));
+  const live = promos.filter((p) => !p.ended && !p.upcoming && promoMatches(p, r));
   r.promoPros = live.filter((p) => p.asPro !== false).map((p) => p.kind === "welcome"
     ? `Welcome Bonus${p.eligibility ? ` (${ELIGIBILITY[p.eligibility].short})` : ""}: ${p.title}${p.end ? ` (s.d. ${longDate(p.end)})` : ""}`
     : `Promo berlaku: ${p.title}${p.end ? ` (s.d. ${longDate(p.end)})` : ""}`);

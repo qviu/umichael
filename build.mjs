@@ -3,7 +3,7 @@
 import { mkdir, writeFile, rm, cp, readdir, stat } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { site, categories, reviews, guides, pages, news, promos, ELIGIBILITY, today } from "./content/data.mjs";
+import { site, categories, reviews, guides, pages, news, promos, ELIGIBILITY, today, promoMatches } from "./content/data.mjs";
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const OUT = join(ROOT, "dist");
@@ -130,7 +130,7 @@ const threadsBox = (x) => {
 
 // ---------- promo ----------
 const activePromos = promos.filter((p) => !p.ended && !p.upcoming);
-const promoFor = (r) => activePromos.filter((p) => p.reviews.includes(r.slug) || (!p.reviews.length && p.category === r.category));
+const promoFor = (r) => activePromos.filter((p) => promoMatches(p, r));
 const promoForCat = (slug) => activePromos.filter((p) => p.category === slug || p.reviews.some((s) => reviews.find((r) => r.slug === s)?.category === slug));
 const promoStatus = (p) => p.ended ? `Berakhir ${fmtDate(p.end)}`
   : p.upcoming ? `Mulai ${fmtDate(p.start)}`
@@ -1002,6 +1002,7 @@ const cmsConfig = {
         str("eligibilityNote", "Catatan kelayakan", { ...opt, hint: "Misalnya “Hanya untuk pengajuan kartu utama — tidak berlaku untuk kartu tambahan …”." }),
         str("title", "Judul", { hint: "Singkat. Contoh promo: “Bayar Rp1 untuk minuman Starbucks di bandara”. Contoh Welcome Bonus: “Hingga 10.000 KrisFlyer miles”." }),
         str("merchant", "Merchant / tempat", opt),
+        str("issuer", "Bank / penerbit", { ...opt, hint: "Opsional. Jika promo tidak dipilihkan review tertentu, promo hanya menempel ke review yang namanya memuat bank ini (mis. “CIMB Niaga”). Kosongkan = semua review sekategori." }),
         { name: "category", label: "Kategori", widget: "select", options: catOptions, ...opt },
         { name: "reviews", label: "Produk terkait", widget: "select", multiple: true, ...opt,
           options: sortedReviews.map((r) => ({ label: `${cat(r.category)?.icon || ""} ${r.product}`, value: r.slug })),
