@@ -1,0 +1,48 @@
+{
+  "title": "Review HKM M23 Pro: MiFi 4G Murah untuk 32 Perangkat",
+  "product": "HKM M23 Pro (MiFi 4G)",
+  "category": "router",
+  "date": "2026-12-04",
+  "price": "± Rp615.000–Rp749.000 (bundling kuota, tergantung toko)",
+  "image": "",
+  "imageCaption": "",
+  "summary": "Modem WiFi portabel (MiFi) 4G LTE berbaterai 3.000 mAh yang bisa dipakai hingga 32 perangkat. Dijual dalam bundling kartu XL, Telkomsel, atau Indosat — termasuk sebagai perangkat Indosat HiFi Air versi 4G. Praktis untuk internet cadangan dan bepergian, tapi kecepatannya terbatas di 4G.",
+  "specs": [
+    { "label": "Jenis", "value": "MiFi / modem WiFi portabel berbaterai" },
+    { "label": "Jaringan", "value": "4G LTE Cat 4 (tanpa 5G)" },
+    { "label": "Kecepatan teoretis", "value": "Unduh hingga 150 Mbps, unggah hingga 50 Mbps" },
+    { "label": "Perangkat terhubung", "value": "Hingga 32 perangkat" },
+    { "label": "Baterai", "value": "3.000 mAh, klaim ±12 jam untuk 1 pengguna" },
+    { "label": "Kartu", "value": "Bundling XL, Telkomsel, atau Indosat (HiFi Air 4G); versi “unlock” disebut bisa semua operator" },
+    { "label": "Sistem operasi", "value": "Windows, macOS, Android, iOS" }
+  ],
+  "pros": [
+    "Harga terjangkau dan biasanya sudah termasuk kuota perdana",
+    "Bisa dipakai hingga 32 perangkat sekaligus",
+    "Baterai 3.000 mAh, klaim hingga ±12 jam pemakaian ringan",
+    "Ringkas, mudah dibawa untuk mudik, kerja dari luar, atau internet cadangan",
+    "Tersedia versi untuk XL, Telkomsel, dan Indosat"
+  ],
+  "cons": [
+    "Hanya 4G LTE Cat 4 — kecepatan maksimal 150 Mbps, jauh di bawah modem 5G",
+    "Kecepatan nyata sangat bergantung pada sinyal operator di lokasi",
+    "Versi bundling bisa terkunci ke operator tertentu; klaim “unlock semua operator” perlu dicek ke penjual",
+    "32 perangkat adalah batas koneksi, bukan jaminan kecepatan — makin banyak pengguna, makin lambat",
+    "Informasi spesifikasi sebagian besar dari penjual, belum ada lembar spesifikasi resmi pabrikan"
+  ],
+  "body": "## Sekilas HKM M23 Pro\n\n**HKM M23 Pro** adalah modem WiFi portabel (MiFi) berbasis **4G LTE**. Cara pakainya sederhana: masukkan kartu SIM, nyalakan, lalu sambungkan ponsel, laptop, atau tablet ke WiFi yang dipancarkan. Karena berbaterai, modem ini bisa dibawa ke mana saja tanpa colokan listrik.\n\nDi Indonesia, HKM M23 Pro umumnya dijual **bundling dengan kartu perdana dan kuota**, misalnya XL (ada paket dengan kuota 25 GB), Telkomsel, atau Indosat. Modem ini juga dipakai sebagai perangkat **Indosat HiFi Air versi 4G**, yang saat peluncuran dijual mulai Rp399.000 dengan kuota 50 GB.\n\n## Spesifikasi utama\n\n- **Jaringan:** 4G LTE Category 4, kecepatan teoretis hingga **150 Mbps unduh** dan **50 Mbps unggah**.\n- **Perangkat terhubung:** hingga **32 perangkat** sekaligus.\n- **Baterai:** **3.000 mAh**. Penjual mengklaim tahan sekitar 12 jam untuk satu pengguna dengan pemakaian normal.\n- **Kompatibilitas:** Windows, macOS, Android, dan iOS.\n\n## Kecepatan: realistis untuk kebutuhan harian\n\nAngka 150 Mbps adalah batas teoretis LTE Cat 4. Di lapangan, kecepatan bergantung pada sinyal dan kepadatan jaringan operator di lokasi Anda. Untuk browsing, media sosial, rapat video, dan streaming resolusi standar, kecepatan 4G umumnya sudah cukup.\n\nPerlu diingat, batas **32 perangkat** adalah jumlah koneksi maksimal, bukan jaminan semuanya lancar. Bandwidth dibagi rata, jadi makin banyak yang memakai bersamaan, makin lambat koneksi tiap perangkat.\n\n## Unlock atau terkunci?\n\nAda penjual yang menawarkan versi **“unlock”** yang diklaim bisa dipakai di Telkomsel, Indosat, XL, Tri, Smartfren, dan Axis. Namun versi bundling dari operator bisa saja terkunci ke operator tersebut. Jika Anda ingin bebas berganti kartu, **tanyakan dulu ke penjual** apakah unitnya benar-benar unlock dan apakah IMEI-nya terdaftar.\n\n## Dibandingkan modem 5G\n\nJika area Anda sudah tercakup 5G dan butuh kecepatan tinggi untuk internet rumah, modem 5G seperti [Brovi H153-981](/review/router-brovi-h153-981/) jauh lebih kencang. Sebagai gambaran, Brovi H153-981 mencatat 174,60 Mbps unduh dalam uji saya. HKM M23 Pro unggul di **harga dan portabilitas**: lebih murah, berbaterai, dan bisa dibawa bepergian.\n\n## Untuk siapa modem ini?\n\nHKM M23 Pro cocok untuk:\n\n- **Internet cadangan** saat WiFi rumah atau kantor bermasalah.\n- **Bepergian dan mudik**, atau kerja dari kafe dan lokasi tanpa WiFi.\n- Keluarga atau tim kecil yang butuh berbagi koneksi dari satu kartu.\n\nKurang cocok untuk internet rumah utama dengan banyak perangkat yang streaming bersamaan, atau bagi yang butuh kecepatan tinggi.\n\nSpesifikasi di atas sebagian besar berasal dari informasi penjual per Desember 2026. Cek detail dan garansi di toko sebelum membeli.",
+  "gallery": [],
+  "verdict": "HKM M23 Pro adalah MiFi 4G yang terjangkau dan praktis: baterai 3.000 mAh, hingga 32 perangkat, dan biasanya sudah termasuk kuota perdana. Cocok sebagai internet cadangan dan teman bepergian. Namun kecepatannya terbatas di 4G LTE Cat 4 dan sangat bergantung pada sinyal operator. Jika ingin bebas ganti kartu, pastikan versi yang Anda beli benar-benar unlock.",
+  "checked": "Desember 2026",
+  "sources": [
+    { "title": "Tokopedia — HKM M23 Pro MiFi XL dengan kuota XL Go Izi", "url": "https://www.tokopedia.com/ntlshop/hkm-m23-pro-mifi-n3-xl-modem-wifi-4g-lte-high-speed-free-kuota-xl-go-izi-25gb-1730435137906902702" },
+    { "title": "Micro Komputer — Modem MiFi HKM M23 Pro XL", "url": "https://microbatam.com/en/modem-mifi-portable/3066-product.html" },
+    { "title": "Micro Komputer — Indosat HiFi Air HKM M23 Pro 4G LTE 50GB", "url": "https://microbatam.com/en/modem-mifi/3821-product.html" },
+    { "title": "BTG Com — MiFi HKM M23 Pro dengan 25GB XL Axiata", "url": "https://btgcom.id/product/mifi-hkm-m23-pro-with-25gb-xl-axiata/" },
+    { "title": "YouTube — Review MiFi HKM M23 Pro (Unlock Edition)", "url": "https://www.youtube.com/watch?v=P8sKWuACbBY" },
+    { "title": "detikINET — Indosat rilis HiFi Air", "url": "https://inet.detik.com/telecommunication/d-8375355/indosat-rilis-hifi-air-internet-rumah-yang-bisa-dibawa-mudik" }
+  ],
+  "buyUrl": "",
+  "buyLabel": "",
+  "sample": false
+}
