@@ -8,13 +8,34 @@
   "imageCaption": "",
   "summary": "Modem WiFi portabel (MiFi) 4G LTE berbaterai 3.000 mAh yang bisa dipakai hingga 32 perangkat. Dijual dalam bundling kartu XL, Telkomsel, atau Indosat — termasuk sebagai perangkat Indosat HiFi Air versi 4G. Praktis untuk internet cadangan dan bepergian, tapi kecepatannya terbatas di 4G.",
   "specs": [
-    { "label": "Jenis", "value": "MiFi / modem WiFi portabel berbaterai" },
-    { "label": "Jaringan", "value": "4G LTE Cat 4 (tanpa 5G)" },
-    { "label": "Kecepatan teoretis", "value": "Unduh hingga 150 Mbps, unggah hingga 50 Mbps" },
-    { "label": "Perangkat terhubung", "value": "Hingga 32 perangkat" },
-    { "label": "Baterai", "value": "3.000 mAh, klaim ±12 jam untuk 1 pengguna" },
-    { "label": "Kartu", "value": "Bundling XL, Telkomsel, atau Indosat (HiFi Air 4G); versi “unlock” disebut bisa semua operator" },
-    { "label": "Sistem operasi", "value": "Windows, macOS, Android, iOS" }
+    {
+      "label": "Jenis",
+      "value": "MiFi / modem WiFi portabel berbaterai"
+    },
+    {
+      "label": "Jaringan",
+      "value": "4G LTE Cat 4 (tanpa 5G)"
+    },
+    {
+      "label": "Kecepatan teoretis",
+      "value": "Unduh hingga 150 Mbps, unggah hingga 50 Mbps"
+    },
+    {
+      "label": "Perangkat terhubung",
+      "value": "Hingga 32 perangkat"
+    },
+    {
+      "label": "Baterai",
+      "value": "3.000 mAh, klaim ±12 jam untuk 1 pengguna"
+    },
+    {
+      "label": "Kartu",
+      "value": "Bundling XL, Telkomsel, atau Indosat (HiFi Air 4G); versi “unlock” disebut bisa semua operator"
+    },
+    {
+      "label": "Sistem operasi",
+      "value": "Windows, macOS, Android, iOS"
+    }
   ],
   "pros": [
     "Harga terjangkau dan biasanya sudah termasuk kuota perdana",
@@ -35,14 +56,32 @@
   "verdict": "HKM M23 Pro adalah MiFi 4G yang terjangkau dan praktis: baterai 3.000 mAh, hingga 32 perangkat, dan biasanya sudah termasuk kuota perdana. Cocok sebagai internet cadangan dan teman bepergian. Namun kecepatannya terbatas di 4G LTE Cat 4 dan sangat bergantung pada sinyal operator. Jika ingin bebas ganti kartu, pastikan versi yang Anda beli benar-benar unlock.",
   "checked": "Desember 2026",
   "sources": [
-    { "title": "Tokopedia — HKM M23 Pro MiFi XL dengan kuota XL Go Izi", "url": "https://www.tokopedia.com/ntlshop/hkm-m23-pro-mifi-n3-xl-modem-wifi-4g-lte-high-speed-free-kuota-xl-go-izi-25gb-1730435137906902702" },
-    { "title": "Micro Komputer — Modem MiFi HKM M23 Pro XL", "url": "https://microbatam.com/en/modem-mifi-portable/3066-product.html" },
-    { "title": "Micro Komputer — Indosat HiFi Air HKM M23 Pro 4G LTE 50GB", "url": "https://microbatam.com/en/modem-mifi/3821-product.html" },
-    { "title": "BTG Com — MiFi HKM M23 Pro dengan 25GB XL Axiata", "url": "https://btgcom.id/product/mifi-hkm-m23-pro-with-25gb-xl-axiata/" },
-    { "title": "YouTube — Review MiFi HKM M23 Pro (Unlock Edition)", "url": "https://www.youtube.com/watch?v=P8sKWuACbBY" },
-    { "title": "detikINET — Indosat rilis HiFi Air", "url": "https://inet.detik.com/telecommunication/d-8375355/indosat-rilis-hifi-air-internet-rumah-yang-bisa-dibawa-mudik" }
+    {
+      "title": "Tokopedia — HKM M23 Pro MiFi XL dengan kuota XL Go Izi",
+      "url": "https://www.tokopedia.com/ntlshop/hkm-m23-pro-mifi-n3-xl-modem-wifi-4g-lte-high-speed-free-kuota-xl-go-izi-25gb-1730435137906902702"
+    },
+    {
+      "title": "Micro Komputer — Modem MiFi HKM M23 Pro XL",
+      "url": "https://microbatam.com/en/modem-mifi-portable/3066-product.html"
+    },
+    {
+      "title": "Micro Komputer — Indosat HiFi Air HKM M23 Pro 4G LTE 50GB",
+      "url": "https://microbatam.com/en/modem-mifi/3821-product.html"
+    },
+    {
+      "title": "BTG Com — MiFi HKM M23 Pro dengan 25GB XL Axiata",
+      "url": "https://btgcom.id/product/mifi-hkm-m23-pro-with-25gb-xl-axiata/"
+    },
+    {
+      "title": "YouTube — Review MiFi HKM M23 Pro (Unlock Edition)",
+      "url": "https://www.youtube.com/watch?v=P8sKWuACbBY"
+    },
+    {
+      "title": "detikINET — Indosat rilis HiFi Air",
+      "url": "https://inet.detik.com/telecommunication/d-8375355/indosat-rilis-hifi-air-internet-rumah-yang-bisa-dibawa-mudik"
+    }
   ],
-  "buyUrl": "",
-  "buyLabel": "",
+  "buyUrl": "https://michaelasia.com/beli-hkm-m23",
+  "buyLabel": "Beli di Blibli",
   "sample": false
 }
