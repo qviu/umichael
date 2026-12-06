@@ -1,0 +1,49 @@
+{
+  "title": "Review HKM M18: MiFi 4G Indosat HiFi Air dengan Kuota 180 GB Setahun",
+  "product": "HKM M18 (MiFi 4G)",
+  "category": "router",
+  "date": "2026-12-06",
+  "price": "± Rp500.000–Rp580.000 (termasuk kuota Indosat 180 GB/12 bulan, tergantung toko)",
+  "image": "",
+  "imageCaption": "",
+  "summary": "MiFi 4G LTE yang dijual sebagai perangkat Indosat HiFi Air, sudah termasuk kuota 180 GB untuk 12 bulan. Ringkas, berbaterai 2.700 mAh, dan cukup untuk hingga 10 perangkat — tapi hanya bisa dipakai dengan kartu IM3 dan Tri.",
+  "specs": [
+    { "label": "Jenis", "value": "MiFi / modem WiFi portabel berbaterai" },
+    { "label": "Jaringan", "value": "4G LTE Cat 4 (tanpa 5G), MIMO 4×2" },
+    { "label": "Kecepatan teoretis", "value": "Unduh hingga 150 Mbps, unggah hingga 50 Mbps" },
+    { "label": "Wi-Fi", "value": "Disebut penjual 802.11 b/g/n dan Wi-Fi 6 — konfirmasi ke penjual" },
+    { "label": "Perangkat terhubung", "value": "Hingga 10 perangkat" },
+    { "label": "Baterai", "value": "2.700 mAh (tidak bisa dilepas), klaim ±10–12 jam" },
+    { "label": "Kartu", "value": "Bundling Indosat HiFi Air; hanya mendukung IM3 dan Tri" },
+    { "label": "Kuota bawaan", "value": "180 GB untuk 12 bulan" },
+    { "label": "Chipset", "value": "1803L" },
+    { "label": "Sistem operasi", "value": "Windows, macOS, Android, iOS" }
+  ],
+  "pros": [
+    "Harga terjangkau dan sudah termasuk kuota 180 GB untuk 12 bulan",
+    "Ringkas dan berbaterai, mudah dibawa bepergian atau mudik",
+    "Baterai 2.700 mAh, klaim tahan ±10–12 jam pemakaian normal",
+    "Cukup untuk hingga 10 perangkat sekaligus",
+    "Bisa memakai kartu IM3 maupun Tri, tidak hanya kartu bawaan"
+  ],
+  "cons": [
+    "Terkunci ke jaringan Indosat Ooredoo Hutchison: hanya IM3 dan Tri",
+    "Hanya 4G LTE Cat 4 — maksimal 150 Mbps, tanpa 5G",
+    "Maksimal 10 perangkat, lebih sedikit dari HKM M23 Pro (32 perangkat)",
+    "Kuota 180 GB setahun rata-rata hanya ±15 GB per bulan, kurang untuk internet rumah utama",
+    "Spesifikasi dari penjual tidak konsisten (Wi-Fi, bobot, masa garansi) dan belum ada lembar resmi pabrikan"
+  ],
+  "body": "## Sekilas HKM M18\n\n**HKM M18** adalah modem WiFi portabel (MiFi) **4G LTE** dari merek HKM yang dijual sebagai perangkat **Indosat HiFi Air**. Paket penjualannya umumnya sudah termasuk **kuota 180 GB yang berlaku 12 bulan**, dengan harga sekitar **Rp500.000–Rp580.000** tergantung toko dan promo.\n\nCara pakainya sama seperti MiFi lain: masukkan kartu, nyalakan, lalu sambungkan ponsel atau laptop ke WiFi yang dipancarkan.\n\n## Spesifikasi utama\n\n- **Jaringan:** 4G LTE Category 4 dengan MIMO 4×2, kecepatan teoretis hingga **150 Mbps unduh** dan **50 Mbps unggah**.\n- **Perangkat terhubung:** hingga **10 perangkat**.\n- **Baterai:** **2.700 mAh**, tidak bisa dilepas. Penjual mengklaim tahan sekitar 10–12 jam pemakaian normal.\n- **Chipset:** 1803L.\n- **Kompatibilitas:** Windows, macOS, Android, dan iOS.\n\nBeberapa listing menyebut Wi-Fi **802.11 b/g/n** sekaligus **Wi-Fi 6**, dua hal yang tidak sejalan. Bobot dan masa garansi juga berbeda antar penjual (12 bulan hingga 3 tahun). Tanyakan detail ini ke penjual sebelum membeli.\n\n## Hanya untuk IM3 dan Tri\n\nKarena dijual sebagai perangkat Indosat HiFi Air, HKM M18 **hanya mendukung kartu IM3 dan Tri** (keduanya milik Indosat Ooredoo Hutchison). Kabar baiknya, Anda tidak harus memakai kartu bawaan — kartu IM3 atau Tri yang sudah dimiliki juga bisa dipakai. Namun kartu Telkomsel, XL, Axis, atau Smartfren tidak bisa digunakan.\n\n## Kuota 180 GB: cukup untuk apa?\n\nKuota 180 GB untuk 12 bulan rata-rata setara sekitar **15 GB per bulan**. Jumlah ini cukup untuk internet cadangan, kerja ringan, atau dibawa bepergian. Untuk internet rumah utama yang sering dipakai streaming, kuota ini akan cepat habis, sehingga perlu isi ulang paket tambahan.\n\n## HKM M18 vs HKM M23 Pro\n\nKeduanya MiFi 4G LTE Cat 4 dengan kecepatan teoretis yang sama. Perbedaan utamanya:\n\n- **Jumlah perangkat:** M18 hingga 10 perangkat, [HKM M23 Pro](/review/router-hkm-m23-pro/) hingga 32 perangkat.\n- **Baterai:** M18 2.700 mAh, M23 Pro 3.000 mAh.\n- **Operator:** M18 versi HiFi Air terkunci ke IM3 dan Tri, sedangkan M23 Pro tersedia dalam versi XL, Telkomsel, Indosat, hingga versi unlock.\n- **Kuota bawaan:** M18 umumnya membawa kuota 180 GB setahun.\n\nJika butuh kecepatan tinggi untuk internet rumah dan area Anda tercakup 5G, modem 5G seperti [Brovi H153-981](/review/router-brovi-h153-981/) jauh lebih kencang.\n\n## Untuk siapa modem ini?\n\nHKM M18 cocok untuk:\n\n- Pengguna **IM3 atau Tri** yang butuh internet cadangan atau internet untuk bepergian.\n- Yang ingin paket hemat: perangkat plus kuota setahun dalam satu harga.\n- Pemakaian ringan dengan beberapa perangkat sekaligus.\n\nKurang cocok bagi pengguna operator lain, atau yang mencari internet rumah utama dengan banyak perangkat dan kuota besar.\n\nSpesifikasi di atas berasal dari informasi penjual per Desember 2026. Cek detail dan garansi di toko sebelum membeli.",
+  "gallery": [],
+  "verdict": "HKM M18 adalah paket MiFi hemat untuk pengguna IM3 dan Tri: perangkat 4G plus kuota 180 GB setahun dengan harga sekitar setengah juta. Baterainya cukup awet dan cukup untuk hingga 10 perangkat. Keterbatasannya ada di operator yang terkunci, kecepatan 4G, dan kuota bawaan yang hanya sekitar 15 GB per bulan. Pilih M18 untuk internet cadangan dan bepergian; jika butuh lebih banyak perangkat atau bebas operator, pertimbangkan HKM M23 Pro.",
+  "checked": "Desember 2026",
+  "sources": [
+    { "title": "Blibli — HKM M18 Indosat HiFi Air WiFi Modem 4G LTE 180GB", "url": "https://www.blibli.com/p/hkm-m18-indosat-hifi-air-wifi-modem-internet-4g-lte-180gb/ps--STS-16697-06813" },
+    { "title": "Blibli — HKM M18 HiFi Air MiFi Portable Modem WiFi 6 4G kuota Indosat 180GB 1 tahun", "url": "https://www.blibli.com/p/hkm-m18-hifi-air-mifi-portable-modem-wifi-6-4g-free-kuota-indosat-180gb-1tahun/ps--AVP-70026-00901" },
+    { "title": "Tokopedia — Modem HiFi Air HKM", "url": "https://www.tokopedia.com/find/modem-hifi-air-hkm" },
+    { "title": "Blibli — Daftar harga MiFi router HKM", "url": "https://www.blibli.com/jual/mifi-router-hkm" }
+  ],
+  "buyUrl": "",
+  "buyLabel": "",
+  "sample": false
+}
