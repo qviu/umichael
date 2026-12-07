@@ -586,7 +586,7 @@ await out("panduan/index.html", layout({
 }));
 
 for (const pg of pages) {
-  await out(`${pg.slug}/index.html`, simplePage(`/${pg.slug}/`, esc(pg.title), md(pg.body, pg.slug)));
+  await out(`${pg.slug}/index.html`, simplePage(`/${pg.slug}/`, esc(pg.title), md(pg.body, pg.slug), { ...(pg.image ? { image: "/img/" + String(pg.image).replace(/^\/?img\//, "") } : {}), ...(pg.description ? { description: pg.description } : {}) }));
 }
 
 await out("kalkulator.json", JSON.stringify(earnCards.map((r) => ({
