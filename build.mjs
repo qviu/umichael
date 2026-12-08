@@ -146,8 +146,9 @@ const promoCard = (p, { full = false } = {}) => {
   ${p.kind === "welcome" ? `<p class="promo-elig">${p.eligibility ? `👤 <strong>${ELIGIBILITY[p.eligibility].label}</strong>: ${ELIGIBILITY[p.eligibility].desc}.` : "👤 Kelayakan tidak disebutkan — cek syarat resmi."}${p.eligibilityNote ? `<br><small>${esc(p.eligibilityNote)}</small>` : ""}</p>` : ""}
   ${p.summary ? `<p>${inline(p.summary)}</p>` : ""}
   ${prods.length ? `<p class="promo-prods">Kartu/produk: ${prods.map((r) => `<a href="/review/${r.slug}/">${esc(r.product)}</a>`).join(", ")}</p>` : ""}
+  ${p.code ? `<div class="promo-code"><span class="promo-label">${esc(p.codeLabel || "Kode promo")}</span><code>${esc(p.code)}</code><button type="button" class="promo-copy" data-copy="${esc(p.code)}">Salin</button></div>` : ""}
   ${full && p.body.length ? `<details><summary>Cara & syarat</summary><div class="prose">${md(p.body, p.slug)}</div></details>` : ""}
-  <p class="promo-actions">${!full ? `<a class="btn btn-sm" href="/promo/#promo-${esc(p.slug)}">Lihat promo →</a>` : ""}${p.link ? `<a class="btn btn-sm btn-ghost" href="${esc(p.link)}" rel="noopener" target="_blank">${esc(p.linkLabel || "Detail resmi")} ↗</a>` : ""}</p>
+  <p class="promo-actions">${!full ? `<a class="btn btn-sm" href="/promo/#promo-${esc(p.slug)}">Lihat promo →</a>` : ""}${p.link ? `<a class="btn btn-sm ${p.affiliate ? "btn-buy" : "btn-ghost"}" href="${esc(p.link)}" rel="${p.affiliate ? "sponsored nofollow noopener" : "noopener"}" target="_blank">${esc(p.linkLabel || "Detail resmi")} ↗</a>` : ""}</p>${p.affiliate ? `<p class="promo-aff"><small>Link afiliasi — komisi tidak menambah harga untuk Anda.</small></p>` : ""}
 </article>`;
 };
 const promoSection = (list, title = list.every((p) => p.kind === "welcome") ? "🎉 Welcome Bonus" : list.some((p) => p.kind === "welcome") ? "🎁 Promo & Welcome Bonus" : "🎁 Promo berlaku") => list.length
@@ -1014,7 +1015,10 @@ const cmsConfig = {
         { name: "body", label: "Cara & syarat", widget: "markdown", ...opt },
         { name: "asPro", label: "Tampilkan sebagai kelebihan di review", widget: "boolean", default: true,
           hint: "Matikan untuk benefit kecil agar daftar kelebihan tidak terlalu panjang. Promo tetap tampil di kotak promo review." },
+        str("code", "Kode promo", { ...opt, hint: "Opsional. Ditampilkan dengan tombol Salin, misalnya TAFF100." }),
+        str("codeLabel", "Label kode", { ...opt, hint: "Kosongkan untuk “Kode promo”." }),
         str("link", "Link syarat & ketentuan resmi", opt),
+        { name: "affiliate", label: "Link di atas adalah link afiliasi", widget: "boolean", default: false, ...opt, hint: "Aktifkan jika link mengarah ke link afiliasi Anda. Tombol diberi tanda afiliasi." },
         str("linkLabel", "Teks link", { ...opt, hint: "Misalnya “Syarat & ketentuan di BCA”." }),
       ],
     },

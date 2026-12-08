@@ -539,3 +539,8 @@ body.has-tray { padding-bottom: 76px; }
 @media (max-width: 640px) { .rec-card { grid-template-columns: 1fr; } .rec-img img { aspect-ratio: 16 / 9; } }
 .rec-cta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin: 18px 0; padding: 14px 18px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--pink); }
 .rec-cta p { margin: 0; }
+/* Kode promo di kartu promo (latar terang) */
+.promo-card .promo-code { background: var(--surface-2); border: 1px dashed var(--pink); }
+.promo-card .promo-code code { color: var(--pink); }
+.promo-card .promo-label { color: var(--muted); }
+.promo-aff { margin: 6px 0 0; color: var(--muted); }
