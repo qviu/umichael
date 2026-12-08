@@ -87,6 +87,10 @@
     {
       "code": "hkm-m18",
       "target": "/review/router-hkm-m18/"
+    },
+    {
+      "code": "hotel-tiket",
+      "target": "https://app.tiket.com/Vj7yqC"
     }
   ]
 }

@@ -544,3 +544,5 @@ body.has-tray { padding-bottom: 76px; }
 .promo-card .promo-code code { color: var(--pink); }
 .promo-card .promo-label { color: var(--muted); }
 .promo-aff { margin: 6px 0 0; color: var(--muted); }
+.promo-card .promo-copy { background: var(--pink); color: #fff; border-color: var(--pink); }
+.promo-card .promo-copy:hover { filter: brightness(1.08); }
