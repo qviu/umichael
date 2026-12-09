@@ -107,6 +107,10 @@
     {
       "code": "idx30",
       "target": "/saham/idx30/"
+    },
+    {
+      "code": "idx80",
+      "target": "/saham/idx80/"
     }
   ]
 }
