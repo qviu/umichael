@@ -238,7 +238,7 @@ ${body}
     </div>`).join("")}
     <div>
       <h3>Michael.asia</h3>
-      <a href="/bandingkan/">Bandingkan produk</a><a href="/kalkulator/">Kalkulator poin</a><a href="/rekomendasi/">Rekomendasi kartu</a><a href="/saham/">Skrining saham</a><a href="/kalender-dividen/2026/">Kalender dividen</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}<a href="/rss/">RSS review</a>${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}${site.threads ? `<a href="${esc(site.threads)}" rel="noopener me" target="_blank">Threads ${esc(threadsHandle)}</a>` : ""}
+      <a href="/bandingkan/">Bandingkan produk</a><a href="/kalkulator/">Kalkulator poin</a><a href="/rekomendasi/">Rekomendasi kartu</a><a href="/saham/">Skrining saham</a><a href="/kalender-dividen/2026/">Kalender dividen</a><a href="/saham/ipo/">Saham IPO</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}<a href="/rss/">RSS review</a>${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}${site.threads ? `<a href="${esc(site.threads)}" rel="noopener me" target="_blank">Threads ${esc(threadsHandle)}</a>` : ""}
     </div>
   </div>
   <div class="wrap fine">© ${YEAR} ${esc(site.name)}. Konten bersifat informasi, bukan nasihat keuangan.${counterUrl ? `<span class="site-total" data-views-total hidden> · 👁 <span></span> kunjungan</span>` : ""}</div>
@@ -423,7 +423,7 @@ function categoryPage(c) {
     <h1>${c.icon} ${c.name}</h1>
     <p class="lead">${esc(c.intro)}</p>
   </header>
-  ${c.slug === "saham" ? `<div class="rec-cta rec-cta-hl"><p>📅 <strong>Kalender dividen 2026</strong> — semua pembagian dividen emiten Bursa Efek Indonesia, per tanggal cum date.</p><a class="btn btn-sm" href="/kalender-dividen/2026/">Buka kalender →</a></div><div class="rec-cta"><p>📊 <strong>Skrining saham syariah JII70</strong> — saring 70 emiten berdasarkan sektor, harga per lot, dan dividend yield.</p><a class="btn btn-sm" href="/saham/">Buka JII70 →</a></div><div class="rec-cta"><p>📈 <strong>Skrining saham LQ45</strong> — 45 saham paling likuid di BEI, lengkap dengan yield dividen 12 bulan.</p><a class="btn btn-sm" href="/saham/lq45/">Buka LQ45 →</a></div><div class="rec-cta"><p>🏆 <strong>Skrining saham IDX30</strong> — 30 saham paling likuid dan berfundamental baik.</p><a class="btn btn-sm" href="/saham/idx30/">Buka IDX30 →</a></div><div class="rec-cta"><p>🔎 <strong>Skrining saham IDX80</strong> — 80 saham likuid, termasuk lapis kedua di luar LQ45.</p><a class="btn btn-sm" href="/saham/idx80/">Buka IDX80 →</a></div><div class="rec-cta"><p>💰 <strong>Skrining saham IDX High Dividend 20</strong> — 20 saham pembagi dividen tinggi, diurutkan dari yield tertinggi.</p><a class="btn btn-sm" href="/saham/idxhidiv20/">Buka IDXHIDIV20 →</a></div>` : ""}
+  ${c.slug === "saham" ? `<div class="rec-cta rec-cta-hl"><p>📅 <strong>Kalender dividen 2026</strong> — semua pembagian dividen emiten Bursa Efek Indonesia, per tanggal cum date.</p><a class="btn btn-sm" href="/kalender-dividen/2026/">Buka kalender →</a></div><div class="rec-cta"><p>🚀 <strong>Daftar saham IPO sejak e-IPO</strong> — semua emiten baru sejak Maret 2021, lengkap dengan harga IPO dan kinerjanya sekarang.</p><a class="btn btn-sm" href="/saham/ipo/">Buka daftar IPO →</a></div><div class="rec-cta"><p>📊 <strong>Skrining saham syariah JII70</strong> — saring 70 emiten berdasarkan sektor, harga per lot, dan dividend yield.</p><a class="btn btn-sm" href="/saham/">Buka JII70 →</a></div><div class="rec-cta"><p>📈 <strong>Skrining saham LQ45</strong> — 45 saham paling likuid di BEI, lengkap dengan yield dividen 12 bulan.</p><a class="btn btn-sm" href="/saham/lq45/">Buka LQ45 →</a></div><div class="rec-cta"><p>🏆 <strong>Skrining saham IDX30</strong> — 30 saham paling likuid dan berfundamental baik.</p><a class="btn btn-sm" href="/saham/idx30/">Buka IDX30 →</a></div><div class="rec-cta"><p>🔎 <strong>Skrining saham IDX80</strong> — 80 saham likuid, termasuk lapis kedua di luar LQ45.</p><a class="btn btn-sm" href="/saham/idx80/">Buka IDX80 →</a></div><div class="rec-cta"><p>💰 <strong>Skrining saham IDX High Dividend 20</strong> — 20 saham pembagi dividen tinggi, diurutkan dari yield tertinggi.</p><a class="btn btn-sm" href="/saham/idxhidiv20/">Buka IDXHIDIV20 →</a></div>` : ""}
   ${c.slug === "kartu-kredit" ? `<div class="rec-cta"><p>💡 <strong>Bingung pilih kartu?</strong> Ketik kebutuhan Anda, kami carikan yang paling cocok.</p><a class="btn btn-sm" href="/rekomendasi/">Cari rekomendasi →</a></div>` : ""}
   ${promoBox(c.slug)}
   ${contactBox(c.slug)}
@@ -804,6 +804,86 @@ addEventListener("DOMContentLoaded", () => { const f = document.getElementById("
 
 
 
+// ---------- Daftar saham IPO sejak e-IPO (content/data/ipo.json) ----------
+// Harga IPO disesuaikan dengan stock split sesudah listing (data split Yahoo Finance; cadangan: ipo-snapshot.json).
+{
+  const ipoData = JSON.parse(await readFile(join(ROOT, "content", "data", "ipo.json"), "utf8"));
+  let ipoSnap = {};
+  try { ipoSnap = JSON.parse(await readFile(join(ROOT, "content", "data", "ipo-snapshot.json"), "utf8")); } catch {}
+  const splitInfo = {}; let live = 0;
+  const list = ipoData.items || [];
+  for (let i = 0; i < list.length; i += 10) {
+    await Promise.all(list.slice(i, i + 10).map(async ({ code }) => {
+      try {
+        const r = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${code}.JK?range=max&interval=3mo&events=split`, { signal: AbortSignal.timeout(12000), headers: { "User-Agent": "Mozilla/5.0" } });
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        const res = (await r.json()).chart.result[0];
+        splitInfo[code] = { splits: Object.values(res.events?.splits || {}).map((v) => ({ t: v.date, r: v.numerator / v.denominator })), price: res.meta.regularMarketPrice, time: res.meta.regularMarketTime };
+        live++;
+      } catch { if (ipoSnap[code]) splitInfo[code] = ipoSnap[code]; }
+    }));
+  }
+  if (live < list.length) console.warn(`⚠ Yahoo Finance: ${live}/${list.length} data split saham IPO terambil langsung — sisanya memakai data cadangan.`);
+  const rows = list.map((it) => {
+    const s = splitInfo[it.code] || {}, listedT = new Date(it.listed + "T00:00:00+07:00").getTime() / 1000;
+    const factor = (s.splits || []).filter((x) => x.t > listedT).reduce((a, x) => a * (Number(x.r) || 1), 1);
+    const price = Number(allQuotes[it.code]?.price) || Number(s.price) || 0;
+    const ipo = Number(it.ipo) || 0, adj = ipo ? ipo / factor : 0;
+    const chg = adj && price ? (price / adj - 1) * 100 : null;
+    return { ...it, price, adj, factor, chg, year: it.listed.slice(0, 4) };
+  }).sort((a, b) => b.listed.localeCompare(a.listed) || a.code.localeCompare(b.code));
+  const years = [...new Set(rows.map((r) => r.year))].sort().reverse();
+  const known = rows.filter((r) => r.chg !== null), up = known.filter((r) => r.chg > 0).length;
+  const sectors = [...new Set(rows.map((r) => r.sector).filter(Boolean))].sort();
+  const pct = (n) => (n > 0 ? "+" : "") + n.toLocaleString("id-ID", { maximumFractionDigits: n > -10 && n < 10 ? 1 : 0 }) + "%";
+  const tgl = (s) => { const d = new Date(s + "T00:00:00Z"); return `${d.getUTCDate()} ${BULAN[d.getUTCMonth()].slice(0, 3)} ${d.getUTCFullYear()}`; };
+  const ipoCodes = rows.map((r) => r.code.toLowerCase()).join(" ");
+  await out("saham/ipo/index.html", layout({
+    title: "Daftar Saham IPO sejak e-IPO",
+    description: `${rows.length} saham yang IPO di Bursa Efek Indonesia sejak e-IPO berlaku (Maret 2021): tanggal listing, sektor, harga IPO, harga terkini, dan kinerja sejak IPO.`,
+    path: "/saham/ipo/",
+    body: `<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <a href="/kategori/saham/">Saham</a> › <span>Saham IPO</span></nav>
+  <header class="page-head"><h1>🚀 Daftar saham IPO sejak e-IPO</h1>
+    <p class="lead">${rows.length} emiten melantai di Bursa Efek Indonesia sejak penawaran umum perdana memakai sistem elektronik <strong>e-IPO</strong> (emiten pertama: UNIQ, 8 Maret 2021). Dari ${known.length} saham yang harga IPO-nya tercatat, <strong>${up} saham</strong> kini di atas harga IPO dan ${known.length - up} di bawah atau sama.</p></header>
+  <div class="ip-years">${years.map((y) => `<span><b>${rows.filter((r) => r.year === y).length}</b> IPO ${y}</span>`).join("")}</div>
+  <form id="ip-form" class="sh-form" autocomplete="off">
+    <label><span>Cari</span><input type="search" name="q" placeholder="Kode atau nama, mis. BREN"></label>
+    <label><span>Tahun listing</span><select name="y"><option value="">Semua tahun</option>${years.map((y) => `<option>${y}</option>`).join("")}</select></label>
+    <label><span>Sektor</span><select name="sector"><option value="">Semua sektor</option>${sectors.map((v) => `<option>${esc(v)}</option>`).join("")}</select></label>
+    <label><span>Kinerja</span><select name="k"><option value="">Semua</option><option value="up">Di atas harga IPO</option><option value="down">Di bawah harga IPO</option><option value="na">Harga IPO belum tercatat</option></select></label>
+    <label><span>Urutkan</span><select name="sort"><option value="new">Listing terbaru</option><option value="old">Listing terlama</option><option value="best">Kinerja tertinggi</option><option value="worst">Kinerja terendah</option><option value="code">Kode A–Z</option></select></label>
+    <button type="reset" class="btn btn-sm btn-ghost">Reset</button>
+  </form>
+  <p class="sh-info"><span id="ip-count">${rows.length} saham</span> · Kinerja = harga terkini dibanding harga IPO (disesuaikan stock split).</p>
+  <ul id="ip-list" class="ip-list">${rows.map((r) => `<li class="ip-row" data-c="${esc(r.code.toLowerCase())}" data-q="${esc(shNorm(`${r.code} ${r.name} ${STOCK_ALIAS[r.code] || ""}`))}" data-y="${r.year}" data-l="${r.listed}" data-s="${esc(r.sector)}" data-k="${r.chg === null ? "na" : r.chg > 0 ? "up" : "down"}" data-chg="${r.chg ?? ""}">
+    <div class="ip-main"><p class="dv-code">${esc(r.code)} <span>${esc(r.name)}</span></p>
+      <p class="ip-meta">Listing ${tgl(r.listed)}${r.sector ? ` · ${esc(r.sector)}` : ""}${r.board && r.board !== "Utama" ? ` · Papan ${esc(r.board)}` : ""}</p></div>
+    <dl class="ip-stats"><div><dt>Harga IPO</dt><dd>${r.adj ? fmtRp(Math.round(r.adj * 100) / 100) : "—"}${r.factor !== 1 && r.adj ? `<small title="Harga IPO awal ${fmtRp(r.ipo)}, disesuaikan stock split">split</small>` : ""}</dd></div>
+      <div><dt>Harga kini</dt><dd>${r.price ? fmtRp(r.price) : "—"}</dd></div>
+      <div><dt>Sejak IPO</dt><dd class="${r.chg === null ? "" : r.chg > 0 ? "ip-up" : "ip-down"}">${r.chg === null ? "—" : pct(r.chg)}</dd></div></dl></li>`).join("")}</ul>
+  <p id="ip-empty" class="sh-empty" hidden>Tidak ada saham IPO yang cocok dengan filter ini.</p>
+  ${promoBox("saham")}
+  <aside class="note"><strong>Catatan:</strong> daftar emiten dan tanggal listing dari data Bursa Efek Indonesia; harga IPO dari pengumuman penawaran umum yang dikutip media (Kontan, StockWatch). Harga IPO yang belum tercatat ditandai “—” dan akan dilengkapi bertahap. Harga terkini dari Yahoo Finance dan bisa tertunda. Kinerja belum memperhitungkan dividen. Bukan rekomendasi membeli atau menjual saham.</aside>
+</div>
+<script>const IP_CODES = "${ipoCodes}";</script>
+<script src="/assets/saham.js?v=${BUILD}" defer></script>
+<script>
+addEventListener("DOMContentLoaded", () => { const f = document.getElementById("ip-form"), list = document.getElementById("ip-list"), rows = [...list.children], cnt = document.getElementById("ip-count"), empty = document.getElementById("ip-empty"), codes = new Set(IP_CODES.split(" "));
+  const num = (r) => r.dataset.chg === "" ? null : Number(r.dataset.chg);
+  const run = () => { const v = Object.fromEntries(new FormData(f)); const m = window.shMatcher(v.q || "", codes); let n = 0;
+    rows.forEach((r) => { const ok = m(r.dataset.q, r.dataset.c) && (!v.y || r.dataset.y === v.y) && (!v.sector || r.dataset.s === v.sector) && (!v.k || r.dataset.k === v.k); r.hidden = !ok; if (ok) n++; });
+    const s = v.sort || "new", cmp = { new: (a, b) => b.dataset.l.localeCompare(a.dataset.l), old: (a, b) => a.dataset.l.localeCompare(b.dataset.l), code: (a, b) => a.dataset.c.localeCompare(b.dataset.c),
+      best: (a, b) => (num(b) ?? -1e9) - (num(a) ?? -1e9), worst: (a, b) => (num(a) ?? 1e9) - (num(b) ?? 1e9) }[s];
+    rows.slice().sort(cmp).forEach((r) => list.append(r));
+    cnt.textContent = n + " saham"; empty.hidden = n > 0;
+    try { const u = new URL(location.href); for (const [k, val] of Object.entries(v)) val && !(k === "sort" && val === "new") ? u.searchParams.set(k, val) : u.searchParams.delete(k); history.replaceState(null, "", u); } catch {} };
+  f.addEventListener("input", run); f.addEventListener("reset", () => setTimeout(run, 0)); f.addEventListener("submit", (e) => e.preventDefault());
+  const p = new URLSearchParams(location.search); for (const [k, val] of p) if (f.elements[k]) f.elements[k].value = val; run(); });
+</script>`,
+  }));
+}
+
 // Alamat lama kalender & /kalender-dividen/ → kalender tahun berjalan
 for (const [from, to] of [[`saham/dividen-${CAL_YEAR}`, `/kalender-dividen/${CAL_YEAR}/`], ["kalender-dividen", `/kalender-dividen/${CAL_YEAR}/`]]) {
   await out(`${from}/index.html`, `<!doctype html><html lang="id"><head><meta charset="utf-8"><title>Kalender dividen ${CAL_YEAR}</title><link rel="canonical" href="${site.url}${to}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${to}"><script>location.replace("${to}" + location.search + location.hash)</script></head><body><p>Halaman ini pindah ke <a href="${to}">Kalender dividen ${CAL_YEAR}</a>.</p></body></html>`);
@@ -1002,7 +1082,7 @@ const index = [
 await out("search.json", JSON.stringify(index));
 
 // sitemap & robots
-const urls = ["/", "/review/", "/rss/", "/panduan/", "/bandingkan/", "/kalkulator/", "/rekomendasi/", "/saham/", "/saham/lq45/", "/saham/idx30/", "/saham/idx80/", "/saham/idxhidiv20/", "/kalender-dividen/2026/", ...(promos.length ? ["/promo/"] : []), ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
+const urls = ["/", "/review/", "/rss/", "/panduan/", "/bandingkan/", "/kalkulator/", "/rekomendasi/", "/saham/", "/saham/lq45/", "/saham/idx30/", "/saham/idx80/", "/saham/idxhidiv20/", "/kalender-dividen/2026/", "/saham/ipo/", ...(promos.length ? ["/promo/"] : []), ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
   ...categories.map((c) => `/kategori/${c.slug}/`),
   ...reviews.map((r) => `/review/${r.slug}/`),
   ...guides.map((g) => `/panduan/${g.slug}/`)];
@@ -1284,6 +1364,16 @@ const cmsConfig = {
               str("type", "Jenis", { required: false, hint: "Contoh: Interim 2026, Final 2025" }),
               { name: "pay", label: "Tanggal pembayaran", widget: "datetime", format: "YYYY-MM-DD", time_format: false, required: false },
               str("note", "Catatan", { required: false }),
+            ] }] },
+        { name: "ipo", label: "Saham IPO sejak e-IPO", file: "content/data/ipo.json", format: "json",
+          fields: [{ name: "note", label: "Catatan", widget: "text", required: false },
+            { name: "items", label: "Saham IPO", label_singular: "saham", widget: "list", summary: "{{fields.listed}} · {{fields.code}} · Rp{{fields.ipo}}",
+            hint: "Tambahkan emiten baru setelah listing. Harga IPO diisi harga penawaran awal (sebelum stock split); penyesuaian split dihitung otomatis.",
+            fields: [
+              str("code", "Kode saham"), str("name", "Nama emiten"),
+              { name: "listed", label: "Tanggal listing", widget: "datetime", format: "YYYY-MM-DD", time_format: false },
+              { name: "ipo", label: "Harga IPO (Rp/lembar)", widget: "number", value_type: "float", required: false },
+              str("sector", "Sektor", { required: false }), str("board", "Papan pencatatan", { required: false }),
             ] }] },
         { name: "categories", label: "Kategori", file: "content/categories.json", format: "json",
           fields: [{ name: "categories", label: "Kategori", label_singular: "kategori", widget: "list", summary: "{{fields.icon}} {{fields.name}}",

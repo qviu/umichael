@@ -603,3 +603,19 @@ body.has-tray { padding-bottom: 76px; }
 @media (max-width: 640px) { .dv-row { grid-template-columns: 46px 1fr; } .dv-amt { grid-column: 2; text-align: left; } .dv-amt b { display: inline; margin-right: 4px; } }
 .dv-row[hidden], .dv-month[hidden], .sh-empty[hidden] { display: none !important; }
 .dv-links { margin: 0 0 14px; color: var(--muted); font-size: .92rem; }
+/* Daftar saham IPO */
+.ip-years { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+.ip-years span { background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 4px 12px; font-size: .82rem; color: var(--muted); }
+.ip-years b { color: var(--text); margin-right: 2px; }
+.ip-list { list-style: none; margin: 12px 0; padding: 0; display: grid; gap: 10px; }
+.ip-row { display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: center; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 12px 14px; }
+.ip-row[hidden] { display: none !important; }
+.ip-meta { margin: 3px 0 0; font-size: .78rem; color: var(--muted); }
+.ip-stats { display: grid; grid-template-columns: repeat(3, minmax(78px, auto)); gap: 10px; margin: 0; text-align: right; }
+.ip-stats dt { font-size: .68rem; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }
+.ip-stats dd { margin: 2px 0 0; font-weight: 700; font-size: .92rem; white-space: nowrap; }
+.ip-stats small { display: block; font-weight: 500; font-size: .66rem; color: var(--muted); }
+.ip-up { color: #1a7f45; } .ip-down { color: #c0392b; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .ip-up { color: #5ccf8a; } :root:not([data-theme="light"]) .ip-down { color: #ff7b6b; } }
+:root[data-theme="dark"] .ip-up { color: #5ccf8a; } :root[data-theme="dark"] .ip-down { color: #ff7b6b; }
+@media (max-width: 640px) { .ip-row { grid-template-columns: 1fr; } .ip-stats { text-align: left; grid-template-columns: repeat(3, 1fr); } }

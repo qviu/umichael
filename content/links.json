@@ -123,6 +123,10 @@
     {
       "code": "dividen",
       "target": "/kalender-dividen/2026/"
+    },
+    {
+      "code": "ipo",
+      "target": "/saham/ipo/"
     }
   ]
 }
