@@ -1,0 +1,7 @@
+{
+  "dividends": [
+    { "code": "ADRO", "ex": "2026-12-09", "amt": 223.3, "estimate": true, "type": "Interim 2026", "pay": "2026-12-17", "note": "Total US$350 juta; kurs konversi ditetapkan 10 Des 2026" },
+    { "code": "UNVR", "ex": "2026-12-14", "amt": 60, "estimate": false, "type": "Interim 2026", "pay": "2026-12-29", "note": "" },
+    { "code": "CFIN", "ex": "2026-12-15", "amt": 38, "estimate": false, "type": "Interim 2026", "pay": "", "note": "" }
+  ]
+}
