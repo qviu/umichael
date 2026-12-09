@@ -120,5 +120,12 @@
   },
   "buyUrl": "",
   "buyLabel": "",
-  "sample": false
+  "sample": false,
+  "updates": [
+    {
+      "date": "2026-12-09",
+      "title": "Sedang mengajukan",
+      "body": "Saya sedang mengajukan kartu kredit BCA Aspirations ini. Proses pengajuan, lama persetujuan, limit yang diberikan, hingga pengalaman pemakaiannya akan saya catat di bagian ini — pantau terus untuk pembaruannya."
+    }
+  ]
 }
