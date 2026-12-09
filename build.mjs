@@ -423,7 +423,7 @@ function categoryPage(c) {
     <h1>${c.icon} ${c.name}</h1>
     <p class="lead">${esc(c.intro)}</p>
   </header>
-  ${c.slug === "saham" ? `<div class="rec-cta"><p>📊 <strong>Skrining saham syariah JII70</strong> — saring 70 emiten berdasarkan sektor, harga per lot, dan dividend yield.</p><a class="btn btn-sm" href="/saham/">Buka JII70 →</a></div><div class="rec-cta"><p>📈 <strong>Skrining saham LQ45</strong> — 45 saham paling likuid di BEI, lengkap dengan yield dividen 12 bulan.</p><a class="btn btn-sm" href="/saham/lq45/">Buka LQ45 →</a></div><div class="rec-cta"><p>🏆 <strong>Skrining saham IDX30</strong> — 30 saham paling likuid dan berfundamental baik.</p><a class="btn btn-sm" href="/saham/idx30/">Buka IDX30 →</a></div><div class="rec-cta"><p>🔎 <strong>Skrining saham IDX80</strong> — 80 saham likuid, termasuk lapis kedua di luar LQ45.</p><a class="btn btn-sm" href="/saham/idx80/">Buka IDX80 →</a></div><div class="rec-cta"><p>💰 <strong>Skrining saham IDX High Dividend 20</strong> — 20 saham pembagi dividen tinggi, diurutkan dari yield tertinggi.</p><a class="btn btn-sm" href="/saham/idxhidiv20/">Buka IDXHIDIV20 →</a></div><div class="rec-cta"><p>📅 <strong>Kalender dividen 2026</strong> — semua pembagian dividen emiten indeks utama, per tanggal ex-dividen.</p><a class="btn btn-sm" href="/kalender-dividen/2026/">Buka kalender →</a></div>` : ""}
+  ${c.slug === "saham" ? `<div class="rec-cta"><p>📊 <strong>Skrining saham syariah JII70</strong> — saring 70 emiten berdasarkan sektor, harga per lot, dan dividend yield.</p><a class="btn btn-sm" href="/saham/">Buka JII70 →</a></div><div class="rec-cta"><p>📈 <strong>Skrining saham LQ45</strong> — 45 saham paling likuid di BEI, lengkap dengan yield dividen 12 bulan.</p><a class="btn btn-sm" href="/saham/lq45/">Buka LQ45 →</a></div><div class="rec-cta"><p>🏆 <strong>Skrining saham IDX30</strong> — 30 saham paling likuid dan berfundamental baik.</p><a class="btn btn-sm" href="/saham/idx30/">Buka IDX30 →</a></div><div class="rec-cta"><p>🔎 <strong>Skrining saham IDX80</strong> — 80 saham likuid, termasuk lapis kedua di luar LQ45.</p><a class="btn btn-sm" href="/saham/idx80/">Buka IDX80 →</a></div><div class="rec-cta"><p>💰 <strong>Skrining saham IDX High Dividend 20</strong> — 20 saham pembagi dividen tinggi, diurutkan dari yield tertinggi.</p><a class="btn btn-sm" href="/saham/idxhidiv20/">Buka IDXHIDIV20 →</a></div><div class="rec-cta"><p>📅 <strong>Kalender dividen 2026</strong> — semua pembagian dividen emiten Bursa Efek Indonesia, per tanggal ex-dividen.</p><a class="btn btn-sm" href="/kalender-dividen/2026/">Buka kalender →</a></div>` : ""}
   ${c.slug === "kartu-kredit" ? `<div class="rec-cta"><p>💡 <strong>Bingung pilih kartu?</strong> Ketik kebutuhan Anda, kami carikan yang paling cocok.</p><a class="btn btn-sm" href="/rekomendasi/">Cari rekomendasi →</a></div>` : ""}
   ${promoBox(c.slug)}
   ${contactBox(c.slug)}
@@ -700,6 +700,21 @@ await indexPage(hidiv, "idxhidiv20", "20 saham yang rutin membagikan dividen tun
 const CAL_YEAR = 2026;
 const wibDate = (t) => new Date(t * 1000).toLocaleDateString("en-CA", { timeZone: "Asia/Jakarta" });
 const IDX_ORDER = ["JII70", "IDX30", "LQ45", "IDX80", "IDXHIDIV20"];
+// Seluruh emiten BEI (content/data/bei.json): yang belum terambil lewat indeks di atas diambil di sini.
+{
+  const bei = JSON.parse(await readFile(join(ROOT, "content", "data", "bei.json"), "utf8"));
+  let snap = {};
+  try { snap = JSON.parse(await readFile(join(ROOT, "content", "data", "bei-snapshot.json"), "utf8")); } catch {}
+  const todo = bei.items.filter(({ code }) => !allQuotes[code]); let live = 0;
+  for (const { code, name } of bei.items) nameOf[code] ||= { name, sector: "" };
+  for (let i = 0; i < todo.length; i += 10) {
+    await Promise.all(todo.slice(i, i + 10).map(async ({ code }) => {
+      try { allQuotes[code] = await yahoo(code); live++; } catch { if (snap[code]) allQuotes[code] = snap[code]; }
+    }));
+  }
+  if (live < todo.length) console.warn(`⚠ Yahoo Finance: ${live}/${todo.length} emiten BEI lain terambil langsung — sisanya memakai data cadangan.`);
+}
+const BEI_COUNT = Object.keys(allQuotes).length;
 const calRows = Object.entries(allQuotes).flatMap(([code, q]) => (q.divs || [])
   .filter((d) => wibDate(d.t).startsWith(String(CAL_YEAR)))
   .map((d) => ({ code, ...nameOf[code], ex: wibDate(d.t), amt: Number(d.amt) || 0, price: Number(q.price) || 0,
@@ -711,17 +726,17 @@ const calMonths = BULAN.map((b, i) => ({ b, m: String(i + 1).padStart(2, "0"), r
 const calTotal = calRows.length, calCodes = new Set(calRows.map((r) => r.code)).size;
 if (calTotal) await out(`kalender-dividen/${CAL_YEAR}/index.html`, layout({
   title: `Kalender Dividen Saham ${CAL_YEAR}`,
-  description: `${calTotal} pembagian dividen dari ${calCodes} emiten JII70, IDX30, LQ45, IDX80, dan IDXHIDIV20 sepanjang ${CAL_YEAR}: tanggal ex-dividen, nilai per lembar, dan yield.`,
+  description: `${calTotal} pembagian dividen dari ${calCodes} emiten Bursa Efek Indonesia sepanjang ${CAL_YEAR}: tanggal ex-dividen, nilai per lembar, yield, dan keanggotaan indeks.`,
   path: `/kalender-dividen/${CAL_YEAR}/`,
   body: `<div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <a href="/kategori/saham/">Saham</a> › <span>Kalender dividen ${CAL_YEAR}</span></nav>
   <header class="page-head"><h1>📅 Kalender dividen ${CAL_YEAR}</h1>
-    <p class="lead">${calTotal} pembagian dividen dari ${calCodes} emiten anggota JII70, IDX30, LQ45, IDX80, dan IDXHIDIV20 sepanjang ${CAL_YEAR}, diurutkan per tanggal ex-dividen.</p></header>
+    <p class="lead">${calTotal} pembagian dividen dari ${calCodes} emiten di Bursa Efek Indonesia sepanjang ${CAL_YEAR} — dipantau dari ${BEI_COUNT} saham tercatat — diurutkan per tanggal ex-dividen.</p></header>
   <p class="dv-links">Ingin menyaring saham per indeks? Buka <a href="/saham/">skrining saham</a> JII70, IDX30, LQ45, IDX80, dan IDXHIDIV20.</p>
   <form id="dv-form" class="sh-form" autocomplete="off">
     <label><span>Cari</span><input type="search" name="q" placeholder="Kode atau nama, mis. BBRI"></label>
     <label><span>Bulan</span><select name="m"><option value="">Semua bulan</option>${calMonths.filter((x) => x.rows.length).map((x) => `<option value="${x.m}">${x.b}</option>`).join("")}</select></label>
-    <label><span>Indeks</span><select name="idx"><option value="">Semua indeks</option>${IDX_ORDER.map((n) => `<option>${n}</option>`).join("")}</select></label>
+    <label><span>Indeks</span><select name="idx"><option value="">Semua indeks</option>${IDX_ORDER.map((n) => `<option>${n}</option>`).join("")}<option value="none">Non-indeks</option></select></label>
     <label><span>Yield minimal</span><select name="y"><option value="">Semua</option><option value="2">≥ 2%</option><option value="5">≥ 5%</option><option value="8">≥ 8%</option></select></label>
     <button type="reset" class="btn btn-sm btn-ghost">Reset</button>
   </form>
@@ -734,13 +749,13 @@ if (calTotal) await out(`kalender-dividen/${CAL_YEAR}/index.html`, layout({
       <div class="dv-amt"><b>${fmtRp(r.amt)}</b><span>/lembar${y ? ` · ${y.toLocaleString("id-ID", { maximumFractionDigits: 2 })}%` : ""}</span></div></li>`; }).join("")}</ul></section>`).join("")}</div>
   <p id="dv-empty" class="sh-empty" hidden>Tidak ada dividen yang cocok dengan filter ini.</p>
   ${promoBox("saham")}
-  <aside class="note"><strong>Catatan:</strong> data dividen dan tanggal ex-dividen dari Yahoo Finance; nilai per lembar dapat disesuaikan setelah aksi korporasi (misalnya stock split). Yield per pembagian dihitung terhadap harga saat ini, bukan harga saat dividen diumumkan. Tanggal cum date, recording date, dan pembayaran mengikuti pengumuman resmi emiten di BEI/KSEI. Bukan rekomendasi membeli atau menjual saham.</aside>
+  <aside class="note"><strong>Catatan:</strong> mencakup seluruh emiten saham yang tercatat di BEI; “Non-indeks” berarti emiten di luar JII70, IDX30, LQ45, IDX80, dan IDXHIDIV20. Data dividen dan tanggal ex-dividen dari Yahoo Finance; nilai per lembar dapat disesuaikan setelah aksi korporasi (misalnya stock split). Yield per pembagian dihitung terhadap harga saat ini, bukan harga saat dividen diumumkan. Tanggal cum date, recording date, dan pembayaran mengikuti pengumuman resmi emiten di BEI/KSEI. Bukan rekomendasi membeli atau menjual saham.</aside>
 </div>
 <script>
 (() => { const f = document.getElementById("dv-form"), rows = [...document.querySelectorAll(".dv-row")], months = [...document.querySelectorAll(".dv-month")], cnt = document.getElementById("dv-count"), empty = document.getElementById("dv-empty");
   const run = () => { const v = Object.fromEntries(new FormData(f)); const q = (v.q || "").trim().toLowerCase(); let n = 0;
-    rows.forEach((r) => { const ok = (!q || r.dataset.q.includes(q)) && (!v.idx || r.dataset.idx.split(" ").includes(v.idx)) && (!v.y || Number(r.dataset.y) >= Number(v.y)) && (!v.m || r.closest(".dv-month").dataset.m === v.m); r.hidden = !ok; if (ok) n++; });
-    months.forEach((m) => { m.hidden = ![...m.querySelectorAll(".dv-row")].some((r) => !r.hidden); });
+    rows.forEach((r) => { const ok = (!q || r.dataset.q.includes(q)) && (!v.idx || (v.idx === "none" ? !r.dataset.idx : r.dataset.idx.split(" ").includes(v.idx))) && (!v.y || Number(r.dataset.y) >= Number(v.y)) && (!v.m || r.closest(".dv-month").dataset.m === v.m); r.hidden = !ok; if (ok) n++; });
+    months.forEach((m) => { const k = [...m.querySelectorAll(".dv-row")].filter((r) => !r.hidden).length; m.hidden = !k; m.querySelector("h2 small").textContent = k + " dividen"; });
     cnt.textContent = n + " pembagian dividen"; empty.hidden = n > 0; };
   f.addEventListener("input", run); f.addEventListener("reset", () => setTimeout(run, 0)); f.addEventListener("submit", (e) => e.preventDefault());
   const p = new URLSearchParams(location.search); for (const [k, val] of p) if (f.elements[k]) f.elements[k].value = val; run(); })();
