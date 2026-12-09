@@ -546,3 +546,34 @@ body.has-tray { padding-bottom: 76px; }
 .promo-aff { margin: 6px 0 0; color: var(--muted); }
 .promo-card .promo-copy { background: var(--pink); color: #fff; border-color: var(--pink); }
 .promo-card .promo-copy:hover { filter: brightness(1.08); }
+
+/* Skrining saham JII70 */
+.sh-form { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; align-items: end; background: var(--surface); border: 1px solid var(--border); border-top: 4px solid var(--pink); border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow); }
+.sh-form label { display: flex; flex-direction: column; gap: 6px; font-size: .85rem; font-weight: 600; color: var(--muted); }
+.sh-form input, .sh-form select { font: inherit; font-weight: 400; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 8px 10px; }
+.sh-info { margin: 14px 0; color: var(--muted); font-size: .9rem; }
+.sh-info #sh-count { font-weight: 700; color: var(--text); }
+.sh-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; margin-bottom: 24px; }
+.sh-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow); }
+.sh-top { display: flex; gap: 12px; align-items: center; }
+.sh-top img { width: 44px; height: 44px; object-fit: contain; border-radius: 10px; background: #fff; border: 1px solid var(--border); padding: 3px; flex: none; }
+.sh-code { margin: 0; font: 700 1.1rem/1.1 var(--font); letter-spacing: .03em; }
+.sh-name { margin: 2px 0 0; font-size: .82rem; color: var(--muted); line-height: 1.3; }
+.sh-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 10px; }
+.sh-tag { font-size: .74rem; padding: 3px 8px; border-radius: 999px; background: var(--surface-2); }
+.sh-cat { background: var(--brand-soft, #e6efe9); color: var(--brand, #264d38); font-weight: 600; }
+.sh-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0; }
+.sh-stats div { background: var(--bg); border-radius: 10px; padding: 8px; }
+.sh-stats dt { font-size: .7rem; color: var(--muted); }
+.sh-stats dd { margin: 2px 0 0; font-weight: 700; font-size: .9rem; }
+.sh-stats dd small { font-weight: 400; color: var(--muted); font-size: .7rem; }
+.sh-hi { color: var(--pink); }
+.sh-div { margin: 10px 0 0; font-size: .8rem; color: var(--muted); }
+.sh-empty { grid-column: 1 / -1; text-align: center; color: var(--muted); padding: 24px; }
+@media (max-width: 640px) {
+  .sh-form { grid-template-columns: 1fr 1fr; gap: 10px; padding: 14px; }
+  .sh-form label:first-child, .sh-form button[type="reset"] { grid-column: 1 / -1; }
+  .sh-form input, .sh-form select { padding: 7px 8px; font-size: .9rem; }
+}
+.sh-form label { min-width: 0; }
+.sh-form input, .sh-form select { width: 100%; box-sizing: border-box; min-width: 0; }

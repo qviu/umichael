@@ -1,6 +1,6 @@
 // Generator situs statis Michael.asia — tanpa dependensi.
 // Jalankan: node build.mjs   → hasil di folder dist/
-import { mkdir, writeFile, rm, cp, readdir, stat } from "node:fs/promises";
+import { mkdir, writeFile, rm, cp, readdir, stat, readFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { site, categories, reviews, guides, pages, news, promos, ELIGIBILITY, today, promoMatches } from "./content/data.mjs";
@@ -423,6 +423,7 @@ function categoryPage(c) {
     <h1>${c.icon} ${c.name}</h1>
     <p class="lead">${esc(c.intro)}</p>
   </header>
+  ${c.slug === "saham" ? `<div class="rec-cta"><p>📊 <strong>Skrining saham syariah JII70</strong> — saring 70 emiten berdasarkan sektor, harga per lot, dan dividend yield.</p><a class="btn btn-sm" href="/saham/">Buka skrining →</a></div>` : ""}
   ${c.slug === "kartu-kredit" ? `<div class="rec-cta"><p>💡 <strong>Bingung pilih kartu?</strong> Ketik kebutuhan Anda, kami carikan yang paling cocok.</p><a class="btn btn-sm" href="/rekomendasi/">Cari rekomendasi →</a></div>` : ""}
   ${promoBox(c.slug)}
   ${contactBox(c.slug)}
@@ -596,6 +597,53 @@ await out("kalkulator.json", JSON.stringify(earnCards.map((r) => ({
   minTx: { online: Number(r.earn.minTx?.online) || 0, offline: Number(r.earn.minTx?.offline) || 0 },
   note: r.earn.note || "", rates: r.earn.rates, sample: !!r.sample,
 }))));
+// ---------- Skrining saham syariah JII70 (data dari saham.info) ----------
+// Data diambil saat build dari saham.info/saham.json (diperbarui update_saham.php di hosting saham.info).
+// Jika gagal, pakai cadangan content/data/saham-snapshot.json. Deploy terjadwal di jam bursa menjaga data tetap segar.
+let sahamRaw = null, sahamSource = "saham.info";
+try {
+  const res = await fetch("https://saham.info/saham.json", { signal: AbortSignal.timeout(15000), headers: { "User-Agent": "michael.asia build" } });
+  if (!res.ok) throw new Error("HTTP " + res.status);
+  sahamRaw = await res.json();
+  if (!Array.isArray(sahamRaw) || !sahamRaw.length) throw new Error("data kosong");
+} catch (e) {
+  console.warn(`⚠ saham.info tidak bisa diambil (${e.message}) — memakai data cadangan.`);
+  try { sahamRaw = JSON.parse(await readFile(join(ROOT, "content", "data", "saham-snapshot.json"), "utf8")); sahamSource = "cadangan"; } catch { sahamRaw = []; }
+}
+const sahamData = sahamRaw.map((x) => {
+  const code = (String(x.nama).match(/\(([A-Z0-9]{3,5})\)\s*$/) || [])[1] || "";
+  const div = String(x.iuranTahunan || "");
+  const yld = parseFloat((div.match(/Yield:\s*([\d.,]+)%/) || [])[1]?.replace(",", ".") || "0") || 0;
+  const price = Number(String((x.fitur || []).find((f) => /Live Price/i.test(f)) || "").replace(/[^\d]/g, "")) || Math.round((Number(x.minGaji) || 0) / 100);
+  const upd = ((x.fitur || []).find((f) => /diperbarui/i.test(f)) || "").replace(/^.*diperbarui pada\s*/i, "");
+  return { code, name: String(x.nama).replace(/\s*\([A-Z0-9]{3,5}\)\s*$/, ""), sector: x.bank || "", cat: x.kategori || "", lot: Number(x.minGaji) || price * 100, price, div: div.replace(/\s*\|\s*Yield:.*$/, "").replace(/^Last Div:\s*/i, ""), yld, logo: x.gambarUrl || (code ? `https://assets.stockbit.com/logos/companies/${code}.png` : ""), upd };
+}).filter((x) => x.code);
+const sahamUpdated = sahamData.map((x) => x.upd).find(Boolean) || "";
+await out("saham.json", JSON.stringify({ updated: sahamUpdated, source: sahamSource, items: sahamData }));
+if (sahamData.length) await out("saham/index.html", layout({
+  title: "Skrining Saham Syariah JII70",
+  description: `Cari dan bandingkan ${sahamData.length} saham syariah Jakarta Islamic Index 70: filter sektor, kategori, harga per lot, dan dividend yield.`,
+  path: "/saham/",
+  body: `<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <a href="/kategori/saham/">Saham</a> › <span>Skrining JII70</span></nav>
+  <header class="page-head"><h1>📊 Skrining saham syariah JII70</h1>
+    <p class="lead">Cari emiten syariah likuid dari ${sahamData.length} konstituen Jakarta Islamic Index 70 — saring berdasarkan sektor, kategori, harga per lot, dan dividend yield.</p></header>
+  <form id="sh-form" class="sh-form" autocomplete="off">
+    <label><span>Cari</span><input type="search" name="q" placeholder="Kode atau nama, mis. TLKM"></label>
+    <label><span>Sektor</span><select name="sector"><option value="">Semua sektor</option>${[...new Set(sahamData.map((x) => x.sector))].sort().map((v) => `<option>${esc(v)}</option>`).join("")}</select></label>
+    <label><span>Kategori</span><select name="cat"><option value="">Semua kategori</option>${[...new Set(sahamData.map((x) => x.cat))].sort().map((v) => `<option>${esc(v)}</option>`).join("")}</select></label>
+    <label><span>Maks. harga per lot</span><select name="lot"><option value="">Semua</option><option value="150000">Di bawah Rp150 ribu</option><option value="500000">Di bawah Rp500 ribu</option><option value="1500000">Di bawah Rp1,5 juta</option></select></label>
+    <label><span>Urutkan</span><select name="sort"><option value="yld">Yield dividen tertinggi</option><option value="lot">Harga per lot termurah</option><option value="code">Kode A–Z</option></select></label>
+    <button type="reset" class="btn btn-sm btn-ghost">Reset</button>
+  </form>
+  <p class="sh-info"><span id="sh-count">${sahamData.length} emiten</span>${sahamUpdated ? ` · Data per ${esc(sahamUpdated)}` : ""}</p>
+  <div id="sh-grid" class="sh-grid"></div>
+  ${promoBox("saham")}
+  <aside class="note"><strong>Catatan:</strong> data harga dan dividen bersifat informasi dan bisa tertunda, bukan rekomendasi membeli atau menjual saham. Dividend yield dihitung dari dividen terakhir dibanding harga saat ini dan bisa berubah. Lakukan analisis sendiri sebelum berinvestasi.</aside>
+</div>
+<script src="/assets/saham.js?v=${BUILD}" defer></script>`,
+}));
+
 // ---------- Rekomendasi kartu kredit dari ketikan pembaca ----------
 // Data diambil otomatis dari review kartu kredit (spesifikasi, kelebihan, kalkulator, promo).
 const recCards = sortedReviews.filter((r) => r.category === "kartu-kredit" && !r.sample);
@@ -789,7 +837,7 @@ const index = [
 await out("search.json", JSON.stringify(index));
 
 // sitemap & robots
-const urls = ["/", "/review/", "/rss/", "/panduan/", "/bandingkan/", "/kalkulator/", "/rekomendasi/", ...(promos.length ? ["/promo/"] : []), ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
+const urls = ["/", "/review/", "/rss/", "/panduan/", "/bandingkan/", "/kalkulator/", "/rekomendasi/", "/saham/", ...(promos.length ? ["/promo/"] : []), ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
   ...categories.map((c) => `/kategori/${c.slug}/`),
   ...reviews.map((r) => `/review/${r.slug}/`),
   ...guides.map((g) => `/panduan/${g.slug}/`)];

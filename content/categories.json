@@ -40,6 +40,20 @@
       "affiliate": true
     },
     {
+      "slug": "saham",
+      "name": "Saham",
+      "icon": "📊",
+      "group": "Keuangan",
+      "intro": "Skrining saham syariah JII70, analisis emiten, dan panduan memulai investasi saham di Bursa Efek Indonesia.",
+      "promoTitle": "Mulai investasi saham di Siminvest",
+      "promoText": "Belum punya akun Siminvest? Masukkan kode referral di bawah ini saat mendaftar untuk mendapatkan bonus RDN & Reksa Dana.",
+      "promoCode": "LIEM068R",
+      "promoLabel": "Kode referral Siminvest",
+      "promoUrl": "https://siminvestapp.onelink.me/AWTz/kuyinvest?af_referrer_customer_id=LIEM068R",
+      "promoButton": "Buka Siminvest",
+      "affiliate": true
+    },
+    {
       "slug": "ponsel",
       "name": "Ponsel",
       "icon": "📱",

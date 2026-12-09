@@ -95,6 +95,10 @@
     {
       "code": "bca-aspirations",
       "target": "/review/kartu-kredit-bca-aspirations/"
+    },
+    {
+      "code": "saham",
+      "target": "/saham/"
     }
   ]
 }
