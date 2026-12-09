@@ -2,6 +2,7 @@
   "dividends": [
     {
       "code": "AADI",
+      "cum": "2026-12-03",
       "ex": "2026-12-04",
       "amt": 1182.74,
       "estimate": false,
@@ -11,6 +12,7 @@
     },
     {
       "code": "ADRO",
+      "cum": "2026-12-08",
       "ex": "2026-12-09",
       "amt": 223.3,
       "estimate": true,
@@ -20,6 +22,7 @@
     },
     {
       "code": "UNVR",
+      "cum": "2026-12-11",
       "ex": "2026-12-14",
       "amt": 60,
       "estimate": false,
@@ -29,6 +32,7 @@
     },
     {
       "code": "CFIN",
+      "cum": "2026-12-14",
       "ex": "2026-12-15",
       "amt": 38,
       "estimate": false,
