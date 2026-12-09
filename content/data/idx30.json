@@ -1,0 +1,157 @@
+{
+  "name": "IDX30",
+  "period": "2 November 2026 – 29 Januari 2027",
+  "note": "Evaluasi mayor BEI 26 Oktober 2026: ISAT dan PTBA masuk, PGEO dan UNVR keluar (berlaku 2 November 2026). IDX30 tidak terdampak evaluasi insidental 18 November 2026.",
+  "items": [
+    {
+      "code": "AADI",
+      "name": "PT Adaro Andalan Indonesia Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "ADMR",
+      "name": "PT Adaro Minerals Indonesia Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "ADRO",
+      "name": "PT Alamtri Resources Indonesia Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "AMRT",
+      "name": "PT Sumber Alfaria Trijaya Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "ANTM",
+      "name": "PT Aneka Tambang Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "ASII",
+      "name": "PT Astra International Tbk",
+      "sector": "Industri"
+    },
+    {
+      "code": "BBCA",
+      "name": "PT Bank Central Asia Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "BBNI",
+      "name": "PT Bank Negara Indonesia Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "BBRI",
+      "name": "PT Bank Rakyat Indonesia Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "BMRI",
+      "name": "PT Bank Mandiri Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "BRPT",
+      "name": "PT Barito Pacific Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "BUMI",
+      "name": "PT Bumi Resources Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "CPIN",
+      "name": "PT Charoen Pokphand Indonesia Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "DEWA",
+      "name": "PT Darma Henwa Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "EMTK",
+      "name": "PT Elang Mahkota Teknologi Tbk",
+      "sector": "Teknologi & Media"
+    },
+    {
+      "code": "GOTO",
+      "name": "PT GoTo Gojek Tokopedia Tbk",
+      "sector": "Teknologi & Media"
+    },
+    {
+      "code": "ICBP",
+      "name": "PT Indofood CBP Sukses Makmur Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "INCO",
+      "name": "PT Vale Indonesia Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "INDF",
+      "name": "PT Indofood Sukses Makmur Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "INKP",
+      "name": "PT Indah Kiat Pulp & Paper Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "ISAT",
+      "name": "PT Indosat Tbk",
+      "sector": "Infrastruktur"
+    },
+    {
+      "code": "JPFA",
+      "name": "PT Japfa Comfeed Indonesia Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "KLBF",
+      "name": "PT Kalbe Farma Tbk",
+      "sector": "Kesehatan"
+    },
+    {
+      "code": "MBMA",
+      "name": "PT Merdeka Battery Materials Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "MDKA",
+      "name": "PT Merdeka Copper Gold Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "MEDC",
+      "name": "PT Medco Energi Internasional Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "PGAS",
+      "name": "PT Perusahaan Gas Negara Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "PTBA",
+      "name": "PT Bukit Asam Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "TLKM",
+      "name": "PT Telkom Indonesia (Persero) Tbk",
+      "sector": "Infrastruktur"
+    },
+    {
+      "code": "UNTR",
+      "name": "PT United Tractors Tbk",
+      "sector": "Industri"
+    }
+  ]
+}

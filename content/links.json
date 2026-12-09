@@ -103,6 +103,10 @@
     {
       "code": "lq45",
       "target": "/saham/lq45/"
+    },
+    {
+      "code": "idx30",
+      "target": "/saham/idx30/"
     }
   ]
 }

@@ -423,7 +423,7 @@ function categoryPage(c) {
     <h1>${c.icon} ${c.name}</h1>
     <p class="lead">${esc(c.intro)}</p>
   </header>
-  ${c.slug === "saham" ? `<div class="rec-cta"><p>📊 <strong>Skrining saham syariah JII70</strong> — saring 70 emiten berdasarkan sektor, harga per lot, dan dividend yield.</p><a class="btn btn-sm" href="/saham/">Buka JII70 →</a></div><div class="rec-cta"><p>📈 <strong>Skrining saham LQ45</strong> — 45 saham paling likuid di BEI, lengkap dengan yield dividen 12 bulan.</p><a class="btn btn-sm" href="/saham/lq45/">Buka LQ45 →</a></div>` : ""}
+  ${c.slug === "saham" ? `<div class="rec-cta"><p>📊 <strong>Skrining saham syariah JII70</strong> — saring 70 emiten berdasarkan sektor, harga per lot, dan dividend yield.</p><a class="btn btn-sm" href="/saham/">Buka JII70 →</a></div><div class="rec-cta"><p>📈 <strong>Skrining saham LQ45</strong> — 45 saham paling likuid di BEI, lengkap dengan yield dividen 12 bulan.</p><a class="btn btn-sm" href="/saham/lq45/">Buka LQ45 →</a></div><div class="rec-cta"><p>🏆 <strong>Skrining saham IDX30</strong> — 30 saham paling likuid dan berfundamental baik.</p><a class="btn btn-sm" href="/saham/idx30/">Buka IDX30 →</a></div>` : ""}
   ${c.slug === "kartu-kredit" ? `<div class="rec-cta"><p>💡 <strong>Bingung pilih kartu?</strong> Ketik kebutuhan Anda, kami carikan yang paling cocok.</p><a class="btn btn-sm" href="/rekomendasi/">Cari rekomendasi →</a></div>` : ""}
   ${promoBox(c.slug)}
   ${contactBox(c.slug)}
@@ -654,9 +654,6 @@ if (sahamData.length) await out("saham/index.html", layout({
 }));
 const lq45 = await loadIndex("lq45");
 const jiiCodes = new Set(sahamData.map((x) => x.code));
-for (const x of lq45.items) x.cat = jiiCodes.has(x.code) ? "Masuk JII70 (syariah)" : "Tidak masuk JII70";
-const lqData = lq45.items, lqUpdated = lq45.updated;
-await out("lq45.json", JSON.stringify({ updated: lqUpdated, yldLabel: "Yield 12 bln", items: lqData }));
 function sahamForm(data, catLabel, src) { return `<form id="sh-form" class="sh-form" autocomplete="off" data-src="${src}">
     <label><span>Cari</span><input type="search" name="q" placeholder="Kode atau nama, mis. TLKM"></label>
     <label><span>Sektor</span><select name="sector"><option value="">Semua sektor</option>${[...new Set(data.map((x) => x.sector))].sort().map((v) => `<option>${esc(v)}</option>`).join("")}</select></label>
@@ -665,24 +662,34 @@ function sahamForm(data, catLabel, src) { return `<form id="sh-form" class="sh-f
     <label><span>Urutkan</span><select name="sort"><option value="yld">Yield dividen tertinggi</option><option value="lot">Harga per lot termurah</option><option value="code">Kode A–Z</option></select></label>
     <button type="reset" class="btn btn-sm btn-ghost">Reset</button>
   </form>`; }
-function sahamTabs(active) { return `<nav class="sh-tabs" aria-label="Pilih indeks"><a href="/saham/"${active === "jii" ? ' aria-current="page"' : ""}>JII70 (syariah)</a><a href="/saham/lq45/"${active === "lq" ? ' aria-current="page"' : ""}>LQ45</a></nav>`; }
-if (lqData.length) await out("saham/lq45/index.html", layout({
-  title: "Skrining Saham LQ45",
-  description: `Cari dan bandingkan ${lqData.length} saham LQ45 periode ${lq45.period}: filter sektor, harga per lot, dan yield dividen 12 bulan.`,
-  path: "/saham/lq45/",
-  body: `<div class="wrap">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <a href="/kategori/saham/">Saham</a> › <span>Skrining LQ45</span></nav>
-  <header class="page-head"><h1>📊 Skrining saham LQ45</h1>
-    <p class="lead">45 saham paling likuid dengan kapitalisasi pasar besar di Bursa Efek Indonesia, periode <strong>${esc(lq45.period)}</strong>. Saring berdasarkan sektor, status JII70, harga per lot, dan yield dividen 12 bulan.</p></header>
-  ${sahamTabs("lq")}
-  ${sahamForm(lqData, "Status syariah", "/lq45.json")}
-  <p class="sh-info"><span id="sh-count">${lqData.length} emiten</span>${lqUpdated ? ` · Harga per ${esc(lqUpdated)}` : ""}</p>
+function sahamTabs(active) { return `<nav class="sh-tabs" aria-label="Pilih indeks">${[["jii", "/saham/", "JII70 (syariah)"], ["lq45", "/saham/lq45/", "LQ45"], ["idx30", "/saham/idx30/", "IDX30"]].map(([k, h, l]) => `<a href="${h}"${active === k ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav>`; }
+// Halaman skrining indeks non-syariah (LQ45, IDX30): kategori = status keanggotaan JII70
+const indexPage = async (idx, slug, lead) => {
+  for (const x of idx.items) x.cat = jiiCodes.has(x.code) ? "Masuk JII70 (syariah)" : "Tidak masuk JII70";
+  await out(`${slug}.json`, JSON.stringify({ updated: idx.updated, yldLabel: "Yield 12 bln", items: idx.items }));
+  if (!idx.items.length) return;
+  await out(`saham/${slug}/index.html`, layout({
+    title: `Skrining Saham ${idx.name}`,
+    description: `Cari dan bandingkan ${idx.items.length} saham ${idx.name} periode ${idx.period}: filter sektor, status JII70, harga per lot, dan yield dividen 12 bulan.`,
+    path: `/saham/${slug}/`,
+    body: `<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <a href="/kategori/saham/">Saham</a> › <span>Skrining ${esc(idx.name)}</span></nav>
+  <header class="page-head"><h1>📊 Skrining saham ${esc(idx.name)}</h1>
+    <p class="lead">${lead}, periode <strong>${esc(idx.period)}</strong>. Saring berdasarkan sektor, status JII70, harga per lot, dan yield dividen 12 bulan.</p></header>
+  ${sahamTabs(slug)}
+  ${sahamForm(idx.items, "Status syariah", `/${slug}.json`)}
+  <p class="sh-info"><span id="sh-count">${idx.items.length} emiten</span>${idx.updated ? ` · Harga per ${esc(idx.updated)}` : ""}</p>
   <div id="sh-grid" class="sh-grid"></div>
   ${promoBox("saham")}
-  <aside class="note"><strong>Catatan:</strong> konstituen LQ45 mengikuti pengumuman BEI (${esc(lq45.note)}). Harga dan dividen dari Yahoo Finance, bisa tertunda. Yield dividen dihitung dari total dividen 12 bulan terakhir dibagi harga saat ini. Status “Masuk JII70” menandai saham yang juga konstituen Jakarta Islamic Index 70 — saham yang tidak masuk JII70 belum tentu non-syariah. Bukan rekomendasi membeli atau menjual saham.</aside>
+  <aside class="note"><strong>Catatan:</strong> konstituen ${esc(idx.name)} mengikuti pengumuman BEI (${esc(idx.note)}). Harga dan dividen dari Yahoo Finance, bisa tertunda. Yield dividen dihitung dari total dividen 12 bulan terakhir dibagi harga saat ini. Status “Masuk JII70” menandai saham yang juga konstituen Jakarta Islamic Index 70 — saham yang tidak masuk JII70 belum tentu non-syariah. Bukan rekomendasi membeli atau menjual saham.</aside>
 </div>
 <script src="/assets/saham.js?v=${BUILD}" defer></script>`,
-}));
+  }));
+};
+await indexPage(lq45, "lq45", "45 saham paling likuid dengan kapitalisasi pasar besar di Bursa Efek Indonesia");
+const idx30 = await loadIndex("idx30");
+await indexPage(idx30, "idx30", "30 saham dengan likuiditas tinggi, kapitalisasi pasar besar, dan fundamental yang baik — bagian paling elite dari LQ45");
+
 
 // ---------- Rekomendasi kartu kredit dari ketikan pembaca ----------
 // Data diambil otomatis dari review kartu kredit (spesifikasi, kelebihan, kalkulator, promo).
@@ -877,7 +884,7 @@ const index = [
 await out("search.json", JSON.stringify(index));
 
 // sitemap & robots
-const urls = ["/", "/review/", "/rss/", "/panduan/", "/bandingkan/", "/kalkulator/", "/rekomendasi/", "/saham/", "/saham/lq45/", ...(promos.length ? ["/promo/"] : []), ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
+const urls = ["/", "/review/", "/rss/", "/panduan/", "/bandingkan/", "/kalkulator/", "/rekomendasi/", "/saham/", "/saham/lq45/", "/saham/idx30/", ...(promos.length ? ["/promo/"] : []), ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
   ...categories.map((c) => `/kategori/${c.slug}/`),
   ...reviews.map((r) => `/review/${r.slug}/`),
   ...guides.map((g) => `/panduan/${g.slug}/`)];
