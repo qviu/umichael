@@ -61,6 +61,26 @@
       "note": ""
     },
     {
+      "code": "BSBK",
+      "cum": "2026-12-15",
+      "ex": "2026-12-16",
+      "amt": 2,
+      "estimate": false,
+      "type": "Interim II 2026",
+      "pay": "2026-12-23",
+      "note": "Total Rp50,18 miliar"
+    },
+    {
+      "code": "TOWR",
+      "cum": "2026-12-16",
+      "ex": "2026-12-17",
+      "amt": 7.81,
+      "estimate": false,
+      "type": "Interim 2026",
+      "pay": "2026-12-23",
+      "note": "Total Rp449,76 miliar"
+    },
+    {
       "code": "GEMS",
       "cum": "2026-12-17",
       "ex": "2026-12-18",
