@@ -59,6 +59,16 @@
       "type": "Interim 2026",
       "pay": "",
       "note": ""
+    },
+    {
+      "code": "GEMS",
+      "cum": "2026-12-17",
+      "ex": "2026-12-18",
+      "amt": 312.8,
+      "estimate": true,
+      "type": "Interim II 2026",
+      "pay": "",
+      "note": "US$0,017/lembar (total US$100 juta); recording date 21 Des; cum/ex dihitung dari recording date, nilai Rupiah perkiraan kurs ±Rp18.400"
     }
   ]
 }
