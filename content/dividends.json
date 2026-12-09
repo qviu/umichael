@@ -21,6 +21,26 @@
       "note": "Total US$350 juta; kurs konversi ditetapkan 10 Des 2026"
     },
     {
+      "code": "BNGA",
+      "cum": "2026-12-09",
+      "ex": "2026-12-10",
+      "amt": 53.59,
+      "estimate": false,
+      "type": "Interim 2026",
+      "pay": "2026-12-16",
+      "note": "Total sekitar Rp1,35 triliun"
+    },
+    {
+      "code": "BLES",
+      "cum": "2026-12-10",
+      "ex": "2026-12-11",
+      "amt": 10.1,
+      "estimate": false,
+      "type": "Interim 2026",
+      "pay": "2026-12-23",
+      "note": "Total Rp89,79 miliar"
+    },
+    {
       "code": "UNVR",
       "cum": "2026-12-11",
       "ex": "2026-12-14",
