@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
   schedule:
     - cron: "7 17 * * *"   # setiap hari ±00.07 WIB: berita yang lewat "Tampil sampai" pindah ke arsip
+    - cron: "37 2-9 * * 1-5"  # Senin–Jumat tiap jam ±09.37–16.37 WIB: perbarui data skrining saham JII70 & LQ45
 
 permissions:
   contents: read
