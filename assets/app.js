@@ -470,3 +470,9 @@ document.addEventListener("click", (e) => {
   scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
   document.querySelector(".logo")?.focus({ preventScroll: true });
 });
+
+// Tab indeks saham: geser otomatis agar tab yang aktif terlihat di layar sempit
+(() => {
+  const nav = document.querySelector(".sh-tabs"), cur = nav?.querySelector('[aria-current="page"]');
+  if (nav && cur && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = cur.offsetLeft - nav.offsetLeft - 16;
+})();

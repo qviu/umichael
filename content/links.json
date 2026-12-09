@@ -119,6 +119,10 @@
     {
       "code": "hidiv20",
       "target": "/saham/idxhidiv20/"
+    },
+    {
+      "code": "dividen",
+      "target": "/saham/dividen-2026/"
     }
   ]
 }
