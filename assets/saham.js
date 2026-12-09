@@ -12,7 +12,7 @@
       <img src="${esc(x.logo)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
       <div><p class="sh-code">${esc(x.code)}</p><p class="sh-name">${esc(x.name)}</p></div>
     </div>
-    <p class="sh-tags"><span class="sh-tag">${esc(x.sector)}</span><span class="sh-tag sh-cat">${esc(x.cat)}</span></p>
+    <p class="sh-tags"><span class="sh-tag">${esc(x.sector)}</span><span class="sh-tag sh-cat${/^tidak/i.test(x.cat) ? " sh-cat-no" : ""}">${esc(x.cat)}</span></p>
     <dl class="sh-stats">
       <div><dt>Harga</dt><dd>${rp(x.price)}<small>/lembar</small></dd></div>
       <div><dt>Per lot (100 lbr)</dt><dd>${rp(x.lot)}</dd></div>

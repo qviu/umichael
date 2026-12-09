@@ -580,3 +580,4 @@ body.has-tray { padding-bottom: 76px; }
 .sh-tabs { display: flex; gap: 8px; margin: 0 0 14px; }
 .sh-tabs a { padding: 8px 16px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--text); text-decoration: none; font-weight: 600; font-size: .92rem; }
 .sh-tabs a[aria-current="page"] { background: var(--forest, #264d38); color: var(--lime, #ddd65c); border-color: transparent; }
+.sh-cat.sh-cat-no { background: rgb(227 95 184 / .14); color: var(--pink); }
