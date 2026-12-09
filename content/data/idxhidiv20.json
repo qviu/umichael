@@ -1,0 +1,107 @@
+{
+  "name": "IDXHIDIV20",
+  "period": "5 Agustus 2026 – 2 Februari 2027",
+  "note": "Evaluasi minor BEI Juli 2026 (Peng-00151/BEI.POP/07-2026): tidak ada perubahan konstituen, berlaku 5 Agustus 2026 – 2 Februari 2027.",
+  "items": [
+    {
+      "code": "ACES",
+      "name": "PT Aspirasi Hidup Indonesia Tbk",
+      "sector": "Konsumer Sekunder"
+    },
+    {
+      "code": "ADRO",
+      "name": "PT Alamtri Resources Indonesia Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "AKRA",
+      "name": "PT AKR Corporindo Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "ANTM",
+      "name": "PT Aneka Tambang Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "ASII",
+      "name": "PT Astra International Tbk",
+      "sector": "Industri"
+    },
+    {
+      "code": "BBCA",
+      "name": "PT Bank Central Asia Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "BBNI",
+      "name": "PT Bank Negara Indonesia Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "BBRI",
+      "name": "PT Bank Rakyat Indonesia Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "BMRI",
+      "name": "PT Bank Mandiri Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "ERAA",
+      "name": "PT Erajaya Swasembada Tbk",
+      "sector": "Konsumer Sekunder"
+    },
+    {
+      "code": "HMSP",
+      "name": "PT H.M. Sampoerna Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "INDF",
+      "name": "PT Indofood Sukses Makmur Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "ITMG",
+      "name": "PT Indo Tambangraya Megah Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "PGAS",
+      "name": "PT Perusahaan Gas Negara Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "PTBA",
+      "name": "PT Bukit Asam Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "SCMA",
+      "name": "PT Surya Citra Media Tbk",
+      "sector": "Teknologi & Media"
+    },
+    {
+      "code": "TAPG",
+      "name": "PT Triputra Agro Persada Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "TLKM",
+      "name": "PT Telkom Indonesia (Persero) Tbk",
+      "sector": "Infrastruktur"
+    },
+    {
+      "code": "UNTR",
+      "name": "PT United Tractors Tbk",
+      "sector": "Industri"
+    },
+    {
+      "code": "UNVR",
+      "name": "PT Unilever Indonesia Tbk",
+      "sector": "Konsumer Primer"
+    }
+  ]
+}

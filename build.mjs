@@ -423,7 +423,7 @@ function categoryPage(c) {
     <h1>${c.icon} ${c.name}</h1>
     <p class="lead">${esc(c.intro)}</p>
   </header>
-  ${c.slug === "saham" ? `<div class="rec-cta"><p>📊 <strong>Skrining saham syariah JII70</strong> — saring 70 emiten berdasarkan sektor, harga per lot, dan dividend yield.</p><a class="btn btn-sm" href="/saham/">Buka JII70 →</a></div><div class="rec-cta"><p>📈 <strong>Skrining saham LQ45</strong> — 45 saham paling likuid di BEI, lengkap dengan yield dividen 12 bulan.</p><a class="btn btn-sm" href="/saham/lq45/">Buka LQ45 →</a></div><div class="rec-cta"><p>🏆 <strong>Skrining saham IDX30</strong> — 30 saham paling likuid dan berfundamental baik.</p><a class="btn btn-sm" href="/saham/idx30/">Buka IDX30 →</a></div><div class="rec-cta"><p>🔎 <strong>Skrining saham IDX80</strong> — 80 saham likuid, termasuk lapis kedua di luar LQ45.</p><a class="btn btn-sm" href="/saham/idx80/">Buka IDX80 →</a></div>` : ""}
+  ${c.slug === "saham" ? `<div class="rec-cta"><p>📊 <strong>Skrining saham syariah JII70</strong> — saring 70 emiten berdasarkan sektor, harga per lot, dan dividend yield.</p><a class="btn btn-sm" href="/saham/">Buka JII70 →</a></div><div class="rec-cta"><p>📈 <strong>Skrining saham LQ45</strong> — 45 saham paling likuid di BEI, lengkap dengan yield dividen 12 bulan.</p><a class="btn btn-sm" href="/saham/lq45/">Buka LQ45 →</a></div><div class="rec-cta"><p>🏆 <strong>Skrining saham IDX30</strong> — 30 saham paling likuid dan berfundamental baik.</p><a class="btn btn-sm" href="/saham/idx30/">Buka IDX30 →</a></div><div class="rec-cta"><p>🔎 <strong>Skrining saham IDX80</strong> — 80 saham likuid, termasuk lapis kedua di luar LQ45.</p><a class="btn btn-sm" href="/saham/idx80/">Buka IDX80 →</a></div><div class="rec-cta"><p>💰 <strong>Skrining saham IDX High Dividend 20</strong> — 20 saham pembagi dividen tinggi, diurutkan dari yield tertinggi.</p><a class="btn btn-sm" href="/saham/idxhidiv20/">Buka IDXHIDIV20 →</a></div>` : ""}
   ${c.slug === "kartu-kredit" ? `<div class="rec-cta"><p>💡 <strong>Bingung pilih kartu?</strong> Ketik kebutuhan Anda, kami carikan yang paling cocok.</p><a class="btn btn-sm" href="/rekomendasi/">Cari rekomendasi →</a></div>` : ""}
   ${promoBox(c.slug)}
   ${contactBox(c.slug)}
@@ -662,7 +662,7 @@ function sahamForm(data, catLabel, src) { return `<form id="sh-form" class="sh-f
     <label><span>Urutkan</span><select name="sort"><option value="yld">Yield dividen tertinggi</option><option value="lot">Harga per lot termurah</option><option value="code">Kode A–Z</option></select></label>
     <button type="reset" class="btn btn-sm btn-ghost">Reset</button>
   </form>`; }
-function sahamTabs(active) { return `<nav class="sh-tabs" aria-label="Pilih indeks">${[["jii", "/saham/", "JII70 🕌"], ["idx30", "/saham/idx30/", "IDX30"], ["lq45", "/saham/lq45/", "LQ45"], ["idx80", "/saham/idx80/", "IDX80"]].map(([k, h, l]) => `<a href="${h}"${active === k ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav>`; }
+function sahamTabs(active) { return `<nav class="sh-tabs" aria-label="Pilih indeks">${[["jii", "/saham/", "JII70 🕌"], ["idx30", "/saham/idx30/", "IDX30"], ["lq45", "/saham/lq45/", "LQ45"], ["idx80", "/saham/idx80/", "IDX80"], ["idxhidiv20", "/saham/idxhidiv20/", "HIDIV20"]].map(([k, h, l]) => `<a href="${h}"${active === k ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav>`; }
 // Halaman skrining indeks non-syariah (LQ45, IDX30): kategori = status keanggotaan JII70
 const indexPage = async (idx, slug, lead) => {
   for (const x of idx.items) x.cat = jiiCodes.has(x.code) ? "Masuk JII70 (syariah)" : "Tidak masuk JII70";
@@ -691,6 +691,8 @@ const idx30 = await loadIndex("idx30");
 await indexPage(idx30, "idx30", "30 saham dengan likuiditas tinggi, kapitalisasi pasar besar, dan fundamental yang baik — bagian paling elite dari LQ45");
 const idx80 = await loadIndex("idx80");
 await indexPage(idx80, "idx80", "80 saham dengan likuiditas tinggi dan kapitalisasi pasar besar — cakupan lebih luas dari LQ45, termasuk saham lapis kedua yang likuid");
+const hidiv = await loadIndex("idxhidiv20");
+await indexPage(hidiv, "idxhidiv20", "20 saham yang rutin membagikan dividen tunai dengan yield tinggi, likuid, dan berkapitalisasi pasar besar");
 
 
 // ---------- Rekomendasi kartu kredit dari ketikan pembaca ----------
@@ -886,7 +888,7 @@ const index = [
 await out("search.json", JSON.stringify(index));
 
 // sitemap & robots
-const urls = ["/", "/review/", "/rss/", "/panduan/", "/bandingkan/", "/kalkulator/", "/rekomendasi/", "/saham/", "/saham/lq45/", "/saham/idx30/", "/saham/idx80/", ...(promos.length ? ["/promo/"] : []), ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
+const urls = ["/", "/review/", "/rss/", "/panduan/", "/bandingkan/", "/kalkulator/", "/rekomendasi/", "/saham/", "/saham/lq45/", "/saham/idx30/", "/saham/idx80/", "/saham/idxhidiv20/", ...(promos.length ? ["/promo/"] : []), ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
   ...categories.map((c) => `/kategori/${c.slug}/`),
   ...reviews.map((r) => `/review/${r.slug}/`),
   ...guides.map((g) => `/panduan/${g.slug}/`)];

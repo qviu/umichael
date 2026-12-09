@@ -111,6 +111,14 @@
     {
       "code": "idx80",
       "target": "/saham/idx80/"
+    },
+    {
+      "code": "idxhidiv20",
+      "target": "/saham/idxhidiv20/"
+    },
+    {
+      "code": "hidiv20",
+      "target": "/saham/idxhidiv20/"
     }
   ]
 }

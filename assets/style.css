@@ -583,3 +583,4 @@ body.has-tray { padding-bottom: 76px; }
 .sh-cat.sh-cat-no { background: rgb(227 95 184 / .14); color: var(--pink); }
 .sh-tabs { flex-wrap: wrap; }
 @media (max-width: 640px) { .sh-tabs { gap: 6px; } .sh-tabs a { padding: 7px 11px; font-size: .82rem; } }
+@media (max-width: 640px) { .sh-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -16px; padding-inline: 16px; } .sh-tabs::-webkit-scrollbar { display: none; } .sh-tabs a { flex: none; } }
