@@ -1,11 +1,24 @@
 // Skrining saham syariah JII70 — data dari /saham.json (dibuat saat build dari saham.info)
+// Pencarian saham bersama (skrining & kalender dividen):
+// - tidak peka huruf besar/kecil, tanda baca, dan kata "PT", "Tbk", "Persero"
+// - beberapa kata = semua kata harus cocok, urutan bebas ("mandiri bank")
+// - beberapa kode sekaligus = salah satu cocok ("BBCA BBRI" atau "BBCA, BBRI")
+// - cocok juga dengan nama populer/nama lama (alias), mis. "Adaro" → ADRO, "Telkom" → TLKM
+window.shNorm = (s = "") => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+window.shMatcher = (query, codes) => {
+  const stop = new Set(["pt", "tbk", "persero"]);
+  const terms = window.shNorm(query).split(" ").filter((t) => t && !stop.has(t));
+  if (!terms.length) return () => true;
+  if (terms.length > 1 && terms.every((t) => codes.has(t))) { const want = new Set(terms); return (hay, code) => want.has(code.toLowerCase()); }
+  return (hay) => terms.every((t) => hay.includes(t));
+};
 (() => {
   const form = document.getElementById("sh-form");
   if (!form) return;
   const grid = document.getElementById("sh-grid"), count = document.getElementById("sh-count");
   const esc = (s = "") => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const rp = (n) => "Rp" + Math.round(n).toLocaleString("id-ID");
-  let items = [], yldLabel = "Dividend yield";
+  let items = [], yldLabel = "Dividend yield", codes = new Set();
 
   const card = (x) => `<article class="sh-card">
     <div class="sh-top">
@@ -23,9 +36,8 @@
 
   const render = () => {
     const f = Object.fromEntries(new FormData(form));
-    const q = (f.q || "").trim().toLowerCase();
-    let list = items.filter((x) =>
-      (!q || x.code.toLowerCase().includes(q) || x.name.toLowerCase().includes(q)) &&
+    const m = window.shMatcher(f.q || "", codes);
+    let list = items.filter((x) => m(x.hay, x.code) &&
       (!f.sector || x.sector === f.sector) && (!f.cat || x.cat === f.cat) && (!f.lot || x.lot <= Number(f.lot)));
     list.sort(f.sort === "lot" ? (a, b) => a.lot - b.lot : f.sort === "code" ? (a, b) => a.code.localeCompare(b.code) : (a, b) => b.yld - a.yld);
     count.textContent = `${list.length} emiten`;
@@ -39,6 +51,6 @@
   // Filter bisa dibagikan lewat URL: /saham/?sector=Energi&lot=500000
   const params = new URLSearchParams(location.search);
   for (const [k, v] of params) if (form.elements[k]) form.elements[k].value = v;
-  fetch(`${form.dataset.src || "/saham.json"}?v=${window.MA_BUILD || ""}`).then((r) => r.json()).then((d) => { items = d.items || []; if (d.yldLabel) yldLabel = d.yldLabel; render(); })
+  fetch(`${form.dataset.src || "/saham.json"}?v=${window.MA_BUILD || ""}`).then((r) => r.json()).then((d) => { items = d.items || []; for (const x of items) x.hay = window.shNorm(`${x.code} ${x.name} ${x.alias || ""} ${x.sector}`); codes = new Set(items.map((x) => x.code.toLowerCase())); if (d.yldLabel) yldLabel = d.yldLabel; render(); })
     .catch(() => { grid.innerHTML = `<p class="sh-empty">Gagal memuat data saham. Coba muat ulang halaman.</p>`; });
 })();

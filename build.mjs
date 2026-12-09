@@ -609,6 +609,15 @@ const yahoo = async (code) => {
 const fmtTs = (t) => new Date(t * 1000).toLocaleString("id-ID", { timeZone: "Asia/Jakarta", day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" }).replace(/\./g, ":").replace(",", "") + " WIB";
 const fmtDay = (t) => new Date(t * 1000).toLocaleDateString("id-ID", { timeZone: "Asia/Jakarta", day: "2-digit", month: "2-digit", year: "numeric" });
 const allQuotes = {}, memberOf = {}, nameOf = {};
+// Nama populer / nama lama emiten agar mudah dicari (kalender & skrining)
+const STOCK_ALIAS = { ADRO: "Adaro Energy", AADI: "Adaro", ADMR: "Adaro", TLKM: "Telkom", BBRI: "BRI", BMRI: "Mandiri", BBNI: "BNI", BBTN: "BTN", BBCA: "BCA", BRIS: "BSI Bank Syariah Indonesia",
+  PGAS: "PGN", PTBA: "Bukit Asam", ANTM: "Antam Aneka Tambang", INCO: "Vale Inco", MDKA: "Merdeka", UNVR: "Unilever", ICBP: "Indomie", INDF: "Indofood", KLBF: "Kalbe", ASII: "Astra",
+  AMRT: "Alfamart", MIDI: "Alfamidi", EXCL: "XL Axiata XLSmart", ISAT: "Indosat", HMSP: "Sampoerna", SMGR: "Semen Indonesia Semen Gresik", GOTO: "Gojek Tokopedia", BUKA: "Bukalapak",
+  BREN: "Barito Renewables", TPIA: "Chandra Asri", CPIN: "Charoen Pokphand", JPFA: "Japfa", MAPI: "MAP Mitra Adiperkasa", ACES: "Ace Hardware Azko", ERAA: "Erajaya", PGEO: "Pertamina Geothermal",
+  MTEL: "Mitratel", TOWR: "Protelindo Sarana Menara", AKRA: "AKR", ITMG: "Indo Tambangraya", UNTR: "United Tractors", BRPT: "Barito", ARTO: "Bank Jago", BBYB: "Bank Neo Commerce", BNGA: "CIMB Niaga",
+  NISP: "OCBC", BDMN: "Danamon", PNBN: "Panin", MEGA: "Bank Mega", BJBR: "BJB", BJTM: "Bank Jatim", SIDO: "Sido Muncul Tolak Angin", MYOR: "Mayora", CMRY: "Cimory", ULTJ: "Ultra Jaya",
+  EMTK: "Emtek", SCMA: "SCTV Indosiar", MNCN: "MNC RCTI", WIKA: "Wijaya Karya", PTPP: "PP Pembangunan Perumahan", JSMR: "Jasa Marga", SMRA: "Summarecon", BSDE: "BSD Sinar Mas Land", CTRA: "Ciputra",
+  PWON: "Pakuwon", MIKA: "Mitra Keluarga", HEAL: "Hermina", SILO: "Siloam", ESSA: "ESSA", MEDC: "Medco", ELSA: "Elnusa", AALI: "Astra Agro", LSIP: "London Sumatra Lonsum", INKP: "Indah Kiat", TKIM: "Tjiwi Kimia" };
 const loadIndex = async (name) => {
   const idx = JSON.parse(await readFile(join(ROOT, "content", "data", `${name}.json`), "utf8"));
   let snap = {};
@@ -627,7 +636,7 @@ const loadIndex = async (name) => {
     const price = Number(q.price) || 0, divs = (q.divs || []).filter((d) => d.t >= yearAgo);
     const ttm = divs.reduce((a, d) => a + (Number(d.amt) || 0), 0);
     const last = divs[divs.length - 1];
-    return { code, name, sector, cat: cat || "", lot: price * 100, price,
+    return { code, name, sector, cat: cat || "", alias: STOCK_ALIAS[code] || "", lot: price * 100, price,
       yld: price && ttm ? Math.round((ttm / price) * 10000) / 100 : 0,
       div: last ? `Rp ${Number(last.amt).toLocaleString("id-ID", { maximumFractionDigits: 2 })} (${fmtDay(last.t)})${divs.length > 1 ? ` · total 12 bln Rp ${ttm.toLocaleString("id-ID", { maximumFractionDigits: 2 })}` : ""}` : "",
       logo: `https://assets.stockbit.com/logos/companies/${code}.png`, t: q.time || 0 };
@@ -658,7 +667,7 @@ if (sahamData.length) await out("saham/index.html", layout({
 const lq45 = await loadIndex("lq45");
 const jiiCodes = new Set(sahamData.map((x) => x.code));
 function sahamForm(data, catLabel, src) { return `<form id="sh-form" class="sh-form" autocomplete="off" data-src="${src}">
-    <label><span>Cari</span><input type="search" name="q" placeholder="Kode atau nama, mis. TLKM"></label>
+    <label><span>Cari</span><input type="search" name="q" placeholder="Kode atau nama, mis. TLKM atau BBCA BBRI"></label>
     <label><span>Sektor</span><select name="sector"><option value="">Semua sektor</option>${[...new Set(data.map((x) => x.sector))].sort().map((v) => `<option>${esc(v)}</option>`).join("")}</select></label>
     <label><span>${catLabel}</span><select name="cat"><option value="">Semua</option>${[...new Set(data.map((x) => x.cat))].sort().map((v) => `<option>${esc(v)}</option>`).join("")}</select></label>
     <label><span>Maks. harga per lot</span><select name="lot"><option value="">Semua</option><option value="150000">Di bawah Rp150 ribu</option><option value="500000">Di bawah Rp500 ribu</option><option value="1500000">Di bawah Rp1,5 juta</option></select></label>
@@ -736,6 +745,7 @@ const calRows = Object.entries(allQuotes).flatMap(([code, q]) => (q.divs || [])
   calRows.sort((a, b) => a.ex.localeCompare(b.ex) || b.amt / (b.price || 1) - a.amt / (a.price || 1));
 }
 const BULAN = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"];
+const shNorm = (s = "") => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
 const fmtDayIso = (s) => { const d = new Date(s + "T00:00:00Z"); return `${d.getUTCDate()} ${BULAN[d.getUTCMonth()].slice(0, 3)} ${d.getUTCFullYear()}`; };
 const fmtRp = (n) => "Rp" + n.toLocaleString("id-ID", { maximumFractionDigits: 2 });
 const calMonths = BULAN.map((b, i) => ({ b, m: String(i + 1).padStart(2, "0"), rows: calRows.filter((r) => r.ex.slice(5, 7) === String(i + 1).padStart(2, "0")) }));
@@ -750,7 +760,7 @@ if (calTotal) await out(`kalender-dividen/${CAL_YEAR}/index.html`, layout({
     <p class="lead">${calTotal} pembagian dividen dari ${calCodes} emiten di Bursa Efek Indonesia sepanjang ${CAL_YEAR} — dipantau dari ${BEI_COUNT} saham tercatat — diurutkan per tanggal ex-dividen.</p></header>
   <p class="dv-links">Ingin menyaring saham per indeks? Buka <a href="/saham/">skrining saham</a> JII70, IDX30, LQ45, IDX80, dan IDXHIDIV20.</p>
   <form id="dv-form" class="sh-form" autocomplete="off">
-    <label><span>Cari</span><input type="search" name="q" placeholder="Kode atau nama, mis. BBRI"></label>
+    <label><span>Cari</span><input type="search" name="q" placeholder="Kode atau nama, mis. Adaro atau AADI ADRO"></label>
     <label><span>Bulan</span><select name="m"><option value="">Semua bulan</option>${calMonths.filter((x) => x.rows.length).map((x) => `<option value="${x.m}">${x.b}</option>`).join("")}</select></label>
     <label><span>Indeks</span><select name="idx"><option value="">Semua indeks</option>${IDX_ORDER.map((n) => `<option>${n}</option>`).join("")}<option value="none">Non-indeks</option></select></label>
     <label><span>Yield minimal</span><select name="y"><option value="">Semua</option><option value="2">≥ 2%</option><option value="5">≥ 5%</option><option value="8">≥ 8%</option></select></label>
@@ -759,7 +769,7 @@ if (calTotal) await out(`kalender-dividen/${CAL_YEAR}/index.html`, layout({
   <p class="sh-info"><span id="dv-count">${calTotal} pembagian dividen</span> · Tanggal ex-dividen (WIB). Untuk mendapat dividen, saham harus dimiliki paling lambat pada <strong>cum date</strong>, yaitu 1 hari bursa sebelum tanggal ex.</p>
   <div id="dv-list">${calMonths.filter((x) => x.rows.length).map((x) => `<section class="dv-month" data-m="${x.m}"><h2>${x.b} ${CAL_YEAR} <small>${x.rows.length} dividen</small></h2>
     <ul class="dv-rows">${x.rows.map((r) => { const y = r.price ? (r.amt / r.price) * 100 : 0; const d = new Date(r.ex + "T00:00:00Z");
-      return `<li class="dv-row" data-q="${esc((r.code + " " + r.name).toLowerCase())}" data-idx="${r.idx.join(" ")}" data-y="${y.toFixed(2)}">
+      return `<li class="dv-row" data-c="${esc(r.code.toLowerCase())}" data-q="${esc(shNorm(`${r.code} ${r.name} ${STOCK_ALIAS[r.code] || ""} ${r.type || ""}`))}" data-idx="${r.idx.join(" ")}" data-y="${y.toFixed(2)}">
       <div class="dv-date"><b>${d.getUTCDate()}</b><span>${BULAN[d.getUTCMonth()].slice(0, 3)}</span></div>
       <div class="dv-main"><p class="dv-code">${esc(r.code)} <span>${esc(r.name)}</span></p><p class="dv-tags">${r.type ? `<span class="sh-tag">${esc(r.type)}</span>` : ""}${r.idx.map((n) => `<span class="sh-tag${n === "JII70" ? " sh-cat" : ""}">${n}</span>`).join("")}</p>${r.manual && (r.pay || r.note) ? `<p class="dv-note">${r.pay ? `Dibayar ${fmtDayIso(r.pay)}` : ""}${r.pay && r.note ? " · " : ""}${esc(r.note)}</p>` : ""}</div>
       <div class="dv-amt"><b>${r.estimate ? "±" : ""}${fmtRp(r.amt)}</b><span>/lembar${r.estimate ? " (perkiraan)" : ""}${y ? ` · ${y.toLocaleString("id-ID", { maximumFractionDigits: 2 })}%` : ""}</span></div></li>`; }).join("")}</ul></section>`).join("")}</div>
@@ -767,14 +777,20 @@ if (calTotal) await out(`kalender-dividen/${CAL_YEAR}/index.html`, layout({
   ${promoBox("saham")}
   <aside class="note"><strong>Catatan:</strong> mencakup seluruh emiten saham yang tercatat di BEI; “Non-indeks” berarti emiten di luar JII70, IDX30, LQ45, IDX80, dan IDXHIDIV20. Data dividen dan tanggal ex-dividen dari Yahoo Finance, ditambah dividen yang sudah diumumkan emiten tetapi belum tercatat di Yahoo (tanda ± berarti nilai per lembar masih perkiraan, misalnya dividen dalam dolar AS yang kursnya belum ditetapkan); nilai per lembar dapat disesuaikan setelah aksi korporasi (misalnya stock split). Yield per pembagian dihitung terhadap harga saat ini, bukan harga saat dividen diumumkan. Tanggal cum date, recording date, dan pembayaran mengikuti pengumuman resmi emiten di BEI/KSEI. Bukan rekomendasi membeli atau menjual saham.</aside>
 </div>
+<script>const DV_CODES = "${[...new Set([...Object.keys(allQuotes), ...calRows.map((r) => r.code)])].sort().join(" ")}";</script>
+<script src="/assets/saham.js?v=${BUILD}" defer></script>
 <script>
-(() => { const f = document.getElementById("dv-form"), rows = [...document.querySelectorAll(".dv-row")], months = [...document.querySelectorAll(".dv-month")], cnt = document.getElementById("dv-count"), empty = document.getElementById("dv-empty");
-  const run = () => { const v = Object.fromEntries(new FormData(f)); const q = (v.q || "").trim().toLowerCase(); let n = 0;
-    rows.forEach((r) => { const ok = (!q || r.dataset.q.includes(q)) && (!v.idx || (v.idx === "none" ? !r.dataset.idx : r.dataset.idx.split(" ").includes(v.idx))) && (!v.y || Number(r.dataset.y) >= Number(v.y)) && (!v.m || r.closest(".dv-month").dataset.m === v.m); r.hidden = !ok; if (ok) n++; });
-    months.forEach((m) => { const k = [...m.querySelectorAll(".dv-row")].filter((r) => !r.hidden).length; m.hidden = !k; m.querySelector("h2 small").textContent = k + " dividen"; });
-    cnt.textContent = n + " pembagian dividen"; empty.hidden = n > 0; };
+addEventListener("DOMContentLoaded", () => { const f = document.getElementById("dv-form"), rows = [...document.querySelectorAll(".dv-row")], months = [...document.querySelectorAll(".dv-month")], cnt = document.getElementById("dv-count"), empty = document.getElementById("dv-empty");
+  const codes = new Set(DV_CODES.toLowerCase().split(" ")), emptyText = empty.textContent;
+  const run = () => { const v = Object.fromEntries(new FormData(f)); const m = window.shMatcher(v.q || "", codes); let n = 0;
+    rows.forEach((r) => { const ok = m(r.dataset.q, r.dataset.c) && (!v.idx || (v.idx === "none" ? !r.dataset.idx : r.dataset.idx.split(" ").includes(v.idx))) && (!v.y || Number(r.dataset.y) >= Number(v.y)) && (!v.m || r.closest(".dv-month").dataset.m === v.m); r.hidden = !ok; if (ok) n++; });
+    months.forEach((mo) => { const k = [...mo.querySelectorAll(".dv-row")].filter((r) => !r.hidden).length; mo.hidden = !k; mo.querySelector("h2 small").textContent = k + " dividen"; });
+    cnt.textContent = n + " pembagian dividen"; empty.hidden = n > 0;
+    const t = window.shNorm(v.q || "").toUpperCase();
+    empty.textContent = !n && /^[A-Z0-9]{4}$/.test(t) && codes.has(t.toLowerCase()) && !v.m && !v.idx && !v.y ? t + " belum membagikan dividen yang tercatat pada ${CAL_YEAR}." : !n && /^[A-Z]{4}$/.test(t) && !codes.has(t.toLowerCase()) && !rows.some((r) => r.dataset.q.includes(t.toLowerCase())) ? "Kode " + t + " tidak ditemukan di daftar emiten BEI." : emptyText;
+    try { const u = new URL(location.href); for (const [k, val] of Object.entries(v)) val ? u.searchParams.set(k, val) : u.searchParams.delete(k); history.replaceState(null, "", u); } catch {} };
   f.addEventListener("input", run); f.addEventListener("reset", () => setTimeout(run, 0)); f.addEventListener("submit", (e) => e.preventDefault());
-  const p = new URLSearchParams(location.search); for (const [k, val] of p) if (f.elements[k]) f.elements[k].value = val; run(); })();
+  const p = new URLSearchParams(location.search); for (const [k, val] of p) if (f.elements[k]) f.elements[k].value = val; run(); });
 </script>`,
 }));
 
