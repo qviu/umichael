@@ -1,0 +1,427 @@
+{
+  "name": "JII70",
+  "period": "",
+  "note": "Konstituen Jakarta Islamic Index 70 (daftar per Desember 2026). Kategori Blue Chip/Growth/Dividend mengikuti klasifikasi saham.info.",
+  "items": [
+    {
+      "code": "AALI",
+      "name": "PT Astra Agro Lestari Tbk",
+      "sector": "Konsumer Primer",
+      "cat": "Syariah Dividend"
+    },
+    {
+      "code": "ACES",
+      "name": "PT Aspirasi Hidup Indonesia Tbk",
+      "sector": "Konsumer Sekunder",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "ADHI",
+      "name": "PT Adhi Karya (Persero) Tbk",
+      "sector": "Industri & Konstruksi",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "ADRO",
+      "name": "PT Alamtri Resources Indonesia Tbk",
+      "sector": "Energi",
+      "cat": "Syariah Dividend"
+    },
+    {
+      "code": "AKRA",
+      "name": "PT AKR Corporindo Tbk",
+      "sector": "Energi",
+      "cat": "Syariah Blue Chip"
+    },
+    {
+      "code": "AMMN",
+      "name": "PT Amman Mineral Internasional Tbk",
+      "sector": "Material Dasar",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "AMRT",
+      "name": "PT Sumber Alfaria Trijaya Tbk",
+      "sector": "Konsumer Primer",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "ANTM",
+      "name": "PT Antam (Persero) Tbk",
+      "sector": "Material Dasar",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "ASRI",
+      "name": "PT Alam Sutera Realty Tbk",
+      "sector": "Properti",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "AUTO",
+      "name": "PT Astra Otoparts Tbk",
+      "sector": "Konsumer Sekunder",
+      "cat": "Syariah Dividend"
+    },
+    {
+      "code": "BRIS",
+      "name": "PT Bank Syariah Indonesia Tbk",
+      "sector": "Keuangan",
+      "cat": "Syariah Blue Chip"
+    },
+    {
+      "code": "BRMS",
+      "name": "PT Bumi Resources Minerals Tbk",
+      "sector": "Material Dasar",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "BRPT",
+      "name": "PT Barito Pacific Tbk",
+      "sector": "Material Dasar",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "BSDE",
+      "name": "PT Bumi Serpong Damai Tbk",
+      "sector": "Properti",
+      "cat": "Syariah Blue Chip"
+    },
+    {
+      "code": "BTPS",
+      "name": "PT Bank BTPN Syariah Tbk",
+      "sector": "Keuangan",
+      "cat": "Syariah Dividend"
+    },
+    {
+      "code": "CPIN",
+      "name": "PT Charoen Pokphand Indonesia Tbk",
+      "sector": "Konsumer Primer",
+      "cat": "Syariah Blue Chip"
+    },
+    {
+      "code": "CTRA",
+      "name": "PT Ciputra Development Tbk",
+      "sector": "Properti",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "DILD",
+      "name": "PT Intiland Development Tbk",
+      "sector": "Properti",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "DSNG",
+      "name": "PT Dharma Satya Nusantara Tbk",
+      "sector": "Konsumer Primer",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "EMTK",
+      "name": "PT Elang Mahkota Teknologi Tbk",
+      "sector": "Teknologi & Media",
+      "cat": "Syariah Blue Chip"
+    },
+    {
+      "code": "ERAA",
+      "name": "PT Erajaya Swasembada Tbk",
+      "sector": "Konsumer Sekunder",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "ESSA",
+      "name": "PT ESSA Industries Indonesia Tbk",
+      "sector": "Material Dasar",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "EXCL",
+      "name": "PT XLSMART Telecom Sejahtera Tbk",
+      "sector": "Infrastruktur",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "HEAL",
+      "name": "PT Medikaloka Hermina Tbk",
+      "sector": "Kesehatan",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "HRUM",
+      "name": "PT Harum Energy Tbk",
+      "sector": "Energi",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "ICBP",
+      "name": "PT Indofood CBP Sukses Makmur Tbk",
+      "sector": "Konsumer Primer",
+      "cat": "Syariah Blue Chip"
+    },
+    {
+      "code": "INCO",
+      "name": "PT Vale Indonesia Tbk",
+      "sector": "Material Dasar",
+      "cat": "Syariah Blue Chip"
+    },
+    {
+      "code": "INDF",
+      "name": "PT Indofood Sukses Makmur Tbk",
+      "sector": "Konsumer Primer",
+      "cat": "Syariah Dividend"
+    },
+    {
+      "code": "INDY",
+      "name": "PT. Indika Energy Tbk",
+      "sector": "Energi",
+      "cat": "Syariah Dividend"
+    },
+    {
+      "code": "INKP",
+      "name": "PT Indah Kiat Pulp & Paper Tbk",
+      "sector": "Material Dasar",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "INTP",
+      "name": "PT Indocement Tunggal Prakarsa Tbk",
+      "sector": "Material Dasar",
+      "cat": "Syariah Blue Chip"
+    },
+    {
+      "code": "ISAT",
+      "name": "PT Indosat Tbk",
+      "sector": "Infrastruktur",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "ITMG",
+      "name": "PT Indo Tambangraya Megah Tbk",
+      "sector": "Energi",
+      "cat": "Syariah Dividend"
+    },
+    {
+      "code": "JPFA",
+      "name": "PT Japfa Comfeed Indonesia Tbk",
+      "sector": "Konsumer Primer",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "JSMR",
+      "name": "PT Jasa Marga (Persero) Tbk",
+      "sector": "Infrastruktur",
+      "cat": "Syariah Blue Chip"
+    },
+    {
+      "code": "KLBF",
+      "name": "PT Kalbe Farma Tbk",
+      "sector": "Kesehatan",
+      "cat": "Syariah Blue Chip"
+    },
+    {
+      "code": "LSIP",
+      "name": "PT Perusahaan Perkebunan London Sumatra Indonesia Tbk",
+      "sector": "Konsumer Primer",
+      "cat": "Syariah Dividend"
+    },
+    {
+      "code": "MAPA",
+      "name": "PT Map Aktif Adiperkasa Tbk",
+      "sector": "Konsumer Sekunder",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "MAPI",
+      "name": "PT. Mitra Adiperkasa Tbk",
+      "sector": "Konsumer Sekunder",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "MDKA",
+      "name": "PT Merdeka Copper Gold Tbk",
+      "sector": "Material Dasar",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "MIDI",
+      "name": "PT Midi Utama Indonesia Tbk",
+      "sector": "Konsumer Primer",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "MIKA",
+      "name": "PT Mitra Keluarga Karyasehat Tbk",
+      "sector": "Kesehatan",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "MNCN",
+      "name": "PT. Media Nusantara Citra Tbk",
+      "sector": "Teknologi & Media",
+      "cat": "Syariah Dividend"
+    },
+    {
+      "code": "MTEL",
+      "name": "PT Dayamitra Telekomunikasi Tbk",
+      "sector": "Infrastruktur",
+      "cat": "Syariah Dividend"
+    },
+    {
+      "code": "MYOR",
+      "name": "PT Mayora Indah Tbk",
+      "sector": "Konsumer Primer",
+      "cat": "Syariah Blue Chip"
+    },
+    {
+      "code": "PGAS",
+      "name": "PT Perusahaan Gas Negara (Persero) Tbk",
+      "sector": "Energi",
+      "cat": "Syariah Dividend"
+    },
+    {
+      "code": "PNBS",
+      "name": "PT Bank Panin Dubai Syariah Tbk",
+      "sector": "Keuangan",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "PRDA",
+      "name": "PT Prodia Widyahusada Tbk",
+      "sector": "Kesehatan",
+      "cat": "Syariah Dividend"
+    },
+    {
+      "code": "PTBA",
+      "name": "PT Bukit Asam (Persero) Tbk",
+      "sector": "Energi",
+      "cat": "Syariah Dividend"
+    },
+    {
+      "code": "PTPP",
+      "name": "PT PP (Persero) Tbk",
+      "sector": "Industri & Konstruksi",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "PWON",
+      "name": "PT Pakuwon Jati Tbk",
+      "sector": "Properti",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "SCMA",
+      "name": "PT Surya Citra Media Tbk",
+      "sector": "Teknologi & Media",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "SIDO",
+      "name": "PT Industri Jamu dan Farmasi Sido Muncul Tbk",
+      "sector": "Konsumer Primer",
+      "cat": "Syariah Dividend"
+    },
+    {
+      "code": "SILO",
+      "name": "PT Siloam International Hospitals Tbk",
+      "sector": "Kesehatan",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "SMGR",
+      "name": "PT Semen Indonesia (Persero) Tbk",
+      "sector": "Material Dasar",
+      "cat": "Syariah Blue Chip"
+    },
+    {
+      "code": "SMRA",
+      "name": "PT Summarecon Agung Tbk",
+      "sector": "Properti",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "SMSM",
+      "name": "PT Selamat Sempurna Tbk",
+      "sector": "Konsumer Sekunder",
+      "cat": "Syariah Dividend"
+    },
+    {
+      "code": "SSMS",
+      "name": "PT Sawit Sumbermas Sarana Tbk",
+      "sector": "Konsumer Primer",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "TAPG",
+      "name": "PT Triputra Agro Persada Tbk",
+      "sector": "Konsumer Primer",
+      "cat": "Syariah Dividend"
+    },
+    {
+      "code": "TBIG",
+      "name": "PT Tower Bersama Infrastructure Tbk",
+      "sector": "Infrastruktur",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "TKIM",
+      "name": "PT Pabrik Kertas Tjiwi Kimia Tbk",
+      "sector": "Material Dasar",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "TLKM",
+      "name": "Perusahaan Perseroan (Persero) PT Telekomunikasi Indonesia Tbk",
+      "sector": "Infrastruktur",
+      "cat": "Syariah Blue Chip"
+    },
+    {
+      "code": "TOTL",
+      "name": "PT Total Bangun Persada Tbk",
+      "sector": "Industri & Konstruksi",
+      "cat": "Syariah Dividend"
+    },
+    {
+      "code": "TOWR",
+      "name": "PT Sarana Menara Nusantara Tbk",
+      "sector": "Infrastruktur",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "TPIA",
+      "name": "PT Chandra Asri Pacific Tbk",
+      "sector": "Material Dasar",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "UNTR",
+      "name": "PT United Tractors Tbk",
+      "sector": "Industri",
+      "cat": "Syariah Dividend"
+    },
+    {
+      "code": "UNVR",
+      "name": "PT Unilever Indonesia Tbk",
+      "sector": "Konsumer Primer",
+      "cat": "Syariah Blue Chip"
+    },
+    {
+      "code": "WEGE",
+      "name": "PT Wijaya Karya Bangunan Gedung Tbk",
+      "sector": "Industri & Konstruksi",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "WIKA",
+      "name": "PT Wijaya Karya (Persero) Tbk",
+      "sector": "Industri & Konstruksi",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "WTON",
+      "name": "PT Wijaya Karya Beton Tbk",
+      "sector": "Industri & Konstruksi",
+      "cat": "Syariah Growth"
+    }
+  ]
+}
