@@ -5,7 +5,7 @@
   const grid = document.getElementById("sh-grid"), count = document.getElementById("sh-count");
   const esc = (s = "") => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const rp = (n) => "Rp" + Math.round(n).toLocaleString("id-ID");
-  let items = [];
+  let items = [], yldLabel = "Dividend yield";
 
   const card = (x) => `<article class="sh-card">
     <div class="sh-top">
@@ -16,7 +16,7 @@
     <dl class="sh-stats">
       <div><dt>Harga</dt><dd>${rp(x.price)}<small>/lembar</small></dd></div>
       <div><dt>Per lot (100 lbr)</dt><dd>${rp(x.lot)}</dd></div>
-      <div><dt>Dividend yield</dt><dd class="${x.yld >= 5 ? "sh-hi" : ""}">${x.yld ? x.yld.toLocaleString("id-ID", { maximumFractionDigits: 2 }) + "%" : "—"}</dd></div>
+      <div><dt>${esc(yldLabel)}</dt><dd class="${x.yld >= 5 ? "sh-hi" : ""}">${x.yld ? x.yld.toLocaleString("id-ID", { maximumFractionDigits: 2 }) + "%" : "—"}</dd></div>
     </dl>
     ${x.div ? `<p class="sh-div">Dividen terakhir: ${esc(x.div)}</p>` : ""}
   </article>`;
@@ -39,6 +39,6 @@
   // Filter bisa dibagikan lewat URL: /saham/?sector=Energi&lot=500000
   const params = new URLSearchParams(location.search);
   for (const [k, v] of params) if (form.elements[k]) form.elements[k].value = v;
-  fetch(`/saham.json?v=${window.MA_BUILD || ""}`).then((r) => r.json()).then((d) => { items = d.items || []; render(); })
+  fetch(`${form.dataset.src || "/saham.json"}?v=${window.MA_BUILD || ""}`).then((r) => r.json()).then((d) => { items = d.items || []; if (d.yldLabel) yldLabel = d.yldLabel; render(); })
     .catch(() => { grid.innerHTML = `<p class="sh-empty">Gagal memuat data saham. Coba muat ulang halaman.</p>`; });
 })();

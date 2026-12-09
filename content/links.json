@@ -99,6 +99,10 @@
     {
       "code": "saham",
       "target": "/saham/"
+    },
+    {
+      "code": "lq45",
+      "target": "/saham/lq45/"
     }
   ]
 }
