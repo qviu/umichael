@@ -539,6 +539,9 @@ body.has-tray { padding-bottom: 76px; }
 @media (max-width: 640px) { .rec-card { grid-template-columns: 1fr; } .rec-img img { aspect-ratio: 16 / 9; } }
 .rec-cta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin: 18px 0; padding: 14px 18px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--pink); }
 .rec-cta p { margin: 0; }
+.rec-cta-hl { background: #fff6cc; border-color: #f0dc8a; border-left-color: #e0b400; color: #2a2a24; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .rec-cta-hl { background: #3a331a; border-color: #5c5024; border-left-color: #e0b400; color: var(--text); } }
+:root[data-theme="dark"] .rec-cta-hl { background: #3a331a; border-color: #5c5024; border-left-color: #e0b400; color: var(--text); }
 /* Kode promo di kartu promo (latar terang) */
 .promo-card .promo-code { background: var(--surface-2); border: 1px dashed var(--pink); }
 .promo-card .promo-code code { color: var(--pink); }
