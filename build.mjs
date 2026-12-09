@@ -238,7 +238,7 @@ ${body}
     </div>`).join("")}
     <div>
       <h3>Michael.asia</h3>
-      <a href="/bandingkan/">Bandingkan produk</a><a href="/kalkulator/">Kalkulator poin</a><a href="/rekomendasi/">Rekomendasi kartu</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}<a href="/rss/">RSS review</a>${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}${site.threads ? `<a href="${esc(site.threads)}" rel="noopener me" target="_blank">Threads ${esc(threadsHandle)}</a>` : ""}
+      <a href="/bandingkan/">Bandingkan produk</a><a href="/kalkulator/">Kalkulator poin</a><a href="/rekomendasi/">Rekomendasi kartu</a><a href="/saham/">Skrining saham</a><a href="/kalender-dividen/2026/">Kalender dividen</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}<a href="/rss/">RSS review</a>${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}${site.threads ? `<a href="${esc(site.threads)}" rel="noopener me" target="_blank">Threads ${esc(threadsHandle)}</a>` : ""}
     </div>
   </div>
   <div class="wrap fine">© ${YEAR} ${esc(site.name)}. Konten bersifat informasi, bukan nasihat keuangan.${counterUrl ? `<span class="site-total" data-views-total hidden> · 👁 <span></span> kunjungan</span>` : ""}</div>
@@ -423,7 +423,7 @@ function categoryPage(c) {
     <h1>${c.icon} ${c.name}</h1>
     <p class="lead">${esc(c.intro)}</p>
   </header>
-  ${c.slug === "saham" ? `<div class="rec-cta"><p>📊 <strong>Skrining saham syariah JII70</strong> — saring 70 emiten berdasarkan sektor, harga per lot, dan dividend yield.</p><a class="btn btn-sm" href="/saham/">Buka JII70 →</a></div><div class="rec-cta"><p>📈 <strong>Skrining saham LQ45</strong> — 45 saham paling likuid di BEI, lengkap dengan yield dividen 12 bulan.</p><a class="btn btn-sm" href="/saham/lq45/">Buka LQ45 →</a></div><div class="rec-cta"><p>🏆 <strong>Skrining saham IDX30</strong> — 30 saham paling likuid dan berfundamental baik.</p><a class="btn btn-sm" href="/saham/idx30/">Buka IDX30 →</a></div><div class="rec-cta"><p>🔎 <strong>Skrining saham IDX80</strong> — 80 saham likuid, termasuk lapis kedua di luar LQ45.</p><a class="btn btn-sm" href="/saham/idx80/">Buka IDX80 →</a></div><div class="rec-cta"><p>💰 <strong>Skrining saham IDX High Dividend 20</strong> — 20 saham pembagi dividen tinggi, diurutkan dari yield tertinggi.</p><a class="btn btn-sm" href="/saham/idxhidiv20/">Buka IDXHIDIV20 →</a></div><div class="rec-cta"><p>📅 <strong>Kalender dividen 2026</strong> — semua pembagian dividen emiten indeks utama, per tanggal ex-dividen.</p><a class="btn btn-sm" href="/saham/dividen-2026/">Buka kalender →</a></div>` : ""}
+  ${c.slug === "saham" ? `<div class="rec-cta"><p>📊 <strong>Skrining saham syariah JII70</strong> — saring 70 emiten berdasarkan sektor, harga per lot, dan dividend yield.</p><a class="btn btn-sm" href="/saham/">Buka JII70 →</a></div><div class="rec-cta"><p>📈 <strong>Skrining saham LQ45</strong> — 45 saham paling likuid di BEI, lengkap dengan yield dividen 12 bulan.</p><a class="btn btn-sm" href="/saham/lq45/">Buka LQ45 →</a></div><div class="rec-cta"><p>🏆 <strong>Skrining saham IDX30</strong> — 30 saham paling likuid dan berfundamental baik.</p><a class="btn btn-sm" href="/saham/idx30/">Buka IDX30 →</a></div><div class="rec-cta"><p>🔎 <strong>Skrining saham IDX80</strong> — 80 saham likuid, termasuk lapis kedua di luar LQ45.</p><a class="btn btn-sm" href="/saham/idx80/">Buka IDX80 →</a></div><div class="rec-cta"><p>💰 <strong>Skrining saham IDX High Dividend 20</strong> — 20 saham pembagi dividen tinggi, diurutkan dari yield tertinggi.</p><a class="btn btn-sm" href="/saham/idxhidiv20/">Buka IDXHIDIV20 →</a></div><div class="rec-cta"><p>📅 <strong>Kalender dividen 2026</strong> — semua pembagian dividen emiten indeks utama, per tanggal ex-dividen.</p><a class="btn btn-sm" href="/kalender-dividen/2026/">Buka kalender →</a></div>` : ""}
   ${c.slug === "kartu-kredit" ? `<div class="rec-cta"><p>💡 <strong>Bingung pilih kartu?</strong> Ketik kebutuhan Anda, kami carikan yang paling cocok.</p><a class="btn btn-sm" href="/rekomendasi/">Cari rekomendasi →</a></div>` : ""}
   ${promoBox(c.slug)}
   ${contactBox(c.slug)}
@@ -665,7 +665,7 @@ function sahamForm(data, catLabel, src) { return `<form id="sh-form" class="sh-f
     <label><span>Urutkan</span><select name="sort"><option value="yld">Yield dividen tertinggi</option><option value="lot">Harga per lot termurah</option><option value="code">Kode A–Z</option></select></label>
     <button type="reset" class="btn btn-sm btn-ghost">Reset</button>
   </form>`; }
-function sahamTabs(active) { return `<nav class="sh-tabs" aria-label="Pilih indeks">${[["jii", "/saham/", "JII70 🕌"], ["idx30", "/saham/idx30/", "IDX30"], ["lq45", "/saham/lq45/", "LQ45"], ["idx80", "/saham/idx80/", "IDX80"], ["idxhidiv20", "/saham/idxhidiv20/", "HIDIV20"], ["dividen", "/saham/dividen-2026/", "📅 Dividen 2026"]].map(([k, h, l]) => `<a href="${h}"${active === k ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav>`; }
+function sahamTabs(active) { return `<nav class="sh-tabs" aria-label="Pilih indeks">${[["jii", "/saham/", "JII70 🕌"], ["idx30", "/saham/idx30/", "IDX30"], ["lq45", "/saham/lq45/", "LQ45"], ["idx80", "/saham/idx80/", "IDX80"], ["idxhidiv20", "/saham/idxhidiv20/", "HIDIV20"]].map(([k, h, l]) => `<a href="${h}"${active === k ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav>`; }
 // Halaman skrining indeks non-syariah (LQ45, IDX30): kategori = status keanggotaan JII70
 const indexPage = async (idx, slug, lead) => {
   for (const x of idx.items) x.cat = jiiCodes.has(x.code) ? "Masuk JII70 (syariah)" : "Tidak masuk JII70";
@@ -709,15 +709,15 @@ const BULAN = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "
 const fmtRp = (n) => "Rp" + n.toLocaleString("id-ID", { maximumFractionDigits: 2 });
 const calMonths = BULAN.map((b, i) => ({ b, m: String(i + 1).padStart(2, "0"), rows: calRows.filter((r) => r.ex.slice(5, 7) === String(i + 1).padStart(2, "0")) }));
 const calTotal = calRows.length, calCodes = new Set(calRows.map((r) => r.code)).size;
-if (calTotal) await out(`saham/dividen-${CAL_YEAR}/index.html`, layout({
+if (calTotal) await out(`kalender-dividen/${CAL_YEAR}/index.html`, layout({
   title: `Kalender Dividen Saham ${CAL_YEAR}`,
   description: `${calTotal} pembagian dividen dari ${calCodes} emiten JII70, IDX30, LQ45, IDX80, dan IDXHIDIV20 sepanjang ${CAL_YEAR}: tanggal ex-dividen, nilai per lembar, dan yield.`,
-  path: `/saham/dividen-${CAL_YEAR}/`,
+  path: `/kalender-dividen/${CAL_YEAR}/`,
   body: `<div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <a href="/kategori/saham/">Saham</a> › <span>Kalender dividen ${CAL_YEAR}</span></nav>
   <header class="page-head"><h1>📅 Kalender dividen ${CAL_YEAR}</h1>
     <p class="lead">${calTotal} pembagian dividen dari ${calCodes} emiten anggota JII70, IDX30, LQ45, IDX80, dan IDXHIDIV20 sepanjang ${CAL_YEAR}, diurutkan per tanggal ex-dividen.</p></header>
-  ${sahamTabs("dividen")}
+  <p class="dv-links">Ingin menyaring saham per indeks? Buka <a href="/saham/">skrining saham</a> JII70, IDX30, LQ45, IDX80, dan IDXHIDIV20.</p>
   <form id="dv-form" class="sh-form" autocomplete="off">
     <label><span>Cari</span><input type="search" name="q" placeholder="Kode atau nama, mis. BBRI"></label>
     <label><span>Bulan</span><select name="m"><option value="">Semua bulan</option>${calMonths.filter((x) => x.rows.length).map((x) => `<option value="${x.m}">${x.b}</option>`).join("")}</select></label>
@@ -748,6 +748,11 @@ if (calTotal) await out(`saham/dividen-${CAL_YEAR}/index.html`, layout({
 }));
 
 
+
+// Alamat lama kalender & /kalender-dividen/ → kalender tahun berjalan
+for (const [from, to] of [[`saham/dividen-${CAL_YEAR}`, `/kalender-dividen/${CAL_YEAR}/`], ["kalender-dividen", `/kalender-dividen/${CAL_YEAR}/`]]) {
+  await out(`${from}/index.html`, `<!doctype html><html lang="id"><head><meta charset="utf-8"><title>Kalender dividen ${CAL_YEAR}</title><link rel="canonical" href="${site.url}${to}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${to}"><script>location.replace("${to}" + location.search + location.hash)</script></head><body><p>Halaman ini pindah ke <a href="${to}">Kalender dividen ${CAL_YEAR}</a>.</p></body></html>`);
+}
 
 // ---------- Rekomendasi kartu kredit dari ketikan pembaca ----------
 // Data diambil otomatis dari review kartu kredit (spesifikasi, kelebihan, kalkulator, promo).
@@ -942,7 +947,7 @@ const index = [
 await out("search.json", JSON.stringify(index));
 
 // sitemap & robots
-const urls = ["/", "/review/", "/rss/", "/panduan/", "/bandingkan/", "/kalkulator/", "/rekomendasi/", "/saham/", "/saham/lq45/", "/saham/idx30/", "/saham/idx80/", "/saham/idxhidiv20/", "/saham/dividen-2026/", ...(promos.length ? ["/promo/"] : []), ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
+const urls = ["/", "/review/", "/rss/", "/panduan/", "/bandingkan/", "/kalkulator/", "/rekomendasi/", "/saham/", "/saham/lq45/", "/saham/idx30/", "/saham/idx80/", "/saham/idxhidiv20/", "/kalender-dividen/2026/", ...(promos.length ? ["/promo/"] : []), ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
   ...categories.map((c) => `/kategori/${c.slug}/`),
   ...reviews.map((r) => `/review/${r.slug}/`),
   ...guides.map((g) => `/panduan/${g.slug}/`)];

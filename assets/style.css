@@ -596,3 +596,4 @@ body.has-tray { padding-bottom: 76px; }
 .dv-tags { display: flex; flex-wrap: wrap; gap: 4px; margin: 4px 0 0; } .dv-tags .sh-tag { font-size: .68rem; padding: 2px 6px; }
 .dv-amt { text-align: right; } .dv-amt b { display: block; } .dv-amt span { font-size: .75rem; color: var(--muted); }
 @media (max-width: 640px) { .dv-row { grid-template-columns: 46px 1fr; } .dv-amt { grid-column: 2; text-align: left; } .dv-amt b { display: inline; margin-right: 4px; } }
+.dv-links { margin: 0 0 14px; color: var(--muted); font-size: .92rem; }
