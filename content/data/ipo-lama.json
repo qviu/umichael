@@ -1877,6 +1877,14 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "UNTR",
+      "ipo": 7250,
+      "nameIpo": "PT United Tractors Tbk",
+      "src": "IDX Company Report UNTR (Jan 2019): listing 19 Sep 1989, harga IPO Rp7.250",
+      "splitExtra": 5.6,
+      "splitNote": "Bonus 5:9 (×2,8; 351,9 juta lembar) dan stock split Sep 2000 diasumsikan 1:2 (+1.159,2 juta lembar) — rasio split tidak tercantum, diturunkan dari Issued History. Data Yahoo mulai Sep 2000. Right issue dan ESOP tidak dihitung."
+    },
+    {
       "code": "UNVR",
       "ipo": 3175,
       "nameIpo": "PT Unilever Indonesia Tbk",
