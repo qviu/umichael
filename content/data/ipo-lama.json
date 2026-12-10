@@ -154,6 +154,12 @@
       "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
     },
     {
+      "code": "BBNI",
+      "ipo": 850,
+      "nameIpo": "PT Bank Negara Indonesia (Persero) Tbk",
+      "src": "Dikirim pengelola situs"
+    },
+    {
       "code": "BBRI",
       "ipo": 875,
       "nameIpo": "PT Bank Rakyat Indonesia (Persero) Tbk",
@@ -176,6 +182,12 @@
       "ipo": 120,
       "nameIpo": "PT Bumi Benowo Sukses Sejahtera Tbk",
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "BBTN",
+      "ipo": 800,
+      "nameIpo": "PT Bank Tabungan Negara (Persero) Tbk",
+      "src": "Dikirim pengelola situs"
     },
     {
       "code": "BEEF",
@@ -256,6 +268,12 @@
       "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
     },
     {
+      "code": "BMRI",
+      "ipo": 675,
+      "nameIpo": "PT Bank Mandiri (Persero) Tbk",
+      "src": "Dikirim pengelola situs"
+    },
+    {
       "code": "BOGA",
       "ipo": 103,
       "nameIpo": "PT Bintang Oto Global Tbk",
@@ -314,6 +332,12 @@
       "ipo": 155,
       "nameIpo": "PT Buana Listya Tama Tbk",
       "src": "OJK, Statistik Pasar Modal 2011 (Nov mgg ke-4)"
+    },
+    {
+      "code": "BYAN",
+      "ipo": 5800,
+      "nameIpo": "PT Bayan Resources Tbk",
+      "src": "Dikirim pengelola situs"
     },
     {
       "code": "CAKK",
