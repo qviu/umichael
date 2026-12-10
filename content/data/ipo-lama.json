@@ -26,6 +26,12 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "BEEF",
+      "ipo": 340,
+      "nameIpo": "PT Estika Tata Tiara Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Des mgg ke-4)"
+    },
+    {
       "code": "BLUE",
       "ipo": 130,
       "nameIpo": "PT Berkah Prima Perkasa Tbk",
@@ -150,6 +156,12 @@
       "ipo": 102,
       "nameIpo": "PT Hotel Fitra International Tbk",
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
+    },
+    {
+      "code": "FOOD",
+      "ipo": 135,
+      "nameIpo": "PT Sentra Food Indonesia Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Des mgg ke-4)"
     },
     {
       "code": "FUJI",
@@ -434,6 +446,12 @@
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
     },
     {
+      "code": "POLI",
+      "ipo": 1635,
+      "nameIpo": "PT Pollux Investasi Internasional Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Des mgg ke-4)"
+    },
+    {
       "code": "POLL",
       "ipo": 615,
       "nameIpo": "PT Pollux Properti Indonesia Tbk",
@@ -618,6 +636,12 @@
       "ipo": 375,
       "nameIpo": "PT Yelooo Integra Datanet Tbk",
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "ZONE",
+      "ipo": 298,
+      "nameIpo": "PT Mega Perintis Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Des mgg ke-4)"
     }
   ]
 }
