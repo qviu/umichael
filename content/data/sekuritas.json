@@ -1,7 +1,7 @@
 {
  "name": "Daftar Sekuritas Anggota Bursa",
- "period": "",
- "source": "Daftar Anggota Bursa (Perantara Pedagang Efek) Bursa Efek Indonesia",
+ "period": "9 Desember 2026",
+ "source": "Daftar Anggota Bursa Efek Indonesia yang aktif bertransaksi (Ringkasan Broker BEI)",
  "items": [
   {
    "code": "AD",
@@ -35,7 +35,7 @@
   },
   {
    "code": "AI",
-   "name": "PT UOB Kay Hian Sekuritas",
+   "name": "PT Kay Hian Sekuritas",
    "license": [
     "Penjamin Emisi Efek",
     "Perantara Pedagang Efek"
@@ -44,14 +44,6 @@
   {
    "code": "AK",
    "name": "PT UBS Sekuritas Indonesia",
-   "license": [
-    "Penjamin Emisi Efek",
-    "Perantara Pedagang Efek"
-   ]
-  },
-  {
-   "code": "AN",
-   "name": "PT Wanteg Sekuritas",
    "license": [
     "Penjamin Emisi Efek",
     "Perantara Pedagang Efek"
@@ -288,14 +280,6 @@
    ]
   },
   {
-   "code": "GW",
-   "name": "PT HSBC Sekuritas Indonesia",
-   "license": [
-    "Penjamin Emisi Efek",
-    "Perantara Pedagang Efek"
-   ]
-  },
-  {
    "code": "HD",
    "name": "PT KGI Sekuritas Indonesia",
    "license": [
@@ -354,15 +338,6 @@
    "code": "IN",
    "name": "PT Investindo Nusantara Sekuritas",
    "license": [
-    "Penjamin Emisi Efek",
-    "Perantara Pedagang Efek"
-   ]
-  },
-  {
-   "code": "IP",
-   "name": "PT Yugen Bertumbuh Sekuritas",
-   "license": [
-    "Manajer Investasi",
     "Penjamin Emisi Efek",
     "Perantara Pedagang Efek"
    ]
@@ -526,14 +501,6 @@
    "name": "PT Aldiracita Sekuritas Indonesia",
    "license": [
     "Penjamin Emisi Efek",
-    "Perantara Pedagang Efek"
-   ]
-  },
-  {
-   "code": "PS",
-   "name": "PT Paramitra Alfa Sekuritas",
-   "license": [
-    "Manajer Investasi",
     "Perantara Pedagang Efek"
    ]
   },
