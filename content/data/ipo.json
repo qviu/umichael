@@ -1,264 +1,2077 @@
 {
- "note": "Saham yang IPO sejak e-IPO berlaku (emiten pertama: UNIQ, 8 Maret 2021). Harga IPO dalam Rupiah per lembar sebelum penyesuaian stock split; penyesuaian split dihitung otomatis dari Yahoo Finance. Isi harga IPO yang masih kosong bila sudah diketahui.",
- "items": [
-  {"code": "UNIQ", "name": "Ulima Nitra Tbk", "listed": "2021-03-08", "sector": "Energi", "board": "Utama"},
-  {"code": "BEBS", "name": "Berkah Beton Sadaya Tbk", "listed": "2021-03-10", "sector": "Barang Baku", "board": "Pemantauan Khusus"},
-  {"code": "SNLK", "name": "Sunter Lakeside Hotel Tbk", "listed": "2021-03-29", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan"},
-  {"code": "ZYRX", "name": "Zyrexindo Mandiri Buana Tbk", "listed": "2021-03-30", "sector": "Teknologi", "board": "Pengembangan"},
-  {"code": "LFLO", "name": "Imago Mulia Persada Tbk", "listed": "2021-04-07", "sector": "Barang Konsumen Non-Primer", "board": "Akselerasi"},
-  {"code": "FIMP", "name": "Fimperkasa Utama Tbk", "listed": "2021-04-09", "sector": "Infrastruktur", "board": "Pemantauan Khusus"},
-  {"code": "TAPG", "name": "Triputra Agro Persada Tbk", "listed": "2021-04-12", "sector": "Barang Konsumen Primer", "board": "Utama"},
-  {"code": "NPGF", "name": "Nusa Palapa Gemilang Tbk", "listed": "2021-04-14", "sector": "Barang Baku", "board": "Pengembangan"},
-  {"code": "LUCY", "name": "Lima Dua Lima Tiga Tbk", "listed": "2021-05-05", "sector": "Barang Konsumen Non-Primer", "board": "Akselerasi"},
-  {"code": "ADCP", "name": "Adhi Commuter Properti Tbk", "listed": "2021-05-21", "sector": "Properti & Real Estat", "board": "Pengembangan"},
-  {"code": "HOPE", "name": "Harapan Duta Pertiwi Tbk", "listed": "2021-05-24", "sector": "Perindustrian", "board": "Pengembangan"},
-  {"code": "MGLV", "name": "Panca Anugrah Wisesa Tbk", "listed": "2021-06-08", "sector": "Barang Konsumen Non-Primer", "board": "Akselerasi"},
-  {"code": "LABA", "name": "Green Power Group Tbk", "listed": "2021-06-10", "sector": "Perindustrian", "board": "Pengembangan"},
-  {"code": "TRUE", "name": "Triniti Dinamik Tbk", "listed": "2021-06-10", "sector": "Properti & Real Estat", "board": "Pengembangan"},
-  {"code": "ARCI", "name": "Archi Indonesia Tbk", "listed": "2021-06-28", "sector": "Barang Baku", "board": "Pengembangan", "ipo": 750},
-  {"code": "IPAC", "name": "Era Graharealty Tbk", "listed": "2021-06-30", "sector": "Properti & Real Estat", "board": "Akselerasi"},
-  {"code": "MASB", "name": "Bank Multiarta Sentosa Tbk", "listed": "2021-06-30", "sector": "Keuangan", "board": "Pengembangan"},
-  {"code": "BMHS", "name": "Bundamedik Tbk", "listed": "2021-07-06", "sector": "Kesehatan", "board": "Utama"},
-  {"code": "FLMC", "name": "Falmaco Nonwoven Industri Tbk", "listed": "2021-07-08", "sector": "Barang Konsumen Primer", "board": "Akselerasi"},
-  {"code": "NICL", "name": "PAM Mineral Tbk", "listed": "2021-07-09", "sector": "Barang Baku", "board": "Pengembangan"},
-  {"code": "UVCR", "name": "Trimegah Karya Pratama Tbk", "listed": "2021-07-27", "sector": "Teknologi", "board": "Pengembangan"},
-  {"code": "BUKA", "name": "Bukalapak.com Tbk", "listed": "2021-08-06", "sector": "Teknologi", "board": "Ekonomi Baru", "ipo": 850},
-  {"code": "HAIS", "name": "Hasnur Internasional Shipping Tbk", "listed": "2021-09-01", "sector": "Transportasi & Logistik", "board": "Pengembangan"},
-  {"code": "GPSO", "name": "Geoprima Solusi Tbk", "listed": "2021-09-06", "sector": "Perindustrian", "board": "Pengembangan"},
-  {"code": "OILS", "name": "Indo Oil Perkasa Tbk", "listed": "2021-09-06", "sector": "Barang Konsumen Primer", "board": "Pengembangan", "ipo": 270},
-  {"code": "MCOL", "name": "Prima Andalan Mandiri Tbk", "listed": "2021-09-07", "sector": "Energi", "board": "Utama"},
-  {"code": "CMNT", "name": "Cemindo Gemilang Tbk", "listed": "2021-09-08", "sector": "Barang Baku", "board": "Pengembangan"},
-  {"code": "GTSI", "name": "GTS Internasional Tbk", "listed": "2021-09-08", "sector": "Energi", "board": "Utama"},
-  {"code": "RSGK", "name": "Kedoya Adyaraya Tbk", "listed": "2021-09-08", "sector": "Kesehatan", "board": "Pemantauan Khusus"},
-  {"code": "RUNS", "name": "Global Sukses Solusi Tbk", "listed": "2021-09-08", "sector": "Teknologi", "board": "Akselerasi"},
-  {"code": "SBMA", "name": "Surya Biru Murni Acetylene Tbk", "listed": "2021-09-08", "sector": "Barang Baku", "board": "Pengembangan"},
-  {"code": "IDEA", "name": "Idea Indonesia Akademi Tbk", "listed": "2021-09-09", "sector": "Barang Konsumen Non-Primer", "board": "Akselerasi"},
-  {"code": "KUAS", "name": "Ace Oldfields Tbk", "listed": "2021-10-25", "sector": "Perindustrian", "board": "Pengembangan"},
-  {"code": "BOBA", "name": "Formosa Ingredient Factory Tbk", "listed": "2021-11-01", "sector": "Barang Konsumen Primer", "board": "Pengembangan"},
-  {"code": "MTEL", "name": "Dayamitra Telekomunikasi Tbk", "listed": "2021-11-22", "sector": "Infrastruktur", "board": "Utama", "ipo": 800},
-  {"code": "BINO", "name": "Perma Plasindo Tbk", "listed": "2021-11-25", "sector": "Perindustrian", "board": "Pengembangan"},
-  {"code": "DEPO", "name": "Caturkarda Depo Bangunan Tbk", "listed": "2021-11-25", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan"},
-  {"code": "CMRY", "name": "Cisarua Mountain Dairy Tbk", "listed": "2021-12-06", "sector": "Barang Konsumen Primer", "board": "Utama", "ipo": 3080},
-  {"code": "TAYS", "name": "Jaya Swarasa Agung Tbk", "listed": "2021-12-06", "sector": "Barang Konsumen Primer", "board": "Pengembangan"},
-  {"code": "WGSH", "name": "Wira Global Solusi Tbk", "listed": "2021-12-06", "sector": "Teknologi", "board": "Akselerasi"},
-  {"code": "WMPP", "name": "Widodo Makmur Perkasa Tbk", "listed": "2021-12-06", "sector": "Barang Konsumen Primer", "board": "Pemantauan Khusus"},
-  {"code": "RMKE", "name": "RMK Energy Tbk", "listed": "2021-12-07", "sector": "Energi", "board": "Utama"},
-  {"code": "AVIA", "name": "Avia Avian Tbk", "listed": "2021-12-08", "sector": "Barang Baku", "board": "Utama"},
-  {"code": "OBMD", "name": "OBM Drilchem Tbk", "listed": "2021-12-08", "sector": "Barang Baku", "board": "Pengembangan"},
-  {"code": "IPPE", "name": "Indo Pureco Pratama Tbk", "listed": "2021-12-09", "sector": "Barang Konsumen Primer", "board": "Pemantauan Khusus"},
-  {"code": "NASI", "name": "Wahana Inti Makmur Tbk", "listed": "2021-12-13", "sector": "Barang Konsumen Primer", "board": "Pengembangan"},
-  {"code": "BSML", "name": "Bintang Samudera Mandiri Lines Tbk", "listed": "2021-12-16", "sector": "Energi", "board": "Pengembangan"},
-  {"code": "DRMA", "name": "Dharma Polimetal Tbk", "listed": "2021-12-20", "sector": "Barang Konsumen Non-Primer", "board": "Utama"},
-  {"code": "ADMR", "name": "Alamtri Minerals Indonesia Tbk", "listed": "2022-01-03", "sector": "Energi", "board": "Utama", "ipo": 100},
-  {"code": "SEMA", "name": "Semacom Integrated Tbk", "listed": "2022-01-10", "sector": "Energi", "board": "Pengembangan"},
-  {"code": "ASLC", "name": "Autopedia Sukses Lestari Tbk", "listed": "2022-01-25", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan"},
-  {"code": "NETV", "name": "MDTV Media Technologies Tbk", "listed": "2022-01-26", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan"},
-  {"code": "BAUT", "name": "Mitra Angkasa Sejahtera Tbk", "listed": "2022-01-28", "sector": "Barang Konsumen Non-Primer", "board": "Pemantauan Khusus"},
-  {"code": "ENAK", "name": "Champ Resto Indonesia Tbk", "listed": "2022-02-08", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan"},
-  {"code": "NTBK", "name": "Nusatama Berkah Tbk", "listed": "2022-02-09", "sector": "Perindustrian", "board": "Pengembangan"},
-  {"code": "SMKM", "name": "Sumber Mas Konstruksi Tbk", "listed": "2022-03-09", "sector": "Infrastruktur", "board": "Akselerasi"},
-  {"code": "NANO", "name": "Nanotech Indonesia Global Tbk", "listed": "2022-03-10", "sector": "Barang Konsumen Primer", "board": "Akselerasi"},
-  {"code": "STAA", "name": "Sumber Tani Agung Resources Tbk", "listed": "2022-03-10", "sector": "Barang Konsumen Primer", "board": "Utama"},
-  {"code": "BIKE", "name": "Sepeda Bersama Indonesia Tbk", "listed": "2022-03-21", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan"},
-  {"code": "WIRG", "name": "WIR ASIA Tbk", "listed": "2022-04-04", "sector": "Teknologi", "board": "Pengembangan"},
-  {"code": "SICO", "name": "Sigma Energy Compressindo Tbk", "listed": "2022-04-08", "sector": "Energi", "board": "Pengembangan"},
-  {"code": "GOTO", "name": "GoTo Gojek Tokopedia Tbk", "listed": "2022-04-11", "sector": "Teknologi", "board": "Ekonomi Baru", "ipo": 338},
-  {"code": "TLDN", "name": "Teladan Prima Agro Tbk", "listed": "2022-04-12", "sector": "Barang Konsumen Primer", "board": "Pengembangan"},
-  {"code": "MTMH", "name": "Murni Sadar Tbk", "listed": "2022-04-20", "sector": "Kesehatan", "board": "Utama"},
-  {"code": "IBOS", "name": "Indo Boga Sukses Tbk", "listed": "2022-04-25", "sector": "Barang Konsumen Primer", "board": "Pemantauan Khusus"},
-  {"code": "WINR", "name": "Winner Nusantara Jaya Tbk", "listed": "2022-04-25", "sector": "Properti & Real Estat", "board": "Pemantauan Khusus"},
-  {"code": "OLIV", "name": "Oscar Mitra Sukses Sejahtera Tbk", "listed": "2022-05-17", "sector": "Barang Konsumen Non-Primer", "board": "Akselerasi"},
-  {"code": "ASHA", "name": "Cilacap Samudera Fishing Industry Tbk", "listed": "2022-05-27", "sector": "Barang Konsumen Primer", "board": "Pengembangan"},
-  {"code": "SWID", "name": "Saraswanti Indoland Development Tbk", "listed": "2022-07-07", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan"},
-  {"code": "ARKO", "name": "Arkora Hydro Tbk", "listed": "2022-07-08", "sector": "Infrastruktur", "board": "Pengembangan"},
-  {"code": "CHEM", "name": "Chemstar Indonesia Tbk", "listed": "2022-07-08", "sector": "Barang Baku", "board": "Pengembangan"},
-  {"code": "TRGU", "name": "Cerestar Indonesia Tbk", "listed": "2022-07-08", "sector": "Barang Konsumen Primer", "board": "Utama"},
-  {"code": "DEWI", "name": "Dewi Shri Farmindo Tbk", "listed": "2022-07-18", "sector": "Barang Konsumen Primer", "board": "Pengembangan"},
-  {"code": "AXIO", "name": "Tera Data Indonusa Tbk", "listed": "2022-07-20", "sector": "Teknologi", "board": "Pengembangan"},
-  {"code": "KRYA", "name": "Bangun Karya Perkasa Jaya Tbk", "listed": "2022-07-25", "sector": "Infrastruktur", "board": "Pengembangan"},
-  {"code": "HATM", "name": "Habco Trans Maritima Tbk", "listed": "2022-07-26", "sector": "Transportasi & Logistik", "board": "Utama"},
-  {"code": "RCCC", "name": "Utama Radar Cahaya Tbk", "listed": "2022-08-02", "sector": "Transportasi & Logistik", "board": "Akselerasi"},
-  {"code": "GULA", "name": "Aman Agrindo Tbk", "listed": "2022-08-03", "sector": "Barang Konsumen Primer", "board": "Pengembangan"},
-  {"code": "AMMS", "name": "Agung Menjangan Mas Tbk", "listed": "2022-08-04", "sector": "Barang Konsumen Primer", "board": "Akselerasi"},
-  {"code": "JARR", "name": "Jhonlin Agro Raya Tbk", "listed": "2022-08-04", "sector": "Barang Konsumen Primer", "board": "Utama"},
-  {"code": "RAFI", "name": "Sari Kreasi Boga Tbk", "listed": "2022-08-05", "sector": "Barang Konsumen Non-Primer", "board": "Pemantauan Khusus"},
-  {"code": "ELPI", "name": "Pelayaran Nasional Ekalya Purnamasari Tbk", "listed": "2022-08-08", "sector": "Transportasi & Logistik", "board": "Pemantauan Khusus", "ipo": 200},
-  {"code": "EURO", "name": "Estee Gold Feet Tbk", "listed": "2022-08-08", "sector": "Barang Konsumen Primer", "board": "Akselerasi"},
-  {"code": "KKES", "name": "Kusuma Kemindo Sentosa Tbk", "listed": "2022-08-08", "sector": "Barang Baku", "board": "Pemantauan Khusus"},
-  {"code": "MORA", "name": "Mora Telematika Indonesia Tbk", "listed": "2022-08-08", "sector": "Infrastruktur", "board": "Utama", "ipo": 396},
-  {"code": "BUAH", "name": "Segar Kumala Indonesia Tbk", "listed": "2022-08-09", "sector": "Barang Konsumen Primer", "board": "Pengembangan"},
-  {"code": "KLIN", "name": "Klinko Karya Imaji Tbk", "listed": "2022-08-09", "sector": "Barang Konsumen Non-Primer", "board": "Akselerasi"},
-  {"code": "TOOL", "name": "Rohartindo Nusantara Luas Tbk", "listed": "2022-08-09", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan"},
-  {"code": "CRAB", "name": "Toba Surimi Industries Tbk", "listed": "2022-08-10", "sector": "Barang Konsumen Primer", "board": "Pengembangan", "ipo": 150},
-  {"code": "MEDS", "name": "Hetzer Medical Indonesia Tbk", "listed": "2022-08-10", "sector": "Kesehatan", "board": "Pengembangan"},
-  {"code": "COAL", "name": "Black Diamond Resources Tbk", "listed": "2022-09-07", "sector": "Energi", "board": "Pengembangan"},
-  {"code": "BELI", "name": "Global Digital Niaga Tbk", "listed": "2022-11-08", "sector": "Teknologi", "board": "Ekonomi Baru"},
-  {"code": "BSBK", "name": "Wulandari Bangun Laksana Tbk", "listed": "2022-11-08", "sector": "Properti & Real Estat", "board": "Pengembangan"},
-  {"code": "CBUT", "name": "Citra Borneo Utama Tbk", "listed": "2022-11-08", "sector": "Barang Konsumen Primer", "board": "Pengembangan"},
-  {"code": "MKTR", "name": "Menthobi Karyatama Raya Tbk", "listed": "2022-11-08", "sector": "Barang Konsumen Primer", "board": "Utama"},
-  {"code": "OMED", "name": "Jayamas Medica Industri Tbk", "listed": "2022-11-08", "sector": "Kesehatan", "board": "Utama"},
-  {"code": "PRAY", "name": "Famon Awal Bros Sedaya Tbk", "listed": "2022-11-08", "sector": "Kesehatan", "board": "Pengembangan"},
-  {"code": "KDTN", "name": "Puri Sentul Permai Tbk", "listed": "2022-11-09", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan"},
-  {"code": "PDPP", "name": "Primadaya Plastisindo Tbk", "listed": "2022-11-09", "sector": "Barang Baku", "board": "Pengembangan"},
-  {"code": "ZATA", "name": "Bersama Zatta Jaya Tbk", "listed": "2022-11-10", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan"},
-  {"code": "NINE", "name": "Techno9 Indonesia Tbk", "listed": "2022-12-05", "sector": "Teknologi", "board": "Akselerasi"},
-  {"code": "MMIX", "name": "Multi Medika Internasional Tbk", "listed": "2022-12-06", "sector": "Kesehatan", "board": "Pengembangan"},
-  {"code": "PADA", "name": "Personel Alih Daya Tbk", "listed": "2022-12-08", "sector": "Perindustrian", "board": "Pengembangan"},
-  {"code": "ISAP", "name": "Isra Presisi Indonesia Tbk", "listed": "2022-12-09", "sector": "Barang Konsumen Non-Primer", "board": "Akselerasi"},
-  {"code": "VTNY", "name": "Venteny Fortuna International Tbk", "listed": "2022-12-15", "sector": "Keuangan", "board": "Pengembangan"},
-  {"code": "BEER", "name": "Jobubu Jarum Minahasa Tbk", "listed": "2023-01-06", "sector": "Barang Konsumen Primer", "board": "Pengembangan"},
-  {"code": "CBPE", "name": "Citra Buana Prasida Tbk", "listed": "2023-01-06", "sector": "Properti & Real Estat", "board": "Pengembangan"},
-  {"code": "ELIT", "name": "Data Sinergitama Jaya Tbk", "listed": "2023-01-06", "sector": "Teknologi", "board": "Pengembangan"},
-  {"code": "SOUL", "name": "Mitra Tirta Buwana Tbk", "listed": "2023-01-06", "sector": "Barang Konsumen Primer", "board": "Akselerasi", "ipo": 110},
-  {"code": "CBRE", "name": "Cakra Buana Resources Energi Tbk", "listed": "2023-01-09", "sector": "Energi", "board": "Pengembangan"},
-  {"code": "SUNI", "name": "Sunindo Pratama Tbk", "listed": "2023-01-09", "sector": "Energi", "board": "Utama"},
-  {"code": "WINE", "name": "Hatten Bali Tbk", "listed": "2023-01-10", "sector": "Barang Konsumen Primer", "board": "Pengembangan", "ipo": 129},
-  {"code": "BMBL", "name": "Lavender Bina Cendikia Tbk", "listed": "2023-01-11", "sector": "Barang Konsumen Non-Primer", "board": "Akselerasi", "ipo": 188},
-  {"code": "PEVE", "name": "Penta Valent Tbk", "listed": "2023-01-24", "sector": "Kesehatan", "board": "Pengembangan"},
-  {"code": "LAJU", "name": "Jasa Berdikari Logistics Tbk", "listed": "2023-01-27", "sector": "Transportasi & Logistik", "board": "Pengembangan"},
-  {"code": "FWCT", "name": "Wijaya Cahaya Timber Tbk", "listed": "2023-02-01", "sector": "Barang Baku", "board": "Pengembangan"},
-  {"code": "NAYZ", "name": "Hassana Boga Sejahtera Tbk", "listed": "2023-02-06", "sector": "Barang Konsumen Primer", "board": "Akselerasi", "ipo": 100},
-  {"code": "IRSX", "name": "Folago Global Nusantara Tbk", "listed": "2023-02-07", "sector": "Teknologi", "board": "Pengembangan"},
-  {"code": "CHIP", "name": "Pelita Teknologi Global Tbk", "listed": "2023-02-08", "sector": "Teknologi", "board": "Akselerasi", "ipo": 160},
-  {"code": "HALO", "name": "Haloni Jane Tbk", "listed": "2023-02-08", "sector": "Kesehatan", "board": "Pengembangan"},
-  {"code": "PACK", "name": "Abadi Nusantara Hijau Investama Tbk", "listed": "2023-02-08", "sector": "Barang Baku", "board": "Akselerasi", "ipo": 162},
-  {"code": "VAST", "name": "Vastland Indonesia Tbk", "listed": "2023-02-08", "sector": "Properti & Real Estat", "board": "Pengembangan"},
-  {"code": "KING", "name": "Hoffmen Cleanindo Tbk", "listed": "2023-02-16", "sector": "Perindustrian", "board": "Akselerasi"},
-  {"code": "PGEO", "name": "Pertamina Geothermal Energy Tbk", "listed": "2023-02-24", "sector": "Infrastruktur", "board": "Utama", "ipo": 875},
-  {"code": "FUTR", "name": "Futura Energi Global Tbk", "listed": "2023-02-27", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan"},
-  {"code": "HILL", "name": "Hillcon Tbk", "listed": "2023-03-01", "sector": "Energi", "board": "Utama"},
-  {"code": "BDKR", "name": "Berdikari Pondasi Perkasa Tbk", "listed": "2023-03-03", "sector": "Infrastruktur", "board": "Utama", "ipo": 200},
-  {"code": "PTMP", "name": "Mitra Pack Tbk", "listed": "2023-03-06", "sector": "Perindustrian", "board": "Pengembangan"},
-  {"code": "CUAN", "name": "Petrindo Jaya Kreasi Tbk", "listed": "2023-03-08", "sector": "Energi", "board": "Utama", "ipo": 220},
-  {"code": "SAGE", "name": "Saptausaha Gemilangindah Tbk", "listed": "2023-03-08", "sector": "Properti & Real Estat", "board": "Pemantauan Khusus"},
-  {"code": "TRON", "name": "Teknologi Karya Digital Nusa Tbk", "listed": "2023-03-08", "sector": "Teknologi", "board": "Pengembangan"},
-  {"code": "NSSS", "name": "Nusantara Sawit Sejahtera Tbk", "listed": "2023-03-10", "sector": "Barang Konsumen Primer", "board": "Pengembangan"},
-  {"code": "GTRA", "name": "Grahaprima Suksesmandiri Tbk", "listed": "2023-03-30", "sector": "Transportasi & Logistik", "board": "Pengembangan", "ipo": 150},
-  {"code": "HAJJ", "name": "Arsy Buana Travelindo Tbk", "listed": "2023-04-05", "sector": "Barang Konsumen Non-Primer", "board": "Akselerasi"},
-  {"code": "PIPA", "name": "Multi Makmur Lemindo Tbk", "listed": "2023-04-10", "sector": "Perindustrian", "board": "Pengembangan"},
-  {"code": "NCKL", "name": "Trimegah Bangun Persada Tbk", "listed": "2023-04-12", "sector": "Barang Baku", "board": "Utama", "ipo": 1000},
-  {"code": "AWAN", "name": "Era Digital Media Tbk", "listed": "2023-04-18", "sector": "Teknologi", "board": "Pengembangan", "ipo": 100},
-  {"code": "MBMA", "name": "Merdeka Battery Materials Tbk", "listed": "2023-04-18", "sector": "Barang Baku", "board": "Utama", "ipo": 560},
-  {"code": "MENN", "name": "Menn Teknologi Indonesia Tbk", "listed": "2023-04-18", "sector": "Teknologi", "board": "Akselerasi", "ipo": 78},
-  {"code": "DOOH", "name": "Era Media Sejahtera Tbk", "listed": "2023-05-08", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan"},
-  {"code": "JATI", "name": "Informasi Teknologi Indonesia Tbk", "listed": "2023-05-08", "sector": "Teknologi", "board": "Pengembangan"},
-  {"code": "RAAM", "name": "Tripar Multivision Plus Tbk", "listed": "2023-05-08", "sector": "Barang Konsumen Non-Primer", "board": "Utama", "ipo": 234},
-  {"code": "TYRE", "name": "King Tire Indonesia Tbk", "listed": "2023-05-08", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan"},
-  {"code": "MPXL", "name": "MPX Logistics International Tbk", "listed": "2023-05-09", "sector": "Transportasi & Logistik", "board": "Pengembangan", "ipo": 108},
-  {"code": "SMIL", "name": "Sarana Mitra Luas Tbk", "listed": "2023-05-12", "sector": "Perindustrian", "board": "Utama"},
-  {"code": "KLAS", "name": "Pelayaran Kurnia Lautan Semesta Tbk", "listed": "2023-06-12", "sector": "Transportasi & Logistik", "board": "Pengembangan"},
-  {"code": "MAXI", "name": "Maxindo Karya Anugerah Tbk", "listed": "2023-06-12", "sector": "Barang Konsumen Primer", "board": "Pengembangan"},
-  {"code": "VKTR", "name": "VKTR Teknologi Mobilitas Tbk", "listed": "2023-06-19", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan"},
-  {"code": "RELF", "name": "Graha Mitra Asia Tbk.", "listed": "2023-06-22", "sector": "Properti & Real Estat", "board": "Akselerasi", "ipo": 90},
-  {"code": "AMMN", "name": "Amman Mineral Internasional Tbk", "listed": "2023-07-07", "sector": "Barang Baku", "board": "Utama", "ipo": 1695},
-  {"code": "CRSN", "name": "Carsurin Tbk", "listed": "2023-07-10", "sector": "Perindustrian", "board": "Pengembangan"},
-  {"code": "GRPM", "name": "Graha Prima Mentari Tbk", "listed": "2023-07-10", "sector": "Barang Konsumen Primer", "board": "Akselerasi", "ipo": 120},
-  {"code": "TGUK", "name": "Platinum Wahab Nusantara Tbk", "listed": "2023-07-10", "sector": "Barang Konsumen Primer", "board": "Pemantauan Khusus"},
-  {"code": "WIDI", "name": "Widiant Jaya Krenindo Tbk", "listed": "2023-07-10", "sector": "Perindustrian", "board": "Akselerasi", "ipo": 100},
-  {"code": "INET", "name": "Sinergi Inti Andalan Prima Tbk", "listed": "2023-07-24", "sector": "Infrastruktur", "board": "Pengembangan"},
-  {"code": "MAHA", "name": "Mandiri Herindo Adiperkasa Tbk", "listed": "2023-07-25", "sector": "Energi", "board": "Utama"},
-  {"code": "RMKO", "name": "Royaltama Mulia Kontraktorindo Tbk", "listed": "2023-07-31", "sector": "Energi", "board": "Pengembangan"},
-  {"code": "CNMA", "name": "Nusantara Sejahtera Raya Tbk", "listed": "2023-08-02", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan"},
-  {"code": "FOLK", "name": "Multi Garam Utama Tbk", "listed": "2023-08-07", "sector": "Perindustrian", "board": "Pengembangan"},
-  {"code": "HBAT", "name": "Minahasa Membangun Hebat Tbk", "listed": "2023-08-07", "sector": "Properti & Real Estat", "board": "Akselerasi"},
-  {"code": "CYBR", "name": "ITSEC Asia Tbk", "listed": "2023-08-08", "sector": "Teknologi", "board": "Pengembangan", "ipo": 100},
-  {"code": "ERAL", "name": "Sinar Eka Selaras Tbk", "listed": "2023-08-08", "sector": "Barang Konsumen Non-Primer", "board": "Utama"},
-  {"code": "GRIA", "name": "Ingria Pratama Capitalindo Tbk", "listed": "2023-08-08", "sector": "Properti & Real Estat", "board": "Pengembangan"},
-  {"code": "PPRI", "name": "Paperocks Indonesia Tbk", "listed": "2023-08-08", "sector": "Barang Baku", "board": "Pengembangan"},
-  {"code": "HUMI", "name": "Humpuss Maritim Internasional Tbk", "listed": "2023-08-09", "sector": "Energi", "board": "Pengembangan"},
-  {"code": "LMAX", "name": "Lupromax Pelumas Indonesia Tbk", "listed": "2023-08-09", "sector": "Barang Konsumen Non-Primer", "board": "Akselerasi"},
-  {"code": "MUTU", "name": "Mutuagung Lestari Tbk", "listed": "2023-08-09", "sector": "Perindustrian", "board": "Pengembangan"},
-  {"code": "MSIE", "name": "Multisarana Intan Eduka Tbk", "listed": "2023-08-10", "sector": "Properti & Real Estat", "board": "Akselerasi", "ipo": 100},
-  {"code": "RSCH", "name": "Charlie Hospital Semarang Tbk", "listed": "2023-08-28", "sector": "Kesehatan", "board": "Pengembangan"},
-  {"code": "BABY", "name": "Multitrend Indo Tbk", "listed": "2023-09-07", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan"},
-  {"code": "AEGS", "name": "Anugerah Spareparts Sejahtera Tbk", "listed": "2023-09-11", "sector": "Barang Konsumen Non-Primer", "board": "Akselerasi"},
-  {"code": "IOTF", "name": "Sumber Sinergi Makmur Tbk", "listed": "2023-10-06", "sector": "Teknologi", "board": "Pengembangan"},
-  {"code": "KOCI", "name": "Kokoh Exa Nusantara", "listed": "2023-10-07", "sector": "Properti & Real Estat", "board": "Pengembangan"},
-  {"code": "BREN", "name": "Barito Renewables Energy Tbk", "listed": "2023-10-09", "sector": "Infrastruktur", "board": "Utama", "ipo": 780},
-  {"code": "PTPS", "name": "Pulau Subur Tbk", "listed": "2023-10-09", "sector": "Barang Konsumen Primer", "board": "Pengembangan"},
-  {"code": "STRK", "name": "Lovina Beach Brewery Tbk", "listed": "2023-10-10", "sector": "Barang Konsumen Primer", "board": "Pengembangan"},
-  {"code": "KOKA", "name": "Koka Indonesia Tbk", "listed": "2023-10-11", "sector": "Infrastruktur", "board": "Pengembangan", "ipo": 128},
-  {"code": "LOPI", "name": "Logisticsplus International Tbk", "listed": "2023-10-11", "sector": "Transportasi & Logistik", "board": "Akselerasi"},
-  {"code": "UDNG", "name": "Agro Bahari Nusantara Tbk", "listed": "2023-10-31", "sector": "Barang Konsumen Primer", "board": "Akselerasi"},
-  {"code": "IKPM", "name": "Ikapharmindo Putramas Tbk", "listed": "2023-11-08", "sector": "Kesehatan", "board": "Pengembangan"},
-  {"code": "MSTI", "name": "Mastersystem Infotama Tbk", "listed": "2023-11-08", "sector": "Teknologi", "board": "Utama"},
-  {"code": "RGAS", "name": "Kian Santang Muliatama Tbk", "listed": "2023-11-08", "sector": "Energi", "board": "Pengembangan"},
-  {"code": "AYAM", "name": "Janu Putra Sejahtera Tbk", "listed": "2023-11-30", "sector": "Barang Konsumen Primer", "board": "Pengembangan"},
-  {"code": "SURI", "name": "Maja Agung Latexindo Tbk", "listed": "2023-12-07", "sector": "Kesehatan", "board": "Pengembangan"},
-  {"code": "ASLI", "name": "Asri Karya Lestari Tbk", "listed": "2024-01-05", "sector": "Infrastruktur", "board": "Pengembangan", "ipo": 100},
-  {"code": "CGAS", "name": "Citra Nusantara Gemilang Tbk", "listed": "2024-01-08", "sector": "Energi", "board": "Pengembangan", "ipo": 338},
-  {"code": "NICE", "name": "Adhi Kartiko Pratama Tbk", "listed": "2024-01-09", "sector": "Barang Baku", "board": "Pengembangan", "ipo": 438},
-  {"code": "MSJA", "name": "Multi Spunindo Jaya Tbk", "listed": "2024-01-10", "sector": "Barang Konsumen Primer", "board": "Pengembangan", "ipo": 300},
-  {"code": "SMLE", "name": "Sinergi Multi Lestarindo Tbk", "listed": "2024-01-10", "sector": "Barang Baku", "board": "Pengembangan", "ipo": 175},
-  {"code": "ACRO", "name": "Samcro Hyosung Adilestari Tbk", "listed": "2024-01-11", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan", "ipo": 108},
-  {"code": "MANG", "name": "Manggung Polahraya Tbk", "listed": "2024-01-11", "sector": "Infrastruktur", "board": "Akselerasi", "ipo": 100},
-  {"code": "GRPH", "name": "Griptha Putra Persada Tbk", "listed": "2024-01-17", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan", "ipo": 103},
-  {"code": "SMGA", "name": "Sumber Mineral Global Abadi Tbk", "listed": "2024-01-30", "sector": "Barang Baku", "board": "Pengembangan", "ipo": 105},
-  {"code": "ALII", "name": "Ancara Logistics Indonesia Tbk", "listed": "2024-02-07", "sector": "Energi", "board": "Utama", "ipo": 272},
-  {"code": "MPIX", "name": "Mitra Pedagang Indonesia Tbk", "listed": "2024-02-07", "sector": "Teknologi", "board": "Pengembangan", "ipo": 268},
-  {"code": "TOSK", "name": "Topindo Solusi Komunika Tbk", "listed": "2024-02-07", "sector": "Teknologi", "board": "Pengembangan", "ipo": 125},
-  {"code": "UNTD", "name": "Terang Dunia Internusa Tbk", "listed": "2024-02-07", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan", "ipo": 240},
-  {"code": "LIVE", "name": "Homeco Victoria Makmur Tbk", "listed": "2024-02-12", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan", "ipo": 148},
-  {"code": "MEJA", "name": "Harta Djaya Karya Tbk", "listed": "2024-02-12", "sector": "Barang Konsumen Non-Primer", "board": "Akselerasi", "ipo": 103},
-  {"code": "MKAP", "name": "Multikarya Asia Pasifik Raya Tbk", "listed": "2024-02-12", "sector": "Energi", "board": "Pengembangan", "ipo": 115},
-  {"code": "HYGN", "name": "Ecocare Indo Pasifik Tbk", "listed": "2024-02-13", "sector": "Perindustrian", "board": "Pengembangan", "ipo": 145},
-  {"code": "BAIK", "name": "Bersama Mencapai Puncak Tbk", "listed": "2024-02-15", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan", "ipo": 278},
-  {"code": "VISI", "name": "Satu Visi Putra Tbk", "listed": "2024-02-27", "sector": "Perindustrian", "board": "Pengembangan", "ipo": 120},
-  {"code": "AREA", "name": "Dunia Virtual Online Tbk", "listed": "2024-04-01", "sector": "Teknologi", "board": "Pengembangan", "ipo": 131},
-  {"code": "ATLA", "name": "Atlantis Subsea Indonesia Tbk", "listed": "2024-04-16", "sector": "Energi", "board": "Pengembangan", "ipo": 100},
-  {"code": "MHKI", "name": "Multi Hanna Kreasindo Tbk", "listed": "2024-04-16", "sector": "Perindustrian", "board": "Pengembangan", "ipo": 160},
-  {"code": "DATA", "name": "Remala Abadi Tbk", "listed": "2024-05-07", "sector": "Infrastruktur", "board": "Pengembangan", "ipo": 188},
-  {"code": "SOLA", "name": "Xolare RCR Energy Tbk", "listed": "2024-05-08", "sector": "Barang Baku", "board": "Pengembangan", "ipo": 110},
-  {"code": "BATR", "name": "Benteng Api Technic Tbk", "listed": "2024-06-10", "sector": "Barang Baku", "board": "Pengembangan", "ipo": 110},
-  {"code": "SPRE", "name": "Soraya Berjaya Indonesia Tbk", "listed": "2024-07-03", "sector": "Barang Konsumen Non-Primer", "board": "Akselerasi", "ipo": 125},
-  {"code": "PART", "name": "Cipta Perdana Lancar Tbk", "listed": "2024-07-05", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan", "ipo": 105},
-  {"code": "BLES", "name": "Superior Prima Sukses Tbk", "listed": "2024-07-08", "sector": "Barang Baku", "board": "Pengembangan", "ipo": 183},
-  {"code": "GOLF", "name": "Intra GolfLink Resorts Tbk", "listed": "2024-07-08", "sector": "Barang Konsumen Non-Primer", "board": "Utama", "ipo": 200},
-  {"code": "ISEA", "name": "Indo American Seafoods Tbk", "listed": "2024-07-08", "sector": "Barang Konsumen Primer", "board": "Pengembangan", "ipo": 250},
-  {"code": "GUNA", "name": "Gunanusa Eramandiri Tbk", "listed": "2024-07-09", "sector": "Barang Konsumen Primer", "board": "Pengembangan", "ipo": 150},
-  {"code": "LABS", "name": "UBC Medical Indonesia Tbk", "listed": "2024-07-10", "sector": "Kesehatan", "board": "Pengembangan", "ipo": 102},
-  {"code": "DOSS", "name": "Global Sukses Digital Tbk", "listed": "2024-08-07", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan"},
-  {"code": "NEST", "name": "Esta Indonesia Tbk", "listed": "2024-08-08", "sector": "Barang Konsumen Primer", "board": "Pengembangan"},
-  {"code": "PTMR", "name": "Master Print Tbk", "listed": "2024-10-08", "sector": "Barang Baku", "board": "Pemantauan Khusus"},
-  {"code": "VERN", "name": "Verona Indah Pictures Tbk", "listed": "2024-10-08", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan"},
-  {"code": "DAAZ", "name": "Daaz Bara Lestari Tbk", "listed": "2024-11-11", "sector": "Barang Baku", "board": "Utama", "ipo": 800},
-  {"code": "BOAT", "name": "Newport Marine Services Tbk", "listed": "2024-11-12", "sector": "Energi", "board": "Pengembangan"},
-  {"code": "NAIK", "name": "Adiwarna Anugerah Abadi Tbk", "listed": "2024-11-13", "sector": "Perindustrian", "board": "Pengembangan"},
-  {"code": "AADI", "name": "Adaro Andalan Indonesia Tbk", "listed": "2024-12-05", "sector": "Energi", "board": "Utama", "ipo": 5550},
-  {"code": "MDIY", "name": "Daya Intiguna Yasa Tbk", "listed": "2024-12-19", "sector": "Barang Konsumen Non-Primer", "board": "Utama"},
-  {"code": "KSIX", "name": "Kentanix Supra International Tbk", "listed": "2025-01-08", "sector": "Properti & Real Estat", "board": "Pengembangan", "ipo": 452},
-  {"code": "RATU", "name": "Raharja Energi Cepu Tbk", "listed": "2025-01-08", "sector": "Energi", "board": "Pengembangan", "ipo": 1150},
-  {"code": "YOII", "name": "Asuransi Digital Bersama Tbk", "listed": "2025-01-08", "sector": "Keuangan", "board": "Pengembangan", "ipo": 100},
-  {"code": "BRRC", "name": "Raja Roti Cemerlang Tbk", "listed": "2025-01-09", "sector": "Barang Konsumen Primer", "board": "Pengembangan", "ipo": 210},
-  {"code": "HGII", "name": "Hero Global Investment Tbk", "listed": "2025-01-09", "sector": "Infrastruktur", "board": "Pengembangan", "ipo": 200},
-  {"code": "CBDK", "name": "Bangun Kosambi Sukses Tbk", "listed": "2025-01-13", "sector": "Properti & Real Estat", "board": "Utama", "ipo": 4060},
-  {"code": "DGWG", "name": "Delta Giri Wacana Tbk", "listed": "2025-01-13", "sector": "Barang Baku", "board": "Utama", "ipo": 230},
-  {"code": "OBAT", "name": "Brigit Biofarmaka Teknologi Tbk", "listed": "2025-01-13", "sector": "Kesehatan", "board": "Pengembangan", "ipo": 350},
-  {"code": "KAQI", "name": "Jantra Grupo Indonesia Tbk", "listed": "2025-03-10", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan", "ipo": 118},
-  {"code": "MINE", "name": "Sinar Terang Mandiri Tbk", "listed": "2025-03-10", "sector": "Barang Baku", "board": "Utama", "ipo": 216},
-  {"code": "YUPI", "name": "Yupi Indo Jelly Gum Tbk", "listed": "2025-03-25", "sector": "Barang Konsumen Primer", "board": "Utama", "ipo": 2390},
-  {"code": "FORE", "name": "Fore Kopi Indonesia Tbk", "listed": "2025-04-14", "sector": "Barang Konsumen Primer", "board": "Pengembangan", "ipo": 188},
-  {"code": "MDLA", "name": "Medela Potentia Tbk", "listed": "2025-04-15", "sector": "Kesehatan", "board": "Utama", "ipo": 188},
-  {"code": "DKHH", "name": "Cipta Sarana Medika Tbk", "listed": "2025-05-08", "sector": "Kesehatan", "board": "Pengembangan", "ipo": 132},
-  {"code": "ASPR", "name": "Asia Pramulia Tbk", "listed": "2025-07-08", "sector": "Barang Baku", "board": "Pengembangan"},
-  {"code": "PSAT", "name": "Pancaran Samudera Transport Tbk", "listed": "2025-07-08", "sector": "Energi", "board": "Utama"},
-  {"code": "CDIA", "name": "Chandra Daya Investasi Tbk", "listed": "2025-07-09", "sector": "Infrastruktur", "board": "Pengembangan", "ipo": 190},
-  {"code": "COIN", "name": "Indokripto Koin Semesta Tbk", "listed": "2025-07-09", "sector": "Keuangan", "board": "Pengembangan", "ipo": 100},
-  {"code": "BLOG", "name": "Trimitra Trans Persada Tbk", "listed": "2025-07-10", "sector": "Transportasi & Logistik", "board": "Utama"},
-  {"code": "CHEK", "name": "Diastika Biotekindo Tbk", "listed": "2025-07-10", "sector": "Kesehatan", "board": "Pengembangan"},
-  {"code": "MERI", "name": "Merry Riana Edukasi Tbk", "listed": "2025-07-10", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan"},
-  {"code": "PMUI", "name": "Prima Multi Usaha Indonesia Tbk", "listed": "2025-07-10", "sector": "Barang Konsumen Non-Primer", "board": "Pengembangan", "ipo": 180},
-  {"code": "EMAS", "name": "Merdeka Gold Resources Tbk", "listed": "2025-09-23", "sector": "Barang Baku", "board": "Pengembangan"},
-  {"code": "PJHB", "name": "Pelayaran Jaya Hidup Baru Tbk", "listed": "2025-11-06", "sector": "Transportasi & Logistik", "board": "Pengembangan", "ipo": 330},
-  {"code": "RLCO", "name": "Abadi Lestari Indonesia Tbk", "listed": "2025-12-08", "sector": "Barang Konsumen Primer", "board": "Pengembangan", "ipo": 168},
-  {"code": "SUPA", "name": "Super Bank Indonesia Tbk", "listed": "2025-12-17", "sector": "Keuangan", "board": "Pengembangan", "ipo": 635},
-  {"code": "WBSA", "name": "BSA Logistics Indonesia Tbk", "listed": "2026-04-10", "sector": "Transportasi & Logistik", "board": "", "ipo": 168},
-  {"code": "JECX", "name": "Nitrasanata Dharma Tbk", "listed": "2026-07-07", "sector": "", "board": "", "ipo": 1250},
-  {"code": "JELI", "name": "Niramas Utama Tbk", "listed": "2026-07-07", "sector": "Barang Konsumen Primer", "board": "", "ipo": 900},
-  {"code": "BACH", "name": "Bach Multi Global Tbk", "listed": "2026-07-08", "sector": "", "board": "", "ipo": 442},
-  {"code": "EMMI", "name": "Esa Medika Mandiri Tbk", "listed": "2026-07-08", "sector": "Kesehatan", "board": "", "ipo": 470},
-  {"code": "PRDL", "name": "Prodia Diagnostic Line Tbk", "listed": "2026-07-09", "sector": "Kesehatan", "board": "", "ipo": 120},
-  {"code": "RANS", "name": "Rans Entertainmen Indonesia Tbk", "listed": "2026-07-10", "sector": "Barang Konsumen Non-Primer", "board": "", "ipo": 170},
-  {"code": "BUAT", "name": "Bumi Atsiri Prima Tbk", "listed": "2026-12-09", "sector": "Barang Baku", "board": "", "ipo": 168}
- ]
+  "note": "Saham yang IPO sejak e-IPO berlaku (emiten pertama: UNIQ, 8 Maret 2021). Harga IPO dalam Rupiah per lembar sebelum penyesuaian stock split; penyesuaian split dihitung otomatis dari Yahoo Finance. Isi harga IPO yang masih kosong bila sudah diketahui.",
+  "items": [
+    {
+      "code": "UNIQ",
+      "name": "Ulima Nitra Tbk",
+      "listed": "2021-03-08",
+      "ipo": 118,
+      "sector": "Energi",
+      "board": "Utama"
+    },
+    {
+      "code": "BEBS",
+      "name": "Berkah Beton Sadaya Tbk",
+      "listed": "2021-03-10",
+      "ipo": null,
+      "sector": "Barang Baku",
+      "board": "Pemantauan Khusus"
+    },
+    {
+      "code": "SNLK",
+      "name": "Sunter Lakeside Hotel Tbk",
+      "listed": "2021-03-29",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "ZYRX",
+      "name": "Zyrexindo Mandiri Buana Tbk",
+      "listed": "2021-03-30",
+      "ipo": null,
+      "sector": "Teknologi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "LFLO",
+      "name": "Imago Mulia Persada Tbk",
+      "listed": "2021-04-07",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "FIMP",
+      "name": "Fimperkasa Utama Tbk",
+      "listed": "2021-04-09",
+      "ipo": null,
+      "sector": "Infrastruktur",
+      "board": "Pemantauan Khusus"
+    },
+    {
+      "code": "TAPG",
+      "name": "Triputra Agro Persada Tbk",
+      "listed": "2021-04-12",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Utama"
+    },
+    {
+      "code": "NPGF",
+      "name": "Nusa Palapa Gemilang Tbk",
+      "listed": "2021-04-14",
+      "ipo": null,
+      "sector": "Barang Baku",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "LUCY",
+      "name": "Lima Dua Lima Tiga Tbk",
+      "listed": "2021-05-05",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "ADCP",
+      "name": "Adhi Commuter Properti Tbk",
+      "listed": "2021-05-21",
+      "ipo": null,
+      "sector": "Properti & Real Estat",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "HOPE",
+      "name": "Harapan Duta Pertiwi Tbk",
+      "listed": "2021-05-24",
+      "ipo": null,
+      "sector": "Perindustrian",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "MGLV",
+      "name": "Panca Anugrah Wisesa Tbk",
+      "listed": "2021-06-08",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "LABA",
+      "name": "Green Power Group Tbk",
+      "listed": "2021-06-10",
+      "ipo": null,
+      "sector": "Perindustrian",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "TRUE",
+      "name": "Triniti Dinamik Tbk",
+      "listed": "2021-06-10",
+      "ipo": null,
+      "sector": "Properti & Real Estat",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "ARCI",
+      "name": "Archi Indonesia Tbk",
+      "listed": "2021-06-28",
+      "ipo": 750,
+      "sector": "Barang Baku",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "IPAC",
+      "name": "Era Graharealty Tbk",
+      "listed": "2021-06-30",
+      "ipo": null,
+      "sector": "Properti & Real Estat",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "MASB",
+      "name": "Bank Multiarta Sentosa Tbk",
+      "listed": "2021-06-30",
+      "ipo": null,
+      "sector": "Keuangan",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "BMHS",
+      "name": "Bundamedik Tbk",
+      "listed": "2021-07-06",
+      "ipo": null,
+      "sector": "Kesehatan",
+      "board": "Utama"
+    },
+    {
+      "code": "FLMC",
+      "name": "Falmaco Nonwoven Industri Tbk",
+      "listed": "2021-07-08",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "NICL",
+      "name": "PAM Mineral Tbk",
+      "listed": "2021-07-09",
+      "ipo": null,
+      "sector": "Barang Baku",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "UVCR",
+      "name": "Trimegah Karya Pratama Tbk",
+      "listed": "2021-07-27",
+      "ipo": null,
+      "sector": "Teknologi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "BUKA",
+      "name": "Bukalapak.com Tbk",
+      "listed": "2021-08-06",
+      "ipo": 850,
+      "sector": "Teknologi",
+      "board": "Ekonomi Baru"
+    },
+    {
+      "code": "HAIS",
+      "name": "Hasnur Internasional Shipping Tbk",
+      "listed": "2021-09-01",
+      "ipo": null,
+      "sector": "Transportasi & Logistik",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "GPSO",
+      "name": "Geoprima Solusi Tbk",
+      "listed": "2021-09-06",
+      "ipo": null,
+      "sector": "Perindustrian",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "OILS",
+      "name": "Indo Oil Perkasa Tbk",
+      "listed": "2021-09-06",
+      "ipo": 270,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "MCOL",
+      "name": "Prima Andalan Mandiri Tbk",
+      "listed": "2021-09-07",
+      "ipo": null,
+      "sector": "Energi",
+      "board": "Utama"
+    },
+    {
+      "code": "CMNT",
+      "name": "Cemindo Gemilang Tbk",
+      "listed": "2021-09-08",
+      "ipo": null,
+      "sector": "Barang Baku",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "GTSI",
+      "name": "GTS Internasional Tbk",
+      "listed": "2021-09-08",
+      "ipo": null,
+      "sector": "Energi",
+      "board": "Utama"
+    },
+    {
+      "code": "RSGK",
+      "name": "Kedoya Adyaraya Tbk",
+      "listed": "2021-09-08",
+      "ipo": null,
+      "sector": "Kesehatan",
+      "board": "Pemantauan Khusus"
+    },
+    {
+      "code": "RUNS",
+      "name": "Global Sukses Solusi Tbk",
+      "listed": "2021-09-08",
+      "ipo": null,
+      "sector": "Teknologi",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "SBMA",
+      "name": "Surya Biru Murni Acetylene Tbk",
+      "listed": "2021-09-08",
+      "ipo": null,
+      "sector": "Barang Baku",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "IDEA",
+      "name": "Idea Indonesia Akademi Tbk",
+      "listed": "2021-09-09",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "KUAS",
+      "name": "Ace Oldfields Tbk",
+      "listed": "2021-10-25",
+      "ipo": null,
+      "sector": "Perindustrian",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "BOBA",
+      "name": "Formosa Ingredient Factory Tbk",
+      "listed": "2021-11-01",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "MTEL",
+      "name": "Dayamitra Telekomunikasi Tbk",
+      "listed": "2021-11-22",
+      "ipo": 800,
+      "sector": "Infrastruktur",
+      "board": "Utama"
+    },
+    {
+      "code": "BINO",
+      "name": "Perma Plasindo Tbk",
+      "listed": "2021-11-25",
+      "ipo": null,
+      "sector": "Perindustrian",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "DEPO",
+      "name": "Caturkarda Depo Bangunan Tbk",
+      "listed": "2021-11-25",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "CMRY",
+      "name": "Cisarua Mountain Dairy Tbk",
+      "listed": "2021-12-06",
+      "ipo": 3080,
+      "sector": "Barang Konsumen Primer",
+      "board": "Utama"
+    },
+    {
+      "code": "TAYS",
+      "name": "Jaya Swarasa Agung Tbk",
+      "listed": "2021-12-06",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "WGSH",
+      "name": "Wira Global Solusi Tbk",
+      "listed": "2021-12-06",
+      "ipo": null,
+      "sector": "Teknologi",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "WMPP",
+      "name": "Widodo Makmur Perkasa Tbk",
+      "listed": "2021-12-06",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pemantauan Khusus"
+    },
+    {
+      "code": "RMKE",
+      "name": "RMK Energy Tbk",
+      "listed": "2021-12-07",
+      "ipo": null,
+      "sector": "Energi",
+      "board": "Utama"
+    },
+    {
+      "code": "AVIA",
+      "name": "Avia Avian Tbk",
+      "listed": "2021-12-08",
+      "ipo": null,
+      "sector": "Barang Baku",
+      "board": "Utama"
+    },
+    {
+      "code": "OBMD",
+      "name": "OBM Drilchem Tbk",
+      "listed": "2021-12-08",
+      "ipo": null,
+      "sector": "Barang Baku",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "IPPE",
+      "name": "Indo Pureco Pratama Tbk",
+      "listed": "2021-12-09",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pemantauan Khusus"
+    },
+    {
+      "code": "NASI",
+      "name": "Wahana Inti Makmur Tbk",
+      "listed": "2021-12-13",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "BSML",
+      "name": "Bintang Samudera Mandiri Lines Tbk",
+      "listed": "2021-12-16",
+      "ipo": null,
+      "sector": "Energi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "DRMA",
+      "name": "Dharma Polimetal Tbk",
+      "listed": "2021-12-20",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Utama"
+    },
+    {
+      "code": "ADMR",
+      "name": "Alamtri Minerals Indonesia Tbk",
+      "listed": "2022-01-03",
+      "ipo": 100,
+      "sector": "Energi",
+      "board": "Utama"
+    },
+    {
+      "code": "SEMA",
+      "name": "Semacom Integrated Tbk",
+      "listed": "2022-01-10",
+      "ipo": null,
+      "sector": "Energi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "ASLC",
+      "name": "Autopedia Sukses Lestari Tbk",
+      "listed": "2022-01-25",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "NETV",
+      "name": "MDTV Media Technologies Tbk",
+      "listed": "2022-01-26",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "BAUT",
+      "name": "Mitra Angkasa Sejahtera Tbk",
+      "listed": "2022-01-28",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pemantauan Khusus"
+    },
+    {
+      "code": "ENAK",
+      "name": "Champ Resto Indonesia Tbk",
+      "listed": "2022-02-08",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "NTBK",
+      "name": "Nusatama Berkah Tbk",
+      "listed": "2022-02-09",
+      "ipo": null,
+      "sector": "Perindustrian",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "SMKM",
+      "name": "Sumber Mas Konstruksi Tbk",
+      "listed": "2022-03-09",
+      "ipo": null,
+      "sector": "Infrastruktur",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "NANO",
+      "name": "Nanotech Indonesia Global Tbk",
+      "listed": "2022-03-10",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "STAA",
+      "name": "Sumber Tani Agung Resources Tbk",
+      "listed": "2022-03-10",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Utama"
+    },
+    {
+      "code": "BIKE",
+      "name": "Sepeda Bersama Indonesia Tbk",
+      "listed": "2022-03-21",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "WIRG",
+      "name": "WIR ASIA Tbk",
+      "listed": "2022-04-04",
+      "ipo": null,
+      "sector": "Teknologi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "SICO",
+      "name": "Sigma Energy Compressindo Tbk",
+      "listed": "2022-04-08",
+      "ipo": null,
+      "sector": "Energi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "GOTO",
+      "name": "GoTo Gojek Tokopedia Tbk",
+      "listed": "2022-04-11",
+      "ipo": 338,
+      "sector": "Teknologi",
+      "board": "Ekonomi Baru"
+    },
+    {
+      "code": "TLDN",
+      "name": "Teladan Prima Agro Tbk",
+      "listed": "2022-04-12",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "MTMH",
+      "name": "Murni Sadar Tbk",
+      "listed": "2022-04-20",
+      "ipo": null,
+      "sector": "Kesehatan",
+      "board": "Utama"
+    },
+    {
+      "code": "IBOS",
+      "name": "Indo Boga Sukses Tbk",
+      "listed": "2022-04-25",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pemantauan Khusus"
+    },
+    {
+      "code": "WINR",
+      "name": "Winner Nusantara Jaya Tbk",
+      "listed": "2022-04-25",
+      "ipo": null,
+      "sector": "Properti & Real Estat",
+      "board": "Pemantauan Khusus"
+    },
+    {
+      "code": "OLIV",
+      "name": "Oscar Mitra Sukses Sejahtera Tbk",
+      "listed": "2022-05-17",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "ASHA",
+      "name": "Cilacap Samudera Fishing Industry Tbk",
+      "listed": "2022-05-27",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "SWID",
+      "name": "Saraswanti Indoland Development Tbk",
+      "listed": "2022-07-07",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "ARKO",
+      "name": "Arkora Hydro Tbk",
+      "listed": "2022-07-08",
+      "ipo": null,
+      "sector": "Infrastruktur",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "CHEM",
+      "name": "Chemstar Indonesia Tbk",
+      "listed": "2022-07-08",
+      "ipo": null,
+      "sector": "Barang Baku",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "TRGU",
+      "name": "Cerestar Indonesia Tbk",
+      "listed": "2022-07-08",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Utama"
+    },
+    {
+      "code": "DEWI",
+      "name": "Dewi Shri Farmindo Tbk",
+      "listed": "2022-07-18",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "AXIO",
+      "name": "Tera Data Indonusa Tbk",
+      "listed": "2022-07-20",
+      "ipo": null,
+      "sector": "Teknologi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "KRYA",
+      "name": "Bangun Karya Perkasa Jaya Tbk",
+      "listed": "2022-07-25",
+      "ipo": null,
+      "sector": "Infrastruktur",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "HATM",
+      "name": "Habco Trans Maritima Tbk",
+      "listed": "2022-07-26",
+      "ipo": null,
+      "sector": "Transportasi & Logistik",
+      "board": "Utama"
+    },
+    {
+      "code": "RCCC",
+      "name": "Utama Radar Cahaya Tbk",
+      "listed": "2022-08-02",
+      "ipo": null,
+      "sector": "Transportasi & Logistik",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "GULA",
+      "name": "Aman Agrindo Tbk",
+      "listed": "2022-08-03",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "AMMS",
+      "name": "Agung Menjangan Mas Tbk",
+      "listed": "2022-08-04",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "JARR",
+      "name": "Jhonlin Agro Raya Tbk",
+      "listed": "2022-08-04",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Utama"
+    },
+    {
+      "code": "RAFI",
+      "name": "Sari Kreasi Boga Tbk",
+      "listed": "2022-08-05",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pemantauan Khusus"
+    },
+    {
+      "code": "ELPI",
+      "name": "Pelayaran Nasional Ekalya Purnamasari Tbk",
+      "listed": "2022-08-08",
+      "ipo": 200,
+      "sector": "Transportasi & Logistik",
+      "board": "Pemantauan Khusus"
+    },
+    {
+      "code": "EURO",
+      "name": "Estee Gold Feet Tbk",
+      "listed": "2022-08-08",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "KKES",
+      "name": "Kusuma Kemindo Sentosa Tbk",
+      "listed": "2022-08-08",
+      "ipo": null,
+      "sector": "Barang Baku",
+      "board": "Pemantauan Khusus"
+    },
+    {
+      "code": "MORA",
+      "name": "Mora Telematika Indonesia Tbk",
+      "listed": "2022-08-08",
+      "ipo": 396,
+      "sector": "Infrastruktur",
+      "board": "Utama"
+    },
+    {
+      "code": "BUAH",
+      "name": "Segar Kumala Indonesia Tbk",
+      "listed": "2022-08-09",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "KLIN",
+      "name": "Klinko Karya Imaji Tbk",
+      "listed": "2022-08-09",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "TOOL",
+      "name": "Rohartindo Nusantara Luas Tbk",
+      "listed": "2022-08-09",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "CRAB",
+      "name": "Toba Surimi Industries Tbk",
+      "listed": "2022-08-10",
+      "ipo": 150,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "MEDS",
+      "name": "Hetzer Medical Indonesia Tbk",
+      "listed": "2022-08-10",
+      "ipo": null,
+      "sector": "Kesehatan",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "COAL",
+      "name": "Black Diamond Resources Tbk",
+      "listed": "2022-09-07",
+      "ipo": null,
+      "sector": "Energi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "BELI",
+      "name": "Global Digital Niaga Tbk",
+      "listed": "2022-11-08",
+      "ipo": null,
+      "sector": "Teknologi",
+      "board": "Ekonomi Baru"
+    },
+    {
+      "code": "BSBK",
+      "name": "Wulandari Bangun Laksana Tbk",
+      "listed": "2022-11-08",
+      "ipo": null,
+      "sector": "Properti & Real Estat",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "CBUT",
+      "name": "Citra Borneo Utama Tbk",
+      "listed": "2022-11-08",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "MKTR",
+      "name": "Menthobi Karyatama Raya Tbk",
+      "listed": "2022-11-08",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Utama"
+    },
+    {
+      "code": "OMED",
+      "name": "Jayamas Medica Industri Tbk",
+      "listed": "2022-11-08",
+      "ipo": null,
+      "sector": "Kesehatan",
+      "board": "Utama"
+    },
+    {
+      "code": "PRAY",
+      "name": "Famon Awal Bros Sedaya Tbk",
+      "listed": "2022-11-08",
+      "ipo": null,
+      "sector": "Kesehatan",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "KDTN",
+      "name": "Puri Sentul Permai Tbk",
+      "listed": "2022-11-09",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "PDPP",
+      "name": "Primadaya Plastisindo Tbk",
+      "listed": "2022-11-09",
+      "ipo": null,
+      "sector": "Barang Baku",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "ZATA",
+      "name": "Bersama Zatta Jaya Tbk",
+      "listed": "2022-11-10",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "NINE",
+      "name": "Techno9 Indonesia Tbk",
+      "listed": "2022-12-05",
+      "ipo": null,
+      "sector": "Teknologi",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "MMIX",
+      "name": "Multi Medika Internasional Tbk",
+      "listed": "2022-12-06",
+      "ipo": null,
+      "sector": "Kesehatan",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "PADA",
+      "name": "Personel Alih Daya Tbk",
+      "listed": "2022-12-08",
+      "ipo": null,
+      "sector": "Perindustrian",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "ISAP",
+      "name": "Isra Presisi Indonesia Tbk",
+      "listed": "2022-12-09",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "VTNY",
+      "name": "Venteny Fortuna International Tbk",
+      "listed": "2022-12-15",
+      "ipo": null,
+      "sector": "Keuangan",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "BEER",
+      "name": "Jobubu Jarum Minahasa Tbk",
+      "listed": "2023-01-06",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "CBPE",
+      "name": "Citra Buana Prasida Tbk",
+      "listed": "2023-01-06",
+      "ipo": null,
+      "sector": "Properti & Real Estat",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "ELIT",
+      "name": "Data Sinergitama Jaya Tbk",
+      "listed": "2023-01-06",
+      "ipo": null,
+      "sector": "Teknologi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "SOUL",
+      "name": "Mitra Tirta Buwana Tbk",
+      "listed": "2023-01-06",
+      "ipo": 110,
+      "sector": "Barang Konsumen Primer",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "CBRE",
+      "name": "Cakra Buana Resources Energi Tbk",
+      "listed": "2023-01-09",
+      "ipo": null,
+      "sector": "Energi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "SUNI",
+      "name": "Sunindo Pratama Tbk",
+      "listed": "2023-01-09",
+      "ipo": null,
+      "sector": "Energi",
+      "board": "Utama"
+    },
+    {
+      "code": "WINE",
+      "name": "Hatten Bali Tbk",
+      "listed": "2023-01-10",
+      "ipo": 129,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "BMBL",
+      "name": "Lavender Bina Cendikia Tbk",
+      "listed": "2023-01-11",
+      "ipo": 188,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "PEVE",
+      "name": "Penta Valent Tbk",
+      "listed": "2023-01-24",
+      "ipo": null,
+      "sector": "Kesehatan",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "LAJU",
+      "name": "Jasa Berdikari Logistics Tbk",
+      "listed": "2023-01-27",
+      "ipo": null,
+      "sector": "Transportasi & Logistik",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "FWCT",
+      "name": "Wijaya Cahaya Timber Tbk",
+      "listed": "2023-02-01",
+      "ipo": null,
+      "sector": "Barang Baku",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "NAYZ",
+      "name": "Hassana Boga Sejahtera Tbk",
+      "listed": "2023-02-06",
+      "ipo": 100,
+      "sector": "Barang Konsumen Primer",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "IRSX",
+      "name": "Folago Global Nusantara Tbk",
+      "listed": "2023-02-07",
+      "ipo": null,
+      "sector": "Teknologi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "CHIP",
+      "name": "Pelita Teknologi Global Tbk",
+      "listed": "2023-02-08",
+      "ipo": 160,
+      "sector": "Teknologi",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "HALO",
+      "name": "Haloni Jane Tbk",
+      "listed": "2023-02-08",
+      "ipo": null,
+      "sector": "Kesehatan",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "PACK",
+      "name": "Abadi Nusantara Hijau Investama Tbk",
+      "listed": "2023-02-08",
+      "ipo": 162,
+      "sector": "Barang Baku",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "VAST",
+      "name": "Vastland Indonesia Tbk",
+      "listed": "2023-02-08",
+      "ipo": null,
+      "sector": "Properti & Real Estat",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "KING",
+      "name": "Hoffmen Cleanindo Tbk",
+      "listed": "2023-02-16",
+      "ipo": null,
+      "sector": "Perindustrian",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "PGEO",
+      "name": "Pertamina Geothermal Energy Tbk",
+      "listed": "2023-02-24",
+      "ipo": 875,
+      "sector": "Infrastruktur",
+      "board": "Utama"
+    },
+    {
+      "code": "FUTR",
+      "name": "Futura Energi Global Tbk",
+      "listed": "2023-02-27",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "HILL",
+      "name": "Hillcon Tbk",
+      "listed": "2023-03-01",
+      "ipo": null,
+      "sector": "Energi",
+      "board": "Utama"
+    },
+    {
+      "code": "BDKR",
+      "name": "Berdikari Pondasi Perkasa Tbk",
+      "listed": "2023-03-03",
+      "ipo": 200,
+      "sector": "Infrastruktur",
+      "board": "Utama"
+    },
+    {
+      "code": "PTMP",
+      "name": "Mitra Pack Tbk",
+      "listed": "2023-03-06",
+      "ipo": null,
+      "sector": "Perindustrian",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "CUAN",
+      "name": "Petrindo Jaya Kreasi Tbk",
+      "listed": "2023-03-08",
+      "ipo": 220,
+      "sector": "Energi",
+      "board": "Utama"
+    },
+    {
+      "code": "SAGE",
+      "name": "Saptausaha Gemilangindah Tbk",
+      "listed": "2023-03-08",
+      "ipo": null,
+      "sector": "Properti & Real Estat",
+      "board": "Pemantauan Khusus"
+    },
+    {
+      "code": "TRON",
+      "name": "Teknologi Karya Digital Nusa Tbk",
+      "listed": "2023-03-08",
+      "ipo": null,
+      "sector": "Teknologi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "NSSS",
+      "name": "Nusantara Sawit Sejahtera Tbk",
+      "listed": "2023-03-10",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "GTRA",
+      "name": "Grahaprima Suksesmandiri Tbk",
+      "listed": "2023-03-30",
+      "ipo": 150,
+      "sector": "Transportasi & Logistik",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "HAJJ",
+      "name": "Arsy Buana Travelindo Tbk",
+      "listed": "2023-04-05",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "PIPA",
+      "name": "Multi Makmur Lemindo Tbk",
+      "listed": "2023-04-10",
+      "ipo": null,
+      "sector": "Perindustrian",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "NCKL",
+      "name": "Trimegah Bangun Persada Tbk",
+      "listed": "2023-04-12",
+      "ipo": 1000,
+      "sector": "Barang Baku",
+      "board": "Utama"
+    },
+    {
+      "code": "AWAN",
+      "name": "Era Digital Media Tbk",
+      "listed": "2023-04-18",
+      "ipo": 100,
+      "sector": "Teknologi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "MBMA",
+      "name": "Merdeka Battery Materials Tbk",
+      "listed": "2023-04-18",
+      "ipo": 560,
+      "sector": "Barang Baku",
+      "board": "Utama"
+    },
+    {
+      "code": "MENN",
+      "name": "Menn Teknologi Indonesia Tbk",
+      "listed": "2023-04-18",
+      "ipo": 78,
+      "sector": "Teknologi",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "DOOH",
+      "name": "Era Media Sejahtera Tbk",
+      "listed": "2023-05-08",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "JATI",
+      "name": "Informasi Teknologi Indonesia Tbk",
+      "listed": "2023-05-08",
+      "ipo": null,
+      "sector": "Teknologi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "RAAM",
+      "name": "Tripar Multivision Plus Tbk",
+      "listed": "2023-05-08",
+      "ipo": 234,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Utama"
+    },
+    {
+      "code": "TYRE",
+      "name": "King Tire Indonesia Tbk",
+      "listed": "2023-05-08",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "MPXL",
+      "name": "MPX Logistics International Tbk",
+      "listed": "2023-05-09",
+      "ipo": 108,
+      "sector": "Transportasi & Logistik",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "SMIL",
+      "name": "Sarana Mitra Luas Tbk",
+      "listed": "2023-05-12",
+      "ipo": null,
+      "sector": "Perindustrian",
+      "board": "Utama"
+    },
+    {
+      "code": "KLAS",
+      "name": "Pelayaran Kurnia Lautan Semesta Tbk",
+      "listed": "2023-06-12",
+      "ipo": null,
+      "sector": "Transportasi & Logistik",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "MAXI",
+      "name": "Maxindo Karya Anugerah Tbk",
+      "listed": "2023-06-12",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "VKTR",
+      "name": "VKTR Teknologi Mobilitas Tbk",
+      "listed": "2023-06-19",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "RELF",
+      "name": "Graha Mitra Asia Tbk.",
+      "listed": "2023-06-22",
+      "ipo": 90,
+      "sector": "Properti & Real Estat",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "AMMN",
+      "name": "Amman Mineral Internasional Tbk",
+      "listed": "2023-07-07",
+      "ipo": 1695,
+      "sector": "Barang Baku",
+      "board": "Utama"
+    },
+    {
+      "code": "CRSN",
+      "name": "Carsurin Tbk",
+      "listed": "2023-07-10",
+      "ipo": null,
+      "sector": "Perindustrian",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "GRPM",
+      "name": "Graha Prima Mentari Tbk",
+      "listed": "2023-07-10",
+      "ipo": 120,
+      "sector": "Barang Konsumen Primer",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "TGUK",
+      "name": "Platinum Wahab Nusantara Tbk",
+      "listed": "2023-07-10",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pemantauan Khusus"
+    },
+    {
+      "code": "WIDI",
+      "name": "Widiant Jaya Krenindo Tbk",
+      "listed": "2023-07-10",
+      "ipo": 100,
+      "sector": "Perindustrian",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "INET",
+      "name": "Sinergi Inti Andalan Prima Tbk",
+      "listed": "2023-07-24",
+      "ipo": null,
+      "sector": "Infrastruktur",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "MAHA",
+      "name": "Mandiri Herindo Adiperkasa Tbk",
+      "listed": "2023-07-25",
+      "ipo": null,
+      "sector": "Energi",
+      "board": "Utama"
+    },
+    {
+      "code": "RMKO",
+      "name": "Royaltama Mulia Kontraktorindo Tbk",
+      "listed": "2023-07-31",
+      "ipo": null,
+      "sector": "Energi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "CNMA",
+      "name": "Nusantara Sejahtera Raya Tbk",
+      "listed": "2023-08-02",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "FOLK",
+      "name": "Multi Garam Utama Tbk",
+      "listed": "2023-08-07",
+      "ipo": null,
+      "sector": "Perindustrian",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "HBAT",
+      "name": "Minahasa Membangun Hebat Tbk",
+      "listed": "2023-08-07",
+      "ipo": null,
+      "sector": "Properti & Real Estat",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "CYBR",
+      "name": "ITSEC Asia Tbk",
+      "listed": "2023-08-08",
+      "ipo": 100,
+      "sector": "Teknologi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "ERAL",
+      "name": "Sinar Eka Selaras Tbk",
+      "listed": "2023-08-08",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Utama"
+    },
+    {
+      "code": "GRIA",
+      "name": "Ingria Pratama Capitalindo Tbk",
+      "listed": "2023-08-08",
+      "ipo": null,
+      "sector": "Properti & Real Estat",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "PPRI",
+      "name": "Paperocks Indonesia Tbk",
+      "listed": "2023-08-08",
+      "ipo": null,
+      "sector": "Barang Baku",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "HUMI",
+      "name": "Humpuss Maritim Internasional Tbk",
+      "listed": "2023-08-09",
+      "ipo": null,
+      "sector": "Energi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "LMAX",
+      "name": "Lupromax Pelumas Indonesia Tbk",
+      "listed": "2023-08-09",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "MUTU",
+      "name": "Mutuagung Lestari Tbk",
+      "listed": "2023-08-09",
+      "ipo": null,
+      "sector": "Perindustrian",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "MSIE",
+      "name": "Multisarana Intan Eduka Tbk",
+      "listed": "2023-08-10",
+      "ipo": 100,
+      "sector": "Properti & Real Estat",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "RSCH",
+      "name": "Charlie Hospital Semarang Tbk",
+      "listed": "2023-08-28",
+      "ipo": null,
+      "sector": "Kesehatan",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "BABY",
+      "name": "Multitrend Indo Tbk",
+      "listed": "2023-09-07",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "AEGS",
+      "name": "Anugerah Spareparts Sejahtera Tbk",
+      "listed": "2023-09-11",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "IOTF",
+      "name": "Sumber Sinergi Makmur Tbk",
+      "listed": "2023-10-06",
+      "ipo": null,
+      "sector": "Teknologi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "KOCI",
+      "name": "Kokoh Exa Nusantara",
+      "listed": "2023-10-07",
+      "ipo": null,
+      "sector": "Properti & Real Estat",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "BREN",
+      "name": "Barito Renewables Energy Tbk",
+      "listed": "2023-10-09",
+      "ipo": 780,
+      "sector": "Infrastruktur",
+      "board": "Utama"
+    },
+    {
+      "code": "PTPS",
+      "name": "Pulau Subur Tbk",
+      "listed": "2023-10-09",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "STRK",
+      "name": "Lovina Beach Brewery Tbk",
+      "listed": "2023-10-10",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "KOKA",
+      "name": "Koka Indonesia Tbk",
+      "listed": "2023-10-11",
+      "ipo": 128,
+      "sector": "Infrastruktur",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "LOPI",
+      "name": "Logisticsplus International Tbk",
+      "listed": "2023-10-11",
+      "ipo": null,
+      "sector": "Transportasi & Logistik",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "UDNG",
+      "name": "Agro Bahari Nusantara Tbk",
+      "listed": "2023-10-31",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "IKPM",
+      "name": "Ikapharmindo Putramas Tbk",
+      "listed": "2023-11-08",
+      "ipo": null,
+      "sector": "Kesehatan",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "MSTI",
+      "name": "Mastersystem Infotama Tbk",
+      "listed": "2023-11-08",
+      "ipo": null,
+      "sector": "Teknologi",
+      "board": "Utama"
+    },
+    {
+      "code": "RGAS",
+      "name": "Kian Santang Muliatama Tbk",
+      "listed": "2023-11-08",
+      "ipo": null,
+      "sector": "Energi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "AYAM",
+      "name": "Janu Putra Sejahtera Tbk",
+      "listed": "2023-11-30",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "SURI",
+      "name": "Maja Agung Latexindo Tbk",
+      "listed": "2023-12-07",
+      "ipo": null,
+      "sector": "Kesehatan",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "ASLI",
+      "name": "Asri Karya Lestari Tbk",
+      "listed": "2024-01-05",
+      "ipo": 100,
+      "sector": "Infrastruktur",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "CGAS",
+      "name": "Citra Nusantara Gemilang Tbk",
+      "listed": "2024-01-08",
+      "ipo": 338,
+      "sector": "Energi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "NICE",
+      "name": "Adhi Kartiko Pratama Tbk",
+      "listed": "2024-01-09",
+      "ipo": 438,
+      "sector": "Barang Baku",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "MSJA",
+      "name": "Multi Spunindo Jaya Tbk",
+      "listed": "2024-01-10",
+      "ipo": 300,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "SMLE",
+      "name": "Sinergi Multi Lestarindo Tbk",
+      "listed": "2024-01-10",
+      "ipo": 175,
+      "sector": "Barang Baku",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "ACRO",
+      "name": "Samcro Hyosung Adilestari Tbk",
+      "listed": "2024-01-11",
+      "ipo": 108,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "MANG",
+      "name": "Manggung Polahraya Tbk",
+      "listed": "2024-01-11",
+      "ipo": 100,
+      "sector": "Infrastruktur",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "GRPH",
+      "name": "Griptha Putra Persada Tbk",
+      "listed": "2024-01-17",
+      "ipo": 103,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "SMGA",
+      "name": "Sumber Mineral Global Abadi Tbk",
+      "listed": "2024-01-30",
+      "ipo": 105,
+      "sector": "Barang Baku",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "ALII",
+      "name": "Ancara Logistics Indonesia Tbk",
+      "listed": "2024-02-07",
+      "ipo": 272,
+      "sector": "Energi",
+      "board": "Utama"
+    },
+    {
+      "code": "MPIX",
+      "name": "Mitra Pedagang Indonesia Tbk",
+      "listed": "2024-02-07",
+      "ipo": 268,
+      "sector": "Teknologi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "TOSK",
+      "name": "Topindo Solusi Komunika Tbk",
+      "listed": "2024-02-07",
+      "ipo": 125,
+      "sector": "Teknologi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "UNTD",
+      "name": "Terang Dunia Internusa Tbk",
+      "listed": "2024-02-07",
+      "ipo": 240,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "LIVE",
+      "name": "Homeco Victoria Makmur Tbk",
+      "listed": "2024-02-12",
+      "ipo": 148,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "MEJA",
+      "name": "Harta Djaya Karya Tbk",
+      "listed": "2024-02-12",
+      "ipo": 103,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "MKAP",
+      "name": "Multikarya Asia Pasifik Raya Tbk",
+      "listed": "2024-02-12",
+      "ipo": 115,
+      "sector": "Energi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "HYGN",
+      "name": "Ecocare Indo Pasifik Tbk",
+      "listed": "2024-02-13",
+      "ipo": 145,
+      "sector": "Perindustrian",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "BAIK",
+      "name": "Bersama Mencapai Puncak Tbk",
+      "listed": "2024-02-15",
+      "ipo": 278,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "VISI",
+      "name": "Satu Visi Putra Tbk",
+      "listed": "2024-02-27",
+      "ipo": 120,
+      "sector": "Perindustrian",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "AREA",
+      "name": "Dunia Virtual Online Tbk",
+      "listed": "2024-04-01",
+      "ipo": 131,
+      "sector": "Teknologi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "ATLA",
+      "name": "Atlantis Subsea Indonesia Tbk",
+      "listed": "2024-04-16",
+      "ipo": 100,
+      "sector": "Energi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "MHKI",
+      "name": "Multi Hanna Kreasindo Tbk",
+      "listed": "2024-04-16",
+      "ipo": 160,
+      "sector": "Perindustrian",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "DATA",
+      "name": "Remala Abadi Tbk",
+      "listed": "2024-05-07",
+      "ipo": 188,
+      "sector": "Infrastruktur",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "SOLA",
+      "name": "Xolare RCR Energy Tbk",
+      "listed": "2024-05-08",
+      "ipo": 110,
+      "sector": "Barang Baku",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "BATR",
+      "name": "Benteng Api Technic Tbk",
+      "listed": "2024-06-10",
+      "ipo": 110,
+      "sector": "Barang Baku",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "SPRE",
+      "name": "Soraya Berjaya Indonesia Tbk",
+      "listed": "2024-07-03",
+      "ipo": 125,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Akselerasi"
+    },
+    {
+      "code": "PART",
+      "name": "Cipta Perdana Lancar Tbk",
+      "listed": "2024-07-05",
+      "ipo": 105,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "BLES",
+      "name": "Superior Prima Sukses Tbk",
+      "listed": "2024-07-08",
+      "ipo": 183,
+      "sector": "Barang Baku",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "GOLF",
+      "name": "Intra GolfLink Resorts Tbk",
+      "listed": "2024-07-08",
+      "ipo": 200,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Utama"
+    },
+    {
+      "code": "ISEA",
+      "name": "Indo American Seafoods Tbk",
+      "listed": "2024-07-08",
+      "ipo": 250,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "GUNA",
+      "name": "Gunanusa Eramandiri Tbk",
+      "listed": "2024-07-09",
+      "ipo": 150,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "LABS",
+      "name": "UBC Medical Indonesia Tbk",
+      "listed": "2024-07-10",
+      "ipo": 102,
+      "sector": "Kesehatan",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "DOSS",
+      "name": "Global Sukses Digital Tbk",
+      "listed": "2024-08-07",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "NEST",
+      "name": "Esta Indonesia Tbk",
+      "listed": "2024-08-08",
+      "ipo": null,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "PTMR",
+      "name": "Master Print Tbk",
+      "listed": "2024-10-08",
+      "ipo": null,
+      "sector": "Barang Baku",
+      "board": "Pemantauan Khusus"
+    },
+    {
+      "code": "VERN",
+      "name": "Verona Indah Pictures Tbk",
+      "listed": "2024-10-08",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "DAAZ",
+      "name": "Daaz Bara Lestari Tbk",
+      "listed": "2024-11-11",
+      "ipo": 800,
+      "sector": "Barang Baku",
+      "board": "Utama"
+    },
+    {
+      "code": "BOAT",
+      "name": "Newport Marine Services Tbk",
+      "listed": "2024-11-12",
+      "ipo": null,
+      "sector": "Energi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "NAIK",
+      "name": "Adiwarna Anugerah Abadi Tbk",
+      "listed": "2024-11-13",
+      "ipo": null,
+      "sector": "Perindustrian",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "AADI",
+      "name": "Adaro Andalan Indonesia Tbk",
+      "listed": "2024-12-05",
+      "ipo": 5550,
+      "sector": "Energi",
+      "board": "Utama"
+    },
+    {
+      "code": "MDIY",
+      "name": "Daya Intiguna Yasa Tbk",
+      "listed": "2024-12-19",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Utama"
+    },
+    {
+      "code": "KSIX",
+      "name": "Kentanix Supra International Tbk",
+      "listed": "2025-01-08",
+      "ipo": 452,
+      "sector": "Properti & Real Estat",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "RATU",
+      "name": "Raharja Energi Cepu Tbk",
+      "listed": "2025-01-08",
+      "ipo": 1150,
+      "sector": "Energi",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "YOII",
+      "name": "Asuransi Digital Bersama Tbk",
+      "listed": "2025-01-08",
+      "ipo": 100,
+      "sector": "Keuangan",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "BRRC",
+      "name": "Raja Roti Cemerlang Tbk",
+      "listed": "2025-01-09",
+      "ipo": 210,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "HGII",
+      "name": "Hero Global Investment Tbk",
+      "listed": "2025-01-09",
+      "ipo": 200,
+      "sector": "Infrastruktur",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "CBDK",
+      "name": "Bangun Kosambi Sukses Tbk",
+      "listed": "2025-01-13",
+      "ipo": 4060,
+      "sector": "Properti & Real Estat",
+      "board": "Utama"
+    },
+    {
+      "code": "DGWG",
+      "name": "Delta Giri Wacana Tbk",
+      "listed": "2025-01-13",
+      "ipo": 230,
+      "sector": "Barang Baku",
+      "board": "Utama"
+    },
+    {
+      "code": "OBAT",
+      "name": "Brigit Biofarmaka Teknologi Tbk",
+      "listed": "2025-01-13",
+      "ipo": 350,
+      "sector": "Kesehatan",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "KAQI",
+      "name": "Jantra Grupo Indonesia Tbk",
+      "listed": "2025-03-10",
+      "ipo": 118,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "MINE",
+      "name": "Sinar Terang Mandiri Tbk",
+      "listed": "2025-03-10",
+      "ipo": 216,
+      "sector": "Barang Baku",
+      "board": "Utama"
+    },
+    {
+      "code": "YUPI",
+      "name": "Yupi Indo Jelly Gum Tbk",
+      "listed": "2025-03-25",
+      "ipo": 2390,
+      "sector": "Barang Konsumen Primer",
+      "board": "Utama"
+    },
+    {
+      "code": "FORE",
+      "name": "Fore Kopi Indonesia Tbk",
+      "listed": "2025-04-14",
+      "ipo": 188,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "MDLA",
+      "name": "Medela Potentia Tbk",
+      "listed": "2025-04-15",
+      "ipo": 188,
+      "sector": "Kesehatan",
+      "board": "Utama"
+    },
+    {
+      "code": "DKHH",
+      "name": "Cipta Sarana Medika Tbk",
+      "listed": "2025-05-08",
+      "ipo": 132,
+      "sector": "Kesehatan",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "ASPR",
+      "name": "Asia Pramulia Tbk",
+      "listed": "2025-07-08",
+      "ipo": null,
+      "sector": "Barang Baku",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "PSAT",
+      "name": "Pancaran Samudera Transport Tbk",
+      "listed": "2025-07-08",
+      "ipo": null,
+      "sector": "Energi",
+      "board": "Utama"
+    },
+    {
+      "code": "CDIA",
+      "name": "Chandra Daya Investasi Tbk",
+      "listed": "2025-07-09",
+      "ipo": 190,
+      "sector": "Infrastruktur",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "COIN",
+      "name": "Indokripto Koin Semesta Tbk",
+      "listed": "2025-07-09",
+      "ipo": 100,
+      "sector": "Keuangan",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "BLOG",
+      "name": "Trimitra Trans Persada Tbk",
+      "listed": "2025-07-10",
+      "ipo": null,
+      "sector": "Transportasi & Logistik",
+      "board": "Utama"
+    },
+    {
+      "code": "CHEK",
+      "name": "Diastika Biotekindo Tbk",
+      "listed": "2025-07-10",
+      "ipo": null,
+      "sector": "Kesehatan",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "MERI",
+      "name": "Merry Riana Edukasi Tbk",
+      "listed": "2025-07-10",
+      "ipo": null,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "PMUI",
+      "name": "Prima Multi Usaha Indonesia Tbk",
+      "listed": "2025-07-10",
+      "ipo": 180,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "EMAS",
+      "name": "Merdeka Gold Resources Tbk",
+      "listed": "2025-09-23",
+      "ipo": null,
+      "sector": "Barang Baku",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "PJHB",
+      "name": "Pelayaran Jaya Hidup Baru Tbk",
+      "listed": "2025-11-06",
+      "ipo": 330,
+      "sector": "Transportasi & Logistik",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "RLCO",
+      "name": "Abadi Lestari Indonesia Tbk",
+      "listed": "2025-12-08",
+      "ipo": 168,
+      "sector": "Barang Konsumen Primer",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "SUPA",
+      "name": "Super Bank Indonesia Tbk",
+      "listed": "2025-12-17",
+      "ipo": 635,
+      "sector": "Keuangan",
+      "board": "Pengembangan"
+    },
+    {
+      "code": "WBSA",
+      "name": "BSA Logistics Indonesia Tbk",
+      "listed": "2026-04-10",
+      "ipo": 168,
+      "sector": "Transportasi & Logistik",
+      "board": ""
+    },
+    {
+      "code": "JECX",
+      "name": "Nitrasanata Dharma Tbk",
+      "listed": "2026-07-07",
+      "ipo": 1250,
+      "sector": "",
+      "board": ""
+    },
+    {
+      "code": "JELI",
+      "name": "Niramas Utama Tbk",
+      "listed": "2026-07-07",
+      "ipo": 900,
+      "sector": "Barang Konsumen Primer",
+      "board": ""
+    },
+    {
+      "code": "BACH",
+      "name": "Bach Multi Global Tbk",
+      "listed": "2026-07-08",
+      "ipo": 442,
+      "sector": "",
+      "board": ""
+    },
+    {
+      "code": "EMMI",
+      "name": "Esa Medika Mandiri Tbk",
+      "listed": "2026-07-08",
+      "ipo": 470,
+      "sector": "Kesehatan",
+      "board": ""
+    },
+    {
+      "code": "PRDL",
+      "name": "Prodia Diagnostic Line Tbk",
+      "listed": "2026-07-09",
+      "ipo": 120,
+      "sector": "Kesehatan",
+      "board": ""
+    },
+    {
+      "code": "RANS",
+      "name": "Rans Entertainmen Indonesia Tbk",
+      "listed": "2026-07-10",
+      "ipo": 170,
+      "sector": "Barang Konsumen Non-Primer",
+      "board": ""
+    },
+    {
+      "code": "BUAT",
+      "name": "Bumi Atsiri Prima Tbk",
+      "listed": "2026-12-09",
+      "ipo": 168,
+      "sector": "Barang Baku",
+      "board": ""
+    }
+  ]
 }
