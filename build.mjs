@@ -425,8 +425,8 @@ function categoryPage(c) {
   </header>
   ${c.slug === "saham" ? `<nav class="hub" aria-label="Alat saham">
     <a class="hub-y" href="/kalender-dividen/2026/"><strong>📅 Kalender dividen 2026</strong><span>Jadwal dividen semua emiten BEI, per cum date</span></a>
-    <a class="hub-g" href="/saham/syariah/"><strong>🕌 Daftar saham syariah</strong><span>Cek status syariah semua saham BEI</span></a>
     <a class="hub-w" href="/saham/bei/"><strong>🇮🇩 Daftar saham Indonesia</strong><span>Semua emiten BEI, kapitalisasi pasar, dan papan</span></a>
+    <a class="hub-g" href="/saham/syariah/"><strong>🕌 Daftar saham syariah</strong><span>Cek status syariah semua saham BEI</span></a>
     <a class="hub-w" href="/saham/ipo/"><strong>🚀 Saham IPO sejak e-IPO</strong><span>Harga IPO dan kinerjanya sekarang</span></a>
     <a class="hub-p" href="/saham/"><strong>📊 Skrining saham</strong><span>JII70, JII, LQ45, IDX30, IDX80, dan indeks lain</span></a>
   </nav>` : ""}
