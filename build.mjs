@@ -670,7 +670,6 @@ if (sahamData.length) await out("saham/index.html", layout({
 <script src="/assets/saham.js?v=${BUILD}" defer></script>`,
 }));
 const lq45 = await loadIndex("lq45");
-const jiiCodes = new Set(sahamData.map((x) => x.code));
 function sahamForm(data, catLabel, src) { return `<form id="sh-form" class="sh-form" autocomplete="off" data-src="${src}">
     <label><span>Cari</span><input type="search" name="q" placeholder="Kode atau nama, mis. TLKM atau BBCA BBRI"></label>
     <label><span>Sektor</span><select name="sector"><option value="">Semua sektor</option>${[...new Set(data.map((x) => x.sector))].sort().map((v) => `<option>${esc(v)}</option>`).join("")}</select></label>
@@ -680,26 +679,28 @@ function sahamForm(data, catLabel, src) { return `<form id="sh-form" class="sh-f
     <button type="reset" class="btn btn-sm btn-ghost">Reset</button>
   </form>`; }
 function sahamTabs(active) { return `<nav class="sh-tabs" aria-label="Pilih indeks">${[["jii", "/saham/", "JII70 🕌"], ["jii30", "/saham/jii/", "JII 🕌"], ["syariah", "/saham/syariah/", "Semua syariah 🕌"], ["idx30", "/saham/idx30/", "IDX30"], ["lq45", "/saham/lq45/", "LQ45"], ["idx80", "/saham/idx80/", "IDX80"], ["idxhidiv20", "/saham/idxhidiv20/", "HIDIV20"], ["kompas100", "/saham/kompas100/", "KOMPAS100"], ["idxbumn20", "/saham/idxbumn20/", "BUMN20"]].map(([k, h, l]) => `<a href="${h}"${active === k ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav>`; }
-// Halaman skrining indeks non-syariah (LQ45, IDX30): kategori = status keanggotaan JII70
+// Halaman skrining indeks: kategori = status syariah menurut daftar saham syariah (content/data/syariah.json)
+const syrList = JSON.parse(await readFile(join(ROOT, "content", "data", "syariah.json"), "utf8"));
+const syrSet = new Set(syrList.items.map((x) => x.code));
 const indexPage = async (idx, slug, lead, tab = slug) => {
-  for (const x of idx.items) x.cat = idx.name === "JII" ? "Syariah (JII)" : jiiCodes.has(x.code) ? "Masuk JII70 (syariah)" : "Tidak masuk JII70";
+  for (const x of idx.items) x.cat = syrSet.has(x.code) ? "Syariah" : "Nonsyariah";
   await out(`${slug}.json`, JSON.stringify({ updated: idx.updated, yldLabel: "Yield 12 bln", items: idx.items }));
   if (!idx.items.length) return;
   await out(`saham/${slug}/index.html`, layout({
     title: `Skrining Saham ${idx.name}`,
-    description: `Cari dan bandingkan ${idx.items.length} saham ${idx.name} periode ${idx.period}: filter sektor, status JII70, harga per lot, dan yield dividen 12 bulan.`,
+    description: `Cari dan bandingkan ${idx.items.length} saham ${idx.name} periode ${idx.period}: filter sektor, status syariah, harga per lot, dan yield dividen 12 bulan.`,
     path: `/saham/${slug}/`,
     body: `<div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <a href="/kategori/saham/">Saham</a> › <span>Skrining ${esc(idx.name)}</span></nav>
   <header class="page-head"><h1>📊 Skrining saham ${esc(idx.name)}</h1>
-    <p class="lead">${lead}, periode <strong>${esc(idx.period)}</strong>. Saring berdasarkan sektor, status JII70, harga per lot, dan yield dividen 12 bulan.</p></header>
+    <p class="lead">${lead}, periode <strong>${esc(idx.period)}</strong>. Saring berdasarkan sektor, status syariah, harga per lot, dan yield dividen 12 bulan.</p></header>
   ${sahamTabs(tab)}
   ${idx.provisional ? `<p class="sh-prov">⚠️ ${esc(idx.provisional)}</p>` : ""}
   ${sahamForm(idx.items, "Status syariah", `/${slug}.json`)}
   <p class="sh-info"><span id="sh-count">${idx.items.length} emiten</span>${idx.updated ? ` · Harga per ${esc(idx.updated)}` : ""}</p>
   <div id="sh-grid" class="sh-grid"></div>
   ${promoBox("saham")}
-  <aside class="note"><strong>Catatan:</strong> konstituen ${esc(idx.name)} mengikuti pengumuman BEI (${esc(idx.note)}). Harga dan dividen dari Yahoo Finance, bisa tertunda. Yield dividen dihitung dari total dividen 12 bulan terakhir dibagi harga saat ini. Status “Masuk JII70” menandai saham yang juga konstituen Jakarta Islamic Index 70 — saham yang tidak masuk JII70 belum tentu non-syariah. Bukan rekomendasi membeli atau menjual saham.</aside>
+  <aside class="note"><strong>Catatan:</strong> konstituen ${esc(idx.name)} mengikuti pengumuman BEI (${esc(idx.note)}). Harga dan dividen dari Yahoo Finance, bisa tertunda. Yield dividen dihitung dari total dividen 12 bulan terakhir dibagi harga saat ini. Status syariah/nonsyariah mengacu pada <a href="/saham/syariah/">daftar saham syariah BEI</a> per ${esc(syrList.period)}. Bukan rekomendasi membeli atau menjual saham.</aside>
 </div>
 <script src="/assets/saham.js?v=${BUILD}" defer></script>`,
   }));
