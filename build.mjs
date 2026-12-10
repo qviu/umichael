@@ -737,7 +737,7 @@ const IDX_ORDER = ["JII70", "JII", "IDX30", "LQ45", "IDX80", "IDXHIDIV20", "KOMP
 }
 const BEI_COUNT = Object.keys(allQuotes).length;
 // ---------- Daftar saham syariah (content/data/syariah.json, dari berkas Daftar Saham Syariah BEI) ----------
-const SYR_CAT = { ISSI: "Konstituen ISSI", HSC: "Syariah non-ISSI", Akselerasi: "Papan Akselerasi" };
+const SYR_CAT = { ISSI: "Konstituen ISSI", HSC: "HSC (kepemilikan terkonsentrasi)", Akselerasi: "Papan Akselerasi" };
 const syariah = JSON.parse(await readFile(join(ROOT, "content", "data", "syariah.json"), "utf8"));
 const syrItems = syariah.items.map(({ code, name, sector, ket }) => shItem(code, name, sector || nameOf[code]?.sector || "Lainnya", SYR_CAT[ket] || ket, allQuotes[code]))
   .filter((x) => x.price);
