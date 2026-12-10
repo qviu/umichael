@@ -91,11 +91,12 @@
     },
     {
       "code": "MGLV",
-      "name": "Panca Anugrah Wisesa Tbk",
+      "name": "NexAI Digital Infrastruktur Tbk",
       "listed": "2021-06-08",
       "ipo": null,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Akselerasi"
+      "board": "Akselerasi",
+      "former": "Panca Anugrah Wisesa Tbk"
     },
     {
       "code": "LABA",
@@ -103,7 +104,8 @@
       "listed": "2021-06-10",
       "ipo": null,
       "sector": "Perindustrian",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "former": "Ladangbaja Murni Tbk"
     },
     {
       "code": "TRUE",
@@ -391,7 +393,8 @@
       "listed": "2022-01-03",
       "ipo": 100,
       "sector": "Energi",
-      "board": "Utama"
+      "board": "Utama",
+      "former": "Adaro Minerals Indonesia Tbk"
     },
     {
       "code": "SEMA",
@@ -415,7 +418,8 @@
       "listed": "2022-01-26",
       "ipo": null,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "former": "Net Visi Media Tbk"
     },
     {
       "code": "BAUT",
@@ -467,11 +471,12 @@
     },
     {
       "code": "BIKE",
-      "name": "Sepeda Bersama Indonesia Tbk",
+      "name": "Bhineka Inovasi Ketahanan Energi Tbk",
       "listed": "2022-03-21",
       "ipo": null,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "former": "Sepeda Bersama Indonesia Tbk"
     },
     {
       "code": "WIRG",
@@ -531,11 +536,12 @@
     },
     {
       "code": "OLIV",
-      "name": "Oscar Mitra Sukses Sejahtera Tbk",
+      "name": "Atlas Nexus Group Tbk",
       "listed": "2022-05-17",
       "ipo": null,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Akselerasi"
+      "board": "Akselerasi",
+      "former": "Oscar Mitra Sukses Sejahtera Tbk"
     },
     {
       "code": "ASHA",
@@ -675,11 +681,12 @@
     },
     {
       "code": "MORA",
-      "name": "Mora Telematika Indonesia Tbk",
+      "name": "Ekamas Mora Republik Tbk",
       "listed": "2022-08-08",
       "ipo": 396,
       "sector": "Infrastruktur",
-      "board": "Utama"
+      "board": "Utama",
+      "former": "Mora Telematika Indonesia Tbk"
     },
     {
       "code": "BUAH",
@@ -943,7 +950,8 @@
       "listed": "2023-02-07",
       "ipo": 101,
       "sector": "Teknologi",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "former": "Aviana Sinar Abadi Tbk"
     },
     {
       "code": "CHIP",
@@ -967,7 +975,8 @@
       "listed": "2023-02-08",
       "ipo": 162,
       "sector": "Barang Baku",
-      "board": "Akselerasi"
+      "board": "Akselerasi",
+      "former": "Solusi Kemasan Digital Tbk"
     },
     {
       "code": "VAST",
@@ -999,7 +1008,8 @@
       "listed": "2023-02-27",
       "ipo": 100,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "former": "Lini Imaji Kreasi Ekosistem Tbk"
     },
     {
       "code": "HILL",
@@ -1075,11 +1085,12 @@
     },
     {
       "code": "PIPA",
-      "name": "Multi Makmur Lemindo Tbk",
+      "name": "Oxala Energy International Tbk",
       "listed": "2023-04-10",
       "ipo": 105,
       "sector": "Perindustrian",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "former": "Multi Makmur Lemindo Tbk"
     },
     {
       "code": "NCKL",

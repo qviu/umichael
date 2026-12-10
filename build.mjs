@@ -1012,8 +1012,9 @@ document.addEventListener("DOMContentLoaded", () => {
     <button type="reset" class="btn btn-sm btn-ghost">Reset</button>
   </form>
   <p class="sh-info"><span id="ip-count">${rows.length} saham</span> · Kinerja = harga terkini dibanding harga IPO (disesuaikan stock split).</p>
-  <ul id="ip-list" class="ip-list">${rows.map((r) => `<li class="ip-row" data-c="${esc(r.code.toLowerCase())}" data-q="${esc(shNorm(`${r.code} ${r.name} ${STOCK_ALIAS[r.code] || ""} ${r.sector}`))}" data-y="${r.year}" data-l="${r.listed}" data-s="${esc(r.sector)}" data-k="${r.chg === null ? "na" : Math.abs(r.chg) < 0.05 ? "flat" : r.chg > 0 ? "up" : "down"}" data-chg="${r.chg ?? ""}">
+  <ul id="ip-list" class="ip-list">${rows.map((r) => `<li class="ip-row" data-c="${esc(r.code.toLowerCase())}" data-q="${esc(shNorm(`${r.code} ${r.name} ${r.former || ""} ${STOCK_ALIAS[r.code] || ""} ${r.sector}`))}" data-y="${r.year}" data-l="${r.listed}" data-s="${esc(r.sector)}" data-k="${r.chg === null ? "na" : Math.abs(r.chg) < 0.05 ? "flat" : r.chg > 0 ? "up" : "down"}" data-chg="${r.chg ?? ""}">
     <div class="ip-main"><img class="ip-logo" src="https://assets.stockbit.com/logos/companies/${esc(r.code)}.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><div><p class="dv-code">${esc(r.code)} <span>${esc(r.name)}</span></p>
+      ${r.former ? `<p class="ip-former">Dulu: ${esc(r.former)}</p>` : ""}
       <p class="ip-meta">Listing ${tgl(r.listed)}${r.sector ? ` · ${esc(r.sector)}` : ""}${r.board && r.board !== "Utama" ? ` · Papan ${esc(r.board)}` : ""}</p></div></div>
     <dl class="ip-stats"><div><dt>Harga IPO</dt><dd>${r.adj ? fmtRp(Math.round(r.adj * 100) / 100) : "—"}${r.factor !== 1 && r.adj ? `<small title="Harga IPO awal ${fmtRp(r.ipo)}, disesuaikan stock split">split</small>` : ""}</dd></div>
       <div><dt>Harga kini</dt><dd>${r.price ? fmtRp(r.price) : "—"}</dd></div>
@@ -1533,6 +1534,7 @@ const cmsConfig = {
               { name: "listed", label: "Tanggal listing", widget: "datetime", format: "YYYY-MM-DD", time_format: false },
               { name: "ipo", label: "Harga IPO (Rp/lembar)", widget: "number", value_type: "float", required: false },
               str("sector", "Sektor", { required: false }), str("board", "Papan pencatatan", { required: false }),
+              str("former", "Nama lama (saat IPO)", { required: false, hint: "Isi jika emiten sudah berganti nama sejak IPO." }),
             ] }] },
         { name: "sekuritas", label: "Daftar sekuritas", file: "content/data/sekuritas.json", format: "json",
           fields: [str("name", "Nama"), str("period", "Per tanggal", { required: false }), str("source", "Sumber"),

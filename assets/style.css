@@ -672,3 +672,4 @@ body.has-tray { padding-bottom: 76px; }
 .lb-now { border-color: var(--pink); box-shadow: 0 0 0 2px var(--pink) inset; }
 .ip-main { display: flex; gap: 12px; align-items: center; min-width: 0; }
 .ip-logo { width: 40px; height: 40px; object-fit: contain; border-radius: 10px; background: #fff; border: 1px solid var(--border); padding: 3px; flex: none; }
+.ip-former { margin: 2px 0 0; font-size: .78rem; color: var(--muted); font-style: italic; }
