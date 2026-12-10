@@ -641,9 +641,9 @@
       "code": "GGRM",
       "ipo": 10250,
       "nameIpo": "PT Gudang Garam Tbk",
-      "src": "Dikirim pengelola situs",
-      "splitUnknown": true,
-      "splitNote": "Data Yahoo Finance baru mulai Jun 2001 tanpa split; aksi korporasi 1990–2001 belum tercatat"
+      "src": "IDX Company Report GGRM (Jan 2019): listing 27 Agu 1990, harga IPO Rp10.250",
+      "splitNote": "Stock split 1:2 (3 Jun 1996, 481.022.000 → 962.044.000) dan saham bonus 1:1 (4 Jun 1996, → 1.924.088.000); sumber: IDX Company Report. Pencatatan saham pendiri 1994 bukan split.",
+      "splitExtra": 4
     },
     {
       "code": "GGRP",
