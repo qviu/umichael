@@ -151,6 +151,10 @@
     {
       "code": "sekuritas",
       "target": "/saham/sekuritas/"
+    },
+    {
+      "code": "libur",
+      "target": "/kalender-libur-bursa/"
     }
   ]
 }

@@ -238,7 +238,7 @@ ${body}
     </div>`).join("")}
     <div>
       <h3>Michael.asia</h3>
-      <a href="/bandingkan/">Bandingkan produk</a><a href="/kalkulator/">Kalkulator poin</a><a href="/rekomendasi/">Rekomendasi kartu</a><a href="/saham/">Skrining saham</a><a href="/kalender-dividen/2026/">Kalender dividen</a><a href="/saham/ipo/">Saham IPO</a><a href="/saham/syariah/">Daftar saham syariah Indonesia</a><a href="/saham/bei/">Daftar saham Indonesia</a><a href="/saham/sekuritas/">Daftar sekuritas</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}<a href="/rss/">RSS review</a>${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}${site.threads ? `<a href="${esc(site.threads)}" rel="noopener me" target="_blank">Threads ${esc(threadsHandle)}</a>` : ""}
+      <a href="/bandingkan/">Bandingkan produk</a><a href="/kalkulator/">Kalkulator poin</a><a href="/rekomendasi/">Rekomendasi kartu</a><a href="/saham/">Skrining saham</a><a href="/kalender-libur-bursa/">Kalender libur bursa</a><a href="/kalender-dividen/2026/">Kalender dividen</a><a href="/saham/ipo/">Saham IPO</a><a href="/saham/syariah/">Daftar saham syariah Indonesia</a><a href="/saham/bei/">Daftar saham Indonesia</a><a href="/saham/sekuritas/">Daftar sekuritas</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}<a href="/rss/">RSS review</a>${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}${site.threads ? `<a href="${esc(site.threads)}" rel="noopener me" target="_blank">Threads ${esc(threadsHandle)}</a>` : ""}
     </div>
   </div>
   <div class="wrap fine">© ${YEAR} ${esc(site.name)}. Konten bersifat informasi, bukan nasihat keuangan.${counterUrl ? `<span class="site-total" data-views-total hidden> · 👁 <span></span> kunjungan</span>` : ""}</div>
@@ -424,6 +424,7 @@ function categoryPage(c) {
     <p class="lead">${esc(c.intro)}</p>
   </header>
   ${c.slug === "saham" ? `<nav class="hub" aria-label="Alat saham">
+    <a class="hub-w" href="/kalender-libur-bursa/"><strong>🗓️ Kalender libur bursa 2026 & 2027</strong><span>Tanggal BEI tidak membuka perdagangan saham</span></a>
     <a class="hub-y" href="/kalender-dividen/2026/"><strong>📅 Kalender dividen 2026</strong><span>Jadwal dividen semua emiten BEI, per cum date</span></a>
     <a class="hub-w" href="/saham/bei/"><strong>🇮🇩 Daftar saham Indonesia</strong><span>Semua emiten BEI, kapitalisasi pasar, dan papan</span></a>
     <a class="hub-g" href="/saham/syariah/"><strong>🕌 Daftar saham syariah Indonesia</strong><span>Cek status syariah semua saham BEI</span></a>
@@ -800,11 +801,42 @@ if (syrItems.length) await out("saham/syariah/index.html", layout({
 </div>
 <script src="/assets/saham.js?v=${BUILD}" defer></script>`,
 }));
-// Cum date = 1 hari bursa sebelum ex-date. Hari libur bursa BEI (Peng-00171/BEI.POP/09-2025, dicocokkan dengan
-// hari tanpa perdagangan IHSG di Yahoo). Tambahkan libur tahun berikutnya saat BEI mengumumkannya.
-const IDX_HOLIDAYS = new Set(["2025-12-24", "2025-12-25", "2025-12-26", "2025-12-31",
-  "2026-01-01", "2026-01-16", "2026-02-16", "2026-02-17", "2026-03-18", "2026-03-19", "2026-03-20", "2026-03-23", "2026-03-24", "2026-04-03",
-  "2026-05-01", "2026-05-14", "2026-05-15", "2026-05-27", "2026-05-28", "2026-06-01", "2026-06-16", "2026-08-17", "2026-08-25", "2026-12-24", "2026-12-25", "2026-12-31"]);
+// Cum date = 1 hari bursa sebelum ex-date. Hari libur bursa BEI dari content/data/libur-bursa.json
+// (juga dipakai halaman /kalender-libur-bursa/). Tambahkan libur tahun berikutnya saat BEI mengumumkannya.
+const LIBUR = JSON.parse(await readFile(join(ROOT, "content", "data", "libur-bursa.json"), "utf8"));
+const IDX_HOLIDAYS = new Set(LIBUR.days.map((x) => x.date));
+{
+  const HARI = ["Minggu", "Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu"];
+  const BULAN = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"];
+  const years = [...new Set(LIBUR.days.map((x) => x.date.slice(0, 4)))].filter((y) => y >= "2026").sort();
+  const tradingDays = (y) => { let n = 0; for (const t = new Date(Date.UTC(+y, 0, 1)); t.getUTCFullYear() === +y; t.setUTCDate(t.getUTCDate() + 1)) { const w = t.getUTCDay(); if (w && w < 6 && !IDX_HOLIDAYS.has(t.toISOString().slice(0, 10))) n++; } return n; };
+  const yearHtml = (y) => {
+    const days = LIBUR.days.filter((x) => x.date.startsWith(y));
+    const months = [...new Set(days.map((x) => x.date.slice(5, 7)))];
+    return `<section class="lb-year" id="tahun-${y}"><h2>Libur bursa ${y} <small>${days.length} hari libur · ${tradingDays(y)} hari bursa</small></h2>
+    ${months.map((m) => `<div class="lb-month"><h3>${BULAN[+m - 1]} ${y}</h3>${days.filter((x) => x.date.slice(5, 7) === m).map((x) => { const d = new Date(x.date + "T00:00:00Z");
+      return `<div class="lb-row" data-d="${x.date}"><span class="lb-date"><b>${d.getUTCDate()}</b> ${BULAN[+m - 1].slice(0, 3)}</span><span class="lb-name">${esc(x.name)}<small>${HARI[d.getUTCDay()]}</small></span></div>`; }).join("")}</div>`).join("")}</section>`;
+  };
+  await out("kalender-libur-bursa/index.html", layout({
+    title: `Kalender Libur Bursa ${years.join(" & ")}`,
+    description: `Jadwal lengkap hari libur Bursa Efek Indonesia (BEI) ${years.join(" dan ")}: tanggal merah dan cuti bersama saat tidak ada perdagangan saham.`,
+    path: "/kalender-libur-bursa/",
+    body: `<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <a href="/kategori/saham/">Saham</a> › <span>Kalender libur bursa</span></nav>
+  <header class="page-head"><h1>🗓️ Kalender libur bursa ${years.join(" & ")}</h1>
+    <p class="lead">Hari-hari ketika Bursa Efek Indonesia tidak membuka perdagangan saham — libur nasional dan cuti bersama yang jatuh pada hari kerja. Pada tanggal ini tidak ada transaksi maupun penyelesaian (settlement).</p></header>
+  <p class="lb-next" id="lb-next" hidden></p>
+  <nav class="sh-tabs" aria-label="Pilih tahun">${years.map((y) => `<a href="#tahun-${y}">${y}</a>`).join("")}</nav>
+  ${years.map(yearHtml).join("")}
+  <aside class="note"><strong>Catatan:</strong> ${esc(LIBUR.note)} Libur nasional yang jatuh pada Sabtu/Minggu tidak dicantumkan. Lihat juga <a href="/kalender-dividen/2026/">kalender dividen</a> — tanggal cum date dihitung dengan melewati hari libur bursa ini.</aside>
+</div>
+<script>
+(() => { const today = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10); let next = null;
+  for (const r of document.querySelectorAll(".lb-row")) { if (r.dataset.d < today) r.classList.add("lb-past"); else if (!next) { next = r; r.classList.add("lb-now"); } }
+  if (next) { const el = document.getElementById("lb-next"); el.innerHTML = "Libur bursa berikutnya: <strong>" + next.querySelector(".lb-name").firstChild.textContent + "</strong> — " + next.querySelector("small").textContent + ", " + new Date(next.dataset.d + "T00:00:00Z").toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }); el.hidden = false; } })();
+</script>`,
+  }));
+}
 const cumOf = (ex) => { const d = new Date(ex + "T00:00:00Z"); do d.setUTCDate(d.getUTCDate() - 1); while ([0, 6].includes(d.getUTCDay()) || IDX_HOLIDAYS.has(d.toISOString().slice(0, 10))); return d.toISOString().slice(0, 10); };
 const calRows = Object.entries(allQuotes).flatMap(([code, q]) => (q.divs || [])
   .map((d) => ({ ex: wibDate(d.t), d })).map(({ ex, d }) => ({ ex, cum: cumOf(ex), d }))
@@ -1204,7 +1236,7 @@ const index = [
 await out("search.json", JSON.stringify(index));
 
 // sitemap & robots
-const urls = ["/", "/review/", "/rss/", "/panduan/", "/bandingkan/", "/kalkulator/", "/rekomendasi/", "/saham/", "/saham/lq45/", "/saham/idx30/", "/saham/idx80/", "/saham/idxhidiv20/", "/saham/kompas100/", "/saham/jii/", "/saham/idxbumn20/", "/kalender-dividen/2026/", "/saham/ipo/", "/saham/syariah/", "/saham/bei/", "/saham/sekuritas/", ...(promos.length ? ["/promo/"] : []), ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
+const urls = ["/", "/review/", "/rss/", "/panduan/", "/bandingkan/", "/kalkulator/", "/rekomendasi/", "/saham/", "/saham/lq45/", "/saham/idx30/", "/saham/idx80/", "/saham/idxhidiv20/", "/saham/kompas100/", "/saham/jii/", "/saham/idxbumn20/", "/kalender-dividen/2026/", "/kalender-libur-bursa/", "/saham/ipo/", "/saham/syariah/", "/saham/bei/", "/saham/sekuritas/", ...(promos.length ? ["/promo/"] : []), ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
   ...categories.map((c) => `/kategori/${c.slug}/`),
   ...reviews.map((r) => `/review/${r.slug}/`),
   ...guides.map((g) => `/panduan/${g.slug}/`)];
