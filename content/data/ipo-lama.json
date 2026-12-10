@@ -814,8 +814,8 @@
       "ipo": 6200,
       "nameIpo": "PT Indofood Sukses Makmur Tbk",
       "src": "IDX Company Report INDF (Jan 2019): listing 14 Jul 1994, harga IPO Rp6.200",
-      "splitUnknown": true,
-      "splitNote": "Stock split 12 Agu 1996 menambah 8.087.800.000 lembar; rasio belum diketahui (763 juta lembar tercatat sebelumnya). Buyback 2008 tidak dihitung."
+      "splitNote": "Stock split 1:2 12 Agu 1996 (rasio dari pengelola situs). Catatan: Issued History mencatat tambahan 8.087.800.000 lembar, lebih besar dari yang dihasilkan split 1:2 atas 763 juta lembar tercatat — kemungkinan termasuk pencatatan saham lain. Buyback 2008 tidak dihitung.",
+      "splitExtra": 2
     },
     {
       "code": "INDO",
