@@ -1579,6 +1579,15 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "SMMA",
+      "ipo": 1800,
+      "nameIpo": "PT Sinar Mas Multiartha Tbk",
+      "src": "IDX Company Report SMMA (Jan 2019): listing 5 Jul 1995, harga IPO Rp1.800",
+      "splitExtra": 1.3,
+      "splitUnknown": true,
+      "splitNote": "Saham bonus 10:3 16 Agu 1996 (510 juta → 663 juta) sudah dihitung. Reverse stock split 4 Feb 2003 mengurangi 1.282.269.312 lembar dari ±5,52 miliar — rasionya tidak bulat, jadi belum dihitung."
+    },
+    {
       "code": "SMRU",
       "ipo": 600,
       "nameIpo": "PT SMR Utama Tbk",
