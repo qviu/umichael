@@ -774,6 +774,13 @@
       "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
     },
     {
+      "code": "ICBP",
+      "ipo": 5395,
+      "nameIpo": "PT Indofood CBP Sukses Makmur Tbk",
+      "src": "IDX Company Report ICBP (Jan 2019): listing 7 Okt 2010, harga IPO Rp5.395",
+      "splitNote": "Stock split 1:2 27 Jul 2016 (tercatat di Yahoo Finance)."
+    },
+    {
       "code": "IDPR",
       "ipo": 1278,
       "nameIpo": "PT Indonesia Pondasi Raya Tbk",
