@@ -19,7 +19,7 @@ const titles = new Map([
   ...categories.map((c) => [`/kategori/${c.slug}/`, c.name]),
   ...reviews.map((r) => [`/review/${r.slug}/`, r.title]),
   ...guides.map((g) => [`/panduan/${g.slug}/`, g.title]),
-  ["/bandingkan/", "Bandingkan produk"], ["/review/", "Semua review"], ["/panduan/", "Panduan"], ["/kalkulator/", "Kalkulator poin"], ["/rekomendasi/", "Rekomendasi kartu kredit"], ["/promo/", "Promo"], ["/saham/", "Skrining saham syariah JII70"], ["/saham/lq45/", "Skrining saham LQ45"], ["/saham/idx30/", "Skrining saham IDX30"], ["/saham/idx80/", "Skrining saham IDX80"], ["/saham/idxhidiv20/", "Skrining saham IDX High Dividend 20"], ["/kalender-dividen/2026/", "Kalender dividen 2026"], ["/saham/ipo/", "Daftar saham IPO sejak e-IPO"], ...pages.map((pg) => [`/${pg.slug}/`, pg.title]),
+  ["/bandingkan/", "Bandingkan produk"], ["/review/", "Semua review"], ["/panduan/", "Panduan"], ["/kalkulator/", "Kalkulator poin"], ["/rekomendasi/", "Rekomendasi kartu kredit"], ["/promo/", "Promo"], ["/saham/", "Skrining saham syariah JII70"], ["/saham/lq45/", "Skrining saham LQ45"], ["/saham/idx30/", "Skrining saham IDX30"], ["/saham/idx80/", "Skrining saham IDX80"], ["/saham/idxhidiv20/", "Skrining saham IDX High Dividend 20"], ["/saham/kompas100/", "Skrining saham KOMPAS100"], ["/kalender-dividen/2026/", "Kalender dividen 2026"], ["/saham/ipo/", "Daftar saham IPO sejak e-IPO"], ...pages.map((pg) => [`/${pg.slug}/`, pg.title]),
 ]);
 
 // ---------- validasi ----------

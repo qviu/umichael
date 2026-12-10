@@ -1,0 +1,507 @@
+{
+  "name": "KOMPAS100",
+  "period": "3 Agustus 2026 – 29 Januari 2027",
+  "note": "Evaluasi mayor BEI 27 Juli 2026 (berlaku 3 Agustus 2026): BREN, BTPS, DSSA, FILM, HMSP, INTP, MTEL, SIDO, TCPI keluar; BFIN, BIPI, BNBR, COIN, EMAS, GGRM, LSIP, MINA, RMKE masuk. Evaluasi minor 2 November 2026 tanpa perubahan konstituen.",
+  "items": [
+    {
+      "code": "AADI",
+      "name": "PT Adaro Andalan Indonesia Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "ACES",
+      "name": "PT Aspirasi Hidup Indonesia Tbk",
+      "sector": "Konsumer Sekunder"
+    },
+    {
+      "code": "ADMR",
+      "name": "PT Adaro Minerals Indonesia Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "ADRO",
+      "name": "PT Alamtri Resources Indonesia Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "AKRA",
+      "name": "PT AKR Corporindo Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "AMMN",
+      "name": "PT Amman Mineral Internasional Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "AMRT",
+      "name": "PT Sumber Alfaria Trijaya Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "ANTM",
+      "name": "PT Antam (Persero) Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "ARCI",
+      "name": "PT Archi Indonesia Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "ARTO",
+      "name": "PT Bank Jago Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "ASII",
+      "name": "PT Astra International Tbk",
+      "sector": "Industri"
+    },
+    {
+      "code": "BBCA",
+      "name": "PT Bank Central Asia Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "BBNI",
+      "name": "PT Bank Negara Indonesia Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "BBRI",
+      "name": "PT Bank Rakyat Indonesia Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "BBTN",
+      "name": "PT Bank Tabungan Negara Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "BBYB",
+      "name": "PT Bank Neo Commerce Tbk.",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "BFIN",
+      "name": "PT BFI Finance Indonesia Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "BIPI",
+      "name": "PT Astrindo Nusantara Infrastruktur Tbk.",
+      "sector": "Energi"
+    },
+    {
+      "code": "BKSL",
+      "name": "PT Sentul City Tbk",
+      "sector": "Properti"
+    },
+    {
+      "code": "BMRI",
+      "name": "PT Bank Mandiri Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "BNBR",
+      "name": "Bakrie & Brothers Tbk",
+      "sector": "Industri"
+    },
+    {
+      "code": "BRIS",
+      "name": "PT Bank Syariah Indonesia Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "BRMS",
+      "name": "PT Bumi Resources Minerals Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "BRPT",
+      "name": "PT Barito Pacific Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "BSDE",
+      "name": "PT Bumi Serpong Damai Tbk",
+      "sector": "Properti"
+    },
+    {
+      "code": "BUKA",
+      "name": "PT Bukalapak.com Tbk",
+      "sector": "Teknologi & Media"
+    },
+    {
+      "code": "BULL",
+      "name": "PT Buana Lintas Lautan Tbk.",
+      "sector": "Energi"
+    },
+    {
+      "code": "BUMI",
+      "name": "PT Bumi Resources Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "BUVA",
+      "name": "PT Bukit Uluwatu Villa Tbk",
+      "sector": "Konsumer Sekunder"
+    },
+    {
+      "code": "CBDK",
+      "name": "PT Bangun Kosambi Sukses Tbk",
+      "sector": "Properti"
+    },
+    {
+      "code": "CMRY",
+      "name": "PT Cisarua Mountain Dairy Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "COIN",
+      "name": "PT Indokripto Koin Semesta Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "CPIN",
+      "name": "PT Charoen Pokphand Indonesia Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "CTRA",
+      "name": "PT Ciputra Development Tbk",
+      "sector": "Properti"
+    },
+    {
+      "code": "CUAN",
+      "name": "PT Petrindo Jaya Kreasi Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "DEWA",
+      "name": "PT Darma Henwa Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "DSNG",
+      "name": "PT Dharma Satya Nusantara Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "ELSA",
+      "name": "PT Elnusa Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "EMAS",
+      "name": "PT Merdeka Gold Resources Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "EMTK",
+      "name": "PT Elang Mahkota Teknologi Tbk",
+      "sector": "Teknologi & Media"
+    },
+    {
+      "code": "ENRG",
+      "name": "PT Energi Mega Persada Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "ERAA",
+      "name": "PT Erajaya Swasembada Tbk",
+      "sector": "Konsumer Sekunder"
+    },
+    {
+      "code": "ESSA",
+      "name": "PT ESSA Industries Indonesia Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "EXCL",
+      "name": "PT XLSMART Telecom Sejahtera Tbk",
+      "sector": "Infrastruktur"
+    },
+    {
+      "code": "GGRM",
+      "name": "PT Gudang Garam Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "GOTO",
+      "name": "PT GoTo Gojek Tokopedia Tbk",
+      "sector": "Teknologi & Media"
+    },
+    {
+      "code": "HEAL",
+      "name": "PT Medikaloka Hermina Tbk",
+      "sector": "Kesehatan"
+    },
+    {
+      "code": "HRTA",
+      "name": "PT Hartadinata Abadi Tbk",
+      "sector": "Konsumer Sekunder"
+    },
+    {
+      "code": "HRUM",
+      "name": "PT Harum Energy Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "ICBP",
+      "name": "PT Indofood CBP Sukses Makmur Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "IMPC",
+      "name": "PT Impack Pratama Industri Tbk",
+      "sector": "Industri"
+    },
+    {
+      "code": "INCO",
+      "name": "PT Vale Indonesia Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "INDF",
+      "name": "PT Indofood Sukses Makmur Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "INDY",
+      "name": "PT. Indika Energy Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "INET",
+      "name": "PT Sinergi Inti Andalan Prima Tbk.",
+      "sector": "Infrastruktur"
+    },
+    {
+      "code": "INKP",
+      "name": "PT Indah Kiat Pulp & Paper Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "ISAT",
+      "name": "PT Indosat Tbk",
+      "sector": "Infrastruktur"
+    },
+    {
+      "code": "ITMG",
+      "name": "PT Indo Tambangraya Megah Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "JPFA",
+      "name": "PT Japfa Comfeed Indonesia Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "JSMR",
+      "name": "PT Jasa Marga (Persero) Tbk",
+      "sector": "Infrastruktur"
+    },
+    {
+      "code": "KIJA",
+      "name": "PT Kawasan Industri Jababeka Tbk",
+      "sector": "Properti"
+    },
+    {
+      "code": "KLBF",
+      "name": "PT Kalbe Farma Tbk",
+      "sector": "Kesehatan"
+    },
+    {
+      "code": "KPIG",
+      "name": "PT MNC Tourism Indonesia Tbk",
+      "sector": "Konsumer Sekunder"
+    },
+    {
+      "code": "LSIP",
+      "name": "PT Perusahaan Perkebunan London Sumatra Indonesia Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "MAPA",
+      "name": "PT Map Aktif Adiperkasa Tbk",
+      "sector": "Konsumer Sekunder"
+    },
+    {
+      "code": "MAPI",
+      "name": "PT. Mitra Adiperkasa Tbk",
+      "sector": "Konsumer Sekunder"
+    },
+    {
+      "code": "MBMA",
+      "name": "PT Merdeka Battery Materials Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "MDKA",
+      "name": "PT Merdeka Copper Gold Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "MEDC",
+      "name": "PT Medco Energi Internasional Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "MIKA",
+      "name": "PT Mitra Keluarga Karyasehat Tbk",
+      "sector": "Kesehatan"
+    },
+    {
+      "code": "MINA",
+      "name": "PT Sanurhasta Mitra Tbk.",
+      "sector": "Konsumer Sekunder"
+    },
+    {
+      "code": "MYOR",
+      "name": "PT Mayora Indah Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "NCKL",
+      "name": "PT Trimegah Bangun Persada Tbk.",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "PANI",
+      "name": "PT Pantai Indah Kapuk Dua Tbk.",
+      "sector": "Properti"
+    },
+    {
+      "code": "PGAS",
+      "name": "PT Perusahaan Gas Negara (Persero) Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "PGEO",
+      "name": "PT Pertamina Geothermal Energy Tbk",
+      "sector": "Infrastruktur"
+    },
+    {
+      "code": "PNLF",
+      "name": "PT Panin Financial Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "PSAB",
+      "name": "PT J Resources Asia Pasifik Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "PTBA",
+      "name": "PT Bukit Asam (Persero) Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "PTRO",
+      "name": "PT Petrosea Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "PWON",
+      "name": "PT Pakuwon Jati Tbk",
+      "sector": "Properti"
+    },
+    {
+      "code": "RAJA",
+      "name": "PT Rukun Raharja Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "RATU",
+      "name": "PT Raharja Energi Cepu Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "RMKE",
+      "name": "PT RMK Energy Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "SCMA",
+      "name": "PT Surya Citra Media Tbk",
+      "sector": "Teknologi & Media"
+    },
+    {
+      "code": "SGER",
+      "name": "PT Sumber Global Energy Tbk.",
+      "sector": "Energi"
+    },
+    {
+      "code": "SMGR",
+      "name": "PT Semen Indonesia (Persero) Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "SMIL",
+      "name": "PT Sarana Mitra Luas Tbk",
+      "sector": "Industri"
+    },
+    {
+      "code": "SMRA",
+      "name": "PT Summarecon Agung Tbk",
+      "sector": "Properti"
+    },
+    {
+      "code": "SSIA",
+      "name": "PT Surya Semesta Internusa Tbk",
+      "sector": "Infrastruktur"
+    },
+    {
+      "code": "TAPG",
+      "name": "PT Triputra Agro Persada Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "TINS",
+      "name": "PT Timah (Persero) Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "TLKM",
+      "name": "Perusahaan Perseroan (Persero) PT Telekomunikasi Indonesia Tbk",
+      "sector": "Infrastruktur"
+    },
+    {
+      "code": "TOBA",
+      "name": "PT TBS Energi Utama Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "TOWR",
+      "name": "PT Sarana Menara Nusantara Tbk",
+      "sector": "Infrastruktur"
+    },
+    {
+      "code": "TPIA",
+      "name": "PT Chandra Asri Pacific Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "UNTR",
+      "name": "PT United Tractors Tbk",
+      "sector": "Industri"
+    },
+    {
+      "code": "UNVR",
+      "name": "PT Unilever Indonesia Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "WIFI",
+      "name": "PT Solusi Sinergi Digital Tbk",
+      "sector": "Infrastruktur"
+    },
+    {
+      "code": "WIRG",
+      "name": "PT WIR Asia Tbk",
+      "sector": "Teknologi & Media"
+    }
+  ]
+}

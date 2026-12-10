@@ -127,6 +127,10 @@
     {
       "code": "ipo",
       "target": "/saham/ipo/"
+    },
+    {
+      "code": "kompas100",
+      "target": "/saham/kompas100/"
     }
   ]
 }
