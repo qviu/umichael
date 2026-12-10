@@ -18,7 +18,7 @@ window.shMatcher = (query, codes) => {
   const grid = document.getElementById("sh-grid"), count = document.getElementById("sh-count");
   const esc = (s = "") => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const rp = (n) => "Rp" + Math.round(n).toLocaleString("id-ID");
-  let items = [], yldLabel = "Dividend yield", codes = new Set();
+  let items = [], yldLabel = "Dividend yield", codes = new Set(), shown = 60, list = [], non = {}, nonLabel = "";
 
   const card = (x) => `<article class="sh-card">
     <div class="sh-top">
@@ -34,14 +34,25 @@ window.shMatcher = (query, codes) => {
     ${x.div ? `<p class="sh-div">Dividen terakhir: ${esc(x.div)}</p>` : ""}
   </article>`;
 
+  // Daftar panjang (mis. semua saham syariah) ditampilkan bertahap, 60 kartu per klik.
+  const paint = () => {
+    grid.innerHTML = list.length ? list.slice(0, shown).map(card).join("") + (list.length > shown ? `<p class="sh-more"><button type="button" class="btn btn-sm btn-ghost">Tampilkan ${Math.min(60, list.length - shown)} lagi (${list.length - shown} tersisa)</button></p>` : "") : `<p class="sh-empty">${nonHit() || "Tidak ada emiten yang cocok dengan filter ini."}</p>`;
+  };
+  // Halaman yang menyertakan daftar kode di luar cakupan (d.non) memberi tahu kenapa kodenya tidak muncul.
+  const nonHit = () => {
+    const q = String(form.elements.q?.value || "").toUpperCase().split(/[^A-Z0-9]+/).filter((c) => non[c] !== undefined);
+    return q.length ? q.map((c) => `<strong>${esc(c)}</strong>${non[c] ? ` (${esc(non[c])})` : ""}`).join(", ") + ` ${esc(nonLabel)}.` : "";
+  };
+  grid.addEventListener("click", (e) => { if (e.target.closest(".sh-more button")) { shown += 60; paint(); } });
   const render = () => {
     const f = Object.fromEntries(new FormData(form));
     const m = window.shMatcher(f.q || "", codes);
-    let list = items.filter((x) => m(x.hay, x.code) &&
+    shown = 60;
+    list = items.filter((x) => m(x.hay, x.code) &&
       (!f.sector || x.sector === f.sector) && (!f.cat || x.cat === f.cat) && (!f.lot || x.lot <= Number(f.lot)));
     list.sort(f.sort === "lot" ? (a, b) => a.lot - b.lot : f.sort === "code" ? (a, b) => a.code.localeCompare(b.code) : (a, b) => b.yld - a.yld);
     count.textContent = `${list.length} emiten`;
-    grid.innerHTML = list.length ? list.map(card).join("") : `<p class="sh-empty">Tidak ada emiten yang cocok dengan filter ini.</p>`;
+    paint();
     try { const u = new URL(location.href); for (const [k, v] of Object.entries(f)) { if (v && !(k === "sort" && v === "yld")) u.searchParams.set(k, v); else u.searchParams.delete(k); } history.replaceState(null, "", u); } catch {}
   };
 
@@ -51,6 +62,6 @@ window.shMatcher = (query, codes) => {
   // Filter bisa dibagikan lewat URL: /saham/?sector=Energi&lot=500000
   const params = new URLSearchParams(location.search);
   for (const [k, v] of params) if (form.elements[k]) form.elements[k].value = v;
-  fetch(`${form.dataset.src || "/saham.json"}?v=${window.MA_BUILD || ""}`).then((r) => r.json()).then((d) => { items = d.items || []; for (const x of items) x.hay = window.shNorm(`${x.code} ${x.name} ${x.alias || ""} ${x.sector}`); codes = new Set(items.map((x) => x.code.toLowerCase())); if (d.yldLabel) yldLabel = d.yldLabel; render(); })
+  fetch(`${form.dataset.src || "/saham.json"}?v=${window.MA_BUILD || ""}`).then((r) => r.json()).then((d) => { items = d.items || []; for (const x of items) x.hay = window.shNorm(`${x.code} ${x.name} ${x.alias || ""} ${x.sector}`); codes = new Set(items.map((x) => x.code.toLowerCase())); if (d.yldLabel) yldLabel = d.yldLabel; non = d.non || {}; nonLabel = d.nonLabel || ""; render(); })
     .catch(() => { grid.innerHTML = `<p class="sh-empty">Gagal memuat data saham. Coba muat ulang halaman.</p>`; });
 })();

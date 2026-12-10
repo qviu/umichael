@@ -143,6 +143,10 @@
     {
       "code": "idxbumn20",
       "target": "/saham/idxbumn20/"
+    },
+    {
+      "code": "syariah",
+      "target": "/saham/syariah/"
     }
   ]
 }
