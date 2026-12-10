@@ -638,6 +638,14 @@
       "src": "OJK, Statistik Pasar Modal 2011 (Nov mgg ke-4)"
     },
     {
+      "code": "GGRM",
+      "ipo": 10250,
+      "nameIpo": "PT Gudang Garam Tbk",
+      "src": "Dikirim pengelola situs",
+      "splitUnknown": true,
+      "splitNote": "Data Yahoo Finance baru mulai Jun 2001 tanpa split; aksi korporasi 1990–2001 belum tercatat"
+    },
+    {
       "code": "GGRP",
       "ipo": 840,
       "nameIpo": "PT Gunung Raja Paksi Tbk",
