@@ -238,7 +238,7 @@ ${body}
     </div>`).join("")}
     <div>
       <h3>Michael.asia</h3>
-      <a href="/bandingkan/">Bandingkan produk</a><a href="/kalkulator/">Kalkulator poin</a><a href="/rekomendasi/">Rekomendasi kartu</a><a href="/saham/">Skrining saham</a><a href="/kalender-dividen/2026/">Kalender dividen</a><a href="/saham/ipo/">Saham IPO</a><a href="/saham/syariah/">Daftar saham syariah</a><a href="/saham/bei/">Daftar saham Indonesia</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}<a href="/rss/">RSS review</a>${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}${site.threads ? `<a href="${esc(site.threads)}" rel="noopener me" target="_blank">Threads ${esc(threadsHandle)}</a>` : ""}
+      <a href="/bandingkan/">Bandingkan produk</a><a href="/kalkulator/">Kalkulator poin</a><a href="/rekomendasi/">Rekomendasi kartu</a><a href="/saham/">Skrining saham</a><a href="/kalender-dividen/2026/">Kalender dividen</a><a href="/saham/ipo/">Saham IPO</a><a href="/saham/syariah/">Daftar saham syariah Indonesia</a><a href="/saham/bei/">Daftar saham Indonesia</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}<a href="/rss/">RSS review</a>${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}${site.threads ? `<a href="${esc(site.threads)}" rel="noopener me" target="_blank">Threads ${esc(threadsHandle)}</a>` : ""}
     </div>
   </div>
   <div class="wrap fine">© ${YEAR} ${esc(site.name)}. Konten bersifat informasi, bukan nasihat keuangan.${counterUrl ? `<span class="site-total" data-views-total hidden> · 👁 <span></span> kunjungan</span>` : ""}</div>
@@ -426,7 +426,7 @@ function categoryPage(c) {
   ${c.slug === "saham" ? `<nav class="hub" aria-label="Alat saham">
     <a class="hub-y" href="/kalender-dividen/2026/"><strong>📅 Kalender dividen 2026</strong><span>Jadwal dividen semua emiten BEI, per cum date</span></a>
     <a class="hub-w" href="/saham/bei/"><strong>🇮🇩 Daftar saham Indonesia</strong><span>Semua emiten BEI, kapitalisasi pasar, dan papan</span></a>
-    <a class="hub-g" href="/saham/syariah/"><strong>🕌 Daftar saham syariah</strong><span>Cek status syariah semua saham BEI</span></a>
+    <a class="hub-g" href="/saham/syariah/"><strong>🕌 Daftar saham syariah Indonesia</strong><span>Cek status syariah semua saham BEI</span></a>
     <a class="hub-w" href="/saham/ipo/"><strong>🚀 Saham IPO sejak e-IPO</strong><span>Harga IPO dan kinerjanya sekarang</span></a>
     <a class="hub-p" href="/saham/"><strong>📊 Skrining saham</strong><span>JII70, JII, LQ45, IDX30, IDX80, dan indeks lain</span></a>
   </nav>` : ""}
@@ -783,12 +783,12 @@ const syrCodes = new Set(syariah.items.map((x) => x.code));
 const syrNon = Object.fromEntries(Object.keys(allQuotes).filter((c) => !syrCodes.has(c)).sort().map((c) => [c, nameOf[c]?.name || ""]));
 await out("syariah.json", JSON.stringify({ updated: syrUpd, yldLabel: "Yield 12 bln", items: syrItems, non: syrNon, nonLabel: `tidak termasuk daftar saham syariah per ${syariah.period}` }));
 if (syrItems.length) await out("saham/syariah/index.html", layout({
-  title: "Daftar Saham Syariah BEI",
+  title: "Daftar Saham Syariah Indonesia",
   description: `Daftar ${syariah.items.length} saham syariah yang tercatat di Bursa Efek Indonesia per ${syariah.period}: cari kode atau nama, filter sektor, status ISSI, harga per lot, dan yield dividen.`,
   path: "/saham/syariah/",
   body: `<div class="wrap">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <a href="/kategori/saham/">Saham</a> › <span>Daftar saham syariah</span></nav>
-  <header class="page-head"><h1>🕌 Daftar saham syariah BEI</h1>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <a href="/kategori/saham/">Saham</a> › <span>Daftar saham syariah Indonesia</span></nav>
+  <header class="page-head"><h1>🕌 Daftar saham syariah Indonesia</h1>
     <p class="lead">Seluruh <strong>${syariah.items.length} saham syariah</strong> yang tercatat di Bursa Efek Indonesia per <strong>${esc(syariah.period)}</strong>. Cek apakah sebuah saham termasuk syariah, lalu saring berdasarkan sektor, status ISSI, harga per lot, dan yield dividen 12 bulan.</p></header>
   ${sahamTabs("syariah")}
   ${sahamForm(syrItems, "Keterangan", "/syariah.json")}
