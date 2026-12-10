@@ -973,7 +973,7 @@ const IPO_INFO = {};
       const s = splitInfo[it.code] || {}, listedT = new Date((beiListed[it.code] || "1970-01-01") + "T00:00:00+07:00").getTime() / 1000;
       const factor = (s.splits || []).filter((x) => x.t > listedT).reduce((a, x) => a * (Number(x.r) || 1), 1) * (Number(it.splitExtra) || 1);
       const adj = ipo / factor, price = Number(allQuotes[it.code]?.price) || Number(s.price) || 0;
-      IPO_INFO[it.code] = { ipo, adj: Math.round(adj * 100) / 100, chg: price ? Math.round((price / adj - 1) * 1000) / 10 : null, nameIpo: it.nameIpo || "" };
+      IPO_INFO[it.code] = { ipo, adj: Math.round(adj * 100) / 100, chg: price && !it.splitUnknown ? Math.round((price / adj - 1) * 1000) / 10 : null, nameIpo: it.nameIpo || "", splitUnknown: !!it.splitUnknown };
     }
   }
   const years = [...new Set(rows.map((r) => r.year))].sort().reverse();
@@ -1051,7 +1051,7 @@ addEventListener("DOMContentLoaded", () => { const f = document.getElementById("
   const items = all.items.map(({ code, name, sector, listed, shares, board }) => {
     const x = shItem(code, name, sector || nameOf[code]?.sector || "Lainnya", syrSet.has(code) ? "Syariah" : "Nonsyariah", allQuotes[code]);
     const ip = IPO_INFO[code];
-    return { ...x, board: board || "", listed: listed || "", shares: Number(shares) || 0, mcap: Math.round(x.price * (Number(shares) || 0)), ...(ip ? { ipo: ip.adj, ipo0: ip.ipo, ipoChg: ip.chg, ...(ip.nameIpo && nk(ip.nameIpo) !== nk(name) ? { ipoAs: ip.nameIpo } : {}) } : {}) };
+    return { ...x, board: board || "", listed: listed || "", shares: Number(shares) || 0, mcap: Math.round(x.price * (Number(shares) || 0)), ...(ip ? { ipo: ip.adj, ipo0: ip.ipo, ipoChg: ip.chg, ...(ip.splitUnknown ? { ipoSplitUnk: 1 } : {}), ...(ip.nameIpo && nk(ip.nameIpo) !== nk(name) ? { ipoAs: ip.nameIpo } : {}) } : {}) };
   });
   const t = Math.max(0, ...items.map((x) => x.t)), upd = t ? fmtTs(t) : "";
   const nSyr = items.filter((x) => x.cat === "Syariah").length;
@@ -1574,7 +1574,7 @@ const cmsConfig = {
             { name: "items", label: "Saham", label_singular: "saham", widget: "list", summary: "{{fields.code}} · Rp{{fields.ipo}}",
             fields: [str("code", "Kode saham"), { name: "ipo", label: "Harga IPO (Rp/lembar, sebelum split)", widget: "number", value_type: "int" },
               str("nameIpo", "Nama saat IPO", { required: false }), str("src", "Sumber", { required: false }),
-              { name: "splitExtra", label: "Faktor split tambahan", widget: "number", value_type: "float", required: false, hint: "Untuk split lama yang tidak tercatat di Yahoo Finance, mis. 4 untuk dua kali split 1:2." }, str("splitNote", "Keterangan split tambahan", { required: false })] }] },
+              { name: "splitUnknown", label: "Riwayat split belum lengkap", widget: "boolean", required: false, hint: "Centang agar kinerja sejak IPO tidak ditampilkan." }, { name: "splitExtra", label: "Faktor split tambahan", widget: "number", value_type: "float", required: false, hint: "Untuk split lama yang tidak tercatat di Yahoo Finance, mis. 4 untuk dua kali split 1:2." }, str("splitNote", "Keterangan split tambahan", { required: false })] }] },
         { name: "sekuritas", label: "Daftar sekuritas", file: "content/data/sekuritas.json", format: "json",
           fields: [str("name", "Nama"), str("period", "Per tanggal", { required: false }), str("source", "Sumber"),
             { name: "items", label: "Sekuritas", label_singular: "sekuritas", widget: "list", summary: "{{fields.code}} · {{fields.name}}",

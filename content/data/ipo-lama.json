@@ -1536,6 +1536,14 @@
       "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
     },
     {
+      "code": "SMCB",
+      "ipo": 10000,
+      "nameIpo": "PT Semen Cibinong Tbk",
+      "src": "Dikirim pengelola situs",
+      "splitUnknown": true,
+      "splitNote": "Riwayat split 1977–2002 belum tercatat; data Yahoo Finance baru mulai 2002"
+    },
+    {
       "code": "SMKL",
       "ipo": 193,
       "nameIpo": "PT Satyamitra Kemas Lestari Tbk",
