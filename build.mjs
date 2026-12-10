@@ -746,34 +746,6 @@ const IDX_ORDER = ["JII70", "JII", "IDX30", "LQ45", "IDX80", "IDXHIDIV20", "KOMP
   if (live < todo.length) console.warn(`⚠ Yahoo Finance: ${live}/${todo.length} emiten BEI lain terambil langsung — sisanya memakai data cadangan.`);
 }
 const BEI_COUNT = Object.keys(allQuotes).length;
-// ---------- Daftar seluruh saham BEI (content/data/saham-bei.json, dari berkas Daftar Saham BEI) ----------
-{
-  const all = JSON.parse(await readFile(join(ROOT, "content", "data", "saham-bei.json"), "utf8"));
-  const items = all.items.map(({ code, name, sector, listed, shares, board }) => {
-    const x = shItem(code, name, sector || nameOf[code]?.sector || "Lainnya", syrSet.has(code) ? "Syariah" : "Nonsyariah", allQuotes[code]);
-    return { ...x, board: board || "", listed: listed || "", shares: Number(shares) || 0, mcap: Math.round(x.price * (Number(shares) || 0)) };
-  });
-  const t = Math.max(0, ...items.map((x) => x.t)), upd = t ? fmtTs(t) : "";
-  const nSyr = items.filter((x) => x.cat === "Syariah").length;
-  await out("saham-bei.json", JSON.stringify({ updated: upd, yldLabel: "Yield 12 bln", items }));
-  await out("saham/bei/index.html", layout({
-    title: "Daftar Saham Indonesia (BEI)",
-    description: `Daftar lengkap ${items.length} saham yang tercatat di Bursa Efek Indonesia per ${all.period}: kode, nama emiten, tanggal listing, papan pencatatan, kapitalisasi pasar, status syariah, dan yield dividen.`,
-    path: "/saham/bei/",
-    body: `<div class="wrap">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <a href="/kategori/saham/">Saham</a> › <span>Daftar saham Indonesia</span></nav>
-  <header class="page-head"><h1>🇮🇩 Daftar saham Indonesia</h1>
-    <p class="lead">Seluruh <strong>${items.length} saham</strong> yang tercatat di Bursa Efek Indonesia per <strong>${esc(all.period)}</strong> — ${nSyr} di antaranya saham syariah. Cari kode atau nama, lalu saring berdasarkan sektor, status syariah, papan pencatatan, dan harga per lot.</p></header>
-  ${sahamTabs("bei")}
-  ${sahamForm(items, "Status syariah", "/saham-bei.json", { board: true, mcap: true })}
-  <p class="sh-info"><span id="sh-count">${items.length} emiten</span>${upd ? ` · Harga per ${esc(upd)}` : ""}</p>
-  <div id="sh-grid" class="sh-grid"></div>
-  ${promoBox("saham")}
-  <aside class="note"><strong>Catatan:</strong> sumber: ${esc(all.source)}. Status syariah mengacu pada <a href="/saham/syariah/">daftar saham syariah BEI</a> per ${esc(syrList.period)}. Kapitalisasi pasar = harga terakhir × jumlah saham tercatat. Harga dan dividen dari Yahoo Finance, bisa tertunda; saham yang sedang disuspensi atau tidak ada datanya ditampilkan tanpa harga. Bukan rekomendasi membeli atau menjual saham.</aside>
-</div>
-<script src="/assets/saham.js?v=${BUILD}" defer></script>`,
-  }));
-}
 // ---------- Daftar saham syariah (content/data/syariah.json, dari berkas Daftar Saham Syariah BEI) ----------
 const SYR_CAT = { ISSI: "Konstituen ISSI", HSC: "HSC (kepemilikan terkonsentrasi)", Akselerasi: "Papan Akselerasi" };
 const syariah = JSON.parse(await readFile(join(ROOT, "content", "data", "syariah.json"), "utf8"));
@@ -958,6 +930,7 @@ document.addEventListener("DOMContentLoaded", () => {
 </script>`,
   }));
 }
+const IPO_INFO = {};
 // ---------- Daftar saham IPO sejak e-IPO (content/data/ipo.json) ----------
 // Harga IPO disesuaikan dengan stock split sesudah listing (data split Yahoo Finance; cadangan: ipo-snapshot.json).
 {
@@ -988,6 +961,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const chg = adj && price ? (price / adj - 1) * 100 : null;
     return { ...it, price, adj, factor, chg, year: it.listed.slice(0, 4) };
   }).sort((a, b) => b.listed.localeCompare(a.listed) || a.code.localeCompare(b.code));
+  for (const r of rows) if (r.adj) IPO_INFO[r.code] = { ipo: r.ipo, adj: Math.round(r.adj * 100) / 100, chg: r.chg === null ? null : Math.round(r.chg * 10) / 10 };
   const years = [...new Set(rows.map((r) => r.year))].sort().reverse();
   const known = rows.filter((r) => r.chg !== null), up = known.filter((r) => r.chg >= 0.05).length;
   const sectors = [...new Set(rows.map((r) => r.sector).filter(Boolean))].sort();
@@ -1056,6 +1030,35 @@ addEventListener("DOMContentLoaded", () => { const f = document.getElementById("
   }));
 }
 
+// ---------- Daftar seluruh saham BEI (content/data/saham-bei.json, dari berkas Daftar Saham BEI) ----------
+{
+  const all = JSON.parse(await readFile(join(ROOT, "content", "data", "saham-bei.json"), "utf8"));
+  const items = all.items.map(({ code, name, sector, listed, shares, board }) => {
+    const x = shItem(code, name, sector || nameOf[code]?.sector || "Lainnya", syrSet.has(code) ? "Syariah" : "Nonsyariah", allQuotes[code]);
+    const ip = IPO_INFO[code];
+    return { ...x, board: board || "", listed: listed || "", shares: Number(shares) || 0, mcap: Math.round(x.price * (Number(shares) || 0)), ...(ip ? { ipo: ip.adj, ipo0: ip.ipo, ipoChg: ip.chg } : {}) };
+  });
+  const t = Math.max(0, ...items.map((x) => x.t)), upd = t ? fmtTs(t) : "";
+  const nSyr = items.filter((x) => x.cat === "Syariah").length;
+  await out("saham-bei.json", JSON.stringify({ updated: upd, yldLabel: "Yield 12 bln", items }));
+  await out("saham/bei/index.html", layout({
+    title: "Daftar Saham Indonesia (BEI)",
+    description: `Daftar lengkap ${items.length} saham yang tercatat di Bursa Efek Indonesia per ${all.period}: kode, nama emiten, tanggal listing, papan pencatatan, kapitalisasi pasar, status syariah, dan yield dividen.`,
+    path: "/saham/bei/",
+    body: `<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <a href="/kategori/saham/">Saham</a> › <span>Daftar saham Indonesia</span></nav>
+  <header class="page-head"><h1>🇮🇩 Daftar saham Indonesia</h1>
+    <p class="lead">Seluruh <strong>${items.length} saham</strong> yang tercatat di Bursa Efek Indonesia per <strong>${esc(all.period)}</strong> — ${nSyr} di antaranya saham syariah. Cari kode atau nama, lalu saring berdasarkan sektor, status syariah, papan pencatatan, dan harga per lot.</p></header>
+  ${sahamTabs("bei")}
+  ${sahamForm(items, "Status syariah", "/saham-bei.json", { board: true, mcap: true })}
+  <p class="sh-info"><span id="sh-count">${items.length} emiten</span>${upd ? ` · Harga per ${esc(upd)}` : ""}</p>
+  <div id="sh-grid" class="sh-grid"></div>
+  ${promoBox("saham")}
+  <aside class="note"><strong>Catatan:</strong> sumber: ${esc(all.source)}. Status syariah mengacu pada <a href="/saham/syariah/">daftar saham syariah BEI</a> per ${esc(syrList.period)}. Kapitalisasi pasar = harga terakhir × jumlah saham tercatat. Harga IPO (disesuaikan stock split) tersedia untuk ${items.filter((x) => x.ipo).length} saham yang IPO sejak e-IPO 2021 — lihat <a href="/saham/ipo/">daftar saham IPO</a>. Harga dan dividen dari Yahoo Finance, bisa tertunda; saham yang sedang disuspensi atau tidak ada datanya ditampilkan tanpa harga. Bukan rekomendasi membeli atau menjual saham.</aside>
+</div>
+<script src="/assets/saham.js?v=${BUILD}" defer></script>`,
+  }));
+}
 // Alamat lama kalender & /kalender-dividen/ → kalender tahun berjalan
 for (const [from, to] of [[`saham/dividen-${CAL_YEAR}`, `/kalender-dividen/${CAL_YEAR}/`], ["kalender-dividen", `/kalender-dividen/${CAL_YEAR}/`]]) {
   await out(`${from}/index.html`, `<!doctype html><html lang="id"><head><meta charset="utf-8"><title>Kalender dividen ${CAL_YEAR}</title><link rel="canonical" href="${site.url}${to}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${to}"><script>location.replace("${to}" + location.search + location.hash)</script></head><body><p>Halaman ini pindah ke <a href="${to}">Kalender dividen ${CAL_YEAR}</a>.</p></body></html>`);
