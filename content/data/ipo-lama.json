@@ -612,6 +612,13 @@
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
+      "code": "EXCL",
+      "ipo": 2000,
+      "nameIpo": "PT Excelcomindo Pratama Tbk",
+      "src": "IDX Company Report EXCL (Jan 2019): listing 29 Sep 2005, harga IPO Rp2.000",
+      "splitNote": "Tidak ada split/saham bonus di Issued History; hanya right issue dan program insentif."
+    },
+    {
       "code": "FAPA",
       "ipo": 1840,
       "nameIpo": "PT FAP Agri Tbk",
