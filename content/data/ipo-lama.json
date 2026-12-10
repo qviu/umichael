@@ -1539,9 +1539,9 @@
       "code": "SMCB",
       "ipo": 10000,
       "nameIpo": "PT Semen Cibinong Tbk",
-      "src": "IDX Channel, 6 Agu 2023 (178.750 saham @Rp10.000, nominal Rp1.000)",
-      "splitUnknown": true,
-      "splitNote": "Dividen saham Nov 1989 (→50,05 juta lembar), stock split 28 Jul 1997 (rasio tidak diketahui; →164,2 juta), saham bonus 10 Sep 1997 (→821 juta), restrukturisasi obligasi 19 Des 2001 (→6,51 miliar). Rasio split 1997 belum diketahui, jadi kinerja sejak IPO tidak dihitung."
+      "src": "solusibangunindonesia.com (Kronologi Pencatatan Saham); IDX Channel 6 Agu 2023",
+      "splitNote": "Dividen saham 20 Nov 1989 ×15 (3.575.000 → 53.625.000), stock split 28 Jul 1997 ×2, saham bonus 10 Sep 1997 ×3,5 (328.410.000 → 1.149.435.000). Total faktor 105. Right issue dan restrukturisasi obligasi 2001 tidak dihitung sebagai split.",
+      "splitExtra": 105
     },
     {
       "code": "SMKL",
