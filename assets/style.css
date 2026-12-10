@@ -626,3 +626,22 @@ body.has-tray { padding-bottom: 76px; }
 .sh-card-hsc .sh-cat { background: #fff6cc; color: #5c4a00; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .sh-card-hsc .sh-cat { background: #3a331a; color: #ffe98a; } }
 :root[data-theme="dark"] .sh-card-hsc .sh-cat { background: #3a331a; color: #ffe98a; }
+/* Menu alat saham di kategori Saham: 4 kartu ringkas */
+.hub { display: grid; grid-template-columns: 1fr; gap: 10px; margin: 18px 0; }
+@media (min-width: 640px) { .hub { grid-template-columns: 1fr 1fr; } }
+.hub a { display: block; padding: 12px 40px 12px 16px; border-radius: var(--radius); border: 1px solid var(--border); background: var(--surface); color: var(--text); text-decoration: none; position: relative; }
+.hub a::after { content: "→"; position: absolute; right: 16px; top: 50%; transform: translateY(-50%); font-weight: 700; opacity: .6; }
+.hub a:hover { box-shadow: var(--shadow); }
+.hub strong { display: block; font-size: 1.02rem; }
+.hub span { display: block; font-size: .88rem; color: var(--muted); margin-top: 2px; }
+.hub .hub-y { background: #fff6cc; border-color: #f0dc8a; }
+.hub .hub-g { background: #e3f1e1; border-color: #b9d8b3; }
+.hub .hub-p { background: #fde6f3; border-color: #f4b8da; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .hub .hub-y { background: #3a331a; border-color: #5c5024; }
+  :root:not([data-theme="light"]) .hub .hub-g { background: #1f3626; border-color: #2f5238; }
+  :root:not([data-theme="light"]) .hub .hub-p { background: #3d2133; border-color: #63344f; }
+}
+:root[data-theme="dark"] .hub .hub-y { background: #3a331a; border-color: #5c5024; }
+:root[data-theme="dark"] .hub .hub-g { background: #1f3626; border-color: #2f5238; }
+:root[data-theme="dark"] .hub .hub-p { background: #3d2133; border-color: #63344f; }
