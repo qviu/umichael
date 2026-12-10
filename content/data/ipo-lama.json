@@ -882,6 +882,14 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "ISAT",
+      "ipo": 7000,
+      "nameIpo": "PT Indosat Tbk",
+      "src": "IDX Company Report ISAT (Jan 2019): listing 19 Okt 1994, harga IPO Rp7.000",
+      "splitExtra": 5,
+      "splitNote": "Stock split 1:5 18 Mar 2004 (1.035,5 juta → 5.177,5 juta lembar) dari Issued History; data Yahoo baru mulai akhir Mar 2004. Split 1:4 Okt 2024 dari Yahoo."
+    },
+    {
       "code": "ISSP",
       "ipo": 295,
       "nameIpo": "PT Steel Pipe Industry of Indonesia Tbk",
