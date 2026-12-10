@@ -1105,6 +1105,14 @@
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
     },
     {
+      "code": "MEGA",
+      "ipo": 1200,
+      "nameIpo": "PT Bank Mega Tbk",
+      "src": "IDX Company Report MEGA (Jan 2019): listing 17 Apr 2000, harga IPO Rp1.200",
+      "splitExtra": 2.342105,
+      "splitNote": "Dari Issued History: bonus + dividen saham 500:174 2001 (×1,348), bonus 500:150 + dividen saham 500:108 2005 (×1,516), bonus 2011 460,08 juta lembar (×1,146). Bonus 70:67 2009, 2013 (Yahoo 876:500; Issued History menunjukkan ×1,91), 2022 dan 2:1 2026 dari Yahoo. Right issue 2002 dan 2006 tidak dihitung."
+    },
+    {
       "code": "MGNA",
       "ipo": 105,
       "nameIpo": "PT Magna Finance Tbk",
