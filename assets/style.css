@@ -623,8 +623,6 @@ body.has-tray { padding-bottom: 76px; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .sh-prov { background: #3a331a; border-color: #5c5024; color: var(--text); } }
 :root[data-theme="dark"] .sh-prov { background: #3a331a; border-color: #5c5024; color: var(--text); }
 .sh-more{grid-column:1/-1;text-align:center;margin:8px 0}
-.sh-card-hsc { background: #fff6cc; border-color: #f0dc8a; }
-.sh-card-hsc .sh-cat { background: #ffe98a; color: #5c4a00; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .sh-card-hsc { background: #3a331a; border-color: #5c5024; } :root:not([data-theme="light"]) .sh-card-hsc .sh-cat { background: #5c5024; color: #ffe98a; } }
-:root[data-theme="dark"] .sh-card-hsc { background: #3a331a; border-color: #5c5024; }
-:root[data-theme="dark"] .sh-card-hsc .sh-cat { background: #5c5024; color: #ffe98a; }
+.sh-card-hsc .sh-cat { background: #fff6cc; color: #5c4a00; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .sh-card-hsc .sh-cat { background: #3a331a; color: #ffe98a; } }
+:root[data-theme="dark"] .sh-card-hsc .sh-cat { background: #3a331a; color: #ffe98a; }
