@@ -605,7 +605,9 @@ body.has-tray { padding-bottom: 76px; }
 .dv-links { margin: 0 0 14px; color: var(--muted); font-size: .92rem; }
 /* Daftar saham IPO */
 .ip-years { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
-.ip-years span { background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 4px 12px; font-size: .82rem; color: var(--muted); }
+.ip-years button { font: inherit; cursor: pointer; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 6px 14px; font-size: .82rem; color: var(--muted); }
+.ip-years button[aria-pressed="true"] { background: var(--forest); border-color: var(--forest); color: var(--on-forest); }
+.ip-years button[aria-pressed="true"] b { color: var(--lime); }
 .ip-years b { color: var(--text); margin-right: 2px; }
 .ip-list { list-style: none; margin: 12px 0; padding: 0; display: grid; gap: 10px; }
 .ip-row { display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: center; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 12px 14px; }

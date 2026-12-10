@@ -978,7 +978,9 @@ document.addEventListener("DOMContentLoaded", () => {
     }));
   }
   if (live < list.length) console.warn(`⚠ Yahoo Finance: ${live}/${list.length} data split saham IPO terambil langsung — sisanya memakai data cadangan.`);
-  const rows = list.map((it) => {
+  const SEC = { "Barang Baku": "Material Dasar", "Barang Konsumen Non-Primer": "Konsumer Sekunder", "Barang Konsumen Primer": "Konsumer Primer", "Perindustrian": "Industri", "Properti & Real Estat": "Properti", "Teknologi": "Teknologi & Media" };
+  const rows = list.map((it0) => {
+    const it = { ...it0, sector: SEC[it0.sector] || it0.sector || nameOf[it0.code]?.sector || "" };
     const s = splitInfo[it.code] || {}, listedT = new Date(it.listed + "T00:00:00+07:00").getTime() / 1000;
     const factor = (s.splits || []).filter((x) => x.t > listedT).reduce((a, x) => a * (Number(x.r) || 1), 1);
     const price = Number(allQuotes[it.code]?.price) || Number(s.price) || 0;
@@ -987,7 +989,7 @@ document.addEventListener("DOMContentLoaded", () => {
     return { ...it, price, adj, factor, chg, year: it.listed.slice(0, 4) };
   }).sort((a, b) => b.listed.localeCompare(a.listed) || a.code.localeCompare(b.code));
   const years = [...new Set(rows.map((r) => r.year))].sort().reverse();
-  const known = rows.filter((r) => r.chg !== null), up = known.filter((r) => r.chg > 0).length;
+  const known = rows.filter((r) => r.chg !== null), up = known.filter((r) => r.chg >= 0.05).length;
   const sectors = [...new Set(rows.map((r) => r.sector).filter(Boolean))].sort();
   const pct = (n) => (n > 0 ? "+" : "") + n.toLocaleString("id-ID", { maximumFractionDigits: n > -10 && n < 10 ? 1 : 0 }) + "%";
   const tgl = (s) => { const d = new Date(s + "T00:00:00Z"); return `${d.getUTCDate()} ${BULAN[d.getUTCMonth()].slice(0, 3)} ${d.getUTCFullYear()}`; };
@@ -1000,22 +1002,22 @@ document.addEventListener("DOMContentLoaded", () => {
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <a href="/kategori/saham/">Saham</a> › <span>Saham IPO</span></nav>
   <header class="page-head"><h1>🚀 Daftar saham IPO sejak e-IPO</h1>
     <p class="lead">${rows.length} emiten melantai di Bursa Efek Indonesia sejak penawaran umum perdana memakai sistem elektronik <strong>e-IPO</strong> (emiten pertama: UNIQ, 8 Maret 2021). Dari ${known.length} saham yang harga IPO-nya tercatat, <strong>${up} saham</strong> kini di atas harga IPO dan ${known.length - up} di bawah atau sama.</p></header>
-  <div class="ip-years">${years.map((y) => `<span><b>${rows.filter((r) => r.year === y).length}</b> IPO ${y}</span>`).join("")}</div>
+  <div class="ip-years" id="ip-years">${years.map((y) => `<button type="button" data-y="${y}"><b>${rows.filter((r) => r.year === y).length}</b> IPO ${y}</button>`).join("")}</div>
   <form id="ip-form" class="sh-form" autocomplete="off">
     <label><span>Cari</span><input type="search" name="q" placeholder="Kode atau nama, mis. BREN"></label>
     <label><span>Tahun listing</span><select name="y"><option value="">Semua tahun</option>${years.map((y) => `<option>${y}</option>`).join("")}</select></label>
     <label><span>Sektor</span><select name="sector"><option value="">Semua sektor</option>${sectors.map((v) => `<option>${esc(v)}</option>`).join("")}</select></label>
-    <label><span>Kinerja</span><select name="k"><option value="">Semua</option><option value="up">Di atas harga IPO</option><option value="down">Di bawah harga IPO</option><option value="na">Harga IPO belum tercatat</option></select></label>
+    <label><span>Kinerja</span><select name="k"><option value="">Semua</option><option value="up">Di atas harga IPO</option><option value="flat">Sama dengan harga IPO</option><option value="down">Di bawah harga IPO</option><option value="na">Harga IPO belum tercatat</option></select></label>
     <label><span>Urutkan</span><select name="sort"><option value="new">Listing terbaru</option><option value="old">Listing terlama</option><option value="best">Kinerja tertinggi</option><option value="worst">Kinerja terendah</option><option value="code">Kode A–Z</option></select></label>
     <button type="reset" class="btn btn-sm btn-ghost">Reset</button>
   </form>
   <p class="sh-info"><span id="ip-count">${rows.length} saham</span> · Kinerja = harga terkini dibanding harga IPO (disesuaikan stock split).</p>
-  <ul id="ip-list" class="ip-list">${rows.map((r) => `<li class="ip-row" data-c="${esc(r.code.toLowerCase())}" data-q="${esc(shNorm(`${r.code} ${r.name} ${STOCK_ALIAS[r.code] || ""}`))}" data-y="${r.year}" data-l="${r.listed}" data-s="${esc(r.sector)}" data-k="${r.chg === null ? "na" : r.chg > 0 ? "up" : "down"}" data-chg="${r.chg ?? ""}">
+  <ul id="ip-list" class="ip-list">${rows.map((r) => `<li class="ip-row" data-c="${esc(r.code.toLowerCase())}" data-q="${esc(shNorm(`${r.code} ${r.name} ${STOCK_ALIAS[r.code] || ""} ${r.sector}`))}" data-y="${r.year}" data-l="${r.listed}" data-s="${esc(r.sector)}" data-k="${r.chg === null ? "na" : Math.abs(r.chg) < 0.05 ? "flat" : r.chg > 0 ? "up" : "down"}" data-chg="${r.chg ?? ""}">
     <div class="ip-main"><p class="dv-code">${esc(r.code)} <span>${esc(r.name)}</span></p>
       <p class="ip-meta">Listing ${tgl(r.listed)}${r.sector ? ` · ${esc(r.sector)}` : ""}${r.board && r.board !== "Utama" ? ` · Papan ${esc(r.board)}` : ""}</p></div>
     <dl class="ip-stats"><div><dt>Harga IPO</dt><dd>${r.adj ? fmtRp(Math.round(r.adj * 100) / 100) : "—"}${r.factor !== 1 && r.adj ? `<small title="Harga IPO awal ${fmtRp(r.ipo)}, disesuaikan stock split">split</small>` : ""}</dd></div>
       <div><dt>Harga kini</dt><dd>${r.price ? fmtRp(r.price) : "—"}</dd></div>
-      <div><dt>Sejak IPO</dt><dd class="${r.chg === null ? "" : r.chg > 0 ? "ip-up" : "ip-down"}">${r.chg === null ? "—" : pct(r.chg)}</dd></div></dl></li>`).join("")}</ul>
+      <div><dt>Sejak IPO</dt><dd class="${r.chg === null || Math.abs(r.chg) < 0.05 ? "" : r.chg > 0 ? "ip-up" : "ip-down"}">${r.chg === null ? "—" : pct(r.chg)}</dd></div></dl></li>`).join("")}</ul>
   <p id="ip-empty" class="sh-empty" hidden>Tidak ada saham IPO yang cocok dengan filter ini.</p>
   ${promoBox("saham")}
   <aside class="note"><strong>Catatan:</strong> daftar emiten dan tanggal listing dari data Bursa Efek Indonesia; harga IPO dari pengumuman penawaran umum yang dikutip media (Kontan, StockWatch). Harga IPO yang belum tercatat ditandai “—” dan akan dilengkapi bertahap. Harga terkini dari Yahoo Finance dan bisa tertunda. Kinerja belum memperhitungkan dividen. Bukan rekomendasi membeli atau menjual saham.</aside>
@@ -1025,12 +1027,15 @@ document.addEventListener("DOMContentLoaded", () => {
 <script>
 addEventListener("DOMContentLoaded", () => { const f = document.getElementById("ip-form"), list = document.getElementById("ip-list"), rows = [...list.children], cnt = document.getElementById("ip-count"), empty = document.getElementById("ip-empty"), codes = new Set(IP_CODES.split(" "));
   const num = (r) => r.dataset.chg === "" ? null : Number(r.dataset.chg);
+  const chips = [...document.querySelectorAll("#ip-years button")];
+  for (const c of chips) c.addEventListener("click", () => { f.y.value = f.y.value === c.dataset.y ? "" : c.dataset.y; run(); });
   const run = () => { const v = Object.fromEntries(new FormData(f)); const m = window.shMatcher(v.q || "", codes); let n = 0;
     rows.forEach((r) => { const ok = m(r.dataset.q, r.dataset.c) && (!v.y || r.dataset.y === v.y) && (!v.sector || r.dataset.s === v.sector) && (!v.k || r.dataset.k === v.k); r.hidden = !ok; if (ok) n++; });
     const s = v.sort || "new", cmp = { new: (a, b) => b.dataset.l.localeCompare(a.dataset.l), old: (a, b) => a.dataset.l.localeCompare(b.dataset.l), code: (a, b) => a.dataset.c.localeCompare(b.dataset.c),
       best: (a, b) => (num(b) ?? -1e9) - (num(a) ?? -1e9), worst: (a, b) => (num(a) ?? 1e9) - (num(b) ?? 1e9) }[s];
     rows.slice().sort(cmp).forEach((r) => list.append(r));
     cnt.textContent = n + " saham"; empty.hidden = n > 0;
+    for (const c of chips) c.setAttribute("aria-pressed", c.dataset.y === v.y ? "true" : "false");
     try { const u = new URL(location.href); for (const [k, val] of Object.entries(v)) val && !(k === "sort" && val === "new") ? u.searchParams.set(k, val) : u.searchParams.delete(k); history.replaceState(null, "", u); } catch {} };
   f.addEventListener("input", run); f.addEventListener("reset", () => setTimeout(run, 0)); f.addEventListener("submit", (e) => e.preventDefault());
   const p = new URLSearchParams(location.search); for (const [k, val] of p) if (f.elements[k]) f.elements[k].value = val; run(); });
