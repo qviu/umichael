@@ -428,8 +428,8 @@ function categoryPage(c) {
     <a class="hub-w" href="/saham/bei/"><strong>🇮🇩 Daftar saham Indonesia</strong><span>Semua emiten BEI, kapitalisasi pasar, dan papan</span></a>
     <a class="hub-g" href="/saham/syariah/"><strong>🕌 Daftar saham syariah Indonesia</strong><span>Cek status syariah semua saham BEI</span></a>
     <a class="hub-w" href="/saham/ipo/"><strong>🚀 Saham IPO sejak e-IPO</strong><span>Harga IPO dan kinerjanya sekarang</span></a>
-    <a class="hub-w" href="/saham/sekuritas/"><strong>🏦 Daftar sekuritas di Indonesia</strong><span>Anggota Bursa, kode broker, dan aplikasinya</span></a>
     <a class="hub-p" href="/saham/"><strong>📊 Skrining saham</strong><span>JII70, JII, LQ45, IDX30, IDX80, dan indeks lain</span></a>
+    <a class="hub-w" href="/saham/sekuritas/"><strong>🏦 Daftar sekuritas di Indonesia</strong><span>Anggota Bursa, kode broker, dan aplikasinya</span></a>
   </nav>` : ""}
   ${c.slug === "kartu-kredit" ? `<div class="rec-cta"><p>💡 <strong>Bingung pilih kartu?</strong> Ketik kebutuhan Anda, kami carikan yang paling cocok.</p><a class="btn btn-sm" href="/rekomendasi/">Cari rekomendasi →</a></div>` : ""}
   ${promoBox(c.slug)}
