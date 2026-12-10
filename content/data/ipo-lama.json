@@ -8,6 +8,12 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "AGII",
+      "ipo": 1100,
+      "nameIpo": "PT Aneka Gas Industri Tbk",
+      "src": "OJK, Statistik Pasar Modal 2016 (Des mgg ke-4)"
+    },
+    {
       "code": "ANDI",
       "ipo": 200,
       "nameIpo": "PT Andira Agro Tbk",
@@ -44,10 +50,22 @@
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
     },
     {
+      "code": "BGTG",
+      "ipo": 103,
+      "nameIpo": "PT Bank Ganesha Tbk",
+      "src": "OJK, Statistik Pasar Modal 2016 (Des mgg ke-4)"
+    },
+    {
       "code": "BLUE",
       "ipo": 130,
       "nameIpo": "PT Berkah Prima Perkasa Tbk",
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
+    },
+    {
+      "code": "BOGA",
+      "ipo": 103,
+      "nameIpo": "PT Bintang Oto Global Tbk",
+      "src": "OJK, Statistik Pasar Modal 2016 (Des mgg ke-4)"
     },
     {
       "code": "BOLA",
@@ -98,6 +116,12 @@
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
     },
     {
+      "code": "CASA",
+      "ipo": 130,
+      "nameIpo": "PT Capital Financial Indonesia Tbk",
+      "src": "OJK, Statistik Pasar Modal 2016 (Des mgg ke-4)"
+    },
+    {
       "code": "CCSI",
       "ipo": 250,
       "nameIpo": "PT Communication Cable Systems Indonesia Tbk",
@@ -138,6 +162,12 @@
       "ipo": 300,
       "nameIpo": "PT Cahayasakti Investindo Sukses Tbk",
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
+    },
+    {
+      "code": "DAYA",
+      "ipo": 180,
+      "nameIpo": "PT Duta IntidayaTbk",
+      "src": "OJK, Statistik Pasar Modal 2016 (Des mgg ke-4)"
     },
     {
       "code": "DEAL",
@@ -362,6 +392,12 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "JGLE",
+      "ipo": 140,
+      "nameIpo": "PT Graha Andrasentra Propertindo Tbk",
+      "src": "OJK, Statistik Pasar Modal 2016 (Des mgg ke-4)"
+    },
+    {
       "code": "JMAS",
       "ipo": 140,
       "nameIpo": "PT Asuransi Jiwa Syariah Jasa Mitra Abadi Tbk",
@@ -450,6 +486,12 @@
       "ipo": 168,
       "nameIpo": "PT MAP Boga Adiperkasa Tbk",
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
+    },
+    {
+      "code": "MARI",
+      "ipo": 750,
+      "nameIpo": "PT Mahaka Radio Integra Tbk",
+      "src": "OJK, Statistik Pasar Modal 2016 (Des mgg ke-4)"
     },
     {
       "code": "MARK",
@@ -554,6 +596,12 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "OASA",
+      "ipo": 190,
+      "nameIpo": "PT Protech Mitra Perkasa",
+      "src": "OJK, Statistik Pasar Modal 2016 (Des mgg ke-4)"
+    },
+    {
       "code": "OPMS",
       "ipo": 135,
       "nameIpo": "PT Optima Prima Metal Sinergi Tbk",
@@ -576,6 +624,12 @@
       "ipo": 850,
       "nameIpo": "PT Panca Budi Idaman Tbk",
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
+    },
+    {
+      "code": "PBSA",
+      "ipo": 1200,
+      "nameIpo": "PT Paramita Bangun Sarana Tbk",
+      "src": "OJK, Statistik Pasar Modal 2016 (Des mgg ke-4)"
     },
     {
       "code": "PCAR",
@@ -632,10 +686,22 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "POWR",
+      "ipo": 1500,
+      "nameIpo": "PT Cikarang Listrindo Tbk",
+      "src": "OJK, Statistik Pasar Modal 2016 (Des mgg ke-4)"
+    },
+    {
       "code": "PPRE",
       "ipo": 430,
       "nameIpo": "PT PP Presisi Tbk",
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
+    },
+    {
+      "code": "PRDA",
+      "ipo": 6500,
+      "nameIpo": "PT Prodia Widyahusada Tbk",
+      "src": "OJK, Statistik Pasar Modal 2016 (Des mgg ke-4)"
     },
     {
       "code": "PRIM",
@@ -696,6 +762,12 @@
       "ipo": 188,
       "nameIpo": "PT Surya Fajar Capital Tbk",
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
+    },
+    {
+      "code": "SHIP",
+      "ipo": 140,
+      "nameIpo": "PT Sillo Maritime Perdana Tbk",
+      "src": "OJK, Statistik Pasar Modal 2016 (Des mgg ke-4)"
     },
     {
       "code": "SINI",
@@ -834,6 +906,12 @@
       "ipo": 450,
       "nameIpo": "PT Ginting Jaya Energi Tbk",
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
+    },
+    {
+      "code": "WSBP",
+      "ipo": 490,
+      "nameIpo": "PT Waskita Beton Precast Tbk",
+      "src": "OJK, Statistik Pasar Modal 2016 (Des mgg ke-4)"
     },
     {
       "code": "YELO",
