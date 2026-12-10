@@ -157,7 +157,9 @@
       "code": "BBNI",
       "ipo": 850,
       "nameIpo": "PT Bank Negara Indonesia (Persero) Tbk",
-      "src": "Dikirim pengelola situs"
+      "src": "Dikirim pengelola situs",
+      "splitExtra": 0.06666666666666667,
+      "splitNote": "Reverse split 15:1 pada Desember 2003 (nominal Rp500 → Rp7.500; sumber: bni.co.id), tidak tercatat di Yahoo Finance"
     },
     {
       "code": "BBRI",
