@@ -1,8 +1,14 @@
 {
   "name": "JII70",
-  "period": "",
-  "note": "Konstituen Jakarta Islamic Index 70 (daftar per Desember 2026). Kategori Blue Chip/Growth/Dividend mengikuti klasifikasi saham.info.",
+  "period": "1 Desember 2026 – 31 Mei 2027",
+  "note": "Konstituen Jakarta Islamic Index 70 periode 1 Desember 2026 – 31 Mei 2027. Kategori Blue Chip/Growth/Dividend mengikuti klasifikasi saham.info.",
   "items": [
+    {
+      "code": "AADI",
+      "name": "PT Adaro Andalan Indonesia Tbk",
+      "sector": "Energi",
+      "cat": "Syariah Dividend"
+    },
     {
       "code": "AALI",
       "name": "PT Astra Agro Lestari Tbk",
@@ -16,9 +22,9 @@
       "cat": "Syariah Growth"
     },
     {
-      "code": "ADHI",
-      "name": "PT Adhi Karya (Persero) Tbk",
-      "sector": "Industri & Konstruksi",
+      "code": "ADMR",
+      "name": "PT Adaro Minerals Indonesia Tbk",
+      "sector": "Energi",
       "cat": "Syariah Growth"
     },
     {
@@ -40,21 +46,15 @@
       "cat": "Syariah Growth"
     },
     {
-      "code": "AMRT",
-      "name": "PT Sumber Alfaria Trijaya Tbk",
-      "sector": "Konsumer Primer",
-      "cat": "Syariah Growth"
-    },
-    {
       "code": "ANTM",
       "name": "PT Antam (Persero) Tbk",
       "sector": "Material Dasar",
       "cat": "Syariah Growth"
     },
     {
-      "code": "ASRI",
-      "name": "PT Alam Sutera Realty Tbk",
-      "sector": "Properti",
+      "code": "ARCI",
+      "name": "PT Archi Indonesia Tbk",
+      "sector": "Material Dasar",
       "cat": "Syariah Growth"
     },
     {
@@ -64,20 +64,20 @@
       "cat": "Syariah Dividend"
     },
     {
-      "code": "BRIS",
-      "name": "PT Bank Syariah Indonesia Tbk",
-      "sector": "Keuangan",
-      "cat": "Syariah Blue Chip"
+      "code": "AVIA",
+      "name": "PT Avia Avian Tbk",
+      "sector": "Material Dasar",
+      "cat": "Syariah Dividend"
+    },
+    {
+      "code": "BKSL",
+      "name": "PT Sentul City Tbk",
+      "sector": "Properti",
+      "cat": "Syariah Growth"
     },
     {
       "code": "BRMS",
       "name": "PT Bumi Resources Minerals Tbk",
-      "sector": "Material Dasar",
-      "cat": "Syariah Growth"
-    },
-    {
-      "code": "BRPT",
-      "name": "PT Barito Pacific Tbk",
       "sector": "Material Dasar",
       "cat": "Syariah Growth"
     },
@@ -94,10 +94,34 @@
       "cat": "Syariah Dividend"
     },
     {
+      "code": "BUMI",
+      "name": "PT Bumi Resources Tbk",
+      "sector": "Energi",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "BWPT",
+      "name": "PT Eagle High Plantations Tbk",
+      "sector": "Konsumer Primer",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "CMRY",
+      "name": "PT Cisarua Mountain Dairy Tbk",
+      "sector": "Konsumer Primer",
+      "cat": "Syariah Dividend"
+    },
+    {
       "code": "CPIN",
       "name": "PT Charoen Pokphand Indonesia Tbk",
       "sector": "Konsumer Primer",
       "cat": "Syariah Blue Chip"
+    },
+    {
+      "code": "CPRO",
+      "name": "PT Central Proteina Prima Tbk",
+      "sector": "Konsumer Primer",
+      "cat": "Syariah Growth"
     },
     {
       "code": "CTRA",
@@ -106,9 +130,15 @@
       "cat": "Syariah Growth"
     },
     {
-      "code": "DILD",
-      "name": "PT Intiland Development Tbk",
-      "sector": "Properti",
+      "code": "DEWA",
+      "name": "PT Darma Henwa Tbk",
+      "sector": "Energi",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "DKFT",
+      "name": "PT Central Omega Resources Tbk",
+      "sector": "Material Dasar",
       "cat": "Syariah Growth"
     },
     {
@@ -118,10 +148,16 @@
       "cat": "Syariah Growth"
     },
     {
-      "code": "EMTK",
-      "name": "PT Elang Mahkota Teknologi Tbk",
-      "sector": "Teknologi & Media",
-      "cat": "Syariah Blue Chip"
+      "code": "ELSA",
+      "name": "PT Elnusa Tbk",
+      "sector": "Energi",
+      "cat": "Syariah Dividend"
+    },
+    {
+      "code": "ENRG",
+      "name": "PT Energi Mega Persada Tbk",
+      "sector": "Energi",
+      "cat": "Syariah Growth"
     },
     {
       "code": "ERAA",
@@ -146,6 +182,12 @@
       "name": "PT Medikaloka Hermina Tbk",
       "sector": "Kesehatan",
       "cat": "Syariah Growth"
+    },
+    {
+      "code": "HRTA",
+      "name": "PT Hartadinata Abadi Tbk",
+      "sector": "Konsumer Sekunder",
+      "cat": "Syariah Dividend"
     },
     {
       "code": "HRUM",
@@ -176,6 +218,12 @@
       "name": "PT. Indika Energy Tbk",
       "sector": "Energi",
       "cat": "Syariah Dividend"
+    },
+    {
+      "code": "INET",
+      "name": "PT Sinergi Inti Andalan Prima Tbk",
+      "sector": "Infrastruktur",
+      "cat": "Syariah Growth"
     },
     {
       "code": "INKP",
@@ -214,10 +262,28 @@
       "cat": "Syariah Blue Chip"
     },
     {
+      "code": "KIJA",
+      "name": "PT Kawasan Industri Jababeka Tbk",
+      "sector": "Properti",
+      "cat": "Syariah Growth"
+    },
+    {
       "code": "KLBF",
       "name": "PT Kalbe Farma Tbk",
       "sector": "Kesehatan",
       "cat": "Syariah Blue Chip"
+    },
+    {
+      "code": "KPIG",
+      "name": "PT MNC Tourism Indonesia Tbk",
+      "sector": "Konsumer Sekunder",
+      "cat": "Syariah Growth"
+    },
+    {
+      "code": "LPPF",
+      "name": "PT Matahari Department Store Tbk",
+      "sector": "Konsumer Sekunder",
+      "cat": "Syariah Dividend"
     },
     {
       "code": "LSIP",
@@ -232,9 +298,9 @@
       "cat": "Syariah Growth"
     },
     {
-      "code": "MAPI",
-      "name": "PT. Mitra Adiperkasa Tbk",
-      "sector": "Konsumer Sekunder",
+      "code": "MBMA",
+      "name": "PT Merdeka Battery Materials Tbk",
+      "sector": "Material Dasar",
       "cat": "Syariah Growth"
     },
     {
@@ -244,28 +310,10 @@
       "cat": "Syariah Growth"
     },
     {
-      "code": "MIDI",
-      "name": "PT Midi Utama Indonesia Tbk",
-      "sector": "Konsumer Primer",
-      "cat": "Syariah Growth"
-    },
-    {
       "code": "MIKA",
       "name": "PT Mitra Keluarga Karyasehat Tbk",
       "sector": "Kesehatan",
       "cat": "Syariah Growth"
-    },
-    {
-      "code": "MNCN",
-      "name": "PT. Media Nusantara Citra Tbk",
-      "sector": "Teknologi & Media",
-      "cat": "Syariah Dividend"
-    },
-    {
-      "code": "MTEL",
-      "name": "PT Dayamitra Telekomunikasi Tbk",
-      "sector": "Infrastruktur",
-      "cat": "Syariah Dividend"
     },
     {
       "code": "MYOR",
@@ -274,21 +322,15 @@
       "cat": "Syariah Blue Chip"
     },
     {
-      "code": "PGAS",
-      "name": "PT Perusahaan Gas Negara (Persero) Tbk",
-      "sector": "Energi",
-      "cat": "Syariah Dividend"
-    },
-    {
-      "code": "PNBS",
-      "name": "PT Bank Panin Dubai Syariah Tbk",
-      "sector": "Keuangan",
+      "code": "NICL",
+      "name": "PT PAM Mineral Tbk",
+      "sector": "Material Dasar",
       "cat": "Syariah Growth"
     },
     {
-      "code": "PRDA",
-      "name": "PT Prodia Widyahusada Tbk",
-      "sector": "Kesehatan",
+      "code": "PGAS",
+      "name": "PT Perusahaan Gas Negara (Persero) Tbk",
+      "sector": "Energi",
       "cat": "Syariah Dividend"
     },
     {
@@ -298,21 +340,9 @@
       "cat": "Syariah Dividend"
     },
     {
-      "code": "PTPP",
-      "name": "PT PP (Persero) Tbk",
-      "sector": "Industri & Konstruksi",
-      "cat": "Syariah Growth"
-    },
-    {
-      "code": "PWON",
-      "name": "PT Pakuwon Jati Tbk",
-      "sector": "Properti",
-      "cat": "Syariah Growth"
-    },
-    {
-      "code": "SCMA",
-      "name": "PT Surya Citra Media Tbk",
-      "sector": "Teknologi & Media",
+      "code": "RAJA",
+      "name": "PT Rukun Raharja Tbk",
+      "sector": "Energi",
       "cat": "Syariah Growth"
     },
     {
@@ -322,16 +352,10 @@
       "cat": "Syariah Dividend"
     },
     {
-      "code": "SILO",
-      "name": "PT Siloam International Hospitals Tbk",
-      "sector": "Kesehatan",
-      "cat": "Syariah Growth"
-    },
-    {
-      "code": "SMGR",
-      "name": "PT Semen Indonesia (Persero) Tbk",
-      "sector": "Material Dasar",
-      "cat": "Syariah Blue Chip"
+      "code": "SMDR",
+      "name": "PT Samudera Indonesia Tbk",
+      "sector": "Transportasi & Logistik",
+      "cat": "Syariah Dividend"
     },
     {
       "code": "SMRA",
@@ -346,9 +370,9 @@
       "cat": "Syariah Dividend"
     },
     {
-      "code": "SSMS",
-      "name": "PT Sawit Sumbermas Sarana Tbk",
-      "sector": "Konsumer Primer",
+      "code": "SSIA",
+      "name": "PT Surya Semesta Internusa Tbk",
+      "sector": "Infrastruktur",
       "cat": "Syariah Growth"
     },
     {
@@ -358,14 +382,8 @@
       "cat": "Syariah Dividend"
     },
     {
-      "code": "TBIG",
-      "name": "PT Tower Bersama Infrastructure Tbk",
-      "sector": "Infrastruktur",
-      "cat": "Syariah Growth"
-    },
-    {
-      "code": "TKIM",
-      "name": "PT Pabrik Kertas Tjiwi Kimia Tbk",
+      "code": "TINS",
+      "name": "PT Timah (Persero) Tbk",
       "sector": "Material Dasar",
       "cat": "Syariah Growth"
     },
@@ -376,15 +394,9 @@
       "cat": "Syariah Blue Chip"
     },
     {
-      "code": "TOTL",
-      "name": "PT Total Bangun Persada Tbk",
-      "sector": "Industri & Konstruksi",
-      "cat": "Syariah Dividend"
-    },
-    {
-      "code": "TOWR",
-      "name": "PT Sarana Menara Nusantara Tbk",
-      "sector": "Infrastruktur",
+      "code": "TOBA",
+      "name": "PT TBS Energi Utama Tbk",
+      "sector": "Energi",
       "cat": "Syariah Growth"
     },
     {
@@ -406,23 +418,10 @@
       "cat": "Syariah Blue Chip"
     },
     {
-      "code": "WEGE",
-      "name": "PT Wijaya Karya Bangunan Gedung Tbk",
-      "sector": "Industri & Konstruksi",
-      "cat": "Syariah Growth"
-    },
-    {
-      "code": "WIKA",
-      "name": "PT Wijaya Karya (Persero) Tbk",
-      "sector": "Industri & Konstruksi",
-      "cat": "Syariah Growth"
-    },
-    {
-      "code": "WTON",
-      "name": "PT Wijaya Karya Beton Tbk",
-      "sector": "Industri & Konstruksi",
+      "code": "WIFI",
+      "name": "PT Solusi Sinergi Digital Tbk",
+      "sector": "Infrastruktur",
       "cat": "Syariah Growth"
     }
-  ],
-  "provisional": "Daftar ini belum diperbarui ke periode 1 Desember 2026 – 31 Mei 2027 dan sebagian anggotanya berasal dari periode lama. Perubahan terbaru: AALI, AMMN, AUTO, BWPT, CPRO, INCO, INET, LPPF, NICL, SMDR, SMSM masuk; BRIS, IMPC, MAPI, MARK, MEDC, MTEL, RATU, SMGR, SRTG, TCPI, TKIM keluar."
+  ]
 }
