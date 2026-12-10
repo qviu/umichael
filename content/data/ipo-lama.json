@@ -86,6 +86,14 @@
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
     },
     {
+      "code": "ASII",
+      "ipo": 14850,
+      "nameIpo": "PT Astra International Tbk",
+      "src": "Dikirim pengelola situs",
+      "splitUnknown": true,
+      "splitNote": "Data Yahoo Finance baru mulai Okt 2000 (hanya split 1:10 Juni 2012); aksi korporasi 1990–2000 belum tercatat"
+    },
+    {
       "code": "ASMI",
       "ipo": 270,
       "nameIpo": "PT Asuransi Mitra Maparya Tbk",
