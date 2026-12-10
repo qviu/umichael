@@ -939,8 +939,11 @@ const IPO_INFO = {};
   try { ipoSnap = JSON.parse(await readFile(join(ROOT, "content", "data", "ipo-snapshot.json"), "utf8")); } catch {}
   const splitInfo = {}; let live = 0;
   const list = ipoData.items || [];
-  for (let i = 0; i < list.length; i += 10) {
-    await Promise.all(list.slice(i, i + 10).map(async ({ code }) => {
+  // Harga IPO sebelum e-IPO (content/data/ipo-lama.json) — hanya ditampilkan di Daftar saham Indonesia
+  const lama = (JSON.parse(await readFile(join(ROOT, "content", "data", "ipo-lama.json"), "utf8")).items || []).filter((x) => !list.some((y) => y.code === x.code));
+  const fetchList = [...list, ...lama];
+  for (let i = 0; i < fetchList.length; i += 10) {
+    await Promise.all(fetchList.slice(i, i + 10).map(async ({ code }) => {
       try {
         const r = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${code}.JK?range=max&interval=3mo&events=split`, { signal: AbortSignal.timeout(12000), headers: { "User-Agent": "Mozilla/5.0" } });
         if (!r.ok) throw new Error("HTTP " + r.status);
@@ -950,7 +953,8 @@ const IPO_INFO = {};
       } catch { if (ipoSnap[code]) splitInfo[code] = ipoSnap[code]; }
     }));
   }
-  if (live < list.length) console.warn(`⚠ Yahoo Finance: ${live}/${list.length} data split saham IPO terambil langsung — sisanya memakai data cadangan.`);
+  const expect = fetchList.filter(({ code }) => !ipoSnap[code]?.noYahoo).length; // noYahoo: saham disuspensi lama, tak ada data di Yahoo
+  if (live < expect) console.warn(`⚠ Yahoo Finance: ${live}/${expect} data split saham IPO terambil langsung — sisanya memakai data cadangan.`);
   const SEC = { "Barang Baku": "Material Dasar", "Barang Konsumen Non-Primer": "Konsumer Sekunder", "Barang Konsumen Primer": "Konsumer Primer", "Perindustrian": "Industri", "Properti & Real Estat": "Properti", "Teknologi": "Teknologi & Media" };
   const rows = list.map((it0) => {
     const it = { ...it0, sector: SEC[it0.sector] || it0.sector || nameOf[it0.code]?.sector || "" };
@@ -962,6 +966,16 @@ const IPO_INFO = {};
     return { ...it, price, adj, factor, chg, year: it.listed.slice(0, 4) };
   }).sort((a, b) => b.listed.localeCompare(a.listed) || a.code.localeCompare(b.code));
   for (const r of rows) if (r.adj) IPO_INFO[r.code] = { ipo: r.ipo, adj: Math.round(r.adj * 100) / 100, chg: r.chg === null ? null : Math.round(r.chg * 10) / 10 };
+  {
+    const beiListed = Object.fromEntries(JSON.parse(await readFile(join(ROOT, "content", "data", "saham-bei.json"), "utf8")).items.map((x) => [x.code, x.listed]));
+    for (const it of lama) {
+      const ipo = Number(it.ipo) || 0; if (!ipo) continue;
+      const s = splitInfo[it.code] || {}, listedT = new Date((beiListed[it.code] || "1970-01-01") + "T00:00:00+07:00").getTime() / 1000;
+      const factor = (s.splits || []).filter((x) => x.t > listedT).reduce((a, x) => a * (Number(x.r) || 1), 1);
+      const adj = ipo / factor, price = Number(allQuotes[it.code]?.price) || Number(s.price) || 0;
+      IPO_INFO[it.code] = { ipo, adj: Math.round(adj * 100) / 100, chg: price ? Math.round((price / adj - 1) * 1000) / 10 : null, nameIpo: it.nameIpo || "" };
+    }
+  }
   const years = [...new Set(rows.map((r) => r.year))].sort().reverse();
   const known = rows.filter((r) => r.chg !== null), up = known.filter((r) => r.chg >= 0.05).length;
   const sectors = [...new Set(rows.map((r) => r.sector).filter(Boolean))].sort();
@@ -1033,10 +1047,11 @@ addEventListener("DOMContentLoaded", () => { const f = document.getElementById("
 // ---------- Daftar seluruh saham BEI (content/data/saham-bei.json, dari berkas Daftar Saham BEI) ----------
 {
   const all = JSON.parse(await readFile(join(ROOT, "content", "data", "saham-bei.json"), "utf8"));
+  const nk = (n) => String(n).toLowerCase().replace(/\b(pt|tbk)\b|[^a-z0-9]/g, "").slice(0, 12);
   const items = all.items.map(({ code, name, sector, listed, shares, board }) => {
     const x = shItem(code, name, sector || nameOf[code]?.sector || "Lainnya", syrSet.has(code) ? "Syariah" : "Nonsyariah", allQuotes[code]);
     const ip = IPO_INFO[code];
-    return { ...x, board: board || "", listed: listed || "", shares: Number(shares) || 0, mcap: Math.round(x.price * (Number(shares) || 0)), ...(ip ? { ipo: ip.adj, ipo0: ip.ipo, ipoChg: ip.chg } : {}) };
+    return { ...x, board: board || "", listed: listed || "", shares: Number(shares) || 0, mcap: Math.round(x.price * (Number(shares) || 0)), ...(ip ? { ipo: ip.adj, ipo0: ip.ipo, ipoChg: ip.chg, ...(ip.nameIpo && nk(ip.nameIpo) !== nk(name) ? { ipoAs: ip.nameIpo } : {}) } : {}) };
   });
   const t = Math.max(0, ...items.map((x) => x.t)), upd = t ? fmtTs(t) : "";
   const nSyr = items.filter((x) => x.cat === "Syariah").length;
@@ -1054,7 +1069,7 @@ addEventListener("DOMContentLoaded", () => { const f = document.getElementById("
   <p class="sh-info"><span id="sh-count">${items.length} emiten</span>${upd ? ` · Harga per ${esc(upd)}` : ""}</p>
   <div id="sh-grid" class="sh-grid"></div>
   ${promoBox("saham")}
-  <aside class="note"><strong>Catatan:</strong> sumber: ${esc(all.source)}. Status syariah mengacu pada <a href="/saham/syariah/">daftar saham syariah BEI</a> per ${esc(syrList.period)}. Kapitalisasi pasar = harga terakhir × jumlah saham tercatat. Harga IPO (disesuaikan stock split) tersedia untuk ${items.filter((x) => x.ipo).length} saham yang IPO sejak e-IPO 2021 — lihat <a href="/saham/ipo/">daftar saham IPO</a>. Harga dan dividen dari Yahoo Finance, bisa tertunda; saham yang sedang disuspensi atau tidak ada datanya ditampilkan tanpa harga. Bukan rekomendasi membeli atau menjual saham.</aside>
+  <aside class="note"><strong>Catatan:</strong> sumber: ${esc(all.source)}. Status syariah mengacu pada <a href="/saham/syariah/">daftar saham syariah BEI</a> per ${esc(syrList.period)}. Kapitalisasi pasar = harga terakhir × jumlah saham tercatat. Harga IPO (disesuaikan stock split) baru tersedia untuk ${items.filter((x) => x.ipo).length} saham: IPO sejak e-IPO 2021 (lihat <a href="/saham/ipo/">daftar saham IPO</a>) dan IPO lama dari Statistik Pasar Modal OJK (harga = nilai emisi ÷ jumlah saham ditawarkan); sisanya dilengkapi bertahap. Harga dan dividen dari Yahoo Finance, bisa tertunda; saham yang sedang disuspensi atau tidak ada datanya ditampilkan tanpa harga. Bukan rekomendasi membeli atau menjual saham.</aside>
 </div>
 <script src="/assets/saham.js?v=${BUILD}" defer></script>`,
   }));
@@ -1554,6 +1569,11 @@ const cmsConfig = {
               str("former", "Nama lama (saat IPO)", { required: false, hint: "Isi jika emiten sudah berganti nama sejak IPO." }),
               { name: "uw", label: "Penjamin pelaksana emisi", widget: "list", required: false, hint: "Nama sekuritas tanpa “PT”, mis. Mandiri Sekuritas." },
             ] }] },
+        { name: "ipolama", label: "Harga IPO sebelum 2021", file: "content/data/ipo-lama.json", format: "json",
+          fields: [{ name: "note", label: "Catatan", widget: "text", required: false },
+            { name: "items", label: "Saham", label_singular: "saham", widget: "list", summary: "{{fields.code}} · Rp{{fields.ipo}}",
+            fields: [str("code", "Kode saham"), { name: "ipo", label: "Harga IPO (Rp/lembar, sebelum split)", widget: "number", value_type: "int" },
+              str("nameIpo", "Nama saat IPO", { required: false }), str("src", "Sumber", { required: false })] }] },
         { name: "sekuritas", label: "Daftar sekuritas", file: "content/data/sekuritas.json", format: "json",
           fields: [str("name", "Nama"), str("period", "Per tanggal", { required: false }), str("source", "Sumber"),
             { name: "items", label: "Sekuritas", label_singular: "sekuritas", widget: "list", summary: "{{fields.code}} · {{fields.name}}",

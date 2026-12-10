@@ -36,7 +36,7 @@ window.shMatcher = (query, codes) => {
       <div><dt>${esc(yldLabel)}</dt><dd class="${x.yld >= 5 ? "sh-hi" : ""}">${x.yld ? x.yld.toLocaleString("id-ID", { maximumFractionDigits: 2 }) + "%" : "—"}</dd></div>
     </dl>
     ${x.board ? `<p class="sh-div">Papan ${esc(x.board)}${x.listed ? ` · listing ${esc(tgl(x.listed))}` : ""}${x.price ? ` · per lot ${rp(x.lot)}` : ""}</p>` : ""}
-    ${x.ipo ? `<p class="sh-div">Harga IPO ${rp(x.ipo)}${x.ipo0 && x.ipo0 !== x.ipo ? ` <small>(awal ${rp(x.ipo0)}, disesuaikan split)</small>` : ""}${x.ipoChg !== null && x.ipoChg !== undefined ? ` · <span class="${x.ipoChg >= 0.05 ? "ip-up" : x.ipoChg <= -0.05 ? "ip-down" : ""}">${x.ipoChg > 0 ? "+" : ""}${x.ipoChg.toLocaleString("id-ID", { maximumFractionDigits: Math.abs(x.ipoChg) < 10 ? 1 : 0 })}% sejak IPO</span>` : ""}</p>` : ""}
+    ${x.ipo ? `<p class="sh-div">Harga IPO ${rp(x.ipo)}${x.ipo0 && x.ipo0 !== x.ipo ? ` <small>(awal ${rp(x.ipo0)}, disesuaikan split)</small>` : ""}${x.ipoChg !== null && x.ipoChg !== undefined ? ` · <span class="${x.ipoChg >= 0.05 ? "ip-up" : x.ipoChg <= -0.05 ? "ip-down" : ""}">${x.ipoChg > 0 ? "+" : ""}${x.ipoChg.toLocaleString("id-ID", { maximumFractionDigits: Math.abs(x.ipoChg) < 10 ? 1 : 0 })}% sejak IPO</span>` : ""}${x.ipoAs ? ` <small>(IPO sebagai ${esc(x.ipoAs)})</small>` : ""}</p>` : ""}
     ${x.div ? `<p class="sh-div">Dividen terakhir: ${esc(x.div)}</p>` : ""}
   </article>`;
 

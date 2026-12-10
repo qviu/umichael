@@ -1,0 +1,305 @@
+{
+  "note": "Harga IPO saham yang listing sebelum e-IPO (2021). Harga = nilai emisi ÷ jumlah saham ditawarkan, dari Statistik Pasar Modal OJK.",
+  "items": [
+    {
+      "code": "ANDI",
+      "ipo": 200,
+      "nameIpo": "PT Andira Agro Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "BOSS",
+      "ipo": 400,
+      "nameIpo": "PT Borneo Olah Sarana Sukses Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "BPTR",
+      "ipo": 100,
+      "nameIpo": "PT Batavia Prosperindo Trans Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "BRIS",
+      "ipo": 510,
+      "nameIpo": "PT Bank BRI Syariah Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "BTPS",
+      "ipo": 975,
+      "nameIpo": "PT Bank Tabungan Pensiunan Nasional Syariah Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "CAKK",
+      "ipo": 168,
+      "nameIpo": "PT Cahayaputra Asa Keramik Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "CITY",
+      "ipo": 120,
+      "nameIpo": "PT Natura City Developments Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "DEAL",
+      "ipo": 150,
+      "nameIpo": "PT Dewata Freightinternational Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "DFAM",
+      "ipo": 115,
+      "nameIpo": "PT Dafam Property Indonesia Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "DIGI",
+      "ipo": 200,
+      "nameIpo": "PT Arkadia Digital Media Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "DIVA",
+      "ipo": 2950,
+      "nameIpo": "PT Distribusi Voucher Nusantara Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "FILM",
+      "ipo": 210,
+      "nameIpo": "PT MD Pictures",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "GHON",
+      "ipo": 1170,
+      "nameIpo": "PT Gihon Telekomunikasi Indonesia Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "GOOD",
+      "ipo": 1284,
+      "nameIpo": "PT Garudafood Putra Putri Jaya Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "HEAL",
+      "ipo": 3700,
+      "nameIpo": "PT Medikaloka Hermina Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "HELI",
+      "ipo": 110,
+      "nameIpo": "PT Jaya Trishindo Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "HKMU",
+      "ipo": 230,
+      "nameIpo": "PT HK Metals Utama",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "INPS",
+      "ipo": 276,
+      "nameIpo": "PT Indah Prakasa Sentosa Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "IPCC",
+      "ipo": 1640,
+      "nameIpo": "PT Indonesia Kendaraan Terminal Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "JSKY",
+      "ipo": 400,
+      "nameIpo": "PT Sky Energy Indonesia Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "LAND",
+      "ipo": 390,
+      "nameIpo": "PT Trimitra Propertindo Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "LUCK",
+      "ipo": 285,
+      "nameIpo": "PT Sentral Mitra Informatika Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "MAPA",
+      "ipo": 2100,
+      "nameIpo": "PT MAP Aktif Adiperkasa Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "MGRO",
+      "ipo": 225,
+      "nameIpo": "PT Mahkota Group Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "MOLI",
+      "ipo": 580,
+      "nameIpo": "PT Madusari Murni Indah Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "MPRO",
+      "ipo": 110,
+      "nameIpo": "PT Propertindo Mulia Investama Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "MSIN",
+      "ipo": 500,
+      "nameIpo": "PT MNC Studios International",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "NFCX",
+      "ipo": 1850,
+      "nameIpo": "PT NFC Indonesia Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "NICK",
+      "ipo": 200,
+      "nameIpo": "PT Charnic Capital Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "NUSA",
+      "ipo": 150,
+      "nameIpo": "PT Sinergi Megah Internusa Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "PANI",
+      "ipo": 108,
+      "nameIpo": "PT Pratama Abadi Nusa Industri Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "POLA",
+      "ipo": 135,
+      "nameIpo": "PT Pool Advista Finance",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "POLL",
+      "ipo": 615,
+      "nameIpo": "PT Pollux Properti Indonesia Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "PRIM",
+      "ipo": 500,
+      "nameIpo": "PT Royal Prima Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "PZZA",
+      "ipo": 1100,
+      "nameIpo": "PT Sarimelati Kencana Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "RISE",
+      "ipo": 163,
+      "nameIpo": "PT Jaya Sukses Makmur Sentosa Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "SAPX",
+      "ipo": 250,
+      "nameIpo": "PT Satria Antaran Prima Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "SATU",
+      "ipo": 117,
+      "nameIpo": "PT Kotasatu Properti Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "SKRN",
+      "ipo": 700,
+      "nameIpo": "PT Superkrane Mitra Utama Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "SOSS",
+      "ipo": 275,
+      "nameIpo": "PT Shield On Service Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "SOTS",
+      "ipo": 165,
+      "nameIpo": "PT Satria Mega Kencana Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "SPTO",
+      "ipo": 1160,
+      "nameIpo": "PT Surya Pertiwi Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "SURE",
+      "ipo": 155,
+      "nameIpo": "PT Super Energy Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "SWAT",
+      "ipo": 160,
+      "nameIpo": "PT Sriwahana Adityajakarta Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "TCPI",
+      "ipo": 138,
+      "nameIpo": "PT Transcoal Pacific Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "TNCA",
+      "ipo": 150,
+      "nameIpo": "PT Trimuda Nuansa Citra Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "TRUK",
+      "ipo": 230,
+      "nameIpo": "PT Guna Timur Raya Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "TUGU",
+      "ipo": 3850,
+      "nameIpo": "PT Asuransi Tugu Pratama Indonesia Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "URBN",
+      "ipo": 1200,
+      "nameIpo": "PT Urban Jakarta Propertindo Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "YELO",
+      "ipo": 375,
+      "nameIpo": "PT Yelooo Integra Datanet Tbk",
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    }
+  ]
+}
