@@ -20,7 +20,7 @@ window.shMatcher = (query, codes) => {
   const rp = (n) => "Rp" + Math.round(n).toLocaleString("id-ID");
   let items = [], yldLabel = "Dividend yield", codes = new Set(), shown = 60, list = [], non = {}, nonLabel = "";
 
-  const card = (x) => `<article class="sh-card">
+  const card = (x) => `<article class="sh-card${/^HSC/.test(x.cat) ? " sh-card-hsc" : ""}">
     <div class="sh-top">
       <img src="${esc(x.logo)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
       <div><p class="sh-code">${esc(x.code)}</p><p class="sh-name">${esc(x.name)}</p></div>
