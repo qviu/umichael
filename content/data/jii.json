@@ -1,28 +1,17 @@
 {
   "name": "JII",
   "period": "1 Desember 2026 – 31 Mei 2027",
-  "note": "Daftar sementara (28 dari 30 saham): disusun dari daftar JII November 2025 lalu disesuaikan dengan evaluasi Mei 2026 (masuk ADMR, ARCI, BKSL, DEWA, ENRG, RAJA, WIFI; keluar ASII, BRPT, DSSA, INCO, ISAT, PANI, PGEO) dan November 2026 (masuk AMMN, INCO, TINS; keluar BRIS, MEDC, RATU). PTRO dikeluarkan karena tidak termasuk JII70 periode Desember 2026. Dua saham belum teridentifikasi.",
-  "provisional": "Daftar sementara: 28 dari 30 saham JII sudah teridentifikasi (semua anggota JII70 periode Desember 2026); dua saham lagi masih dicari.",
+  "note": "Konstituen Jakarta Islamic Index (30 saham syariah paling likuid) periode 1 Desember 2026 – 31 Mei 2027.",
   "items": [
-    {
-      "code": "ADMR",
-      "name": "PT Adaro Minerals Indonesia Tbk",
-      "sector": "Energi"
-    },
     {
       "code": "ADRO",
       "name": "PT Alamtri Resources Indonesia Tbk",
       "sector": "Energi"
     },
     {
-      "code": "AKRA",
-      "name": "PT AKR Corporindo Tbk",
-      "sector": "Energi"
-    },
-    {
-      "code": "AMMN",
-      "name": "PT Amman Mineral Internasional Tbk",
-      "sector": "Material Dasar"
+      "code": "TLKM",
+      "name": "Perusahaan Perseroan (Persero) PT Telekomunikasi Indonesia Tbk",
+      "sector": "Infrastruktur"
     },
     {
       "code": "ANTM",
@@ -30,14 +19,54 @@
       "sector": "Material Dasar"
     },
     {
-      "code": "ARCI",
-      "name": "PT Archi Indonesia Tbk",
-      "sector": "Material Dasar"
+      "code": "BUMI",
+      "name": "PT Bumi Resources Tbk",
+      "sector": "Energi"
     },
     {
-      "code": "BKSL",
-      "name": "PT Sentul City Tbk",
-      "sector": "Properti"
+      "code": "UNVR",
+      "name": "PT Unilever Indonesia Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "INDF",
+      "name": "PT Indofood Sukses Makmur Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "PGAS",
+      "name": "PT Perusahaan Gas Negara (Persero) Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "ICBP",
+      "name": "PT Indofood CBP Sukses Makmur Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "PTBA",
+      "name": "PT Bukit Asam (Persero) Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "DEWA",
+      "name": "PT Darma Henwa Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "KLBF",
+      "name": "PT Kalbe Farma Tbk",
+      "sector": "Kesehatan"
+    },
+    {
+      "code": "JPFA",
+      "name": "PT Japfa Comfeed Indonesia Tbk",
+      "sector": "Konsumer Primer"
+    },
+    {
+      "code": "UNTR",
+      "name": "PT United Tractors Tbk",
+      "sector": "Industri"
     },
     {
       "code": "BRMS",
@@ -50,48 +79,8 @@
       "sector": "Konsumer Primer"
     },
     {
-      "code": "DEWA",
-      "name": "PT Darma Henwa Tbk",
-      "sector": "Energi"
-    },
-    {
-      "code": "ENRG",
-      "name": "PT Energi Mega Persada Tbk",
-      "sector": "Energi"
-    },
-    {
-      "code": "EXCL",
-      "name": "PT XLSMART Telecom Sejahtera Tbk",
-      "sector": "Infrastruktur"
-    },
-    {
-      "code": "ICBP",
-      "name": "PT Indofood CBP Sukses Makmur Tbk",
-      "sector": "Konsumer Primer"
-    },
-    {
-      "code": "INCO",
-      "name": "PT Vale Indonesia Tbk",
-      "sector": "Material Dasar"
-    },
-    {
-      "code": "INDF",
-      "name": "PT Indofood Sukses Makmur Tbk",
-      "sector": "Konsumer Primer"
-    },
-    {
-      "code": "INKP",
-      "name": "PT Indah Kiat Pulp & Paper Tbk",
-      "sector": "Material Dasar"
-    },
-    {
-      "code": "KLBF",
-      "name": "PT Kalbe Farma Tbk",
-      "sector": "Kesehatan"
-    },
-    {
-      "code": "MBMA",
-      "name": "PT Merdeka Battery Materials Tbk",
+      "code": "TPIA",
+      "name": "PT Chandra Asri Pacific Tbk",
       "sector": "Material Dasar"
     },
     {
@@ -100,13 +89,8 @@
       "sector": "Material Dasar"
     },
     {
-      "code": "PGAS",
-      "name": "PT Perusahaan Gas Negara (Persero) Tbk",
-      "sector": "Energi"
-    },
-    {
-      "code": "PTBA",
-      "name": "PT Bukit Asam (Persero) Tbk",
+      "code": "ENRG",
+      "name": "PT Energi Mega Persada Tbk",
       "sector": "Energi"
     },
     {
@@ -115,33 +99,58 @@
       "sector": "Energi"
     },
     {
+      "code": "ARCI",
+      "name": "PT Archi Indonesia Tbk",
+      "sector": "Material Dasar"
+    },
+    {
       "code": "TINS",
       "name": "PT Timah (Persero) Tbk",
       "sector": "Material Dasar"
     },
     {
-      "code": "TLKM",
-      "name": "Perusahaan Perseroan (Persero) PT Telekomunikasi Indonesia Tbk",
-      "sector": "Infrastruktur"
-    },
-    {
-      "code": "TPIA",
-      "name": "PT Chandra Asri Pacific Tbk",
+      "code": "MBMA",
+      "name": "PT Merdeka Battery Materials Tbk",
       "sector": "Material Dasar"
     },
     {
-      "code": "UNTR",
-      "name": "PT United Tractors Tbk",
-      "sector": "Industri"
-    },
-    {
-      "code": "UNVR",
-      "name": "PT Unilever Indonesia Tbk",
-      "sector": "Konsumer Primer"
+      "code": "AADI",
+      "name": "PT Adaro Andalan Indonesia Tbk",
+      "sector": "Energi"
     },
     {
       "code": "WIFI",
       "name": "PT Solusi Sinergi Digital Tbk",
+      "sector": "Infrastruktur"
+    },
+    {
+      "code": "ADMR",
+      "name": "PT Adaro Minerals Indonesia Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "INCO",
+      "name": "PT Vale Indonesia Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "BKSL",
+      "name": "PT Sentul City Tbk",
+      "sector": "Properti"
+    },
+    {
+      "code": "AMMN",
+      "name": "PT Amman Mineral Internasional Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "INKP",
+      "name": "PT Indah Kiat Pulp & Paper Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "EXCL",
+      "name": "PT XLSMART Telecom Sejahtera Tbk",
       "sector": "Infrastruktur"
     }
   ]
