@@ -1743,6 +1743,14 @@
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
     },
     {
+      "code": "TPIA",
+      "ipo": 2575,
+      "nameIpo": "PT Tri Polyta Indonesia Tbk",
+      "src": "Dikirim pengelola situs",
+      "splitUnknown": true,
+      "splitNote": "Data Yahoo Finance baru mulai Agu 2002 (split 1:5 Nov 2017, 1:4 Agu 2022); aksi korporasi sebelum 2002 dan penggabungan 2011 belum tercatat"
+    },
+    {
       "code": "TPMA",
       "ipo": 230,
       "nameIpo": "PT Trans Power Marine Tbk",
