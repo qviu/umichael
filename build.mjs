@@ -970,7 +970,7 @@ const IPO_INFO = {};
     const beiListed = Object.fromEntries(JSON.parse(await readFile(join(ROOT, "content", "data", "saham-bei.json"), "utf8")).items.map((x) => [x.code, x.listed]));
     for (const it of lama) {
       const ipo = Number(it.ipo) || 0; if (!ipo) continue;
-      const s = splitInfo[it.code] || {}, listedT = new Date((beiListed[it.code] || "1970-01-01") + "T00:00:00+07:00").getTime() / 1000;
+      const s = splitInfo[it.code] || {}, listedT = new Date((it.listedIpo || beiListed[it.code] || "1970-01-01") + "T00:00:00+07:00").getTime() / 1000;
       const factor = (s.splits || []).filter((x) => x.t > listedT).reduce((a, x) => a * (Number(x.r) || 1), 1) * (Number(it.splitExtra) || 1);
       const adj = ipo / factor, price = Number(allQuotes[it.code]?.price) || Number(s.price) || 0;
       IPO_INFO[it.code] = { ipo, adj: Math.round(adj * 100) / 100, chg: price && !it.splitUnknown ? Math.round((price / adj - 1) * 1000) / 10 : null, nameIpo: it.nameIpo || "", splitUnknown: !!it.splitUnknown };
@@ -1573,7 +1573,7 @@ const cmsConfig = {
           fields: [{ name: "note", label: "Catatan", widget: "text", required: false },
             { name: "items", label: "Saham", label_singular: "saham", widget: "list", summary: "{{fields.code}} · Rp{{fields.ipo}}",
             fields: [str("code", "Kode saham"), { name: "ipo", label: "Harga IPO (Rp/lembar, sebelum split)", widget: "number", value_type: "int" },
-              str("nameIpo", "Nama saat IPO", { required: false }), str("src", "Sumber", { required: false }),
+              str("nameIpo", "Nama saat IPO", { required: false }), str("listedIpo", "Tanggal IPO asli (YYYY-MM-DD)", { required: false, hint: "Isi jika tanggal listing di Daftar Saham BEI bukan tanggal IPO (mis. relisting)." }), str("src", "Sumber", { required: false }),
               { name: "splitUnknown", label: "Riwayat split belum lengkap", widget: "boolean", required: false, hint: "Centang agar kinerja sejak IPO tidak ditampilkan." }, { name: "splitExtra", label: "Faktor split tambahan", widget: "number", value_type: "float", required: false, hint: "Untuk split lama yang tidak tercatat di Yahoo Finance, mis. 4 untuk dua kali split 1:2." }, str("splitNote", "Keterangan split tambahan", { required: false })] }] },
         { name: "sekuritas", label: "Daftar sekuritas", file: "content/data/sekuritas.json", format: "json",
           fields: [str("name", "Nama"), str("period", "Per tanggal", { required: false }), str("source", "Sumber"),

@@ -1708,6 +1708,15 @@
       "src": "OJK, Statistik Pasar Modal 2011 (Nov mgg ke-4)"
     },
     {
+      "code": "TLKM",
+      "ipo": 2050,
+      "nameIpo": "PT Telekomunikasi Indonesia (Persero) Tbk",
+      "src": "Dikirim pengelola situs",
+      "listedIpo": "1995-11-14",
+      "splitUnknown": true,
+      "splitNote": "Data Yahoo Finance baru mulai Sep 2004 (hanya split 1:5 Agu 2013); split sebelum 2004 belum dikonfirmasi"
+    },
+    {
       "code": "TNCA",
       "ipo": 150,
       "nameIpo": "PT Trimuda Nuansa Citra Tbk",
