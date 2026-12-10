@@ -465,6 +465,14 @@
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
+      "code": "CTBN",
+      "ipo": 10000,
+      "nameIpo": "PT Citra Tubindo Tbk",
+      "src": "IDX Company Report CTBN (Jan 2019): listing 28 Nov 1989, harga IPO Rp10.000",
+      "splitExtra": 8,
+      "splitNote": "Bonus 1:4 1993 (6 juta → 30 juta lembar, ×5) dan bonus 5:3 1999 (50 juta → 80 juta, ×1,6) dari Issued History. Split 1:10 Jan 2009 dari Yahoo. Right issue 1994 dan 1999 tidak dihitung."
+    },
+    {
       "code": "DADA",
       "ipo": 102,
       "nameIpo": "PT Diamond Citra Propertindo Tbk",
