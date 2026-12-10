@@ -2,6 +2,12 @@
   "note": "Harga IPO saham yang listing sebelum e-IPO (2021). Harga = nilai emisi ÷ jumlah saham ditawarkan, dari Statistik Pasar Modal OJK.",
   "items": [
     {
+      "code": "ACST",
+      "ipo": 2500,
+      "nameIpo": "PT Acset Indonusa Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
+    },
+    {
       "code": "AGAR",
       "ipo": 110,
       "nameIpo": "PT Asia Sejahtera Mina Tbk",
@@ -38,6 +44,18 @@
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
     },
     {
+      "code": "ANJT",
+      "ipo": 1200,
+      "nameIpo": "PT Austindo Nusantara Jaya Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
+    },
+    {
+      "code": "APII",
+      "ipo": 220,
+      "nameIpo": "PT Arita Prima Indonesia Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
+    },
+    {
       "code": "ARKA",
       "ipo": 236,
       "nameIpo": "PT Arkha Jayanti Persada Tbk",
@@ -48,6 +66,12 @@
       "ipo": 300,
       "nameIpo": "PT Armidian Karyatama Tbk",
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
+    },
+    {
+      "code": "ASMI",
+      "ipo": 270,
+      "nameIpo": "PT Asuransi Mitra Maparya Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
     },
     {
       "code": "ASPI",
@@ -90,6 +114,12 @@
       "ipo": 125,
       "nameIpo": "PT Bank Harda Internasional Tbk",
       "src": "OJK, Statistik Pasar Modal 2015 (Des mgg ke-4)"
+    },
+    {
+      "code": "BBMD",
+      "ipo": 1380,
+      "nameIpo": "PT Bank Mestika Dharma Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
     },
     {
       "code": "BBSI",
@@ -140,6 +170,12 @@
       "src": "OJK, Statistik Pasar Modal 2015 (Des mgg ke-4)"
     },
     {
+      "code": "BINA",
+      "ipo": 240,
+      "nameIpo": "PT Bank Ina Perdana Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
+    },
+    {
       "code": "BIRD",
       "ipo": 6500,
       "nameIpo": "PT Blue Bird Tbk",
@@ -156,6 +192,12 @@
       "ipo": 130,
       "nameIpo": "PT Berkah Prima Perkasa Tbk",
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
+    },
+    {
+      "code": "BMAS",
+      "ipo": 320,
+      "nameIpo": "PT Bank Maspion Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
     },
     {
       "code": "BOGA",
@@ -216,6 +258,12 @@
       "ipo": 330,
       "nameIpo": "PT Campina Ice Cream Industry Tbk",
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
+    },
+    {
+      "code": "CANI",
+      "ipo": 200,
+      "nameIpo": "PT Capitol Nusantara Indonesia Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
     },
     {
       "code": "CARE",
@@ -368,16 +416,34 @@
       "src": "OJK, Statistik Pasar Modal 2015 (Des mgg ke-4)"
     },
     {
+      "code": "DSNG",
+      "ipo": 1850,
+      "nameIpo": "PT Dharma Satya Nusantara Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
+    },
+    {
       "code": "DWGL",
       "ipo": 150,
       "nameIpo": "PT Dwi Guna Laksana Tbk",
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
     },
     {
+      "code": "DYAN",
+      "ipo": 350,
+      "nameIpo": "PT Dyandra Media International Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
+    },
+    {
       "code": "EAST",
       "ipo": 133,
       "nameIpo": "PT Eastparc Hotel Tbk",
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
+    },
+    {
+      "code": "ECII",
+      "ipo": 4050,
+      "nameIpo": "PT Electronic City Indonesia Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
     },
     {
       "code": "ENZO",
@@ -548,6 +614,12 @@
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
+      "code": "IMJS",
+      "ipo": 500,
+      "nameIpo": "PT Indomobil Multi Jasa Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
+    },
+    {
       "code": "IMPC",
       "ipo": 3800,
       "nameIpo": "PT Impack Pratama Industri Tbk",
@@ -594,6 +666,12 @@
       "ipo": 374,
       "nameIpo": "PT Itama Ranoraya Tbk",
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
+    },
+    {
+      "code": "ISSP",
+      "ipo": 295,
+      "nameIpo": "PT Steel Pipe Industry of Indonesia Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
     },
     {
       "code": "ITIC",
@@ -704,6 +782,12 @@
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
     },
     {
+      "code": "LEAD",
+      "ipo": 2800,
+      "nameIpo": "PT Logindo Samudramakmur Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
+    },
+    {
       "code": "LIFE",
       "ipo": 12100,
       "nameIpo": "PT Asuransi Jiwa Sinarmas MSIG Tbk",
@@ -812,6 +896,12 @@
       "src": "OJK, Statistik Pasar Modal 2015 (Des mgg ke-4)"
     },
     {
+      "code": "MLPT",
+      "ipo": 480,
+      "nameIpo": "PT Multipolar Technology Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
+    },
+    {
       "code": "MMLP",
       "ipo": 585,
       "nameIpo": "PT Mega Manunggal Property Tbk",
@@ -822,6 +912,12 @@
       "ipo": 580,
       "nameIpo": "PT Madusari Murni Indah Tbk",
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "MPMX",
+      "ipo": 1500,
+      "nameIpo": "PT Mitra Pinasthika Mustika Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
     },
     {
       "code": "MPOW",
@@ -876,6 +972,18 @@
       "ipo": 200,
       "nameIpo": "PT Charnic Capital Tbk",
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "NOBU",
+      "ipo": 375,
+      "nameIpo": "PT Bank Nationalnobu Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
+    },
+    {
+      "code": "NRCA",
+      "ipo": 850,
+      "nameIpo": "PT Nusa Raya Cipta Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
     },
     {
       "code": "NUSA",
@@ -960,6 +1068,12 @@
       "ipo": 336,
       "nameIpo": "PT Panca Mitra Multiperdana Tbk",
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "PNBS",
+      "ipo": 100,
+      "nameIpo": "PT Bank Panin Dubai Syariah Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
     },
     {
       "code": "PNGO",
@@ -1154,6 +1268,18 @@
       "src": "OJK, Statistik Pasar Modal 2016 (Des mgg ke-4)"
     },
     {
+      "code": "SIDO",
+      "ipo": 580,
+      "nameIpo": "PT Industri Jamu dan Farmasi Sido Muncul Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
+    },
+    {
+      "code": "SILO",
+      "ipo": 9000,
+      "nameIpo": "PT Siloam International Hospitals Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
+    },
+    {
       "code": "SINI",
       "ipo": 108,
       "nameIpo": "PT Singaraja Putra Tbk",
@@ -1170,6 +1296,12 @@
       "ipo": 115,
       "nameIpo": "PT Gaya Abadi Sempurna Tbk",
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
+    },
+    {
+      "code": "SMBR",
+      "ipo": 560,
+      "nameIpo": "PT Semen Baturaja (Persero) Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
     },
     {
       "code": "SMKL",
@@ -1212,6 +1344,18 @@
       "ipo": 1160,
       "nameIpo": "PT Surya Pertiwi Tbk",
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "SRTG",
+      "ipo": 5500,
+      "nameIpo": "PT Saratoga Investama Sedaya Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
+    },
+    {
+      "code": "SSMS",
+      "ipo": 670,
+      "nameIpo": "PT Sawit Sumbermas Sarana Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
     },
     {
       "code": "SURE",
@@ -1286,6 +1430,12 @@
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
     },
     {
+      "code": "TPMA",
+      "ipo": 230,
+      "nameIpo": "PT Trans Power Marine Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
+    },
+    {
       "code": "TRJA",
       "ipo": 250,
       "nameIpo": "PT Transkon Jaya Tbk",
@@ -1326,6 +1476,12 @@
       "ipo": 100,
       "nameIpo": "PT Victoria Care Indonesia Tbk",
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "VICO",
+      "ipo": 125,
+      "nameIpo": "PT Victoria Investama Tbk",
+      "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
     },
     {
       "code": "VINS",
