@@ -238,7 +238,7 @@ ${body}
     </div>`).join("")}
     <div>
       <h3>Michael.asia</h3>
-      <a href="/bandingkan/">Bandingkan produk</a><a href="/kalkulator/">Kalkulator poin</a><a href="/rekomendasi/">Rekomendasi kartu</a><a href="/saham/">Skrining saham</a><a href="/kalender-dividen/2026/">Kalender dividen</a><a href="/saham/ipo/">Saham IPO</a><a href="/saham/syariah/">Daftar saham syariah</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}<a href="/rss/">RSS review</a>${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}${site.threads ? `<a href="${esc(site.threads)}" rel="noopener me" target="_blank">Threads ${esc(threadsHandle)}</a>` : ""}
+      <a href="/bandingkan/">Bandingkan produk</a><a href="/kalkulator/">Kalkulator poin</a><a href="/rekomendasi/">Rekomendasi kartu</a><a href="/saham/">Skrining saham</a><a href="/kalender-dividen/2026/">Kalender dividen</a><a href="/saham/ipo/">Saham IPO</a><a href="/saham/syariah/">Daftar saham syariah</a><a href="/saham/bei/">Daftar saham Indonesia</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}<a href="/rss/">RSS review</a>${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}${site.threads ? `<a href="${esc(site.threads)}" rel="noopener me" target="_blank">Threads ${esc(threadsHandle)}</a>` : ""}
     </div>
   </div>
   <div class="wrap fine">© ${YEAR} ${esc(site.name)}. Konten bersifat informasi, bukan nasihat keuangan.${counterUrl ? `<span class="site-total" data-views-total hidden> · 👁 <span></span> kunjungan</span>` : ""}</div>
@@ -426,6 +426,7 @@ function categoryPage(c) {
   ${c.slug === "saham" ? `<nav class="hub" aria-label="Alat saham">
     <a class="hub-y" href="/kalender-dividen/2026/"><strong>📅 Kalender dividen 2026</strong><span>Jadwal dividen semua emiten BEI, per cum date</span></a>
     <a class="hub-g" href="/saham/syariah/"><strong>🕌 Daftar saham syariah</strong><span>Cek status syariah semua saham BEI</span></a>
+    <a class="hub-w" href="/saham/bei/"><strong>🇮🇩 Daftar saham Indonesia</strong><span>Semua emiten BEI, kapitalisasi pasar, dan papan</span></a>
     <a class="hub-w" href="/saham/ipo/"><strong>🚀 Saham IPO sejak e-IPO</strong><span>Harga IPO dan kinerjanya sekarang</span></a>
     <a class="hub-p" href="/saham/"><strong>📊 Skrining saham</strong><span>JII70, JII, LQ45, IDX30, IDX80, dan indeks lain</span></a>
   </nav>` : ""}
@@ -675,15 +676,16 @@ if (sahamData.length) await out("saham/index.html", layout({
 <script src="/assets/saham.js?v=${BUILD}" defer></script>`,
 }));
 const lq45 = await loadIndex("lq45");
-function sahamForm(data, catLabel, src) { return `<form id="sh-form" class="sh-form" autocomplete="off" data-src="${src}">
+function sahamForm(data, catLabel, src, opt = {}) { return `<form id="sh-form" class="sh-form" autocomplete="off" data-src="${src}">
     <label><span>Cari</span><input type="search" name="q" placeholder="Kode atau nama, mis. TLKM atau BBCA BBRI"></label>
     <label><span>Sektor</span><select name="sector"><option value="">Semua sektor</option>${[...new Set(data.map((x) => x.sector))].sort().map((v) => `<option>${esc(v)}</option>`).join("")}</select></label>
     <label><span>${catLabel}</span><select name="cat"><option value="">Semua</option>${[...new Set(data.map((x) => x.cat))].sort().map((v) => `<option>${esc(v)}</option>`).join("")}</select></label>
+    ${opt.board ? `<label><span>Papan pencatatan</span><select name="board"><option value="">Semua papan</option>${[...new Set(data.map((x) => x.board).filter(Boolean))].sort().map((v) => `<option>${esc(v)}</option>`).join("")}</select></label>` : ""}
     <label><span>Maks. harga per lot</span><select name="lot"><option value="">Semua</option><option value="150000">Di bawah Rp150 ribu</option><option value="500000">Di bawah Rp500 ribu</option><option value="1500000">Di bawah Rp1,5 juta</option></select></label>
-    <label><span>Urutkan</span><select name="sort"><option value="yld">Yield dividen tertinggi</option><option value="lot">Harga per lot termurah</option><option value="code">Kode A–Z</option></select></label>
+    <label><span>Urutkan</span><select name="sort">${opt.mcap ? `<option value="mcap">Kapitalisasi pasar terbesar</option><option value="new">Listing terbaru</option>` : ""}<option value="yld">Yield dividen tertinggi</option><option value="lot">Harga per lot termurah</option><option value="code">Kode A–Z</option></select></label>
     <button type="reset" class="btn btn-sm btn-ghost">Reset</button>
   </form>`; }
-function sahamTabs(active) { return `<nav class="sh-tabs" aria-label="Pilih indeks">${[["jii", "/saham/", "JII70 🕌"], ["jii30", "/saham/jii/", "JII 🕌"], ["syariah", "/saham/syariah/", "Semua syariah 🕌"], ["idx30", "/saham/idx30/", "IDX30"], ["lq45", "/saham/lq45/", "LQ45"], ["idx80", "/saham/idx80/", "IDX80"], ["idxhidiv20", "/saham/idxhidiv20/", "HIDIV20"], ["kompas100", "/saham/kompas100/", "KOMPAS100"], ["idxbumn20", "/saham/idxbumn20/", "BUMN20"]].map(([k, h, l]) => `<a href="${h}"${active === k ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav>`; }
+function sahamTabs(active) { return `<nav class="sh-tabs" aria-label="Pilih indeks">${[["jii", "/saham/", "JII70 🕌"], ["jii30", "/saham/jii/", "JII 🕌"], ["syariah", "/saham/syariah/", "Semua syariah 🕌"], ["bei", "/saham/bei/", "Semua saham BEI"], ["idx30", "/saham/idx30/", "IDX30"], ["lq45", "/saham/lq45/", "LQ45"], ["idx80", "/saham/idx80/", "IDX80"], ["idxhidiv20", "/saham/idxhidiv20/", "HIDIV20"], ["kompas100", "/saham/kompas100/", "KOMPAS100"], ["idxbumn20", "/saham/idxbumn20/", "BUMN20"]].map(([k, h, l]) => `<a href="${h}"${active === k ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav>`; }
 // Halaman skrining indeks: kategori = status syariah menurut daftar saham syariah (content/data/syariah.json)
 const syrList = JSON.parse(await readFile(join(ROOT, "content", "data", "syariah.json"), "utf8"));
 const syrSet = new Set(syrList.items.map((x) => x.code));
@@ -742,6 +744,34 @@ const IDX_ORDER = ["JII70", "JII", "IDX30", "LQ45", "IDX80", "IDXHIDIV20", "KOMP
   if (live < todo.length) console.warn(`⚠ Yahoo Finance: ${live}/${todo.length} emiten BEI lain terambil langsung — sisanya memakai data cadangan.`);
 }
 const BEI_COUNT = Object.keys(allQuotes).length;
+// ---------- Daftar seluruh saham BEI (content/data/saham-bei.json, dari berkas Daftar Saham BEI) ----------
+{
+  const all = JSON.parse(await readFile(join(ROOT, "content", "data", "saham-bei.json"), "utf8"));
+  const items = all.items.map(({ code, name, sector, listed, shares, board }) => {
+    const x = shItem(code, name, sector || nameOf[code]?.sector || "Lainnya", syrSet.has(code) ? "Syariah" : "Nonsyariah", allQuotes[code]);
+    return { ...x, board: board || "", listed: listed || "", shares: Number(shares) || 0, mcap: Math.round(x.price * (Number(shares) || 0)) };
+  });
+  const t = Math.max(0, ...items.map((x) => x.t)), upd = t ? fmtTs(t) : "";
+  const nSyr = items.filter((x) => x.cat === "Syariah").length;
+  await out("saham-bei.json", JSON.stringify({ updated: upd, yldLabel: "Yield 12 bln", items }));
+  await out("saham/bei/index.html", layout({
+    title: "Daftar Saham Indonesia (BEI)",
+    description: `Daftar lengkap ${items.length} saham yang tercatat di Bursa Efek Indonesia per ${all.period}: kode, nama emiten, tanggal listing, papan pencatatan, kapitalisasi pasar, status syariah, dan yield dividen.`,
+    path: "/saham/bei/",
+    body: `<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <a href="/kategori/saham/">Saham</a> › <span>Daftar saham Indonesia</span></nav>
+  <header class="page-head"><h1>🇮🇩 Daftar saham Indonesia</h1>
+    <p class="lead">Seluruh <strong>${items.length} saham</strong> yang tercatat di Bursa Efek Indonesia per <strong>${esc(all.period)}</strong> — ${nSyr} di antaranya saham syariah. Cari kode atau nama, lalu saring berdasarkan sektor, status syariah, papan pencatatan, dan harga per lot.</p></header>
+  ${sahamTabs("bei")}
+  ${sahamForm(items, "Status syariah", "/saham-bei.json", { board: true, mcap: true })}
+  <p class="sh-info"><span id="sh-count">${items.length} emiten</span>${upd ? ` · Harga per ${esc(upd)}` : ""}</p>
+  <div id="sh-grid" class="sh-grid"></div>
+  ${promoBox("saham")}
+  <aside class="note"><strong>Catatan:</strong> sumber: ${esc(all.source)}. Status syariah mengacu pada <a href="/saham/syariah/">daftar saham syariah BEI</a> per ${esc(syrList.period)}. Kapitalisasi pasar = harga terakhir × jumlah saham tercatat. Harga dan dividen dari Yahoo Finance, bisa tertunda; saham yang sedang disuspensi atau tidak ada datanya ditampilkan tanpa harga. Bukan rekomendasi membeli atau menjual saham.</aside>
+</div>
+<script src="/assets/saham.js?v=${BUILD}" defer></script>`,
+  }));
+}
 // ---------- Daftar saham syariah (content/data/syariah.json, dari berkas Daftar Saham Syariah BEI) ----------
 const SYR_CAT = { ISSI: "Konstituen ISSI", HSC: "HSC (kepemilikan terkonsentrasi)", Akselerasi: "Papan Akselerasi" };
 const syariah = JSON.parse(await readFile(join(ROOT, "content", "data", "syariah.json"), "utf8"));
@@ -1127,7 +1157,7 @@ const index = [
 await out("search.json", JSON.stringify(index));
 
 // sitemap & robots
-const urls = ["/", "/review/", "/rss/", "/panduan/", "/bandingkan/", "/kalkulator/", "/rekomendasi/", "/saham/", "/saham/lq45/", "/saham/idx30/", "/saham/idx80/", "/saham/idxhidiv20/", "/saham/kompas100/", "/saham/jii/", "/saham/idxbumn20/", "/kalender-dividen/2026/", "/saham/ipo/", "/saham/syariah/", ...(promos.length ? ["/promo/"] : []), ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
+const urls = ["/", "/review/", "/rss/", "/panduan/", "/bandingkan/", "/kalkulator/", "/rekomendasi/", "/saham/", "/saham/lq45/", "/saham/idx30/", "/saham/idx80/", "/saham/idxhidiv20/", "/saham/kompas100/", "/saham/jii/", "/saham/idxbumn20/", "/kalender-dividen/2026/", "/saham/ipo/", "/saham/syariah/", "/saham/bei/", ...(promos.length ? ["/promo/"] : []), ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
   ...categories.map((c) => `/kategori/${c.slug}/`),
   ...reviews.map((r) => `/review/${r.slug}/`),
   ...guides.map((g) => `/panduan/${g.slug}/`)];
@@ -1420,6 +1450,14 @@ const cmsConfig = {
               { name: "ipo", label: "Harga IPO (Rp/lembar)", widget: "number", value_type: "float", required: false },
               str("sector", "Sektor", { required: false }), str("board", "Papan pencatatan", { required: false }),
             ] }] },
+        { name: "sahambei", label: "Daftar saham BEI", file: "content/data/saham-bei.json", format: "json",
+          fields: [str("name", "Nama"), str("period", "Per tanggal"), str("source", "Sumber"),
+            { name: "items", label: "Saham", label_singular: "saham", widget: "list", summary: "{{fields.code}} · {{fields.board}}",
+            hint: "Tambahkan emiten baru setelah listing; hapus yang delisting.",
+            fields: [str("code", "Kode saham"), str("name", "Nama emiten"), str("sector", "Sektor", { required: false }),
+              { name: "listed", label: "Tanggal listing", widget: "datetime", format: "YYYY-MM-DD", time_format: false },
+              { name: "shares", label: "Jumlah saham tercatat", widget: "number", value_type: "int" },
+              { name: "board", label: "Papan pencatatan", widget: "select", options: ["Utama", "Pengembangan", "Akselerasi", "Ekonomi Baru", "Pemantauan Khusus"] }] }] },
         { name: "syariah", label: "Daftar saham syariah", file: "content/data/syariah.json", format: "json",
           fields: [str("name", "Nama"), str("period", "Per tanggal", { hint: "Mis. 1 Desember 2026" }), str("source", "Sumber"),
             { name: "note", label: "Catatan", widget: "text", required: false },

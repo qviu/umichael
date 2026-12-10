@@ -16,8 +16,12 @@ window.shMatcher = (query, codes) => {
   const form = document.getElementById("sh-form");
   if (!form) return;
   const grid = document.getElementById("sh-grid"), count = document.getElementById("sh-count");
+  const defSort = form.elements.sort?.options[0]?.value || "yld";
   const esc = (s = "") => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const rp = (n) => "Rp" + Math.round(n).toLocaleString("id-ID");
+  const cap = (n) => n >= 1e12 ? `Rp${(n / 1e12).toLocaleString("id-ID", { maximumFractionDigits: n >= 1e14 ? 0 : 1 })} T` : `Rp${(n / 1e9).toLocaleString("id-ID", { maximumFractionDigits: 0 })} M`;
+  const BLN = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"];
+  const tgl = (d) => { const [y, m, dd] = String(d).split("-"); return y && m ? `${Number(dd)} ${BLN[Number(m) - 1]} ${y}` : d; };
   let items = [], yldLabel = "Dividend yield", codes = new Set(), shown = 60, list = [], non = {}, nonLabel = "";
 
   const card = (x) => `<article class="sh-card${/^HSC/.test(x.cat) ? " sh-card-hsc" : ""}">
@@ -27,10 +31,11 @@ window.shMatcher = (query, codes) => {
     </div>
     <p class="sh-tags"><span class="sh-tag">${esc(x.sector)}</span><span class="sh-tag sh-cat${/^(tidak|non)/i.test(x.cat) ? " sh-cat-no" : ""}">${esc(x.cat)}</span></p>
     <dl class="sh-stats">
-      <div><dt>Harga</dt><dd>${rp(x.price)}<small>/lembar</small></dd></div>
-      <div><dt>Per lot (100 lbr)</dt><dd>${rp(x.lot)}</dd></div>
+      <div><dt>Harga</dt><dd>${x.price ? `${rp(x.price)}<small>/lembar</small>` : "—"}</dd></div>
+      <div><dt>${x.mcap !== undefined ? "Kapitalisasi" : "Per lot (100 lbr)"}</dt><dd>${x.mcap !== undefined ? (x.mcap ? cap(x.mcap) : "—") : rp(x.lot)}</dd></div>
       <div><dt>${esc(yldLabel)}</dt><dd class="${x.yld >= 5 ? "sh-hi" : ""}">${x.yld ? x.yld.toLocaleString("id-ID", { maximumFractionDigits: 2 }) + "%" : "—"}</dd></div>
     </dl>
+    ${x.board ? `<p class="sh-div">Papan ${esc(x.board)}${x.listed ? ` · listing ${esc(tgl(x.listed))}` : ""}${x.price ? ` · per lot ${rp(x.lot)}` : ""}</p>` : ""}
     ${x.div ? `<p class="sh-div">Dividen terakhir: ${esc(x.div)}</p>` : ""}
   </article>`;
 
@@ -49,11 +54,12 @@ window.shMatcher = (query, codes) => {
     const m = window.shMatcher(f.q || "", codes);
     shown = 60;
     list = items.filter((x) => m(x.hay, x.code) &&
-      (!f.sector || x.sector === f.sector) && (!f.cat || x.cat === f.cat) && (!f.lot || x.lot <= Number(f.lot)));
-    list.sort(f.sort === "lot" ? (a, b) => a.lot - b.lot : f.sort === "code" ? (a, b) => a.code.localeCompare(b.code) : (a, b) => b.yld - a.yld);
+      (!f.sector || x.sector === f.sector) && (!f.cat || x.cat === f.cat) && (!f.board || x.board === f.board) && (!f.lot || (x.lot && x.lot <= Number(f.lot))));
+    list.sort(f.sort === "lot" ? (a, b) => (a.lot || Infinity) - (b.lot || Infinity) : f.sort === "code" ? (a, b) => a.code.localeCompare(b.code)
+      : f.sort === "mcap" ? (a, b) => (b.mcap || 0) - (a.mcap || 0) : f.sort === "new" ? (a, b) => (b.listed || "").localeCompare(a.listed || "") : (a, b) => b.yld - a.yld);
     count.textContent = `${list.length} emiten`;
     paint();
-    try { const u = new URL(location.href); for (const [k, v] of Object.entries(f)) { if (v && !(k === "sort" && v === "yld")) u.searchParams.set(k, v); else u.searchParams.delete(k); } history.replaceState(null, "", u); } catch {}
+    try { const u = new URL(location.href); for (const [k, v] of Object.entries(f)) { if (v && !(k === "sort" && v === defSort)) u.searchParams.set(k, v); else u.searchParams.delete(k); } history.replaceState(null, "", u); } catch {}
   };
 
   form.addEventListener("input", render);

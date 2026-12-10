@@ -259,6 +259,6 @@
   {"code": "EMMI", "name": "Esa Medika Mandiri Tbk", "listed": "2026-07-08", "sector": "Kesehatan", "board": "", "ipo": 470},
   {"code": "PRDL", "name": "Prodia Diagnostic Line Tbk", "listed": "2026-07-09", "sector": "Kesehatan", "board": "", "ipo": 120},
   {"code": "RANS", "name": "Rans Entertainmen Indonesia Tbk", "listed": "2026-07-10", "sector": "Barang Konsumen Non-Primer", "board": "", "ipo": 170},
-  {"code": "BUAT", "name": "Bumi Atsiri Prima Tbk", "listed": "2026-12-09", "sector": "", "board": "", "ipo": 168}
+  {"code": "BUAT", "name": "Bumi Atsiri Prima Tbk", "listed": "2026-12-09", "sector": "Barang Baku", "board": "", "ipo": 168}
  ]
 }
