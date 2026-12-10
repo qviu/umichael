@@ -1,0 +1,108 @@
+{
+  "name": "IDXBUMN20",
+  "period": "5 Agustus 2026 – 2 Februari 2027",
+  "note": "Evaluasi mayor Juli 2026 tanpa perubahan konstituen. 14 saham terkonfirmasi dari daftar bobot evaluasi (ANTM, BBNI, BBRI, BBTN, BMRI, BRIS, JSMR, MTEL, PGAS, PGEO, PTBA, SMBR, SMGR, TLKM); 6 lainnya (ADHI, AGRO, BJBR, BJTM, ELSA, PTPP) dari daftar periode sebelumnya dan belum terkonfirmasi.",
+  "provisional": "Daftar sementara: 14 saham terkonfirmasi; ADHI, AGRO, BJBR, BJTM, ELSA, dan PTPP diambil dari daftar periode sebelumnya dan masih perlu dicocokkan dengan pengumuman BEI.",
+  "items": [
+    {
+      "code": "ADHI",
+      "name": "PT Adhi Karya (Persero) Tbk",
+      "sector": "Industri & Konstruksi"
+    },
+    {
+      "code": "AGRO",
+      "name": "PT Bank Raya Indonesia Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "ANTM",
+      "name": "PT Antam (Persero) Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "BBNI",
+      "name": "PT Bank Negara Indonesia Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "BBRI",
+      "name": "PT Bank Rakyat Indonesia Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "BBTN",
+      "name": "PT Bank Tabungan Negara Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "BJBR",
+      "name": "Bank Pembangunan Daerah Jawa Barat dan Banten Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "BJTM",
+      "name": "Bank Pembangunan Daerah Jawa Timur Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "BMRI",
+      "name": "PT Bank Mandiri Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "BRIS",
+      "name": "PT Bank Syariah Indonesia Tbk",
+      "sector": "Keuangan"
+    },
+    {
+      "code": "ELSA",
+      "name": "PT Elnusa Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "JSMR",
+      "name": "PT Jasa Marga (Persero) Tbk",
+      "sector": "Infrastruktur"
+    },
+    {
+      "code": "MTEL",
+      "name": "PT Dayamitra Telekomunikasi Tbk",
+      "sector": "Infrastruktur"
+    },
+    {
+      "code": "PGAS",
+      "name": "PT Perusahaan Gas Negara (Persero) Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "PGEO",
+      "name": "PT Pertamina Geothermal Energy Tbk",
+      "sector": "Infrastruktur"
+    },
+    {
+      "code": "PTBA",
+      "name": "PT Bukit Asam (Persero) Tbk",
+      "sector": "Energi"
+    },
+    {
+      "code": "PTPP",
+      "name": "PT PP (Persero) Tbk",
+      "sector": "Industri & Konstruksi"
+    },
+    {
+      "code": "SMBR",
+      "name": "PT Semen Baturaja (Persero) Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "SMGR",
+      "name": "PT Semen Indonesia (Persero) Tbk",
+      "sector": "Material Dasar"
+    },
+    {
+      "code": "TLKM",
+      "name": "Perusahaan Perseroan (Persero) PT Telekomunikasi Indonesia Tbk",
+      "sector": "Infrastruktur"
+    }
+  ]
+}

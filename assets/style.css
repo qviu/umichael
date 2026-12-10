@@ -619,3 +619,6 @@ body.has-tray { padding-bottom: 76px; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .ip-up { color: #5ccf8a; } :root:not([data-theme="light"]) .ip-down { color: #ff7b6b; } }
 :root[data-theme="dark"] .ip-up { color: #5ccf8a; } :root[data-theme="dark"] .ip-down { color: #ff7b6b; }
 @media (max-width: 640px) { .ip-row { grid-template-columns: 1fr; } .ip-stats { text-align: left; grid-template-columns: repeat(3, 1fr); } }
+.sh-prov { margin: 0 0 14px; padding: 10px 14px; border-radius: 12px; background: #fff6cc; border: 1px solid #f0dc8a; color: #4a3d00; font-size: .88rem; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .sh-prov { background: #3a331a; border-color: #5c5024; color: var(--text); } }
+:root[data-theme="dark"] .sh-prov { background: #3a331a; border-color: #5c5024; color: var(--text); }
