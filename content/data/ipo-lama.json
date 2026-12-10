@@ -558,6 +558,13 @@
       "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
     },
     {
+      "code": "DSSA",
+      "ipo": 1500,
+      "nameIpo": "PT Dian Swastatika Sentosa Tbk",
+      "src": "IDX Company Report DSSA (Jan 2019): listing 10 Des 2009, harga IPO Rp1.500",
+      "splitNote": "Split 1:10 Jul 2024 dan 1:25 Apr 2026 dari Yahoo."
+    },
+    {
       "code": "DWGL",
       "ipo": 150,
       "nameIpo": "PT Dwi Guna Laksana Tbk",
