@@ -1793,6 +1793,14 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "UNVR",
+      "ipo": 3175,
+      "nameIpo": "PT Unilever Indonesia Tbk",
+      "src": "Dikirim pengelola situs",
+      "splitUnknown": true,
+      "splitNote": "Data Yahoo Finance baru mulai Sep 2003 (split 1:5 Jan 2020); aksi korporasi 1982–2003 belum tercatat"
+    },
+    {
       "code": "URBN",
       "ipo": 1200,
       "nameIpo": "PT Urban Jakarta Propertindo Tbk",
