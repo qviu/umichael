@@ -148,7 +148,7 @@ const promoCard = (p, { full = false } = {}) => {
   ${prods.length ? `<p class="promo-prods">Kartu/produk: ${prods.map((r) => `<a href="/review/${r.slug}/">${esc(r.product)}</a>`).join(", ")}</p>` : ""}
   ${p.code ? `<div class="promo-code"><span class="promo-label">${esc(p.codeLabel || "Kode promo")}</span><code>${esc(p.code)}</code><button type="button" class="promo-copy" data-copy="${esc(p.code)}">Salin</button></div>` : ""}
   ${full && p.body.length ? `<details><summary>Cara & syarat</summary><div class="prose">${md(p.body, p.slug)}</div></details>` : ""}
-  <p class="promo-actions">${!full ? `<a class="btn btn-sm" href="/promo/#promo-${esc(p.slug)}">Lihat promo →</a>` : ""}${p.link ? `<a class="btn btn-sm ${p.affiliate ? "btn-buy" : "btn-ghost"}" href="${esc(p.link)}" rel="${p.affiliate ? "sponsored nofollow noopener" : "noopener"}" target="_blank">${esc(p.linkLabel || "Detail resmi")} ↗</a>` : ""}</p>${p.affiliate ? `<p class="promo-aff"><small>Link afiliasi — komisi tidak menambah harga untuk Anda.</small></p>` : ""}
+  <p class="promo-actions">${!full ? `<a class="btn btn-sm" href="/promo/#promo-${esc(p.slug)}">Lihat promo →</a>` : ""}${p.link ? `<a class="btn btn-sm ${p.affiliate ? "btn-buy" : "btn-ghost"}" href="${esc(p.link)}" rel="${p.affiliate ? "sponsored nofollow noopener" : "noopener"}" target="_blank">${esc(p.linkLabel || "Detail resmi")} ↗</a>` : ""}</p>${p.affiliate ? `<p class="promo-aff"><small>${esc(p.affiliateNote || "Link afiliasi — komisi tidak menambah harga untuk Anda.")}</small></p>` : ""}
 </article>`;
 };
 const promoSection = (list, title = list.every((p) => p.kind === "welcome") ? "🎉 Welcome Bonus" : list.some((p) => p.kind === "welcome") ? "🎁 Promo & Welcome Bonus" : "🎁 Promo berlaku") => list.length
@@ -1473,6 +1473,7 @@ const cmsConfig = {
         str("codeLabel", "Label kode", { ...opt, hint: "Kosongkan untuk “Kode promo”." }),
         str("link", "Link syarat & ketentuan resmi", opt),
         { name: "affiliate", label: "Link di atas adalah link afiliasi", widget: "boolean", default: false, ...opt, hint: "Aktifkan jika link mengarah ke link afiliasi Anda. Tombol diberi tanda afiliasi." },
+        str("affiliateNote", "Keterangan afiliasi", { ...opt, hint: "Opsional. Kosongkan untuk “Link afiliasi — komisi tidak menambah harga untuk Anda.” Contoh untuk link undangan: “Link undangan — pengundang juga bisa mendapat hadiah.”" }),
         str("linkLabel", "Teks link", { ...opt, hint: "Misalnya “Syarat & ketentuan di BCA”." }),
       ],
     },
