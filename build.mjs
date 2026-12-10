@@ -656,6 +656,7 @@ if (sahamData.length) await out("saham/index.html", layout({
   <header class="page-head"><h1>📊 Skrining saham syariah JII70</h1>
     <p class="lead">Cari emiten syariah likuid dari ${sahamData.length} konstituen Jakarta Islamic Index 70 — saring berdasarkan sektor, kategori, harga per lot, dan yield dividen 12 bulan.</p></header>
   ${sahamTabs("jii")}
+  ${jii70.provisional ? `<p class="sh-prov">⚠️ ${esc(jii70.provisional)}</p>` : ""}
   ${sahamForm(sahamData, "Kategori", "/saham.json")}
   <p class="sh-info"><span id="sh-count">${sahamData.length} emiten</span>${sahamUpdated ? ` · Harga per ${esc(sahamUpdated)}` : ""}</p>
   <div id="sh-grid" class="sh-grid"></div>
