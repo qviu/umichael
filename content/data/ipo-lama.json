@@ -957,6 +957,14 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "KLBF",
+      "ipo": 7800,
+      "nameIpo": "PT Kalbe Farma Tbk",
+      "src": "IDX Company Report KLBF (Jan 2019): listing 30 Jul 1991, harga IPO Rp7.800",
+      "splitExtra": 75.2,
+      "splitNote": "Bonus 1:1 1992 (×2), dividen saham 10:3 + bonus 10:7 1994 (×2), stock split 1:10 7 Okt 1996 (×10), bonus 100:88 1999 (×1,88) — direkonstruksi dari Issued History (total bonus 2.026,4 juta dan split 46.628,86 juta lembar cocok). Split 1:2 2004 dan 1:5 2012 dari Yahoo. Right issue 1993 dan merger 2005 tidak dihitung."
+    },
+    {
       "code": "KMDS",
       "ipo": 300,
       "nameIpo": "PT Kurniamitra Duta Sentosa Tbk",
