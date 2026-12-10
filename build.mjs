@@ -377,7 +377,7 @@ function homePage() {
 </section>
 ${activePromos.length ? `<section class="wrap section">
   <div class="section-head"><h2 class="section-title">🎁 Promo berlaku</h2><a class="more" href="/promo/">Semua promo →</a></div>
-  <div class="promo-grid">${activePromos.slice(0, 3).map((p) => promoCard(p)).join("")}</div>
+  <div class="promo-grid">${[...activePromos].sort((a, b) => b.featured - a.featured).slice(0, 3).map((p) => promoCard(p)).join("")}</div>
 </section>` : ""}
 <section class="wrap section">
   <div class="section-head"><h2 class="section-title">Review terbaru & diperbarui</h2><a class="more" href="/review/">Semua review (${reviews.length}) →</a></div>
@@ -1468,6 +1468,7 @@ const cmsConfig = {
         { name: "body", label: "Cara & syarat", widget: "markdown", ...opt },
         { name: "asPro", label: "Tampilkan sebagai kelebihan di review", widget: "boolean", default: true,
           hint: "Matikan untuk benefit kecil agar daftar kelebihan tidak terlalu panjang. Promo tetap tampil di kotak promo review." },
+        { name: "featured", label: "Tampilkan di halaman depan", widget: "boolean", default: false, ...opt, hint: "Promo ini didahulukan di bagian “Promo berlaku” halaman depan." },
         str("code", "Kode promo", { ...opt, hint: "Opsional. Ditampilkan dengan tombol Salin, misalnya TAFF100." }),
         str("codeLabel", "Label kode", { ...opt, hint: "Kosongkan untuk “Kode promo”." }),
         str("link", "Link syarat & ketentuan resmi", opt),

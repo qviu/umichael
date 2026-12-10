@@ -155,6 +155,10 @@
     {
       "code": "libur",
       "target": "/kalender-libur-bursa/"
+    },
+    {
+      "code": "gopay",
+      "target": "https://app.gopay.co.id/NF8p/7jsaznk6"
     }
   ]
 }

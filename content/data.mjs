@@ -168,7 +168,7 @@ export const promos = folder("promos")
     return {
       ...p, start, end,
       reviews: (p.reviews || []).filter((s) => reviewSlugs.has(s)), issuer: String(p.issuer || "").trim(),
-      body: blocks(p.body), image: imgName(p.image) || undefined, link: String(p.link || "").trim(), code: String(p.code || "").trim(), codeLabel: String(p.codeLabel || "").trim(), affiliate: !!p.affiliate,
+      body: blocks(p.body), image: imgName(p.image) || undefined, link: String(p.link || "").trim(), code: String(p.code || "").trim(), codeLabel: String(p.codeLabel || "").trim(), affiliate: !!p.affiliate, featured: !!p.featured,
       kind: p.kind === "welcome" ? "welcome" : "promo",
       eligibility: Object.hasOwn(ELIGIBILITY, p.eligibility) ? p.eligibility : "",
       ended: !!end && end < today, upcoming: !!start && start > today, daysLeft: end ? dayDiff(today, end) : null,
