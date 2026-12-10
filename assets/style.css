@@ -645,3 +645,13 @@ body.has-tray { padding-bottom: 76px; }
 :root[data-theme="dark"] .hub .hub-y { background: #3a331a; border-color: #5c5024; }
 :root[data-theme="dark"] .hub .hub-g { background: #1f3626; border-color: #2f5238; }
 :root[data-theme="dark"] .hub .hub-p { background: #3d2133; border-color: #63344f; }
+/* Daftar sekuritas */
+.sk-list { display: grid; gap: 8px; margin: 12px 0 24px; }
+@media (min-width: 760px) { .sk-list { grid-template-columns: 1fr 1fr; } }
+.sk-row { display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.sk-row[hidden] { display: none !important; }
+.sk-code { flex: none; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 10px; background: var(--forest); color: var(--lime); font-weight: 800; letter-spacing: .02em; }
+.sk-name { margin: 0; font-weight: 700; }
+.sk-tags { display: flex; flex-wrap: wrap; gap: 4px; margin: 6px 0 0; }
+.sk-tags .sh-tag { font-size: .7rem; padding: 2px 7px; }
+.sk-app { background: var(--brand-soft) !important; font-weight: 600; }

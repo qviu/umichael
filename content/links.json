@@ -147,6 +147,10 @@
     {
       "code": "syariah",
       "target": "/saham/syariah/"
+    },
+    {
+      "code": "sekuritas",
+      "target": "/saham/sekuritas/"
     }
   ]
 }

@@ -1,0 +1,741 @@
+{
+ "name": "Daftar Sekuritas Anggota Bursa",
+ "period": "",
+ "source": "Daftar Anggota Bursa (Perantara Pedagang Efek) Bursa Efek Indonesia",
+ "items": [
+  {
+   "code": "AD",
+   "name": "PT Sukadana Prima Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "AF",
+   "name": "PT Harita Kencana Sekuritas",
+   "license": [
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "AG",
+   "name": "PT Kiwoom Sekuritas Indonesia",
+   "license": [
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "AH",
+   "name": "PT Shinhan Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "AI",
+   "name": "PT UOB Kay Hian Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "AK",
+   "name": "PT UBS Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "AN",
+   "name": "PT Wanteg Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "AO",
+   "name": "PT Erdikha Elit Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "AP",
+   "name": "PT Pacific Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "AR",
+   "name": "PT Binaartha Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "AT",
+   "name": "PT Phintraco Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "AZ",
+   "name": "PT Sucor Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "BB",
+   "name": "PT Verdhana Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "BF",
+   "name": "PT Inti Fikasa Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "BK",
+   "name": "PT J.P. Morgan Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "BQ",
+   "name": "PT Korea Investment And Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "BR",
+   "name": "PT Trust Sekuritas",
+   "license": [
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "BS",
+   "name": "PT Equity Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "CC",
+   "name": "PT Mandiri Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ],
+   "app": "MOST"
+  },
+  {
+   "code": "CD",
+   "name": "PT Mega Capital Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "CP",
+   "name": "PT KB Valbury Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "DD",
+   "name": "PT Makindo Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "DH",
+   "name": "PT Sinarmas Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ],
+   "app": "SimInvest"
+  },
+  {
+   "code": "DP",
+   "name": "PT DBS Vickers Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "DR",
+   "name": "PT RHB Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "DU",
+   "name": "PT KAF Sekuritas Indonesia",
+   "license": [
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "DX",
+   "name": "PT Bahana Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "EL",
+   "name": "PT Evergreen Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "EP",
+   "name": "PT MNC Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ],
+   "app": "MotionTrade"
+  },
+  {
+   "code": "ES",
+   "name": "PT Ekokapital Sekuritas",
+   "license": [
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "FO",
+   "name": "PT Forte Global Sekuritas",
+   "license": [
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "FS",
+   "name": "PT Yuanta Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "FZ",
+   "name": "PT Waterfront Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "GA",
+   "name": "PT BNC Sekuritas Indonesia",
+   "license": [
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "GI",
+   "name": "PT Webull Sekuritas Indonesia",
+   "license": [
+    "Perantara Pedagang Efek"
+   ],
+   "app": "Webull"
+  },
+  {
+   "code": "GR",
+   "name": "PT Panin Sekuritas Tbk",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "GW",
+   "name": "PT HSBC Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "HD",
+   "name": "PT KGI Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "HP",
+   "name": "PT Henan Putihrai Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "IC",
+   "name": "PT Integrity Capital Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "ID",
+   "name": "PT Anugerah Sekuritas Indonesia",
+   "license": [
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "IF",
+   "name": "PT Samuel Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "IH",
+   "name": "PT Indo Harvest Sekuritas",
+   "license": [
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "II",
+   "name": "PT Danatama Makmur Sekuritas",
+   "license": [
+    "Manajer Investasi",
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "IN",
+   "name": "PT Investindo Nusantara Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "IP",
+   "name": "PT Yugen Bertumbuh Sekuritas",
+   "license": [
+    "Manajer Investasi",
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "IT",
+   "name": "PT Inti Teladan Sekuritas",
+   "license": [
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "IU",
+   "name": "PT Indo Capital Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "KI",
+   "name": "PT Ciptadana Sekuritas Asia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "KK",
+   "name": "PT Phillip Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ],
+   "app": "POEMS"
+  },
+  {
+   "code": "KZ",
+   "name": "PT CLSA Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "LG",
+   "name": "PT Trimegah Sekuritas Indonesia Tbk",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "LS",
+   "name": "PT Reliance Sekuritas Indonesia Tbk",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "MG",
+   "name": "PT Semesta Indovest Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "MI",
+   "name": "PT Victoria Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "MU",
+   "name": "PT Minna Padi Investama Sekuritas Tbk",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "NI",
+   "name": "PT BNI Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ],
+   "app": "BIONS"
+  },
+  {
+   "code": "OD",
+   "name": "PT BRI Danareksa Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ],
+   "app": "BRIGHTS"
+  },
+  {
+   "code": "OK",
+   "name": "PT Net Sekuritas",
+   "license": [
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "PC",
+   "name": "PT FAC Sekuritas Indonesia",
+   "license": [
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "PD",
+   "name": "PT Indo Premier Sekuritas",
+   "license": [
+    "Manajer Investasi",
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ],
+   "app": "IPOT"
+  },
+  {
+   "code": "PF",
+   "name": "PT Danasakti Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "PG",
+   "name": "PT Panca Global Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "PI",
+   "name": "PT Magenta Kapital Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "PO",
+   "name": "PT Pilarmas Investindo Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "PP",
+   "name": "PT Aldiracita Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "PS",
+   "name": "PT Paramitra Alfa Sekuritas",
+   "license": [
+    "Manajer Investasi",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "QA",
+   "name": "PT Tuntun Sekuritas Indonesia",
+   "license": [
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "RB",
+   "name": "PT INA Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "RF",
+   "name": "PT Buana Capital Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "RG",
+   "name": "PT Profindo Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "RO",
+   "name": "PT Pluang Maju Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ],
+   "app": "Pluang"
+  },
+  {
+   "code": "RS",
+   "name": "PT Yulie Sekuritas Indonesia Tbk",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "RX",
+   "name": "PT Macquarie Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "SA",
+   "name": "PT Elit Sukses Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "SF",
+   "name": "PT Surya Fajar Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "SH",
+   "name": "PT Artha Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "SQ",
+   "name": "PT BCA Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ],
+   "app": "BEST"
+  },
+  {
+   "code": "SS",
+   "name": "PT Supra Sekuritas Indonesia",
+   "license": [
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "TF",
+   "name": "PT Laba Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "TP",
+   "name": "PT OCBC Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "TS",
+   "name": "PT Dwidana Sakti Sekuritas",
+   "license": [
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "XA",
+   "name": "PT NH Korindo Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "XC",
+   "name": "PT Ajaib Sekuritas Asia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ],
+   "app": "Ajaib"
+  },
+  {
+   "code": "XL",
+   "name": "PT Stockbit Sekuritas Digital",
+   "license": [
+    "Perantara Pedagang Efek"
+   ],
+   "app": "Stockbit"
+  },
+  {
+   "code": "YB",
+   "name": "PT Yakin Bertumbuh Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "YJ",
+   "name": "PT Lotus Andalan Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "YO",
+   "name": "PT Amantara Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "YP",
+   "name": "PT Mirae Asset Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "YU",
+   "name": "PT CGS International Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "ZP",
+   "name": "PT Maybank Sekuritas Indonesia",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  },
+  {
+   "code": "ZR",
+   "name": "PT Bumiputera Sekuritas",
+   "license": [
+    "Penjamin Emisi Efek",
+    "Perantara Pedagang Efek"
+   ]
+  }
+ ]
+}
