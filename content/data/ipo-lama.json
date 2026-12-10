@@ -90,8 +90,8 @@
       "ipo": 14850,
       "nameIpo": "PT Astra International Tbk",
       "src": "Dikirim pengelola situs",
-      "splitUnknown": true,
-      "splitNote": "Data Yahoo Finance baru mulai Okt 2000 (hanya split 1:10 Juni 2012); aksi korporasi 1990–2000 belum tercatat"
+      "splitNote": "Split 4:1 Jul–Agu 1994 dan 2:1 Agu–Sep 1997 (tidak tercatat di Yahoo Finance; dikirim pengelola situs). Split 10:1 Juni 2012 (nominal Rp500 → Rp50) dari Yahoo.",
+      "splitExtra": 8
     },
     {
       "code": "ASMI",
