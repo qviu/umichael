@@ -14,6 +14,12 @@
       "src": "OJK, Statistik Pasar Modal 2016 (Des mgg ke-4)"
     },
     {
+      "code": "AMAN",
+      "ipo": 110,
+      "nameIpo": "PT Makmur Berkah Amanda Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
       "code": "ANDI",
       "ipo": 200,
       "nameIpo": "PT Andira Agro Tbk",
@@ -32,10 +38,40 @@
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
     },
     {
+      "code": "ASPI",
+      "ipo": 105,
+      "nameIpo": "PT Andalan Sakti Primaindo Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "ATAP",
+      "ipo": 100,
+      "nameIpo": "PT Trimitra Prawara Goldland Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "AYLS",
+      "ipo": 100,
+      "nameIpo": "PT Agro Yasa Lestari Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
       "code": "BAPI",
       "ipo": 150,
       "nameIpo": "PT Bhakti Agung Propertindo Tbk",
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
+    },
+    {
+      "code": "BBSI",
+      "ipo": 480,
+      "nameIpo": "PT Bank Bisnis Internasional Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "BBSS",
+      "ipo": 120,
+      "nameIpo": "PT Bumi Benowo Sukses Sejahtera Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
       "code": "BEEF",
@@ -50,10 +86,22 @@
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
     },
     {
+      "code": "BESS",
+      "ipo": 105,
+      "nameIpo": "PT Batulicin Nusantara Maritim Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
       "code": "BGTG",
       "ipo": 103,
       "nameIpo": "PT Bank Ganesha Tbk",
       "src": "OJK, Statistik Pasar Modal 2016 (Des mgg ke-4)"
+    },
+    {
+      "code": "BHAT",
+      "ipo": 103,
+      "nameIpo": "PT Bhakti Multi Artha Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
       "code": "BLUE",
@@ -110,6 +158,12 @@
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
     },
     {
+      "code": "CARE",
+      "ipo": 103,
+      "nameIpo": "PT Metro Healthcare Indonesia Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
       "code": "CARS",
       "ipo": 1750,
       "nameIpo": "PT Industri dan Perdagangan Bintraco Dharma Tbk",
@@ -120,6 +174,18 @@
       "ipo": 130,
       "nameIpo": "PT Capital Financial Indonesia Tbk",
       "src": "OJK, Statistik Pasar Modal 2016 (Des mgg ke-4)"
+    },
+    {
+      "code": "CASH",
+      "ipo": 350,
+      "nameIpo": "PT Cashlez Worldwide Indonesia Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "CBMF",
+      "ipo": 160,
+      "nameIpo": "PT Cahaya Bintang Medan Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
       "code": "CCSI",
@@ -164,9 +230,21 @@
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
     },
     {
+      "code": "CSMI",
+      "ipo": 196,
+      "nameIpo": "PT Cipta Selera Murni Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "DADA",
+      "ipo": 102,
+      "nameIpo": "PT Diamond Citra Propertindo Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
       "code": "DAYA",
       "ipo": 180,
-      "nameIpo": "PT Duta IntidayaTbk",
+      "nameIpo": "PT Duta Intidaya Tbk",
       "src": "OJK, Statistik Pasar Modal 2016 (Des mgg ke-4)"
     },
     {
@@ -200,6 +278,12 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "DMND",
+      "ipo": 915,
+      "nameIpo": "PT Diamond Food Indonesia Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
       "code": "DWGL",
       "ipo": 150,
       "nameIpo": "PT Dwi Guna Laksana Tbk",
@@ -212,10 +296,34 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "ENZO",
+      "ipo": 105,
+      "nameIpo": "PT Morenzo Abadi Perkasa Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "EPAC",
+      "ipo": 110,
+      "nameIpo": "PT Megalestari Epack Sentosaraya Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
       "code": "ESIP",
       "ipo": 163,
       "nameIpo": "PT Sinergi Inti Plastindo Tbk",
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
+    },
+    {
+      "code": "ESTA",
+      "ipo": 120,
+      "nameIpo": "PT Esta Multi Usaha Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "FAPA",
+      "ipo": 1840,
+      "nameIpo": "PT FAP Agri Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
       "code": "FILM",
@@ -308,6 +416,12 @@
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
     },
     {
+      "code": "HOMI",
+      "ipo": 380,
+      "nameIpo": "PT Grand House Mulia Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
       "code": "HRME",
       "ipo": 105,
       "nameIpo": "PT Menteng Heritage Realty Tbk",
@@ -330,6 +444,12 @@
       "ipo": 440,
       "nameIpo": "PT Ifishdeco Tbk",
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
+    },
+    {
+      "code": "IKAN",
+      "ipo": 120,
+      "nameIpo": "PT Era Mandiri Cemerlang Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
       "code": "INDO",
@@ -416,6 +536,12 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "KBAG",
+      "ipo": 100,
+      "nameIpo": "PT Karya Bersama Anugerah Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
       "code": "KEEN",
       "ipo": 396,
       "nameIpo": "PT Kencana Energi Lestari Tbk",
@@ -438,6 +564,12 @@
       "ipo": 202,
       "nameIpo": "PT Krida Jaringan Nusantara Tbk",
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
+    },
+    {
+      "code": "KMDS",
+      "ipo": 300,
+      "nameIpo": "PT Kurniamitra Duta Sentosa Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
       "code": "KMTR",
@@ -644,10 +776,34 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "PGUN",
+      "ipo": 115,
+      "nameIpo": "PT Pradiksi Gunatama Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "PLAN",
+      "ipo": 112,
+      "nameIpo": "PT Planet Properindo Jaya Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
       "code": "PMJS",
       "ipo": 125,
       "nameIpo": "PT Putra Mandiri Jembar Tbk",
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
+    },
+    {
+      "code": "PMMP",
+      "ipo": 336,
+      "nameIpo": "PT Panca Mitra Multiperdana Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "PNGO",
+      "ipo": 250,
+      "nameIpo": "PT Pinago Utama Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
       "code": "POLA",
@@ -692,6 +848,12 @@
       "src": "OJK, Statistik Pasar Modal 2016 (Des mgg ke-4)"
     },
     {
+      "code": "PPGL",
+      "ipo": 110,
+      "nameIpo": "PT Prima Globalindo Logistik Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
       "code": "PPRE",
       "ipo": 430,
       "nameIpo": "PT PP Presisi Tbk",
@@ -722,10 +884,34 @@
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
     },
     {
+      "code": "PTDU",
+      "ipo": 100,
+      "nameIpo": "PT Djasa Ubersakti Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "PTPW",
+      "ipo": 650,
+      "nameIpo": "PT Pratama Widya Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "PURA",
+      "ipo": 105,
+      "nameIpo": "PT Putra Rajawali Kencana Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
       "code": "PURE",
       "ipo": 300,
       "nameIpo": "PT Trinitan Metals and Minerals Tbk",
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
+    },
+    {
+      "code": "PURI",
+      "ipo": 170,
+      "nameIpo": "PT Puri Global Sukses Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
       "code": "PZZA",
@@ -746,6 +932,24 @@
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
     },
     {
+      "code": "ROCK",
+      "ipo": 1340,
+      "nameIpo": "PT Rockfields Properti Indonesia Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "RONY",
+      "ipo": 100,
+      "nameIpo": "PT Aesler Grup Internasional Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "SAMF",
+      "ipo": 120,
+      "nameIpo": "PT Saraswanti Anugerah Makmur Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
       "code": "SAPX",
       "ipo": 250,
       "nameIpo": "PT Satria Antaran Prima Tbk",
@@ -758,10 +962,22 @@
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
     },
     {
+      "code": "SCNP",
+      "ipo": 110,
+      "nameIpo": "PT Selaras Citra Nusantara Perkasa Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
       "code": "SFAN",
       "ipo": 188,
       "nameIpo": "PT Surya Fajar Capital Tbk",
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
+    },
+    {
+      "code": "SGER",
+      "ipo": 108,
+      "nameIpo": "PT Sumber Global Energy Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
       "code": "SHIP",
@@ -794,6 +1010,18 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "SOFA",
+      "ipo": 100,
+      "nameIpo": "PT Boston Furniture Industries Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "SOHO",
+      "ipo": 1820,
+      "nameIpo": "PT Soho Global Health Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
       "code": "SOSS",
       "ipo": 275,
       "nameIpo": "PT Shield On Service Tbk",
@@ -824,6 +1052,12 @@
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
     },
     {
+      "code": "TAMA",
+      "ipo": 175,
+      "nameIpo": "PT Lancartama Sejati Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
       "code": "TAMU",
       "ipo": 110,
       "nameIpo": "PT Pelayaran Tamarin Samudra Tbk",
@@ -840,6 +1074,12 @@
       "ipo": 1096,
       "nameIpo": "PT Dana Brata Luhur Tbk",
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
+    },
+    {
+      "code": "TECH",
+      "ipo": 160,
+      "nameIpo": "PT Indosterling Technomedia Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
       "code": "TFAS",
@@ -866,6 +1106,12 @@
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
     },
     {
+      "code": "TRJA",
+      "ipo": 250,
+      "nameIpo": "PT Transkon Jaya Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
       "code": "TRUK",
       "ipo": 230,
       "nameIpo": "PT Guna Timur Raya Tbk",
@@ -876,6 +1122,12 @@
       "ipo": 3850,
       "nameIpo": "PT Asuransi Tugu Pratama Indonesia Tbk",
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "UANG",
+      "ipo": 125,
+      "nameIpo": "PT Pakuan Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
       "code": "UCID",
@@ -890,10 +1142,22 @@
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
     },
     {
+      "code": "VICI",
+      "ipo": 100,
+      "nameIpo": "PT Victoria Care Indonesia Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
       "code": "WEGE",
       "ipo": 290,
       "nameIpo": "PT Wijaya Karya Bangunan Gedung Tbk",
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
+    },
+    {
+      "code": "WIFI",
+      "ipo": 530,
+      "nameIpo": "PT Solusi Sinergi Digital Tbk",
+      "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
       "code": "WOOD",
