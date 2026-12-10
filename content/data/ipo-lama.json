@@ -134,6 +134,14 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "BBCA",
+      "ipo": 1400,
+      "nameIpo": "PT Bank Central Asia Tbk",
+      "src": "Dikirim pengelola situs",
+      "splitExtra": 4,
+      "splitNote": "Split 1:2 tahun 2001 dan 2004 (tidak tercatat di Yahoo Finance)"
+    },
+    {
       "code": "BBHI",
       "ipo": 125,
       "nameIpo": "PT Bank Harda Internasional Tbk",

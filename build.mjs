@@ -971,7 +971,7 @@ const IPO_INFO = {};
     for (const it of lama) {
       const ipo = Number(it.ipo) || 0; if (!ipo) continue;
       const s = splitInfo[it.code] || {}, listedT = new Date((beiListed[it.code] || "1970-01-01") + "T00:00:00+07:00").getTime() / 1000;
-      const factor = (s.splits || []).filter((x) => x.t > listedT).reduce((a, x) => a * (Number(x.r) || 1), 1);
+      const factor = (s.splits || []).filter((x) => x.t > listedT).reduce((a, x) => a * (Number(x.r) || 1), 1) * (Number(it.splitExtra) || 1);
       const adj = ipo / factor, price = Number(allQuotes[it.code]?.price) || Number(s.price) || 0;
       IPO_INFO[it.code] = { ipo, adj: Math.round(adj * 100) / 100, chg: price ? Math.round((price / adj - 1) * 1000) / 10 : null, nameIpo: it.nameIpo || "" };
     }
@@ -1573,7 +1573,8 @@ const cmsConfig = {
           fields: [{ name: "note", label: "Catatan", widget: "text", required: false },
             { name: "items", label: "Saham", label_singular: "saham", widget: "list", summary: "{{fields.code}} · Rp{{fields.ipo}}",
             fields: [str("code", "Kode saham"), { name: "ipo", label: "Harga IPO (Rp/lembar, sebelum split)", widget: "number", value_type: "int" },
-              str("nameIpo", "Nama saat IPO", { required: false }), str("src", "Sumber", { required: false })] }] },
+              str("nameIpo", "Nama saat IPO", { required: false }), str("src", "Sumber", { required: false }),
+              { name: "splitExtra", label: "Faktor split tambahan", widget: "number", value_type: "float", required: false, hint: "Untuk split lama yang tidak tercatat di Yahoo Finance, mis. 4 untuk dua kali split 1:2." }, str("splitNote", "Keterangan split tambahan", { required: false })] }] },
         { name: "sekuritas", label: "Daftar sekuritas", file: "content/data/sekuritas.json", format: "json",
           fields: [str("name", "Nama"), str("period", "Per tanggal", { required: false }), str("source", "Sumber"),
             { name: "items", label: "Sekuritas", label_singular: "sekuritas", widget: "list", summary: "{{fields.code}} · {{fields.name}}",
