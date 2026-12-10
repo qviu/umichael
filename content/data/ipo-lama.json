@@ -810,6 +810,14 @@
       "src": "OJK, Statistik Pasar Modal 2014 (Des mgg ke-4)"
     },
     {
+      "code": "INDF",
+      "ipo": 6200,
+      "nameIpo": "PT Indofood Sukses Makmur Tbk",
+      "src": "IDX Company Report INDF (Jan 2019): listing 14 Jul 1994, harga IPO Rp6.200",
+      "splitUnknown": true,
+      "splitNote": "Stock split 12 Agu 1996 menambah 8.087.800.000 lembar; rasio belum diketahui (763 juta lembar tercatat sebelumnya). Buyback 2008 tidak dihitung."
+    },
+    {
       "code": "INDO",
       "ipo": 110,
       "nameIpo": "PT Royalindo Investa Wijaya Tbk",
