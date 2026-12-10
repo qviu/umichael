@@ -26,6 +26,12 @@
       "src": "OJK, Statistik Pasar Modal 2014 (Des mgg ke-4)"
     },
     {
+      "code": "ALTO",
+      "ipo": 210,
+      "nameIpo": "PT Tri Banyan Tirta Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
+    },
+    {
       "code": "AMAN",
       "ipo": 110,
       "nameIpo": "PT Makmur Berkah Amanda Tbk",
@@ -80,6 +86,12 @@
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
+      "code": "ASSA",
+      "ipo": 390,
+      "nameIpo": "PT Adi Sarana Armada Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
+    },
+    {
       "code": "ATAP",
       "ipo": 100,
       "nameIpo": "PT Trimitra Prawara Goldland Tbk",
@@ -122,6 +134,12 @@
       "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
     },
     {
+      "code": "BBRM",
+      "ipo": 230,
+      "nameIpo": "PT Pelayaran Nasional Bina Buana Raya Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
+    },
+    {
       "code": "BBSI",
       "ipo": 480,
       "nameIpo": "PT Bank Bisnis Internasional Tbk",
@@ -152,6 +170,12 @@
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
+      "code": "BEST",
+      "ipo": 170,
+      "nameIpo": "PT Bekasi Fajar Industrial Estate Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
+    },
+    {
       "code": "BGTG",
       "ipo": 103,
       "nameIpo": "PT Bank Ganesha Tbk",
@@ -180,6 +204,12 @@
       "ipo": 6500,
       "nameIpo": "PT Blue Bird Tbk",
       "src": "OJK, Statistik Pasar Modal 2014 (Des mgg ke-4)"
+    },
+    {
+      "code": "BJTM",
+      "ipo": 430,
+      "nameIpo": "PT Bank Pembangunan Daerah Jawa Timur Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
     },
     {
       "code": "BLTZ",
@@ -240,6 +270,12 @@
       "ipo": 510,
       "nameIpo": "PT Bank BRI Syariah Tbk",
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "BSSR",
+      "ipo": 1950,
+      "nameIpo": "PT Baramulti Suksessarana Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
     },
     {
       "code": "BTPS",
@@ -464,6 +500,12 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "ESSA",
+      "ipo": 610,
+      "nameIpo": "PT Surya Esa Perkasa Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
+    },
+    {
       "code": "ESTA",
       "ipo": 120,
       "nameIpo": "PT Esta Multi Usaha Tbk",
@@ -506,6 +548,12 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "GAMA",
+      "ipo": 105,
+      "nameIpo": "PT Gading Development Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
+    },
+    {
       "code": "GGRP",
       "ipo": 840,
       "nameIpo": "PT Gunung Raja Paksi Tbk",
@@ -516,6 +564,12 @@
       "ipo": 1170,
       "nameIpo": "PT Gihon Telekomunikasi Indonesia Tbk",
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "GLOB",
+      "ipo": 1150,
+      "nameIpo": "PT Global Teleshop Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
     },
     {
       "code": "GLVA",
@@ -572,6 +626,12 @@
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
+      "code": "HOTL",
+      "ipo": 185,
+      "nameIpo": "PT Saraswati Griya Lestari Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
+    },
+    {
       "code": "HRME",
       "ipo": 105,
       "nameIpo": "PT Menteng Heritage Realty Tbk",
@@ -588,6 +648,12 @@
       "ipo": 288,
       "nameIpo": "PT Intan Baruprana Finance Tbk",
       "src": "OJK, Statistik Pasar Modal 2014 (Des mgg ke-4)"
+    },
+    {
+      "code": "IBST",
+      "ipo": 1000,
+      "nameIpo": "PT Inti Bangun Sejahtera Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
     },
     {
       "code": "IDPR",
@@ -764,6 +830,12 @@
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
     },
     {
+      "code": "KOBX",
+      "ipo": 400,
+      "nameIpo": "PT Kobexindo Tractors Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
+    },
+    {
       "code": "KOTA",
       "ipo": 200,
       "nameIpo": "PT DMS Propertindo Tbk",
@@ -810,6 +882,12 @@
       "ipo": 285,
       "nameIpo": "PT Sentral Mitra Informatika Tbk",
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "MAGP",
+      "ipo": 110,
+      "nameIpo": "PT Multi Agro Gemilang Plantation Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
     },
     {
       "code": "MAPA",
@@ -938,6 +1016,12 @@
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
     },
     {
+      "code": "MSKY",
+      "ipo": 1520,
+      "nameIpo": "PT MNC Sky Vision Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
+    },
+    {
       "code": "MTPS",
       "ipo": 320,
       "nameIpo": "PT Meta Epsi Tbk",
@@ -962,6 +1046,12 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "NELY",
+      "ipo": 168,
+      "nameIpo": "PT Pelayaran Nelly Dwi Putri Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
+    },
+    {
       "code": "NFCX",
       "ipo": 1850,
       "nameIpo": "PT NFC Indonesia Tbk",
@@ -972,6 +1062,12 @@
       "ipo": 200,
       "nameIpo": "PT Charnic Capital Tbk",
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "NIRO",
+      "ipo": 1050,
+      "nameIpo": "PT Nirvana Development Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
     },
     {
       "code": "NOBU",
@@ -1008,6 +1104,12 @@
       "ipo": 135,
       "nameIpo": "PT Optima Prima Metal Sinergi Tbk",
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
+    },
+    {
+      "code": "PALM",
+      "ipo": 450,
+      "nameIpo": "PT Provident Agro Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
     },
     {
       "code": "PAMG",
@@ -1202,6 +1304,12 @@
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
     },
     {
+      "code": "RANC",
+      "ipo": 500,
+      "nameIpo": "PT Supra Boga Lestari Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
+    },
+    {
       "code": "REAL",
       "ipo": 100,
       "nameIpo": "PT Repower Asia Indonesia Tbk",
@@ -1224,6 +1332,12 @@
       "ipo": 100,
       "nameIpo": "PT Aesler Grup Internasional Tbk",
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "SAME",
+      "ipo": 400,
+      "nameIpo": "PT Sarana Meditama Metropolitan Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
     },
     {
       "code": "SAMF",
@@ -1388,6 +1502,12 @@
       "src": "OJK, Statistik Pasar Modal 2014 (Des mgg ke-4)"
     },
     {
+      "code": "TAXI",
+      "ipo": 560,
+      "nameIpo": "PT Express Transindo Utama Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
+    },
+    {
       "code": "TCPI",
       "ipo": 138,
       "nameIpo": "PT Transcoal Pacific Tbk",
@@ -1424,6 +1544,12 @@
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
     },
     {
+      "code": "TOBA",
+      "ipo": 1900,
+      "nameIpo": "PT Toba Bara Sejahtra Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
+    },
+    {
       "code": "TOPS",
       "ipo": 310,
       "nameIpo": "PT Totalindo Eka Persada Tbk",
@@ -1434,6 +1560,12 @@
       "ipo": 230,
       "nameIpo": "PT Trans Power Marine Tbk",
       "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
+    },
+    {
+      "code": "TRIS",
+      "ipo": 300,
+      "nameIpo": "PT Trisula International Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
     },
     {
       "code": "TRJA",
@@ -1502,6 +1634,12 @@
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
+      "code": "WIIM",
+      "ipo": 650,
+      "nameIpo": "PT Wismilak Inti Makmur Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
+    },
+    {
       "code": "WOOD",
       "ipo": 260,
       "nameIpo": "PT Integra Indocabinet Tbk",
@@ -1518,6 +1656,12 @@
       "ipo": 490,
       "nameIpo": "PT Waskita Beton Precast Tbk",
       "src": "OJK, Statistik Pasar Modal 2016 (Des mgg ke-4)"
+    },
+    {
+      "code": "WSKT",
+      "ipo": 380,
+      "nameIpo": "PT Waskita Karya (Persero) Tbk",
+      "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
     },
     {
       "code": "WTON",
