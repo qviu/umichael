@@ -670,3 +670,5 @@ body.has-tray { padding-bottom: 76px; }
 .lb-name small { font-weight: 400; color: var(--muted); font-size: .8rem; }
 .lb-past { opacity: .5; }
 .lb-now { border-color: var(--pink); box-shadow: 0 0 0 2px var(--pink) inset; }
+.ip-main { display: flex; gap: 12px; align-items: center; min-width: 0; }
+.ip-logo { width: 40px; height: 40px; object-fit: contain; border-radius: 10px; background: #fff; border: 1px solid var(--border); padding: 3px; flex: none; }
