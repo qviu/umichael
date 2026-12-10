@@ -1796,9 +1796,9 @@
       "code": "UNVR",
       "ipo": 3175,
       "nameIpo": "PT Unilever Indonesia Tbk",
-      "src": "Dikirim pengelola situs",
-      "splitUnknown": true,
-      "splitNote": "Data Yahoo Finance baru mulai Sep 2003 (split 1:5 Jan 2020); aksi korporasi 1982–2003 belum tercatat"
+      "src": "IDX Company Report UNVR (Jan 2019): listing 11 Jan 1982, harga IPO Rp3.175",
+      "splitNote": "Saham bonus 15 Des 1989 (9.200.000 → 10.733.334) dan 22 Sep 1993 (→ 11.451.225), stock split 1:10 6 Nov 2000 dan 1:10 3 Sep 2003 (sumber: IDX Company Report); split 1:5 Jan 2020 (Yahoo). Pencatatan saham perusahaan 1998 bukan split.",
+      "splitExtra": 124.469837
     },
     {
       "code": "URBN",
