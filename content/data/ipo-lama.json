@@ -1917,10 +1917,15 @@
       "code": "TLKM",
       "ipo": 2050,
       "nameIpo": "PT Telekomunikasi Indonesia (Persero) Tbk",
-      "src": "Dikirim pengelola situs",
+      "src": "Dikirim pengelola situs; IDX Company Report TLKM (Jan 2019): listing 14 Nov 1995, harga IPO Rp2.050",
       "listedIpo": "1995-11-14",
-      "splitNote": "Split 1:2 tahun 2004 (dikirim pengelola situs; tidak tercatat di Yahoo Finance) dan 1:5 Agu 2013 (Yahoo). Tidak ada split 1999.",
-      "splitExtra": 2
+      "splitNote": "Saham bonus Agu 1999 (+746,67 juta atas 9.333,33 juta lembar, ×1,08) dan split 1:2 Sep 2004 dari Issued History; split 1:5 Agu 2013 dari Yahoo.",
+      "splitExtra": 2.16,
+      "uw": [
+        "Bahana Securities",
+        "Danareksa Sekuritas",
+        "Makindo"
+      ]
     },
     {
       "code": "TNCA",
