@@ -1247,6 +1247,19 @@
       ]
     },
     {
+      "code": "MERK",
+      "ipo": 1900,
+      "nameIpo": "PT Merck Tbk",
+      "src": "IDX Company Report MERK (Jan 2019): listing 23 Jul 1981, harga IPO Rp1.900",
+      "splitNote": "Split 1:20 Des 2015 dari Yahoo. Right issue 1999 tidak dihitung.",
+      "uw": [
+        "Bahana Securities",
+        "Niaga Securities",
+        "Multicor",
+        "Ronie Wijata Dharma"
+      ]
+    },
+    {
       "code": "MGNA",
       "ipo": 105,
       "nameIpo": "PT Magna Finance Tbk",
