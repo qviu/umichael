@@ -1545,6 +1545,19 @@
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
+      "code": "PNIN",
+      "ipo": 1150,
+      "nameIpo": "PT Paninvest Tbk",
+      "src": "IDX Company Report PNIN (Jan 2019): listing 20 Sep 1983, harga IPO Rp1.150",
+      "splitExtra": 3.3,
+      "splitUnknown": true,
+      "splitNote": "Diketahui: bonus 10:1 1990 (×1,1; 104.176 lembar cocok) dan bonus 1:2 1992 (×3). Rasio stock split Nov 1996 belum diketahui (baris Issued History teragregasi 1996–2003). Yahoo tanpa split.",
+      "uw": [
+        "Mutual International Finance Corporation",
+        "Danareksa"
+      ]
+    },
+    {
       "code": "PNLF",
       "ipo": 2950,
       "nameIpo": "PT Panin Financial Tbk",
