@@ -1419,6 +1419,19 @@
       ]
     },
     {
+      "code": "MREI",
+      "ipo": 5000,
+      "nameIpo": "PT Maskapai Reasuransi Indonesia Tbk",
+      "src": "IDX Company Report MREI (Jan 2019): listing 4 Sep 1989, harga IPO Rp5.000",
+      "splitExtra": 2,
+      "splitUnknown": true,
+      "splitNote": "Diketahui: bonus 1:1 Mar 1994 (×2). Rasio stock split Agu 1997 belum diketahui (baris Issued History teragregasi 1997–2000). Bonus/dividen saham 5:1 dan 10:1 2004 tercatat di Yahoo sebagai 1,231:1 Jul 2009.",
+      "uw": [
+        "Merchant Investment Corporation",
+        "Bank Pembangunan Indonesia"
+      ]
+    },
+    {
       "code": "MSIN",
       "ipo": 500,
       "nameIpo": "PT MNC Studios International Tbk",
