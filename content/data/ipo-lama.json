@@ -855,6 +855,22 @@
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
     },
     {
+      "code": "HERO",
+      "ipo": 7200,
+      "nameIpo": "PT Hero Supermarket Tbk",
+      "src": "IDX Company Report HERO (Jan 2019): listing 21 Agu 1989, harga IPO Rp7.200",
+      "splitExtra": 4,
+      "splitNote": "Bonus 1:1 Jan 1994 (×2) dan stock split 1:2 Apr 1996 (110,65 → 221,3 juta, ×2) dari Issued History. Split 1:10 Apr 2012 dari Yahoo. Right issue tidak dihitung.",
+      "uw": [
+        "Aseam Indonesia",
+        "Danareksa Sekuritas",
+        "Finconesia",
+        "IFI",
+        "Multicor",
+        "Danareksa"
+      ]
+    },
+    {
       "code": "HKMU",
       "ipo": 230,
       "nameIpo": "PT HK Metals Utama Tbk",
