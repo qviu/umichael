@@ -930,7 +930,7 @@ document.addEventListener("DOMContentLoaded", () => {
 </script>`,
   }));
 }
-const IPO_INFO = {};
+const IPO_INFO = {}, IPO_DATE = {};
 // ---------- Daftar saham IPO sejak e-IPO (content/data/ipo.json) ----------
 // Harga IPO disesuaikan dengan stock split sesudah listing (data split Yahoo Finance; cadangan: ipo-snapshot.json).
 {
@@ -965,6 +965,7 @@ const IPO_INFO = {};
     const chg = adj && price ? (price / adj - 1) * 100 : null;
     return { ...it, price, adj, factor, chg, year: it.listed.slice(0, 4) };
   }).sort((a, b) => b.listed.localeCompare(a.listed) || a.code.localeCompare(b.code));
+  for (const r of rows) if (r.listed) IPO_DATE[r.code] = r.listed;
   for (const r of rows) if (r.adj) IPO_INFO[r.code] = { ipo: r.ipo, adj: Math.round(r.adj * 100) / 100, chg: r.chg === null ? null : Math.round(r.chg * 10) / 10, uw: r.uw || [] };
   {
     const beiListed = Object.fromEntries(JSON.parse(await readFile(join(ROOT, "content", "data", "saham-bei.json"), "utf8")).items.map((x) => [x.code, x.listed]));
@@ -1052,7 +1053,7 @@ addEventListener("DOMContentLoaded", () => { const f = document.getElementById("
   const items = all.items.map(({ code, name, sector, listed, shares, board }) => {
     const x = shItem(code, name, sector || nameOf[code]?.sector || "Lainnya", syrSet.has(code) ? "Syariah" : "Nonsyariah", allQuotes[code]);
     const ip = IPO_INFO[code];
-    return { ...x, board: board || "", listed: listed || "", shares: Number(shares) || 0, mcap: Math.round(x.price * (Number(shares) || 0)), ...(ip ? { ipo: ip.adj, ipo0: ip.ipo, ipoChg: ip.chg, ...(ip.splitUnknown ? { ipoSplitUnk: 1 } : {}), ...(ip.nameIpo && nk(ip.nameIpo) !== nk(name) ? { ipoAs: ip.nameIpo } : {}), ...(ip.uw?.length ? { ipoUw: ip.uw } : {}), ...(ip.listedIpo ? { ipoListed: ip.listedIpo } : {}) } : {}) };
+    return { ...x, board: board || "", listed: listed || "", shares: Number(shares) || 0, mcap: Math.round(x.price * (Number(shares) || 0)), ...(ip ? { ipo: ip.adj, ipo0: ip.ipo, ipoChg: ip.chg, ...(ip.splitUnknown ? { ipoSplitUnk: 1 } : {}), ...(ip.nameIpo && nk(ip.nameIpo) !== nk(name) ? { ipoAs: ip.nameIpo } : {}), ...(ip.uw?.length ? { ipoUw: ip.uw } : {}), ...(ip.listedIpo ? { ipoListed: ip.listedIpo } : {}) } : {}), ...(!ip?.listedIpo && IPO_DATE[code] && IPO_DATE[code] !== listed ? { ipoListed: IPO_DATE[code] } : {}) };
   });
   const t = Math.max(0, ...items.map((x) => x.t)), upd = t ? fmtTs(t) : "";
   const nSyr = items.filter((x) => x.cat === "Syariah").length;
