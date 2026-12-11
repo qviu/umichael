@@ -8,6 +8,13 @@
       "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
     },
     {
+      "code": "ADRO",
+      "ipo": 1100,
+      "nameIpo": "PT Adaro Energy Tbk",
+      "src": "IDX Company Report ADRO (Jan 2019): listing 16 Jul 2008, harga IPO Rp1.100",
+      "splitNote": "Tidak ada split/saham bonus di Issued History maupun Yahoo."
+    },
+    {
       "code": "AGAR",
       "ipo": 110,
       "nameIpo": "PT Asia Sejahtera Mina Tbk",
