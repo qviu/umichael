@@ -1552,7 +1552,11 @@
       "listed": "2023-10-09",
       "ipo": 780,
       "sector": "Infrastruktur",
-      "board": "Utama"
+      "board": "Utama",
+      "uw": [
+        "BNI Sekuritas",
+        "OCBC Sekuritas Indonesia"
+      ]
     },
     {
       "code": "PTPS",
