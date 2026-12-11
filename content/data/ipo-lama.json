@@ -1234,6 +1234,20 @@
       "src": "OJK, Statistik Pasar Modal 2014 (Des mgg ke-4)"
     },
     {
+      "code": "LPPF",
+      "ipo": 7900,
+      "src": "IDX Company Report LPPF (Jan 2019): listing 10 Okt 1989, harga IPO Rp7.900",
+      "splitExtra": 4.32,
+      "splitNote": "Dari Issued History (cocok dengan tabel dividen): bonus 5:1 Agu 1990 (×1,2), bonus 1:2 Agu 1992 (×3), dividen saham 5:1 Sep 1994 (×1,2). Reverse split 5:1 Nov 2009 dari Yahoo. Right issue tidak dihitung.",
+      "uw": [
+        "Aseam Indonesia",
+        "Finconesia",
+        "Multicor",
+        "Bank Pembangunan Indonesia",
+        "Danareksa"
+      ]
+    },
+    {
       "code": "LRNA",
       "ipo": 900,
       "nameIpo": "PT Eka Sari Lorena Tbk",
@@ -1459,6 +1473,17 @@
       "ipo": 100,
       "nameIpo": "PT Malacca Trust Wuwungan Insurance Tbk",
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
+    },
+    {
+      "code": "MYTX",
+      "ipo": 11000,
+      "src": "IDX Company Report MYTX (Jan 2019): listing 10 Okt 1989, harga IPO Rp11.000",
+      "splitExtra": 6,
+      "splitNote": "Dari Issued History: bonus 1:3 Jun 1994 (17 → 68 juta, ×4), bonus 2:1 Sep 1995 (68 → 102 juta, ×1,5). Yahoo tanpa split. Right issue dan waran tidak dihitung.",
+      "uw": [
+        "Aseam Indonesia",
+        "Multicor"
+      ]
     },
     {
       "code": "NASA",
@@ -1780,6 +1805,19 @@
       "ipo": 170,
       "nameIpo": "PT Puri Global Sukses Tbk",
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "PWON",
+      "ipo": 7300,
+      "nameIpo": "PT Pakuwon Jati Tbk",
+      "src": "IDX Company Report PWON (Jan 2019): listing 9 Okt 1989, harga IPO Rp7.300",
+      "splitExtra": 3,
+      "splitNote": "Dari Issued History: bonus 2:1 Des 1992 (70 → 105 juta, ×1,5), stock split 1:2 Jan 1996 (210 → 420 juta, ×2). Split 1:5 2007, bonus 10:13 2008 dan split 1:4 2012 dari Yahoo. Right issue tidak dihitung.",
+      "uw": [
+        "Danareksa",
+        "Aseam Indonesia",
+        "Inter-Pacific Financial Corporation"
+      ]
     },
     {
       "code": "PZZA",
@@ -2263,6 +2301,17 @@
       "ipo": 300,
       "nameIpo": "PT Visi Media Asia Tbk",
       "src": "OJK, Statistik Pasar Modal 2011 (Nov mgg ke-4)"
+    },
+    {
+      "code": "VOKS",
+      "ipo": 6500,
+      "nameIpo": "PT Voksel Electric Tbk",
+      "src": "IDX Company Report VOKS (Jan 2019): listing 20 Des 1990, harga IPO Rp6.500",
+      "splitExtra": 5.4,
+      "splitNote": "Dari Issued History: bonus 5:4 Feb 1994 (20 → 36 juta, ×1,8), bonus 2:1 Agu 1996 (42 → 63 juta, ×1,5), stock split 1:2 Mar 2002 (×2). Split 1:5 Jul 2017 dari Yahoo. Right issue tidak dihitung.",
+      "uw": [
+        "Indovest Securities"
+      ]
     },
     {
       "code": "WEGE",
