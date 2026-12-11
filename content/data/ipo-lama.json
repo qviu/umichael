@@ -1300,7 +1300,11 @@
       "code": "MPRO",
       "ipo": 110,
       "nameIpo": "PT Propertindo Mulia Investama Tbk",
-      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+      "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)",
+      "uw": [
+        "Evergreen Sekuritas Indonesia",
+        "Erdikha Elit Sekuritas"
+      ]
     },
     {
       "code": "MSIN",
