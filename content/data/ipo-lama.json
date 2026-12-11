@@ -728,6 +728,16 @@
       "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
     },
     {
+      "code": "GDYR",
+      "ipo": 1250,
+      "nameIpo": "PT Goodyear Indonesia Tbk",
+      "src": "IDX Company Report GDYR (Jan 2019): listing 22 Des 1980, harga IPO Rp1.250",
+      "splitNote": "Split 1:10 Jul 2015 dari Yahoo; tidak ada split/bonus lain di Issued History.",
+      "uw": [
+        "Merincorp S.I."
+      ]
+    },
+    {
       "code": "GEMS",
       "ipo": 2500,
       "nameIpo": "PT Golden Energy Mines Tbk",
