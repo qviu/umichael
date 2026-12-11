@@ -1058,6 +1058,21 @@
       "src": "OJK, Statistik Pasar Modal 2016 (Des mgg ke-4)"
     },
     {
+      "code": "JIHD",
+      "ipo": 1500,
+      "nameIpo": "PT Jakarta International Hotels & Development Tbk",
+      "src": "IDX Company Report JIHD (Jan 2019): listing 29 Feb 1984, harga IPO Rp1.500",
+      "splitExtra": 6.1055,
+      "splitNote": "Dari Issued History: bonus Agu 1991 (24,57 → 25 juta, ×1,0176), bonus 1:2 Jan 1994 (128,67 → 386 juta, ×3), stock split 1:2 Mei 2004 (965 juta → 1.930 juta, ×2; data Yahoo mulai akhir Mei 2004). Private placement, waran dan right issue tidak dihitung.",
+      "uw": [
+        "Finconesia",
+        "Indovest Securities",
+        "Merchant Investment Corporation",
+        "Multicor",
+        "Danareksa"
+      ]
+    },
+    {
       "code": "JMAS",
       "ipo": 140,
       "nameIpo": "PT Asuransi Jiwa Syariah Jasa Mitra Abadi Tbk",
