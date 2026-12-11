@@ -48,10 +48,36 @@
       "src": "OJK, Statistik Pasar Modal 2014 (Des mgg ke-4)"
     },
     {
+      "code": "AHAP",
+      "ipo": 4250,
+      "src": "IDX Company Report AHAP (Jan 2019): listing 1990-09-14. harga IPO Rp4.250",
+      "splitExtra": 35.0,
+      "splitNote": "Dari Issued History: Bonus Shares 1993-03-01 ×1.5000; Stock Split 2000-10-02 ×2.0000; Stock Split 2003-09-15 ×10.0000; Stock Dividend 2003-09-19 ×1.1667; Bonus Shares 2004-06-29 ×1.8571 (sudah di Yahoo); Bonus Shares 2007-08-03 ×1.1923 (sudah di Yahoo). Split di Yahoo: 2004-06-16 ×1.85714, 2007-07-18 ×1.19231.",
+      "uw": [
+        "Buanamas Investindo",
+        "Credit Lyonnais Capital Indonesia",
+        "Ficorinvest",
+        "Indovest Securities",
+        "Mutual Int Finance",
+        "Danamon Sekuritas"
+      ]
+    },
+    {
       "code": "ALDO",
       "ipo": 225,
       "nameIpo": "PT Alkindo Naratama Tbk",
       "src": "OJK, Statistik Pasar Modal 2011 (Nov mgg ke-4)"
+    },
+    {
+      "code": "ALKA",
+      "ipo": 9800,
+      "src": "IDX Company Report ALKA (Jan 2019): listing 1990-07-12. harga IPO Rp9.800",
+      "splitExtra": 3.3,
+      "splitNote": "Dari Issued History: Bonus Shares 1991-06-20 ×3.0000; Dividend Shares 1994-09-01 ×1.1000; Stock Split Series A 2016-03-21 ×1.8450 (sudah di Yahoo); Stock Split Series B 2016-03-21 ×2.7100 (sudah di Yahoo). Split di Yahoo: 2016-03-21 ×5.",
+      "uw": [
+        "Danareksa Sekuritas",
+        "Multicor"
+      ]
     },
     {
       "code": "ALTO",
@@ -108,6 +134,49 @@
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
     },
     {
+      "code": "ASBI",
+      "ipo": 7950,
+      "src": "IDX Company Report ASBI (Jan 2019): listing 1989-11-29. harga IPO Rp7.950",
+      "splitExtra": 8,
+      "splitNote": "Stock split 1:2 dan bonus 2:6 Okt 1997 (×2 ×4, sesuai tabel dividen). Bonus 2:5 2000, dividen saham 2006 dan split 1:2 2016 dari Yahoo.",
+      "uw": [
+        "Aseam Indonesia",
+        "Finconesia",
+        "Ficorinvest",
+        "Merchant Investment Corporation",
+        "PDFCI Securities",
+        "PDFCI"
+      ]
+    },
+    {
+      "code": "ASDM",
+      "ipo": 6500,
+      "src": "IDX Company Report ASDM (Jan 2019): listing 1989-12-15. harga IPO Rp6.500",
+      "splitExtra": 19.104,
+      "splitNote": "Dari Issued History: Bonus Shares 1992-09-01 ×1.9900; Stock Split 1997-09-08 ×2.0000; Stock Dividend 1997-10-20 ×1.6000; Bonus Shares 1999-02-24 ×1.5000; Stock Split 2002-05-29 ×2.0000. Split di Yahoo: 2023-12-12 ×2.",
+      "uw": [
+        "IFI",
+        "Indovest Securities",
+        "PDFCI Securities",
+        "Bank Pembangunan Indonesia",
+        "Danareksa",
+        "PDFCI"
+      ]
+    },
+    {
+      "code": "ASGR",
+      "ipo": 8550,
+      "src": "IDX Company Report ASGR (Jan 2019): listing 1989-11-15. harga IPO Rp8.550",
+      "splitExtra": 50.0,
+      "splitNote": "Bonus 2:3 Feb 1995 (×2,5), bonus 1:1 Des 1997 (×2) dari tabel dividen, stock split 1:10 Mar 2000 (×10). Yahoo mulai 2005 tanpa split.",
+      "uw": [
+        "Inter-Pacific Securities",
+        "Danareksa",
+        "Finconesia",
+        "Usaha Pembiayaan Pembangunan Indonesia"
+      ]
+    },
+    {
       "code": "ASII",
       "ipo": 14850,
       "nameIpo": "PT Astra International Tbk",
@@ -129,6 +198,17 @@
       "ipo": 105,
       "nameIpo": "PT Andalan Sakti Primaindo Tbk",
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "ASRM",
+      "ipo": 6000,
+      "src": "IDX Company Report ASRM (Jan 2019): listing 1990-03-19. harga IPO Rp6.000",
+      "splitExtra": 5.7,
+      "splitNote": "Stock split 1:2 Okt 1998 (×2), bonus 1:1 Nov 1998 (×2), dividen saham 1000:425 Jun 2002 (×1,425). Bonus/dividen saham 2008–2025 dan split 1:4 2024 dari Yahoo. Catatan: split dan bonus 1998 dianggap dua aksi terpisah.",
+      "uw": [
+        "Indovest Securities",
+        "Inter-Pacific Securities"
+      ]
     },
     {
       "code": "ASSA",
@@ -177,6 +257,17 @@
       ]
     },
     {
+      "code": "BAYU",
+      "ipo": 4500,
+      "src": "IDX Company Report BAYU (Jan 2019): listing 1989-10-30. harga IPO Rp4.500",
+      "splitExtra": 2.493506,
+      "splitNote": "Dari Issued History: Stock Split 1996-07-01 ×2.0000; Bonus Shares 1996-07-19 ×1.0909; Bonus Shares 1997-08-27 ×1.1429. Split di Yahoo: tidak ada.",
+      "uw": [
+        "Indovest Securities",
+        "Merchant Investment Corporation"
+      ]
+    },
+    {
       "code": "BBCA",
       "ipo": 1400,
       "nameIpo": "PT Bank Central Asia Tbk",
@@ -193,6 +284,17 @@
       "ipo": 125,
       "nameIpo": "PT Bank Harda Internasional Tbk",
       "src": "OJK, Statistik Pasar Modal 2015 (Des mgg ke-4)"
+    },
+    {
+      "code": "BBLD",
+      "ipo": 6250,
+      "src": "IDX Company Report BBLD (Jan 2019): listing 1990-05-07. harga IPO Rp6.250",
+      "splitExtra": 7.2,
+      "splitNote": "Dari Issued History: Bonus Shares 1993-11-30 ×1.8000; Bonus Shares 1995-06-20 ×2.0000; Stock Split 1999-07-26 ×2.0000; Stock Split 2006-10-02 ×2.0000 (sudah di Yahoo); Bonus Shares 2007-05-28 ×1.4000 (sudah di Yahoo); Bonus Stock 2012-06-07 ×1.1460 (sudah di Yahoo). Split di Yahoo: 2006-10-02 ×2, 2007-05-09 ×1.4, 2012-05-22 ×1.146.",
+      "uw": [
+        "Aseam Indonesia",
+        "Multicor"
+      ]
     },
     {
       "code": "BBMD",
@@ -246,6 +348,19 @@
       "ipo": 800,
       "nameIpo": "PT Bank Tabungan Negara (Persero) Tbk",
       "src": "Dikirim pengelola situs"
+    },
+    {
+      "code": "BDMN",
+      "ipo": 12000,
+      "src": "IDX Company Report BDMN (Jan 2019): listing 1989-12-06. harga IPO Rp12.000",
+      "splitUnknown": true,
+      "splitNote": "Bonus 1993–1996, split 1997 dan reverse split 2001–2003 tercatat dalam baris teragregasi; rasio belum diketahui.",
+      "uw": [
+        "Aseam Indonesia",
+        "IFI",
+        "Mutual Int Finance",
+        "Bank Pembangunan Indonesia"
+      ]
     },
     {
       "code": "BEEF",
@@ -359,6 +474,18 @@
       ]
     },
     {
+      "code": "BNII",
+      "ipo": 11000,
+      "src": "IDX Company Report BNII (Jan 2019): listing 1989-11-21. harga IPO Rp11.000",
+      "splitExtra": 5.759424,
+      "splitUnknown": true,
+      "splitNote": "Diketahui dari tabel dividen: bonus 4:1 1990, 5:1 1992, 9:1 & 100:80 1996, 100:60 1996, 5:1 1999. Rasio stock split 1996 dan reverse split Jun 2002 belum diketahui.",
+      "uw": [
+        "Ficorinvest",
+        "Merchant Investment Corporation"
+      ]
+    },
+    {
       "code": "BOGA",
       "ipo": 103,
       "nameIpo": "PT Bintang Oto Global Tbk",
@@ -395,10 +522,36 @@
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
     },
     {
+      "code": "BRAM",
+      "ipo": 9250,
+      "src": "IDX Company Report BRAM (Jan 2019): listing 1990-09-05. harga IPO Rp9.250",
+      "splitExtra": 3.6,
+      "splitNote": "Dari Issued History: Bonus Shares (Founders & Public) 1994-07-18 ×1.8000; Stock Split 1997-08-27 ×2.0000. Split di Yahoo: tidak ada.",
+      "uw": [
+        "Danareksa",
+        "Multicor",
+        "Nomura Indonesia",
+        "Wardley James Capel Indonesia",
+        "Buanamas Investindo",
+        "Inter Pacific",
+        "Danamon Sekuritas"
+      ]
+    },
+    {
       "code": "BRIS",
       "ipo": 510,
       "nameIpo": "PT Bank BRI Syariah Tbk",
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "BRNA",
+      "ipo": 7900,
+      "src": "IDX Company Report BRNA (Jan 2019): listing 1989-11-06. harga IPO Rp7.900",
+      "splitExtra": 3.0,
+      "splitNote": "Dari Issued History: Stock Split 1998-08-18 ×2.0000; Stock Split 1998-08-19 ×1.5000; Stock Split 2008-08-04 ×2.0000 (sudah di Yahoo); Stock Split 2012-11-06 ×5.0000 (sudah di Yahoo). Split di Yahoo: 2008-08-04 ×2, 2012-11-06 ×5.",
+      "uw": [
+        "Ficorinvest"
+      ]
     },
     {
       "code": "BSSR",
@@ -417,6 +570,19 @@
       "ipo": 155,
       "nameIpo": "PT Buana Listya Tama Tbk",
       "src": "OJK, Statistik Pasar Modal 2011 (Nov mgg ke-4)"
+    },
+    {
+      "code": "BUMI",
+      "ipo": 4500,
+      "src": "IDX Company Report BUMI (Jan 2019): listing 1990-07-30. harga IPO Rp4.500",
+      "splitExtra": 4.4,
+      "splitNote": "Dari Issued History: Stock Split 1997-09-29 ×2.0000; Bonus Shares 1997-09-30 ×2.2000. Split di Yahoo: tidak ada.",
+      "uw": [
+        "Ficorinvest",
+        "Pentasena Arthasentosa",
+        "Bank Pembangunan Indonesia",
+        "Sinar Mas"
+      ]
     },
     {
       "code": "BYAN",
@@ -489,6 +655,17 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "CFIN",
+      "ipo": 8850,
+      "src": "IDX Company Report CFIN (Jan 2019): listing 1990-08-27. harga IPO Rp8.850",
+      "splitExtra": 2.196,
+      "splitUnknown": true,
+      "splitNote": "Diketahui: bonus 3:1 1993 (×1,333), 2:1 1995 (×1,5), 51:5 1998 (×1,098). Rasio stock split 1998–2003 belum diketahui.",
+      "uw": [
+        "Inter-Pacific Securities"
+      ]
+    },
+    {
       "code": "CINT",
       "ipo": 330,
       "nameIpo": "PT Chitose Internasional Tbk",
@@ -556,6 +733,23 @@
       "ipo": 102,
       "nameIpo": "PT Diamond Citra Propertindo Tbk",
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "DART",
+      "ipo": 7500,
+      "src": "IDX Company Report DART (Jan 2019): listing 1990-05-08. harga IPO Rp7.500",
+      "splitExtra": 6.666667,
+      "splitNote": "Dari Issued History: 4. Bonus Shares 1992-08-03 ×2.0000; Bonus Shares 1994-11-22 ×1.6667; Stock Split 1997-07-28 ×2.0000; Bonus Shares 2007-08-10 ×2.0000 (sudah di Yahoo). Split di Yahoo: 2007-08-01 ×2.",
+      "uw": [
+        "Bapindo Bumi Securities",
+        "Ficorinvest",
+        "Indovest Securities",
+        "Jardine Fleming Nusantara",
+        "Merchant Investment Corporation",
+        "Multicor",
+        "Nomura Indonesia",
+        "Bank Pembangunan Indonesia"
+      ]
     },
     {
       "code": "DAYA",
@@ -642,6 +836,19 @@
       ]
     },
     {
+      "code": "DPNS",
+      "ipo": 8100,
+      "src": "IDX Company Report DPNS (Jan 2019): listing 1990-08-08. harga IPO Rp8.100",
+      "splitExtra": 4.875,
+      "splitUnknown": true,
+      "splitNote": "Diketahui: bonus 1:1 1991, 8:1 dan dividen saham 4:1 1994, dividen saham 3:1 1998 dan 10:3 1999. Belum pasti: 5:1 1999/2000 dan 20:1 + 23:4 2004. Split 1:2 2006 dari Yahoo.",
+      "uw": [
+        "Bapindo Bumi Securities",
+        "Lippo Securities",
+        "Wardley James C.I"
+      ]
+    },
+    {
       "code": "DPUM",
       "ipo": 550,
       "nameIpo": "PT Dua Putra Utama Makmur Tbk",
@@ -691,6 +898,18 @@
       "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
     },
     {
+      "code": "EKAD",
+      "ipo": 6500,
+      "src": "IDX Company Report EKAD (Jan 2019): listing 1990-08-14. harga IPO Rp6.500",
+      "splitExtra": 72.599993,
+      "splitNote": "Dari Issued History: bonus 1991 (×1,2), 1992 (×1,1 dan ×2), dividen saham 1994 (×1,1), split 1:2 dan dividen saham 1:1 1999 (×2 ×2), split 1:5 Feb 2004 (×5), bonus dan dividen saham 8:1 Agu 2006 (×1,125 ×1,111). Split 1:2 2006, bonus 4:1 2011 dan split 1:5 2022 dari Yahoo.",
+      "uw": [
+        "Danareksa",
+        "Multicor",
+        "Merchant Investment Corporation"
+      ]
+    },
+    {
       "code": "ENZO",
       "ipo": 105,
       "nameIpo": "PT Morenzo Abadi Perkasa Tbk",
@@ -701,6 +920,21 @@
       "ipo": 110,
       "nameIpo": "PT Megalestari Epack Sentosaraya Tbk",
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "ERTX",
+      "ipo": 7550,
+      "src": "IDX Company Report ERTX (Jan 2019): listing 1990-08-21. harga IPO Rp7.550",
+      "splitExtra": 4.0,
+      "splitNote": "Dari Issued History: 3. Bonus Shares 1994-06-10 ×2.0000; 4. Stock Split 1997-11-24 ×2.0000; Stock Split 2016-06-29 ×8.0000 (sudah di Yahoo). Split di Yahoo: 2016-06-29 ×8.",
+      "uw": [
+        "Bapindo Bumi Securities",
+        "IFI",
+        "Jardine Fleming Nusantara",
+        "Multicor",
+        "Wardley James C.I",
+        "Bank Pembangunan Indonesia"
+      ]
     },
     {
       "code": "ESIP",
@@ -820,6 +1054,16 @@
       "src": "OJK, Statistik Pasar Modal 2011 (Nov mgg ke-4)"
     },
     {
+      "code": "GJTL",
+      "ipo": 5500,
+      "src": "IDX Company Report GJTL (Jan 2019): listing 1990-05-08. harga IPO Rp5.500",
+      "splitExtra": 7.92,
+      "splitNote": "Dari Issued History: Bonus Shares 1991-07-29 ×1.1000; 5. Bonus Shares 1993-02-02 ×1.8000; Bonus Shares 1995-09-11 ×2.0000; Stock Split 1997-10-20 ×2.0000. Split di Yahoo: tidak ada.",
+      "uw": [
+        "Danareksa Sekuritas"
+      ]
+    },
+    {
       "code": "GLOB",
       "ipo": 1150,
       "nameIpo": "PT Global Teleshop Tbk",
@@ -842,6 +1086,17 @@
       "ipo": 1284,
       "nameIpo": "PT Garudafood Putra Putri Jaya Tbk",
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "GSMF",
+      "ipo": 8500,
+      "src": "IDX Company Report GSMF (Jan 2019): listing 1989-10-23. harga IPO Rp8.500",
+      "splitExtra": 5.72,
+      "splitNote": "Dari Issued History: Bonus Shares 1991-08-08 ×1.1000; 5. Bonus Shares 1992-08-14 ×2.6000; Stock Split 1997-12-01 ×2.0000. Split di Yahoo: tidak ada.",
+      "uw": [
+        "Inter-Pacific Securities",
+        "Mutual Int Financ"
+      ]
     },
     {
       "code": "HDFA",
@@ -978,6 +1233,17 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "IGAR",
+      "ipo": 5100,
+      "src": "IDX Company Report IGAR (Jan 2019): listing 1990-11-05. harga IPO Rp5.100",
+      "splitExtra": 40.0,
+      "splitNote": "Dari Issued History: Dividend Shares 1993-09-06 ×1.2000; Bonus Shares 1993-12-03 ×1.6667; Stock Split 1999-08-16 ×20.0000. Split di Yahoo: tidak ada.",
+      "uw": [
+        "Citicorp Sec.Ind.",
+        "Mutual Int Financ"
+      ]
+    },
+    {
       "code": "IKAN",
       "ipo": 120,
       "nameIpo": "PT Era Mandiri Cemerlang Tbk",
@@ -994,6 +1260,31 @@
       "ipo": 3800,
       "nameIpo": "PT Impack Pratama Industri Tbk",
       "src": "OJK, Statistik Pasar Modal 2014 (Des mgg ke-4)"
+    },
+    {
+      "code": "INCI",
+      "ipo": 8250,
+      "src": "IDX Company Report INCI (Jan 2019): listing 1990-07-24. harga IPO Rp8.250",
+      "splitExtra": 16.219999,
+      "splitNote": "Dari Issued History: bonus 1992–1994 (×2, ×1,52, ×1,29, ×1,005), split 1:2 dan bonus 20:3 Sep 1998 (×2 ×1,15), dividen saham 4:1 2001 (×1,25), bonus 12:1 + dividen saham 4:1 2002 (×1,333), bonus 2004 (×1,04 ×1,032; tidak tercatat di Yahoo). Dividen saham 2018, 2019, 2023 dari Yahoo.",
+      "uw": [
+        "Aseam Indonesia",
+        "Bapindo Bumi Securities",
+        "IFI",
+        "Jardine Fleming Nusantara",
+        "Wardley James C.I",
+        "Bank Pembangunan Indonesia"
+      ]
+    },
+    {
+      "code": "INCO",
+      "ipo": 9800,
+      "src": "IDX Company Report INCO (Jan 2019): listing 1990-05-16. harga IPO Rp9.800",
+      "splitExtra": 4.0,
+      "splitNote": "Dari Issued History: Stock Split 2004-08-03 ×4.0000; Stock Split 2008-01-15 ×10.0000 (sudah di Yahoo). Split di Yahoo: 2008-01-15 ×10.",
+      "uw": [
+        "Danareksa Sekuritas"
+      ]
     },
     {
       "code": "INDF",
@@ -1013,16 +1304,101 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "INDR",
+      "ipo": 12500,
+      "src": "IDX Company Report INDR (Jan 2019): listing 1990-08-03. harga IPO Rp12.500",
+      "splitExtra": 2.7,
+      "splitUnknown": true,
+      "splitNote": "Diketahui: bonus 2:1 1995 (×1,5), 5:4 1996 (×1,8). Rasio stock split Des 1996 belum diketahui.",
+      "uw": [
+        "PDFCI Securities",
+        "Pentasena Arthasentosa",
+        "PDFCI"
+      ]
+    },
+    {
+      "code": "INDS",
+      "ipo": 9000,
+      "src": "IDX Company Report INDS (Jan 2019): listing 1990-08-10. harga IPO Rp9.000",
+      "splitExtra": 2.5,
+      "splitNote": "Dari Issued History: Bonus Shares 1993-12-30 ×2.4850; Bonus Shares (from Koperasi) 1993-12-30 ×1.0060; Bonus Shares 2012-06-19 ×1.4000 (sudah di Yahoo); Bonus Shares 2014-07-22 ×1.2500 (sudah di Yahoo). Split di Yahoo: 2012-06-19 ×1.4, 2014-07-03 ×1.25, 2024-07-04 ×10.",
+      "uw": [
+        "Indovest Securities",
+        "PDFCI Securities"
+      ]
+    },
+    {
+      "code": "INKP",
+      "ipo": 10600,
+      "src": "IDX Company Report INKP (Jan 2019): listing 1990-07-16. harga IPO Rp10.600",
+      "splitExtra": 4.332303,
+      "splitNote": "Dari tabel dividen: 5:1 1991 (×1,2), 4:1 1991 (×1,25), 2:1 1992 (×1,5), 100:40 1994 (×1,4), 1000:24 dan 100:11 1995 (×1,024 ×1,11), 100:8 & 100:13 1996 (×1,21). Yahoo tanpa split. Catatan: baris 1997 'Bonus Shares, Stocks Dividend & Right Issue' belum dihitung.",
+      "uw": [
+        "Ficorinvest",
+        "Jardine Fleming Nusantara",
+        "Nomura Indonesia",
+        "Inter-Pacific",
+        "Bank Pembangunan Indonesia"
+      ]
+    },
+    {
       "code": "INOV",
       "ipo": 250,
       "nameIpo": "PT Inocycle Technology Group Tbk",
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "INPC",
+      "ipo": 9750,
+      "src": "IDX Company Report INPC (Jan 2019): listing 1990-08-23. harga IPO Rp9.750",
+      "splitExtra": 2.5,
+      "splitNote": "Dari Issued History: 4. Bonus Shares 1993-11-19 ×2.0000; Bonus Shares 1998-09-14 ×1.2500; 11. Reverse Stock Split 2007-01-10 ×0.1667 (sudah di Yahoo). Split di Yahoo: 2007-01-10 ×0.166667.",
+      "uw": [
+        "Ficorinvest",
+        "Indovest Securities",
+        "PDFCI Securities"
+      ]
+    },
+    {
       "code": "INPS",
       "ipo": 276,
       "nameIpo": "PT Indah Prakasa Sentosa Tbk",
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "INRU",
+      "ipo": 9850,
+      "src": "IDX Company Report INRU (Jan 2019): listing 1990-06-18. harga IPO Rp9.850",
+      "splitExtra": 1.5,
+      "splitNote": "Dari Issued History: Bonus Shares 1991-06-07 ×1.5000. Split di Yahoo: tidak ada.",
+      "uw": [
+        "Danareksa Sekuritas"
+      ]
+    },
+    {
+      "code": "INTD",
+      "ipo": 7200,
+      "src": "IDX Company Report INTD (Jan 2019): listing 1989-12-18. harga IPO Rp7.200",
+      "splitExtra": 4.8,
+      "splitNote": "Dari Issued History: 4. Bonus Shares 1993-07-15 ×2.0000; Dividend Shares 1994-07-14 ×1.2000; Stock Split 1997-04-01 ×2.0000; Stock Split 2017-06-14 ×5.0000 (sudah di Yahoo). Split di Yahoo: 2017-06-14 ×5.",
+      "uw": [
+        "Ficorinvest",
+        "Mutual Int Financ",
+        "Bank Pembangunan Indonesia"
+      ]
+    },
+    {
+      "code": "INTP",
+      "ipo": 10000,
+      "src": "IDX Company Report INTP (Jan 2019): listing 1989-12-05. harga IPO Rp10.000",
+      "splitExtra": 4,
+      "splitNote": "Bonus 1:1 Sep 1994 (×2) dan stock split 1:2 Sep 1996 (×2). Right issue tidak dihitung.",
+      "uw": [
+        "Danareksa",
+        "Merchant Investment Corporation",
+        "Multicor",
+        "Bank Pembangunan Indonesia"
+      ]
     },
     {
       "code": "IPCC",
@@ -1075,6 +1451,16 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "ITMA",
+      "ipo": 6950,
+      "src": "IDX Company Report ITMA (Jan 2019): listing 1990-12-10. harga IPO Rp6.950",
+      "splitExtra": 2,
+      "splitNote": "Bonus 1:1 Des 1991 (×2) dari tabel dividen. Split 1:20 Sep 2016 dari Yahoo.",
+      "uw": [
+        "Bapindo Bumi Securities"
+      ]
+    },
+    {
       "code": "JAST",
       "ipo": 246,
       "nameIpo": "PT Jasnita Telekomindo Tbk",
@@ -1118,6 +1504,20 @@
       "ipo": 140,
       "nameIpo": "PT Asuransi Jiwa Syariah Jasa Mitra Abadi Tbk",
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
+    },
+    {
+      "code": "JPFA",
+      "ipo": 7200,
+      "src": "IDX Company Report JPFA (Jan 2019): listing 1989-10-23. harga IPO Rp7.200",
+      "splitExtra": 3,
+      "splitNote": "Bonus 1:2 Jul 1991 (×3). Split 1:5 Apr 2013 dari Yahoo. Konversi dan merger tidak dihitung.",
+      "uw": [
+        "Aseam Indonesia",
+        "Ficorinvest",
+        "Indovest Securities",
+        "Merchant Investment Corporation",
+        "Bank Pembangunan Indonesia"
+      ]
     },
     {
       "code": "JSKY",
@@ -1232,6 +1632,38 @@
       "ipo": 1600,
       "nameIpo": "PT Link Net Tbk",
       "src": "OJK, Statistik Pasar Modal 2014 (Des mgg ke-4)"
+    },
+    {
+      "code": "LMSH",
+      "ipo": 7200,
+      "src": "IDX Company Report LMSH (Jan 2019): listing 1990-06-04. harga IPO Rp7.200",
+      "splitExtra": 3.0,
+      "splitNote": "Dari Issued History: Bonus Shares 1994-03-02 ×3.0000; Stock Split 2015-09-01 ×10.0000 (sudah di Yahoo). Split di Yahoo: 2015-09-02 ×10.",
+      "uw": [
+        "Aseam Indonesia",
+        "Buanamas Investindo"
+      ]
+    },
+    {
+      "code": "LPIN",
+      "ipo": 8900,
+      "src": "IDX Company Report LPIN (Jan 2019): listing 1990-02-05. harga IPO Rp8.900",
+      "splitExtra": 2.0,
+      "splitNote": "Dari Issued History: Stock Split 1996-10-07 ×2.0000; 5. Stock Split 2017-05-18 ×5.0000 (sudah di Yahoo). Split di Yahoo: 2017-05-18 ×5, 2019-05-24 ×4.",
+      "uw": [
+        "Finconesia"
+      ]
+    },
+    {
+      "code": "LPLI",
+      "ipo": 8500,
+      "src": "IDX Company Report LPLI (Jan 2019): listing 1989-10-23. harga IPO Rp8.500",
+      "splitExtra": 13.5,
+      "splitNote": "Bonus 4:1 1990 (×1,25), bonus 10:17 1994 (×2,7), stock split 1:2 dan bonus 1:1 Mei 1996 (×2 ×2). Reverse split 10:1 2005 dari Yahoo. Right issue tidak dihitung. Catatan: baris split dan bonus 1996 di Issued History sama besar; dianggap dua aksi terpisah sesuai tabel dividen.",
+      "uw": [
+        "Indovest Securities",
+        "Multicor"
+      ]
     },
     {
       "code": "LPPF",
@@ -1394,6 +1826,17 @@
       ]
     },
     {
+      "code": "MLPL",
+      "ipo": 10500,
+      "src": "IDX Company Report MLPL (Jan 2019): listing 1989-11-06. harga IPO Rp10.500",
+      "splitExtra": 3.032677,
+      "splitNote": "Dari Issued History: 3. Bonus Shares 1992-11-09 ×3.0000; Stock Split 1997-04-01 ×1.0109; Reverse Stock Split 2010-04-07 ×0.6029 (sudah di Yahoo). Split di Yahoo: 2010-04-07 ×0.25.",
+      "uw": [
+        "Finconesia",
+        "Multicor"
+      ]
+    },
+    {
       "code": "MLPT",
       "ipo": 480,
       "nameIpo": "PT Multipolar Technology Tbk",
@@ -1458,6 +1901,31 @@
       "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
     },
     {
+      "code": "MTDL",
+      "ipo": 6800,
+      "src": "IDX Company Report MTDL (Jan 2019): listing 1990-04-09. harga IPO Rp6.800",
+      "splitExtra": 1.49338,
+      "splitUnknown": true,
+      "splitNote": "Diketahui: dividen saham 15:1 1998 (×1,067), bonus 5:2 Feb 2000 (×1,4). Rasio stock split 1998–1999 belum diketahui. Bonus 1:2 2001 dan lainnya dari Yahoo.",
+      "uw": [
+        "Aseam Indonesia",
+        "Merchant Investment Corporation",
+        "Multicor"
+      ]
+    },
+    {
+      "code": "MTFN",
+      "ipo": 3500,
+      "src": "IDX Company Report MTFN (Jan 2019): listing 1990-04-16. harga IPO Rp3.500",
+      "splitExtra": 0.052451,
+      "splitNote": "Dari Issued History: 4. Bonus Shares 1994-09-16 ×1.8332; Bonus Shares 1997-10-22 ×1.4306; Stock Split 1997-10-27 ×2.0000; Reverse Stock Split 2003-03-06 ×0.0100; Stock Split 2011-07-11 ×5.0000 (sudah di Yahoo). Split di Yahoo: 2011-07-11 ×5.",
+      "uw": [
+        "IFI",
+        "Merchant Investment Corporation",
+        "Mutual Int Finance"
+      ]
+    },
+    {
       "code": "MTLA",
       "ipo": 240,
       "nameIpo": "PT Metropolitan Land Tbk",
@@ -1474,6 +1942,18 @@
       "ipo": 100,
       "nameIpo": "PT Malacca Trust Wuwungan Insurance Tbk",
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
+    },
+    {
+      "code": "MYOR",
+      "ipo": 9300,
+      "src": "IDX Company Report MYOR (Jan 2019): listing 1990-07-04. harga IPO Rp9.300",
+      "splitExtra": 9.7344,
+      "splitNote": "Dividen saham 2:1 1992 (×1,5), 25:1 1993 dan 1994 (×1,04 ×2), split 1:2 dan bonus 1:2 Okt 1995 (×2 ×3) dari tabel dividen/Issued History. Bonus 2013 dan split 1:25 2016 dari Yahoo. Right issue tidak dihitung.",
+      "uw": [
+        "Aseam Indonesia",
+        "Ficorinvest",
+        "Jardine Fleming Nusantara"
+      ]
     },
     {
       "code": "MYTX",
@@ -1584,6 +2064,17 @@
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
     },
     {
+      "code": "PBRX",
+      "ipo": 8700,
+      "src": "IDX Company Report PBRX (Jan 2019): listing 1990-08-16. harga IPO Rp8.700",
+      "splitExtra": 30.0,
+      "splitNote": "Dari Issued History: Bonus Shares 1997-06-09 ×3.0000; Stock Split 1997-06-09 ×2.0000; Stock Split 2003-01-10 ×5.0000; Stock Split 2011-06-15 ×4.0000 (sudah di Yahoo). Split di Yahoo: 2011-06-15 ×4.",
+      "uw": [
+        "Bapindo Bumi Securities",
+        "Jardine Fleming Nusantara"
+      ]
+    },
+    {
       "code": "PBSA",
       "ipo": 1200,
       "nameIpo": "PT Paramita Bangun Sarana Tbk",
@@ -1676,6 +2167,18 @@
         "Inter-Pacific",
         "Indonesian Investments International",
         "Danareksa"
+      ]
+    },
+    {
+      "code": "PNSE",
+      "ipo": 6800,
+      "src": "IDX Company Report PNSE (Jan 2019): listing 1990-05-01. harga IPO Rp6.800",
+      "splitExtra": 3.696,
+      "splitNote": "Bonus 10:1 1991 (×1,1), 10:6 1992 (×1,6), 20:1 1995 (×1,05) dari tabel dividen, stock split 1:2 Apr 1997 (×2). Dividen saham 2012, split 1:5 2012 dan dividen saham 2013 dari Yahoo.",
+      "uw": [
+        "Bank Pembangunan Indonesia (Bapindo)",
+        "Aseam Indonesia",
+        "IFI"
       ]
     },
     {
@@ -1791,6 +2294,16 @@
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
+      "code": "PTRO",
+      "ipo": 9500,
+      "src": "IDX Company Report PTRO (Jan 2019): listing 1990-05-21. harga IPO Rp9.500",
+      "splitExtra": 7.6,
+      "splitNote": "Dari Issued History: Bonus Shares 1994-11-28 ×2.0000; Stock Split 1998-05-04 ×2.0000; Bonus Shares 1998-05-27 ×1.9000; Stock Split 2012-03-06 ×10.0000 (sudah di Yahoo). Split di Yahoo: 2012-03-06 ×10, 2025-01-03 ×10.",
+      "uw": [
+        "Multicor"
+      ]
+    },
+    {
       "code": "PURA",
       "ipo": 105,
       "nameIpo": "PT Putra Rajawali Kencana Tbk",
@@ -1834,10 +2347,36 @@
       "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
     },
     {
+      "code": "RDTX",
+      "ipo": 7500,
+      "src": "IDX Company Report RDTX (Jan 2019): listing 1990-05-14. harga IPO Rp7.500",
+      "splitExtra": 6.72,
+      "splitNote": "Dari Issued History: Bonus Shares 1992-01-17 ×1.4000; Bonus Shares 1995-01-17 ×1.5000; Stock Split 1997-03-10 ×2.0000; Bonus Shares 1997-04-29 ×1.6000. Split di Yahoo: 2026-11-24 ×20.",
+      "uw": [
+        "Aseam Indonesia",
+        "Merchant Investment Corporation",
+        "Merincorp S.I."
+      ]
+    },
+    {
       "code": "REAL",
       "ipo": 100,
       "nameIpo": "PT Repower Asia Indonesia Tbk",
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
+    },
+    {
+      "code": "RIGS",
+      "ipo": 2500,
+      "src": "IDX Company Report RIGS (Jan 2019): listing 1990-03-05. harga IPO Rp2.500",
+      "splitExtra": 10.0,
+      "splitNote": "Dari Issued History: Stock Split 2004-08-18 ×10.0000. Split di Yahoo: tidak ada.",
+      "uw": [
+        "Bapindo Bumi Securities",
+        "IFI",
+        "Merchant Investment Corporation",
+        "Mutual Int Financ",
+        "Bank Pembangunan Indonesia"
+      ]
     },
     {
       "code": "RISE",
@@ -1900,10 +2439,32 @@
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
+      "code": "SCPI",
+      "ipo": 12750,
+      "src": "IDX Company Report SCPI (Jan 2019): listing 1990-06-08. harga IPO Rp12.750",
+      "splitNote": "Dari Issued History: . Split di Yahoo: tidak ada.",
+      "uw": [
+        "Inter-Pacific Securities",
+        "Jardine Fleming Nusantara",
+        "Wardley James C.I"
+      ]
+    },
+    {
       "code": "SDMU",
       "ipo": 225,
       "nameIpo": "PT Sidomulyo Selaras Tbk",
       "src": "OJK, Statistik Pasar Modal 2011 (Nov mgg ke-4)"
+    },
+    {
+      "code": "SDPC",
+      "ipo": 5000,
+      "src": "IDX Company Report SDPC (Jan 2019): listing 1990-05-07. harga IPO Rp5.000",
+      "splitExtra": 20.0,
+      "splitNote": "Bonus 2:1 Feb 1994 (×1,5), stock split 1:2 Feb 1999 (×2), bonus 3:1 1999 (×1,333), stock split 1:5 Sep 2001 (×5).",
+      "uw": [
+        "Danareksa Sekuritas",
+        "Wardley James C.I"
+      ]
     },
     {
       "code": "SFAN",
@@ -1916,6 +2477,20 @@
       "ipo": 108,
       "nameIpo": "PT Sumber Global Energy Tbk",
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "SHID",
+      "ipo": 7000,
+      "src": "IDX Company Report SHID (Jan 2019): listing 1990-05-08. harga IPO Rp7.000",
+      "splitExtra": 3.2,
+      "splitNote": "Dari Issued History: Bonus Shares 1993-08-23 ×1.5780; Bonus Shares (from Koperasi) 1993-08-23 ×1.0139; Stock Split 1999-06-04 ×2.0000. Split di Yahoo: tidak ada.",
+      "uw": [
+        "Aseam Indonesia",
+        "IFI",
+        "Merchant Investment Corporation",
+        "Merincorp S.I.",
+        "Bank Pembangunan Indonesia"
+      ]
     },
     {
       "code": "SHIP",
@@ -2112,6 +2687,15 @@
       "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
     },
     {
+      "code": "TBMS",
+      "ipo": 14100,
+      "src": "IDX Company Report TBMS (Jan 2019): listing 1990-05-23. harga IPO Rp14.100",
+      "splitNote": "Dari Issued History: Stock Split 2016-07-12 ×20.0000 (sudah di Yahoo). Split di Yahoo: 2016-07-12 ×20, 2024-02-16 ×2.",
+      "uw": [
+        "Danareksa Sekuritas"
+      ]
+    },
+    {
       "code": "TCPI",
       "ipo": 138,
       "nameIpo": "PT Transcoal Pacific Tbk",
@@ -2147,6 +2731,17 @@
       ]
     },
     {
+      "code": "TGKA",
+      "ipo": 5750,
+      "src": "IDX Company Report TGKA (Jan 2019): listing 1990-06-11. harga IPO Rp5.750",
+      "splitExtra": 18.0,
+      "splitNote": "Dari Issued History: Bonus Shares 1996-07-18 ×1.8000; Stock Split 2005-08-30 ×10.0000; Stock Dividend 2006-07-10 ×1.0500 (sudah di Yahoo). Split di Yahoo: 2006-06-22 ×1.05.",
+      "uw": [
+        "Ficorinvest",
+        "Nomura Indonesia"
+      ]
+    },
+    {
       "code": "TGRA",
       "ipo": 200,
       "nameIpo": "PT Terregra Asia Energy Tbk",
@@ -2157,6 +2752,17 @@
       "ipo": 200,
       "nameIpo": "PT KDB Tifa Finance Tbk",
       "src": "OJK, Statistik Pasar Modal 2011 (Nov mgg ke-4)"
+    },
+    {
+      "code": "TKIM",
+      "ipo": 9500,
+      "src": "IDX Company Report TKIM (Jan 2019): listing 1990-04-03. harga IPO Rp9.500",
+      "splitExtra": 4.905733,
+      "splitNote": "Dari tabel dividen: 5:1 1990 (×1,2), 10:3 1991 (×1,3), 100:12 dan 100:15 1992 (×1,12 ×1,15), 100:14 dan 100:77 1995 (×1,14 ×1,77), 10:1 & 10:1 1996 (×1,21). Yahoo tanpa split. Catatan: Issued History mencatat bonus/dividen saham dalam baris teragregasi.",
+      "uw": [
+        "Ficorinvest",
+        "Wardley James C.I"
+      ]
     },
     {
       "code": "TLKM",
@@ -2191,6 +2797,17 @@
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
     },
     {
+      "code": "TOTO",
+      "ipo": 14300,
+      "src": "IDX Company Report TOTO (Jan 2019): listing 1990-10-30. harga IPO Rp14.300",
+      "splitExtra": 2.304,
+      "splitNote": "Bonus 5:1 1991 (×1,2), 5:1 1992 (×1,2), 5:3 1994 (×1,6) dari tabel dividen. Split 2012, 2014, 2016 dari Yahoo.",
+      "uw": [
+        "Indovest Securities",
+        "Nomura Indonesia"
+      ]
+    },
+    {
       "code": "TPIA",
       "ipo": 2575,
       "nameIpo": "PT Tri Polyta Indonesia Tbk",
@@ -2222,6 +2839,17 @@
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
+      "code": "TRST",
+      "ipo": 11800,
+      "src": "IDX Company Report TRST (Jan 2019): listing 1990-07-02. harga IPO Rp11.800",
+      "splitExtra": 90.0,
+      "splitNote": "Bonus 1:2 Feb 1993 (×3), stock split 1:2 Nov 1996 (×2), bonus 1:1 Des 1996 (×2, sesuai tabel dividen), dividen saham 100:50 Agu 2000 (×1,5), stock split 1:5 Okt 2000 (×5).",
+      "uw": [
+        "Inter-Pacific Securities",
+        "Jardine Fleming Nusantara"
+      ]
+    },
+    {
       "code": "TRUK",
       "ipo": 230,
       "nameIpo": "PT Guna Timur Raya Tbk",
@@ -2244,6 +2872,41 @@
       "ipo": 1500,
       "nameIpo": "PT Uni-Charm Indonesia Tbk",
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
+    },
+    {
+      "code": "ULTJ",
+      "ipo": 7500,
+      "src": "IDX Company Report ULTJ (Jan 2019): listing 1990-07-02. harga IPO Rp7.500",
+      "splitExtra": 13.418732,
+      "splitNote": "Dari Issued History: Dividend 1992-11-11 ×1.0735; Bonus Shares 1995-02-06 ×2.5000; Stock Split 2001-01-16 ×5.0000; Stock Split 2017-08-10 ×4.0000 (sudah di Yahoo). Split di Yahoo: 2017-08-10 ×4.",
+      "uw": [
+        "Multicor"
+      ]
+    },
+    {
+      "code": "UNIC",
+      "ipo": 17250,
+      "src": "IDX Company Report UNIC (Jan 2019): listing 1989-11-06. harga IPO Rp17.250",
+      "splitExtra": 6.330746,
+      "splitNote": "Bonus 1990 (×1,09), bonus + dividen saham 8:1 & 8:7 1994 (×2), dividen saham 10:1 1995 (×1,1), split 1:2 Okt 1997 (×2), dividen saham 5:1 1999 (×1,2), dividen saham 10:1 Nov 2000 (×1,1; tidak tercatat di Yahoo).",
+      "uw": [
+        "Danareksa",
+        "First Indonesian Finance and Investment Corporation",
+        "Bank Pembangunan Indonesia",
+        "Multinational Finance Corporation"
+      ]
+    },
+    {
+      "code": "UNSP",
+      "ipo": 10700,
+      "src": "IDX Company Report UNSP (Jan 2019): listing 1990-03-06. harga IPO Rp10.700",
+      "splitExtra": 2.8,
+      "splitUnknown": true,
+      "splitNote": "Diketahui: bonus 5:9 Sep 1996 (×2,8). Rasio stock split 1996–2004 belum diketahui. Reverse split 10:1 2017 dari Yahoo.",
+      "uw": [
+        "Danareksa",
+        "Merchant Investment Corporation (Merincorp)"
+      ]
     },
     {
       "code": "UNTR",
