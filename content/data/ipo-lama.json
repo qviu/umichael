@@ -155,9 +155,13 @@
       "code": "BBCA",
       "ipo": 1400,
       "nameIpo": "PT Bank Central Asia Tbk",
-      "src": "Dikirim pengelola situs",
+      "src": "Dikirim pengelola situs; IDX Company Report BBCA (Jan 2019): listing 31 Mei 2000, harga IPO Rp1.400",
       "splitExtra": 4,
-      "splitNote": "Split 1:2 pada 15 Mei 2001 dan 8 Juni 2004 (tidak tercatat di Yahoo Finance)"
+      "splitNote": "Split 1:2 pada 15 Mei 2001 dan 8 Juni 2004 (tidak tercatat di Yahoo Finance)",
+      "uw": [
+        "Danareksa Sekuritas",
+        "Bahana Securities"
+      ]
     },
     {
       "code": "BBHI",
