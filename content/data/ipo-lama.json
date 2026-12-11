@@ -99,9 +99,12 @@
       "code": "ASII",
       "ipo": 14850,
       "nameIpo": "PT Astra International Tbk",
-      "src": "Dikirim pengelola situs",
+      "src": "Dikirim pengelola situs; IDX Company Report ASII (Jan 2019): listing 4 Apr 1990, harga IPO Rp14.850",
       "splitNote": "Split 4:1 Jul–Agu 1994 dan 2:1 Agu–Sep 1997 (tidak tercatat di Yahoo Finance; dikirim pengelola situs). Split 10:1 Juni 2012 (nominal Rp500 → Rp50) dari Yahoo.",
-      "splitExtra": 8
+      "splitExtra": 8,
+      "uw": [
+        "Danareksa Sekuritas"
+      ]
     },
     {
       "code": "ASMI",
