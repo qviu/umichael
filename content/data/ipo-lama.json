@@ -155,6 +155,16 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "BATA",
+      "ipo": 1270,
+      "nameIpo": "PT Sepatu Bata Tbk",
+      "src": "IDX Company Report BATA (Jan 2019): listing 24 Mar 1982, harga IPO Rp1.270",
+      "splitNote": "Split 1:100 Sep 2013 dari Yahoo; tidak ada split/bonus lain di Issued History.",
+      "uw": [
+        "Merchant Investment Corporation"
+      ]
+    },
+    {
       "code": "BBCA",
       "ipo": 1400,
       "nameIpo": "PT Bank Central Asia Tbk",
