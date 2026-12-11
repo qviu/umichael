@@ -424,6 +424,18 @@
       "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
     },
     {
+      "code": "BLTA",
+      "ipo": 8500,
+      "nameIpo": "PT Berlian Laju Tanker Tbk",
+      "src": "IDX Company Report BLTA (Jan 2019): listing 26 Mar 1990, harga IPO Rp8.500",
+      "splitExtra": 2.73,
+      "splitNote": "Dari tabel dividen IDX: bonus 2:1 1991 (×1,5), 5:2 1992 (×1,4), 500:150 Feb 1997 (×1,3). Stock split 1:2 (baris Issued History 1997–2004) dianggap sama dengan split Yahoo Nov 2004. Right issue, waran dan saham baru 2016 tidak dihitung.",
+      "uw": [
+        "Bank Pembangunan Indonesia",
+        "Indonesian Finance and Investment Company (IFI)"
+      ]
+    },
+    {
       "code": "BLTZ",
       "ipo": 3000,
       "nameIpo": "PT Graha Layar Prima Tbk",
