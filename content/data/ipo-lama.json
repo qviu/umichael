@@ -1919,6 +1919,17 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "TFCO",
+      "ipo": 7250,
+      "nameIpo": "PT Tifico Fiber Indonesia Tbk",
+      "src": "IDX Company Report TFCO (Jan 2019): listing 26 Feb 1980, harga IPO Rp7.250",
+      "splitExtra": 10,
+      "splitNote": "Split & bonus Nov 1990 (1,1 juta → 5,5 juta lembar, ×5) dan stock split Jul 1997 (6,44 juta → 12,88 juta, ×2) dari Issued History. Right issue dan pencatatan tambahan tidak dihitung.",
+      "uw": [
+        "Inter-Pacific Securities"
+      ]
+    },
+    {
       "code": "TGRA",
       "ipo": 200,
       "nameIpo": "PT Terregra Asia Energy Tbk",
