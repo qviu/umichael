@@ -1290,6 +1290,18 @@
       "src": "OJK, Statistik Pasar Modal 2015 (Des mgg ke-4)"
     },
     {
+      "code": "MLBI",
+      "ipo": 1570,
+      "nameIpo": "PT Multi Bintang Indonesia Tbk",
+      "src": "IDX Company Report MLBI (Jan 2019): listing 15 Des 1981, harga IPO Rp1.570",
+      "splitNote": "Split 1:100 Nov 2014 dari Yahoo; tidak ada split/bonus lain di Issued History.",
+      "uw": [
+        "Inter-Pacific Financial Corporation",
+        "Merchant Investment Corporation",
+        "Danareksa"
+      ]
+    },
+    {
       "code": "MLPT",
       "ipo": 480,
       "nameIpo": "PT Multipolar Technology Tbk",
