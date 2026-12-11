@@ -2,6 +2,18 @@
   "note": "Harga IPO saham yang listing sebelum e-IPO (2021). Harga = nilai emisi ÷ jumlah saham ditawarkan, dari Statistik Pasar Modal OJK.",
   "items": [
     {
+      "code": "ABDA",
+      "ipo": 3800,
+      "nameIpo": "PT Asuransi Bina Dana Arta Tbk",
+      "src": "IDX Company Report ABDA (Jan 2019): listing 6 Jul 1989, harga IPO Rp3.800",
+      "splitExtra": 3.960724,
+      "splitNote": "Dari Issued History: dividen saham Okt 1993 (8,84 → 9,73 juta, ×1,1002), bonus 5:4 Feb 1996 (×1,8), stock split 1:2 Des 1996 (×2). Bonus 10:3 Agu 2003 (×1,3) dari Yahoo. Private placement dan right issue tidak dihitung.",
+      "uw": [
+        "Indovest Securities",
+        "Merchant Investment Corporation"
+      ]
+    },
+    {
       "code": "ACST",
       "ipo": 2500,
       "nameIpo": "PT Acset Indonusa Tbk",
