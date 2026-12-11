@@ -973,7 +973,7 @@ const IPO_INFO = {};
       const s = splitInfo[it.code] || {}, listedT = new Date((it.listedIpo || beiListed[it.code] || "1970-01-01") + "T00:00:00+07:00").getTime() / 1000;
       const factor = (s.splits || []).filter((x) => x.t > listedT).reduce((a, x) => a * (Number(x.r) || 1), 1) * (Number(it.splitExtra) || 1);
       const adj = ipo / factor, price = Number(allQuotes[it.code]?.price) || Number(s.price) || 0;
-      IPO_INFO[it.code] = { ipo, adj: Math.round(adj * 100) / 100, chg: price && !it.splitUnknown ? Math.round((price / adj - 1) * 1000) / 10 : null, nameIpo: it.nameIpo || "", splitUnknown: !!it.splitUnknown, uw: it.uw || [] };
+      IPO_INFO[it.code] = { ipo, adj: Math.round(adj * 100) / 100, chg: price && !it.splitUnknown ? Math.round((price / adj - 1) * 1000) / 10 : null, nameIpo: it.nameIpo || "", splitUnknown: !!it.splitUnknown, uw: it.uw || [], listedIpo: it.listedIpo || "" };
     }
   }
   const years = [...new Set(rows.map((r) => r.year))].sort().reverse();
@@ -1052,7 +1052,7 @@ addEventListener("DOMContentLoaded", () => { const f = document.getElementById("
   const items = all.items.map(({ code, name, sector, listed, shares, board }) => {
     const x = shItem(code, name, sector || nameOf[code]?.sector || "Lainnya", syrSet.has(code) ? "Syariah" : "Nonsyariah", allQuotes[code]);
     const ip = IPO_INFO[code];
-    return { ...x, board: board || "", listed: listed || "", shares: Number(shares) || 0, mcap: Math.round(x.price * (Number(shares) || 0)), ...(ip ? { ipo: ip.adj, ipo0: ip.ipo, ipoChg: ip.chg, ...(ip.splitUnknown ? { ipoSplitUnk: 1 } : {}), ...(ip.nameIpo && nk(ip.nameIpo) !== nk(name) ? { ipoAs: ip.nameIpo } : {}), ...(ip.uw?.length ? { ipoUw: ip.uw } : {}) } : {}) };
+    return { ...x, board: board || "", listed: listed || "", shares: Number(shares) || 0, mcap: Math.round(x.price * (Number(shares) || 0)), ...(ip ? { ipo: ip.adj, ipo0: ip.ipo, ipoChg: ip.chg, ...(ip.splitUnknown ? { ipoSplitUnk: 1 } : {}), ...(ip.nameIpo && nk(ip.nameIpo) !== nk(name) ? { ipoAs: ip.nameIpo } : {}), ...(ip.uw?.length ? { ipoUw: ip.uw } : {}), ...(ip.listedIpo ? { ipoListed: ip.listedIpo } : {}) } : {}) };
   });
   const t = Math.max(0, ...items.map((x) => x.t)), upd = t ? fmtTs(t) : "";
   const nSyr = items.filter((x) => x.cat === "Syariah").length;
