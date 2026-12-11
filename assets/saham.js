@@ -57,7 +57,7 @@ window.shMatcher = (query, codes) => {
     list = items.filter((x) => m(x.hay, x.code) &&
       (!f.sector || x.sector === f.sector) && (!f.cat || x.cat === f.cat) && (!f.board || x.board === f.board) && (!f.lot || (x.lot && x.lot <= Number(f.lot))));
     list.sort(f.sort === "lot" ? (a, b) => (a.lot || Infinity) - (b.lot || Infinity) : f.sort === "code" ? (a, b) => a.code.localeCompare(b.code)
-      : f.sort === "mcap" ? (a, b) => (b.mcap || 0) - (a.mcap || 0) : f.sort === "new" ? (a, b) => (b.listed || "").localeCompare(a.listed || "") : (a, b) => b.yld - a.yld);
+      : f.sort === "mcap" ? (a, b) => (b.mcap || 0) - (a.mcap || 0) : f.sort === "new" ? (a, b) => (b.ipoListed || b.listed || "").localeCompare(a.ipoListed || a.listed || "") : f.sort === "old" ? (a, b) => (a.ipoListed || a.listed || "9999").localeCompare(b.ipoListed || b.listed || "9999") || a.code.localeCompare(b.code) : (a, b) => b.yld - a.yld);
     count.textContent = `${list.length} emiten`;
     paint();
     try { const u = new URL(location.href); for (const [k, v] of Object.entries(f)) { if (v && !(k === "sort" && v === defSort)) u.searchParams.set(k, v); else u.searchParams.delete(k); } history.replaceState(null, "", u); } catch {}
