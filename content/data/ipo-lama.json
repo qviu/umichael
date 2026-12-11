@@ -1545,6 +1545,23 @@
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
+      "code": "PNLF",
+      "ipo": 2950,
+      "nameIpo": "PT Panin Financial Tbk",
+      "src": "IDX Company Report PNLF (Jan 2019): listing 14 Jun 1983, harga IPO Rp2.950",
+      "splitExtra": 4.2667,
+      "splitUnknown": true,
+      "splitNote": "Diketahui dari tabel dividen: dividen saham 15:1 1990 (×1,0667) dan bonus 1:3 1992 (×4). Rasio stock split Des 1996 belum diketahui (baris Issued History teragregasi 1996–2003). Yahoo tanpa split.",
+      "uw": [
+        "Finconesia",
+        "Indovest Securities",
+        "Multicor",
+        "Inter-Pacific",
+        "Indonesian Investments International",
+        "Danareksa"
+      ]
+    },
+    {
       "code": "POLA",
       "ipo": 135,
       "nameIpo": "PT Pool Advista Finance Tbk",
