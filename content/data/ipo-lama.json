@@ -352,9 +352,10 @@
     {
       "code": "BDMN",
       "ipo": 12000,
-      "src": "IDX Company Report BDMN (Jan 2019): listing 1989-12-06. harga IPO Rp12.000",
-      "splitUnknown": true,
-      "splitNote": "Bonus 1993–1996, split 1997 dan reverse split 2001–2003 tercatat dalam baris teragregasi; rasio belum diketahui.",
+      "nameIpo": "PT Bank Danamon Indonesia Tbk",
+      "src": "IDX Company Report BDMN (Jan 2019): listing 6 Des 1989, harga IPO Rp12.000; Laporan Tahunan Danamon 2008 (Kronologis Pencatatan Saham)",
+      "splitExtra": 0.0553,
+      "splitNote": "Dari Laporan Tahunan 2008 (saham seri A): bonus 1992 (34,4 → 68,8 juta, ×2), bonus 1995 (292,8 → 404,8 juta, ×1,3825), stock split 1997 (1.120 → 2.240 juta, ×2), reverse split 20:1 2001 dan 5:1 2003 (×1/100). Right issue 1993, 1996, 1999 dan penggabungan usaha tidak dihitung.",
       "uw": [
         "Aseam Indonesia",
         "IFI",
