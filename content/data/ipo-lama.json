@@ -572,6 +572,17 @@
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
     },
     {
+      "code": "DLTA",
+      "ipo": 2950,
+      "nameIpo": "PT Delta Djakarta Tbk",
+      "src": "IDX Company Report DLTA (Jan 2019): listing 27 Feb 1984, harga IPO Rp2.950",
+      "splitExtra": 3.614271,
+      "splitNote": "Dari Issued History: bonus 1987 (×1,0044), bonus 50:1 + 100:7 1990–1991 (×1,0903), dividen saham 10:1 1993 (×1,1002), bonus 1:2 Okt 1993 (×3). Split 1:50 Nov 2015 dari Yahoo. Right issue dan penawaran lanjutan tidak dihitung.",
+      "uw": [
+        "Inter-Pacific Securities"
+      ]
+    },
+    {
       "code": "DMAS",
       "ipo": 210,
       "nameIpo": "PT Puradelta Lestari Tbk",
