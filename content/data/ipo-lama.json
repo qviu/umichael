@@ -1722,6 +1722,18 @@
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
     },
     {
+      "code": "SCCO",
+      "ipo": 1100,
+      "nameIpo": "PT Supreme Cable Manufacturing & Commerce Tbk",
+      "src": "IDX Company Report SCCO (Jan 2019): listing 20 Jul 1982, harga IPO Rp1.100",
+      "splitExtra": 4.32,
+      "splitNote": "Saham bonus Mei 1989 (16 → 19,2 juta, ×1,2), Sep 1992 (30 → 36 juta, ×1,2) dan bonus 1:2 Agu 1997 (68,53 → 205,58 juta, ×3) dari Issued History. Split 1:4 Mar 2024 dari Yahoo. Right issue dan penawaran lanjutan tidak dihitung.",
+      "uw": [
+        "Indovest",
+        "Danareksa"
+      ]
+    },
+    {
       "code": "SCNP",
       "ipo": 110,
       "nameIpo": "PT Selaras Citra Nusantara Perkasa Tbk",
