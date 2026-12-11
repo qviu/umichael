@@ -1549,9 +1549,8 @@
       "ipo": 1150,
       "nameIpo": "PT Paninvest Tbk",
       "src": "IDX Company Report PNIN (Jan 2019): listing 20 Sep 1983, harga IPO Rp1.150",
-      "splitExtra": 3.3,
-      "splitUnknown": true,
-      "splitNote": "Diketahui: bonus 10:1 1990 (×1,1; 104.176 lembar cocok) dan bonus 1:2 1992 (×3). Rasio stock split Nov 1996 belum diketahui (baris Issued History teragregasi 1996–2003). Yahoo tanpa split.",
+      "splitExtra": 6.6,
+      "splitNote": "Bonus 10:1 Jul 1990 (×1,1) dan bonus 1:2 1992 (×3) dari tabel dividen; split 2:1 (tercatat 3 Jun 2003, dikirim pengelola situs). Split 1:1 Jul 2006 tidak mengubah jumlah. Yahoo tanpa split. Right issue dan waran tidak dihitung.",
       "uw": [
         "Mutual International Finance Corporation",
         "Danareksa"
