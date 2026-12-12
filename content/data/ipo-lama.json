@@ -495,9 +495,9 @@
       "code": "BFIN",
       "ipo": 5750,
       "src": "IDX Company Report BFIN: listing 1990-05-16. harga IPO Rp5.750",
-      "splitUnknown": true,
-      "splitNote": "Saham dividen/bonus 1993–1994 dan stock split 1997–2017 di Issued History IDX tergabung (T:) sehingga rasionya belum pasti.",
-      "listedIpo": "1990-05-16"
+      "splitNote": "Bonus 20:17 Agu 1993 (×1,85) dan stock split 2:1 Nov 1997 (×2), sebelum data Yahoo; split 2012 (×2) dan 2017 (×10) dari Yahoo. Right issue, konversi obligasi dan ESOP tidak dihitung.",
+      "listedIpo": "1990-05-16",
+      "splitExtra": 3.7
     },
     {
       "code": "BGTG",
