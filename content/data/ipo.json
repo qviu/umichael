@@ -387,7 +387,12 @@
       "listed": "2021-12-06",
       "ipo": 3080,
       "sector": "Barang Konsumen Primer",
-      "board": "Utama"
+      "board": "Utama",
+      "uw": [
+        "CLSA Sekuritas Indonesia",
+        "Mandiri Sekuritas",
+        "Panin Sekuritas"
+      ]
     },
     {
       "code": "TAYS",
@@ -418,7 +423,16 @@
       "listed": "2021-12-06",
       "ipo": 160,
       "sector": "Barang Konsumen Primer",
-      "board": "Pemantauan Khusus"
+      "board": "Pemantauan Khusus",
+      "uw": [
+        "BRI Danareksa Sekuritas",
+        "CIMB Niaga Sekuritas",
+        "Mirae Asset Sekuritas Indonesia",
+        "Surya Fajar Sekuritas",
+        "Samuel Sekuritas Indonesia",
+        "Valbury Sekuritas Indonesia",
+        "Yulie Sekuritas Indonesia"
+      ]
     },
     {
       "code": "RMKE",
@@ -426,7 +440,14 @@
       "listed": "2021-12-07",
       "ipo": 206,
       "sector": "Energi",
-      "board": "Utama"
+      "board": "Utama",
+      "uw": [
+        "Indo Capital Sekuritas",
+        "Victoria Sekuritas Indonesia",
+        "Erdikha Elit Sekuritas",
+        "Semesta Indovest Sekuritas",
+        "Phillip Sekuritas Indonesia"
+      ]
     },
     {
       "code": "AVIA",
@@ -434,7 +455,15 @@
       "listed": "2021-12-08",
       "ipo": 930,
       "sector": "Barang Baku",
-      "board": "Utama"
+      "board": "Utama",
+      "uw": [
+        "Mandiri Sekuritas",
+        "Morgan Stanley Sekuritas Indonesia",
+        "UBS Sekuritas Indonesia",
+        "Credit Suisse Sekuritas Indonesia",
+        "Danasakti Sekuritas Indonesia",
+        "Trimegah Sekuritas Indonesia"
+      ]
     },
     {
       "code": "OBMD",
@@ -442,7 +471,10 @@
       "listed": "2021-12-08",
       "ipo": 180,
       "sector": "Barang Baku",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "KGI Sekuritas Indonesia"
+      ]
     },
     {
       "code": "IPPE",
