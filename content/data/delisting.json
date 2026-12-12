@@ -3,6 +3,14 @@
   "note": "Daftar belum lengkap; riwayat delisting ditambahkan bertahap.",
   "items": [
     {
+      "code": "EDGE",
+      "name": "PT Indointernet Tbk",
+      "date": "2026-12-01",
+      "type": "voluntary",
+      "reason": "go private, tender offer Rp11.500/saham",
+      "src": "Pengumuman BEI Peng-DEL-00006/BEI.PP2/11-2026 (30 Nov 2026); Katadata, Bisnis.com"
+    },
+    {
       "code": "UNIT",
       "name": "PT Nusantara Inti Corpora Tbk",
       "date": "2026-11-10",
