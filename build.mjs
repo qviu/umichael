@@ -987,6 +987,8 @@ const IPO_INFO = {}, IPO_DATE = {};
   const skItems = JSON.parse(await readFile(join(ROOT, "content", "data", "sekuritas.json"), "utf8")).items;
   const skKey = (n) => String(n).toLowerCase().replace(/^pt\.?\s+/, "").replace(/\s+tbk\.?$/, "").replace(/\s+(indonesia|asia)$/, "").replace(/\bkay hian\b/, "uob kay hian").replace(/\buob uob\b/, "uob").trim();
   const skMap = new Map(skItems.map((x) => [skKey(x.name), x.code]));
+  // Sekuritas yang sudah tidak aktif (tidak ada di daftar sekuritas), ditampilkan dengan kode broker lama dan keterangan.
+  for (const [n, c] of [["Royal Investium Sekuritas", "LH, izin dicabut 2025"]]) if (!skMap.has(skKey(n))) skMap.set(skKey(n), c);
   for (const v of Object.values(IPO_INFO)) v.uw = (v.uw || []).map((u) => { const c = skMap.get(skKey(u)); return String(u).replace(/\s+(Indonesia|Asia)$/, "") + (c ? ` (${c})` : ""); });
   const uwShort = (n) => String(n).replace(/\s+(Indonesia|Asia)$/, "");
   const uwCount = {};
