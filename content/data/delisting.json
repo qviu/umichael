@@ -633,6 +633,22 @@
       "type": "merger",
       "reason": "digabung ke Bank CIMB Niaga (BNGA), merger efektif 1 Nov 2008; 1 saham LPBN = 2,822 saham BNGA",
       "src": "CIMB Niaga company history; Kontan; The Jakarta Post 4 Nov 2008; tanggal efektif dari pengguna"
+    },
+    {
+      "code": "TEJA",
+      "name": "PT Texmaco Jaya Tbk",
+      "date": "2008-10-10",
+      "type": "forced",
+      "reason": "suspensi sejak 20 Feb 2004 (ketidakpastian restrukturisasi utang)",
+      "src": "Tanggal efektif dari pengguna; https://finance.detik.com/bursa-dan-valas/d-682042/bej-ancam-texmaco-jaya"
+    },
+    {
+      "code": "SUDI",
+      "name": "PT Surya Dumai Industri Tbk",
+      "date": "2008-02-05",
+      "type": "forced",
+      "reason": "tidak memenuhi syarat pencatatan; masalah kelangsungan usaha (going concern)",
+      "src": "https://www.emitennews.com/news/punya-saham-sudi-delisting-2008-kini-mau-buyback-rp1"
     }
   ]
 }
