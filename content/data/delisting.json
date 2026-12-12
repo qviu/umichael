@@ -331,6 +331,30 @@
       "src": "Katadata; Bareksa Jan 2019"
     },
     {
+      "code": "JPRS",
+      "name": "PT Jaya Pari Steel Tbk",
+      "date": "2018-10-08",
+      "type": "merger",
+      "reason": "melebur ke Gunawan Dianjaya Steel (GDST); 1 JPRS = 1,39 GDST",
+      "src": "https://investasi.kontan.co.id/news/bei-menyetop-perdagangan-saham-jprs-hari-ini-sebelum-delisting"
+    },
+    {
+      "code": "TRUB",
+      "name": "PT Truba Alam Manunggal Engineering Tbk",
+      "date": "2018-09-12",
+      "type": "forced",
+      "reason": "masalah kinerja / kelangsungan usaha",
+      "src": "https://www.industry.co.id/read/41497/bei-hapus-saham-truba-alam-manunggal-enginering-tbk"
+    },
+    {
+      "code": "DAJK",
+      "name": "PT Dwi Aneka Jaya Kemasindo Tbk",
+      "date": "2018-05-17",
+      "type": "forced",
+      "reason": "pailit",
+      "src": "https://market.bisnis.com/read/20180517/192/796479/dwi-aneka-jaya-dajk-resmi-delisting-dari-bursa"
+    },
+    {
       "code": "SQBB",
       "name": "PT Taisho Pharmaceutical Indonesia Tbk",
       "date": "2018-03-21",
