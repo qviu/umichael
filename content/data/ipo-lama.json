@@ -3616,9 +3616,8 @@
       "code": "MEDC",
       "ipo": 4350,
       "src": "IDX Company Report MEDC: listing 1994-10-12. harga IPO Rp4.350",
-      "splitExtra": 1.7,
-      "splitUnknown": true,
-      "splitNote": "Diketahui: bonus 10:7 Jul 1996 (×1,7). Rasio stock split 1998–2017 belum diketahui (tergabung dengan right issue); split 2017 dari Yahoo.",
+      "splitExtra": 17,
+      "splitNote": "Bonus 10:7 Jul 1996 (×1,7), stock split 1:2 Agu 1998 (×2) dan 1:5 Mei 2000 (×5), sebelum data Yahoo; split 2017 dari Yahoo. Faktor Investing.com 1,11111 (Des 2017) dan 1,18125 (2020) adalah right issue, tidak dihitung.",
       "uw": [
         "Bahana Securities",
         "Niaga Securities",
