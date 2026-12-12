@@ -1618,9 +1618,8 @@
       "code": "CTRA",
       "ipo": 5200,
       "src": "IDX Company Report CTRA: listing 1994-03-28. harga IPO Rp5.200",
-      "splitExtra": 6.45,
-      "splitUnknown": true,
-      "splitNote": "Diketahui: stock split ×3 sebelum 2000 dan bonus 20:23 Des 2000 (×2,15). Stock split lain 1996–2010 belum pasti (baris Issued History tergabung dengan right issue); split 2010 dari Yahoo.",
+      "splitExtra": 4.3,
+      "splitNote": "Stock split 1:2 Agu 1996 (×2) dan bonus 20:23 Nov 2000 (×2,15); split 2010 dan dividen saham 2015–2016 dari Yahoo. Rasio split 1996 dihitung dari Issued History (total stock split 7.832.907.997 saham hanya cocok dengan split ×2 1996 + right issue 1:1 Okt 1996). Faktor Investing.com 1,19916 (2006) adalah right issue, tidak dihitung.",
       "uw": [
         "Bapindo Bumi Securities",
         "Baring Sec.",
