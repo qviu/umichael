@@ -3130,7 +3130,10 @@
       "nameIpo": "PT Ketrosden Triasmitra Tbk",
       "listedIpo": "2022-11-10",
       "src": "Statistik Pasar Modal OJK Desember 2022 minggu ke-1: efektif 31 Okt 2022, listing 10 Nov 2022, 426.200.000 saham, nilai emisi Rp127,86 miliar",
-      "splitNote": "Penyesuaian split dari data Yahoo Finance."
+      "splitNote": "Penyesuaian split dari data Yahoo Finance.",
+      "uw": [
+        "Shinhan Sekuritas Indonesia"
+      ]
     },
     {
       "code": "KIAS",
