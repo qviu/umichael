@@ -266,7 +266,10 @@
       "listed": "2021-09-08",
       "ipo": 100,
       "sector": "Energi",
-      "board": "Utama"
+      "board": "Utama",
+      "uw": [
+        "Reliance Sekuritas Indonesia"
+      ]
     },
     {
       "code": "RSGK",
@@ -285,7 +288,11 @@
       "listed": "2021-09-08",
       "ipo": 254,
       "sector": "Teknologi",
-      "board": "Akselerasi"
+      "board": "Akselerasi",
+      "uw": [
+        "BRI Danareksa Sekuritas",
+        "Mirae Asset Sekuritas Indonesia"
+      ]
     },
     {
       "code": "SBMA",
@@ -301,7 +308,11 @@
       "listed": "2021-09-09",
       "ipo": 140,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Akselerasi"
+      "board": "Akselerasi",
+      "uw": [
+        "Indo Capital Sekuritas",
+        "Phillip Sekuritas Indonesia"
+      ]
     },
     {
       "code": "KUAS",
@@ -309,7 +320,10 @@
       "listed": "2021-10-25",
       "ipo": 195,
       "sector": "Perindustrian",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "NH Korindo Sekuritas Indonesia"
+      ]
     },
     {
       "code": "BOBA",
@@ -317,7 +331,10 @@
       "listed": "2021-11-01",
       "ipo": 280,
       "sector": "Barang Konsumen Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Victoria Sekuritas Indonesia"
+      ]
     },
     {
       "code": "MTEL",
@@ -1667,7 +1684,7 @@
       "sector": "Energi",
       "board": "Pengembangan",
       "uw": [
-        "Reliance Sekuritas Indonesia Tbk"
+        "Reliance Sekuritas Indonesia"
       ]
     },
     {
