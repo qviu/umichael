@@ -1856,6 +1856,17 @@
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
     },
     {
+      "code": "GPRA",
+      "ipo": 310,
+      "src": "IDX Company Report GPRA: listing 2007-10-10, harga IPO Rp310",
+      "splitNote": "Bonus 3:1 Agu 2012 (×1,333) dari data Yahoo Finance; waran tidak dihitung.",
+      "uw": [
+        "Mandiri Sekuritas",
+        "Danareksa Sekuritas",
+        "Nusadana Capital Indonesia"
+      ]
+    },
+    {
       "code": "GSMF",
       "ipo": 8500,
       "src": "IDX Company Report GSMF (Jan 2019): listing 1989-10-23. harga IPO Rp8.500",
