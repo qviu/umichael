@@ -7,7 +7,10 @@
       "listed": "2021-03-08",
       "ipo": 118,
       "sector": "Energi",
-      "board": "Utama"
+      "board": "Utama",
+      "uw": [
+        "Surya Fajar Sekuritas"
+      ]
     },
     {
       "code": "BEBS",
@@ -123,7 +126,14 @@
       "listed": "2021-06-28",
       "ipo": 750,
       "sector": "Barang Baku",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "BNI Sekuritas",
+        "Citigroup Sekuritas Indonesia",
+        "Credit Suisse Sekuritas Indonesia",
+        "Mandiri Sekuritas",
+        "UOB Kay Hian Sekuritas"
+      ]
     },
     {
       "code": "IPAC",
