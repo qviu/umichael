@@ -2,6 +2,13 @@
   "note": "Harga IPO saham yang listing sebelum e-IPO (2021). Harga = nilai emisi ÷ jumlah saham ditawarkan, dari Statistik Pasar Modal OJK.",
   "items": [
     {
+      "code": "ABBA",
+      "ipo": 105,
+      "nameIpo": "PT Abdi Bangsa Tbk",
+      "src": "IDX Company Report ABBA: listing 2002-04-03. harga IPO Rp105",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung."
+    },
+    {
       "code": "ABDA",
       "ipo": 3800,
       "nameIpo": "PT Asuransi Bina Dana Arta Tbk",
@@ -21,6 +28,17 @@
       "uw": [
         "Mandiri Sekuritas",
         "Macquarie Capital Securities Indonesia"
+      ]
+    },
+    {
+      "code": "ACES",
+      "ipo": 820,
+      "nameIpo": "PT Ace Hardware Indonesia Tbk",
+      "src": "IDX Company Report ACES: listing 2007-11-06. harga IPO Rp820",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "CLSA Indonesia",
+        "Dinamika Usaha Jaya"
       ]
     },
     {
@@ -98,6 +116,35 @@
       ]
     },
     {
+      "code": "AIMS",
+      "ipo": 250,
+      "nameIpo": "PT Akbar Indo Makmur Stimec Tbk",
+      "src": "IDX Company Report AIMS: listing 2001-07-20. harga IPO Rp250",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Sucorinvest Central Gani"
+      ]
+    },
+    {
+      "code": "AKKU",
+      "ipo": 220,
+      "nameIpo": "PT Alam Karya Unggul Tbk",
+      "src": "IDX Company Report AKKU: listing 2004-11-01. harga IPO Rp220",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Yulie Sekurindo Tbk"
+      ]
+    },
+    {
+      "code": "AKSI",
+      "ipo": 200,
+      "src": "IDX Company Report AKSI: listing 2001-07-13. harga IPO Rp200",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Mahanusa Kapital"
+      ]
+    },
+    {
       "code": "ALDO",
       "ipo": 225,
       "nameIpo": "PT Alkindo Naratama Tbk",
@@ -119,6 +166,16 @@
       "ipo": 210,
       "nameIpo": "PT Tri Banyan Tirta Tbk",
       "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
+    },
+    {
+      "code": "AMAG",
+      "ipo": 105,
+      "src": "IDX Company Report AMAG: listing 2005-12-23. harga IPO Rp105",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Evergreen Capital",
+        "Panca Global Securities Tbk"
+      ]
     },
     {
       "code": "AMAN",
@@ -153,6 +210,16 @@
       ]
     },
     {
+      "code": "AMRT",
+      "ipo": 395,
+      "src": "IDX Company Report AMRT: listing 2009-01-15. harga IPO Rp395",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Ciptadana Securities",
+        "Indo Premier Securities"
+      ]
+    },
+    {
       "code": "ANDI",
       "ipo": 200,
       "nameIpo": "PT Andira Agro Tbk",
@@ -172,6 +239,17 @@
       "listedIpo": "2002-07-10",
       "uw": [
         "Bahana Securities"
+      ]
+    },
+    {
+      "code": "APIC",
+      "ipo": 210,
+      "nameIpo": "PT Pacific Utama Tbk",
+      "src": "IDX Company Report APIC: listing 2002-12-18. harga IPO Rp210",
+      "splitExtra": 10,
+      "splitNote": "Stock split 1:10 Feb 2004 (sebelum data Yahoo); reverse split 2005 dari Yahoo.",
+      "uw": [
+        "Victoria Kapitalindo International"
       ]
     },
     {
@@ -207,6 +285,38 @@
       "ipo": 300,
       "nameIpo": "PT Armidian Karyatama Tbk",
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
+    },
+    {
+      "code": "ARNA",
+      "ipo": 120,
+      "src": "IDX Company Report ARNA: listing 2001-07-17. harga IPO Rp120",
+      "splitExtra": 1.013333,
+      "splitNote": "Dividen saham 75:1 Jun 2006 (×1,0133, tabel dividen IDX); split 2009 dan 2013 dari Yahoo.",
+      "uw": [
+        "Ciptadana Sekuritas",
+        "Makindo Securities"
+      ]
+    },
+    {
+      "code": "ARTA",
+      "ipo": 225,
+      "src": "IDX Company Report ARTA: listing 2002-11-05. harga IPO Rp225",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Asia Kapitalindo Securities Tbk",
+        "Kapita Securindo"
+      ]
+    },
+    {
+      "code": "ARTI",
+      "ipo": 650,
+      "nameIpo": "PT Arona Binasejati Tbk",
+      "src": "IDX Company Report ARTI: listing 2003-04-30. harga IPO Rp650",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Harumdana Sekuritas",
+        "Suprasurya Danawan Sekuritas"
+      ]
     },
     {
       "code": "ARTO",
@@ -274,6 +384,16 @@
       ]
     },
     {
+      "code": "ASJT",
+      "ipo": 300,
+      "src": "IDX Company Report ASJT: listing 2003-12-29. harga IPO Rp300",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "listedIpo": "2003-12-29",
+      "uw": [
+        "Makinta Securities"
+      ]
+    },
+    {
       "code": "ASMI",
       "ipo": 270,
       "nameIpo": "PT Asuransi Mitra Maparya Tbk",
@@ -284,6 +404,15 @@
       "ipo": 105,
       "nameIpo": "PT Andalan Sakti Primaindo Tbk",
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "ASRI",
+      "ipo": 105,
+      "src": "IDX Company Report ASRI: listing 2007-12-18. harga IPO Rp105",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Ciptadana Securities"
+      ]
     },
     {
       "code": "ASRM",
@@ -321,6 +450,37 @@
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
+      "code": "BABP",
+      "ipo": 120,
+      "nameIpo": "PT Bank Bumiputera Indonesia Tbk",
+      "src": "IDX Company Report BABP: listing 2002-07-15. harga IPO Rp120",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Danareksa Sekuritas"
+      ]
+    },
+    {
+      "code": "BACA",
+      "ipo": 150,
+      "src": "IDX Company Report BACA: listing 2007-10-04. harga IPO Rp150",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Sinarmas Sekuritas",
+        "BNI Securities",
+        "Transpacific Securindo"
+      ]
+    },
+    {
+      "code": "BAJA",
+      "ipo": 250,
+      "src": "IDX Company Report BAJA: listing 2011-12-21. harga IPO Rp250",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "listedIpo": "2011-12-21",
+      "uw": [
+        "Makinta Securities"
+      ]
+    },
+    {
       "code": "BALI",
       "ipo": 400,
       "nameIpo": "PT Bali Towerindo Sentra Tbk",
@@ -332,6 +492,15 @@
       "nameIpo": "PT Bank Net Indonesia Syariah Tbk",
       "src": "Statistik Pasar Modal OJK Desember 2021 minggu ke-4: 5.000.000.000 saham, nilai emisi Rp515 miliar",
       "splitNote": "Penyesuaian split dari data Yahoo Finance."
+    },
+    {
+      "code": "BAPA",
+      "ipo": 150,
+      "src": "IDX Company Report BAPA: listing 2008-01-14. harga IPO Rp150",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Makinta Securities"
+      ]
     },
     {
       "code": "BAPI",
@@ -377,6 +546,17 @@
       "ipo": 125,
       "nameIpo": "PT Bank Harda Internasional Tbk",
       "src": "OJK, Statistik Pasar Modal 2015 (Des mgg ke-4)"
+    },
+    {
+      "code": "BBKP",
+      "ipo": 350,
+      "nameIpo": "PT Bank Bukopin Tbk",
+      "src": "IDX Company Report BBKP: listing 2006-07-10. harga IPO Rp350",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Bahana Securities",
+        "Indo Premier Securities"
+      ]
     },
     {
       "code": "BBLD",
@@ -454,6 +634,28 @@
       ]
     },
     {
+      "code": "BCAP",
+      "ipo": 250,
+      "nameIpo": "PT Bhakti Capital Indonesia Tbk",
+      "src": "IDX Company Report BCAP: listing 2001-06-08. harga IPO Rp250",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Sinarmas Sekuritas",
+        "Agung Securities Indonesia"
+      ]
+    },
+    {
+      "code": "BCIP",
+      "ipo": 110,
+      "src": "IDX Company Report BCIP: listing 2009-12-11. harga IPO Rp110",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Pacific Capital",
+        "Panca Global Securities Tbk",
+        "Universal Broker Indonesia"
+      ]
+    },
+    {
       "code": "BDMN",
       "ipo": 12000,
       "nameIpo": "PT Bank Danamon Indonesia Tbk",
@@ -472,6 +674,16 @@
       "ipo": 340,
       "nameIpo": "PT Estika Tata Tiara Tbk",
       "src": "OJK, Statistik Pasar Modal 2018 (Des mgg ke-4)"
+    },
+    {
+      "code": "BEKS",
+      "ipo": 140,
+      "nameIpo": "PT Bank Eksekutif Internasional Tbk",
+      "src": "IDX Company Report BEKS: listing 2001-07-13. harga IPO Rp140",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Rifan Financindo Sekuritas"
+      ]
     },
     {
       "code": "BELL",
@@ -540,6 +752,15 @@
       "src": "OJK, Statistik Pasar Modal 2014 (Des mgg ke-4)"
     },
     {
+      "code": "BISI",
+      "ipo": 200,
+      "src": "IDX Company Report BISI: listing 2007-05-28. harga IPO Rp200",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Indo Premier Securities"
+      ]
+    },
+    {
       "code": "BJBR",
       "ipo": 600,
       "src": "IDX Company Report BJBR: listing 2010-07-08. harga IPO Rp600",
@@ -554,6 +775,26 @@
       "ipo": 430,
       "nameIpo": "PT Bank Pembangunan Daerah Jawa Timur Tbk",
       "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
+    },
+    {
+      "code": "BKDP",
+      "ipo": 120,
+      "src": "IDX Company Report BKDP: listing 2007-06-15. harga IPO Rp120",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Ciptadana Securities"
+      ]
+    },
+    {
+      "code": "BKSW",
+      "ipo": 250,
+      "nameIpo": "PT Bank Kesawan Tbk",
+      "src": "IDX Company Report BKSW: listing 2002-11-21. harga IPO Rp250",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Victoria Sekuritas",
+        "Kapita Sekurindo"
+      ]
     },
     {
       "code": "BLTA",
@@ -603,6 +844,15 @@
       "splitNote": "Saham bonus 1:1 Jul 2006 dan stock split 1:5 Apr 2007 (tercatat di Yahoo Finance).",
       "uw": [
         "Makindo"
+      ]
+    },
+    {
+      "code": "BNBA",
+      "ipo": 160,
+      "src": "IDX Company Report BNBA: listing 2006-06-01. harga IPO Rp160",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Makinta Securities"
       ]
     },
     {
@@ -747,6 +997,17 @@
       ]
     },
     {
+      "code": "BSDE",
+      "ipo": 550,
+      "src": "IDX Company Report BSDE: listing 2008-06-06. harga IPO Rp550",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "CLSA Indonesia",
+        "Nusadana Capital Indonesia",
+        "Sinarmas Sekuritas"
+      ]
+    },
+    {
       "code": "BSIM",
       "ipo": 150,
       "src": "IDX Company Report BSIM: listing 2010-12-13. harga IPO Rp150",
@@ -760,6 +1021,44 @@
       "ipo": 1950,
       "nameIpo": "PT Baramulti Suksessarana Tbk",
       "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
+    },
+    {
+      "code": "BSWD",
+      "ipo": 250,
+      "nameIpo": "PT Bank Swadesi Tbk",
+      "src": "IDX Company Report BSWD: listing 2002-05-01. harga IPO Rp250",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Ciptadana Sekuritas"
+      ]
+    },
+    {
+      "code": "BTEK",
+      "ipo": 125,
+      "src": "IDX Company Report BTEK: listing 2004-05-14. harga IPO Rp125",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Inovasi Utama Sekurindo",
+        "Meridian Capital Indonesia"
+      ]
+    },
+    {
+      "code": "BTEL",
+      "ipo": 110,
+      "src": "IDX Company Report BTEL: listing 2006-02-03. harga IPO Rp110",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Danatama Makmur"
+      ]
+    },
+    {
+      "code": "BTON",
+      "ipo": 120,
+      "src": "IDX Company Report BTON: listing 2001-07-18. harga IPO Rp120",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Agung Securities Indonesia"
+      ]
     },
     {
       "code": "BTPN",
@@ -827,6 +1126,17 @@
       "listedIpo": "1999-06-30",
       "uw": [
         "Panin Sekuritas"
+      ]
+    },
+    {
+      "code": "BWPT",
+      "ipo": 550,
+      "nameIpo": "PT BW Plantation Tbk",
+      "src": "IDX Company Report BWPT: listing 2009-10-27. harga IPO Rp550",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "BNP Paribas Securities Indonesia",
+        "Danareksa Sekuritas"
       ]
     },
     {
@@ -900,6 +1210,16 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "CENT",
+      "ipo": 125,
+      "nameIpo": "PT Centrin Online Tbk",
+      "src": "IDX Company Report CENT: listing 2001-11-01. harga IPO Rp125",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Trimegah Securities Tbk"
+      ]
+    },
+    {
       "code": "CFIN",
       "ipo": 8850,
       "src": "IDX Company Report CFIN (Jan 2019): listing 1990-08-27. harga IPO Rp8.850",
@@ -914,6 +1234,17 @@
       "ipo": 330,
       "nameIpo": "PT Chitose Internasional Tbk",
       "src": "OJK, Statistik Pasar Modal 2014 (Des mgg ke-4)"
+    },
+    {
+      "code": "CITA",
+      "ipo": 200,
+      "nameIpo": "PT Cipta Panelutama Tbk",
+      "src": "IDX Company Report CITA: listing 2002-03-20. harga IPO Rp200",
+      "splitExtra": 1.2,
+      "splitNote": "Bonus 5:1 Feb 2003 (×1,2, tabel dividen IDX).",
+      "uw": [
+        "Harita Kencana Securities"
+      ]
     },
     {
       "code": "CITY",
@@ -934,6 +1265,27 @@
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
     },
     {
+      "code": "CLPI",
+      "ipo": 200,
+      "src": "IDX Company Report CLPI: listing 2001-11-30. harga IPO Rp200",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Sucorinvest Central Gani"
+      ]
+    },
+    {
+      "code": "CNKO",
+      "ipo": 105,
+      "nameIpo": "PT Central Korporindo International Tbk",
+      "src": "IDX Company Report CNKO: listing 2001-11-21. harga IPO Rp105",
+      "splitExtra": 0.05,
+      "splitNote": "Reverse split 20:1 Nov 2003 (×0,05, Issued History IDX).",
+      "listedIpo": "2001-11-21",
+      "uw": [
+        "Asjaya Indosurya Securities"
+      ]
+    },
+    {
       "code": "COCO",
       "ipo": 198,
       "nameIpo": "PT Wahana Interfood Nusantara Tbk",
@@ -944,6 +1296,24 @@
       "ipo": 125,
       "nameIpo": "PT Capri Nusa Satu Properti Tbk",
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
+    },
+    {
+      "code": "CPRO",
+      "ipo": 110,
+      "src": "IDX Company Report CPRO: listing 2006-11-28. harga IPO Rp110",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Danatama Makmur"
+      ]
+    },
+    {
+      "code": "CSAP",
+      "ipo": 200,
+      "src": "IDX Company Report CSAP: listing 2007-12-12. harga IPO Rp200",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "DBS Vickers Securities"
+      ]
     },
     {
       "code": "CSIS",
@@ -1027,10 +1397,36 @@
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
     },
     {
+      "code": "DEFI",
+      "ipo": 500,
+      "src": "IDX Company Report DEFI: listing 2001-07-06. harga IPO Rp500",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung."
+    },
+    {
+      "code": "DEWA",
+      "ipo": 335,
+      "src": "IDX Company Report DEWA: listing 2007-09-26. harga IPO Rp335",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Danatama Makmur"
+      ]
+    },
+    {
       "code": "DFAM",
       "ipo": 115,
       "nameIpo": "PT Dafam Property Indonesia Tbk",
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "DGIK",
+      "ipo": 225,
+      "nameIpo": "PT Duta Graha Indah Tbk",
+      "src": "IDX Company Report DGIK: listing 2007-12-19. harga IPO Rp225",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "CLSA Indonesia",
+        "Dinamika Usahajaya"
+      ]
     },
     {
       "code": "DGNS",
@@ -1094,6 +1490,16 @@
       "splitNote": "Tidak ada split atau saham bonus; right issue besar Juni 2013 (tidak dihitung).",
       "uw": [
         "Trimegah Securities Tbk"
+      ]
+    },
+    {
+      "code": "DOID",
+      "ipo": 150,
+      "nameIpo": "PT Daeyu Orchid Indonesia Tbk",
+      "src": "IDX Company Report DOID: listing 2001-06-15. harga IPO Rp150",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Sinartama Gunita"
       ]
     },
     {
@@ -1170,6 +1576,15 @@
       ]
     },
     {
+      "code": "ELSA",
+      "ipo": 400,
+      "src": "IDX Company Report ELSA: listing 2008-02-06. harga IPO Rp400",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Mandiri Sekuritas"
+      ]
+    },
+    {
       "code": "EMDE",
       "ipo": 250,
       "src": "IDX Company Report EMDE: listing 2011-01-12. harga IPO Rp250",
@@ -1185,6 +1600,15 @@
       "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
       "uw": [
         "Mandiri Sekuritas"
+      ]
+    },
+    {
+      "code": "ENRG",
+      "ipo": 160,
+      "src": "IDX Company Report ENRG: listing 2004-06-07. harga IPO Rp160",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Danatama Makmur"
       ]
     },
     {
@@ -1271,6 +1695,16 @@
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
     },
     {
+      "code": "FISH",
+      "ipo": 125,
+      "nameIpo": "PT Fishindo Kusuma Sejahtera Tbk",
+      "src": "IDX Company Report FISH: listing 2002-01-18. harga IPO Rp125",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Bhakti Capital Indonesia Tbk"
+      ]
+    },
+    {
       "code": "FITT",
       "ipo": 102,
       "nameIpo": "PT Hotel Fitra International Tbk",
@@ -1281,6 +1715,25 @@
       "ipo": 135,
       "nameIpo": "PT Sentra Food Indonesia Tbk",
       "src": "OJK, Statistik Pasar Modal 2018 (Des mgg ke-4)"
+    },
+    {
+      "code": "FORU",
+      "ipo": 130,
+      "src": "IDX Company Report FORU: listing 2002-01-17. harga IPO Rp130",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Millennium Atlantic Securities"
+      ]
+    },
+    {
+      "code": "FPNI",
+      "ipo": 450,
+      "nameIpo": "PT Fatrapolindo Nusa Industri Tbk",
+      "src": "IDX Company Report FPNI: listing 2002-03-21. harga IPO Rp450",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Ciptadana Sekuritas"
+      ]
     },
     {
       "code": "FUJI",
@@ -1295,6 +1748,15 @@
       "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
     },
     {
+      "code": "GDST",
+      "ipo": 160,
+      "src": "IDX Company Report GDST: listing 2009-12-23. harga IPO Rp160",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Dinamika Usahajaya"
+      ]
+    },
+    {
       "code": "GDYR",
       "ipo": 1250,
       "nameIpo": "PT Goodyear Indonesia Tbk",
@@ -1302,6 +1764,15 @@
       "splitNote": "Split 1:10 Jul 2015 dari Yahoo; tidak ada split/bonus lain di Issued History.",
       "uw": [
         "Merincorp S.I."
+      ]
+    },
+    {
+      "code": "GEMA",
+      "ipo": 225,
+      "src": "IDX Company Report GEMA: listing 2002-08-12. harga IPO Rp225",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Artha Securities Tbk"
       ]
     },
     {
@@ -1396,6 +1867,15 @@
       ]
     },
     {
+      "code": "GTBO",
+      "ipo": 115,
+      "src": "IDX Company Report GTBO: listing 2009-07-09. harga IPO Rp115",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Bahana Securities"
+      ]
+    },
+    {
       "code": "GWSA",
       "ipo": 250,
       "src": "IDX Company Report GWSA: listing 2011-12-23. harga IPO Rp250",
@@ -1404,6 +1884,28 @@
         "HD Capital",
         "Danareksa Sekuritas",
         "Mandiri Sekuritas"
+      ]
+    },
+    {
+      "code": "GZCO",
+      "ipo": 225,
+      "src": "IDX Company Report GZCO: listing 2008-05-15. harga IPO Rp225",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "CLSA Indonesia",
+        "Semesta Indovest"
+      ]
+    },
+    {
+      "code": "HADE",
+      "ipo": 210,
+      "nameIpo": "PT Hortus Danavest Tbk",
+      "src": "IDX Company Report HADE: listing 2004-04-12. harga IPO Rp210",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Danasakti Securities",
+        "Meridian Capital Indonesia",
+        "Suprasurya Danawan Sekuritas"
       ]
     },
     {
@@ -1474,6 +1976,15 @@
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
     },
     {
+      "code": "HOME",
+      "ipo": 110,
+      "src": "IDX Company Report HOME: listing 2008-07-17. harga IPO Rp110",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Overseas Securities"
+      ]
+    },
+    {
       "code": "HOMI",
       "ipo": 380,
       "nameIpo": "PT Grand House Mulia Tbk",
@@ -1508,6 +2019,16 @@
       ]
     },
     {
+      "code": "IATA",
+      "ipo": 130,
+      "nameIpo": "PT Indonesia Air Transport Tbk",
+      "src": "IDX Company Report IATA: listing 2006-09-13. harga IPO Rp130",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Bhakti Securities"
+      ]
+    },
+    {
       "code": "IBFN",
       "ipo": 288,
       "nameIpo": "PT Intan Baruprana Finance Tbk",
@@ -1531,6 +2052,13 @@
         "Deutsche Securities Indonesia",
         "Mandiri Sekuritas"
       ]
+    },
+    {
+      "code": "ICON",
+      "ipo": 118,
+      "src": "IDX Company Report ICON: listing 2005-07-08. harga IPO Rp118",
+      "splitExtra": 2,
+      "splitNote": "Stock split 1:2 Des 2008 (Issued History IDX; tidak ada di Yahoo)."
     },
     {
       "code": "IDPR",
@@ -1562,6 +2090,19 @@
       ]
     },
     {
+      "code": "IIKP",
+      "ipo": 450,
+      "nameIpo": "PT Inti Indah Karya Plasindo Tbk",
+      "src": "IDX Company Report IIKP: listing 2002-10-14. harga IPO Rp450",
+      "splitExtra": 2,
+      "splitNote": "Reverse split 5:1 Jan 2005 (×0,2) dan stock split 1:10 Mei 2017 (×10), dari Issued History IDX (data Yahoo tidak tersedia).",
+      "uw": [
+        "Dhanawibawa Arthacemerlang",
+        "Harumdana Sekuritas",
+        "Sinarmas Sekuritas"
+      ]
+    },
+    {
       "code": "IKAN",
       "ipo": 120,
       "nameIpo": "PT Era Mandiri Cemerlang Tbk",
@@ -1578,6 +2119,15 @@
       "ipo": 3800,
       "nameIpo": "PT Impack Pratama Industri Tbk",
       "src": "OJK, Statistik Pasar Modal 2014 (Des mgg ke-4)"
+    },
+    {
+      "code": "INAF",
+      "ipo": 250,
+      "src": "IDX Company Report INAF: listing 2001-04-17. harga IPO Rp250",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Bahana Securities"
+      ]
     },
     {
       "code": "INCF",
@@ -1661,6 +2211,27 @@
       ]
     },
     {
+      "code": "INDX",
+      "ipo": 125,
+      "nameIpo": "PT Indoexchange Tbk",
+      "src": "IDX Company Report INDX: listing 2001-05-17. harga IPO Rp125",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Ciptadana Sekuritas"
+      ]
+    },
+    {
+      "code": "INDY",
+      "ipo": 2950,
+      "src": "IDX Company Report INDY: listing 2008-06-11. harga IPO Rp2.950",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Danareksa Sekuritas",
+        "Mandiri Sekuritas",
+        "Indo Premier Securities"
+      ]
+    },
+    {
       "code": "INKP",
       "ipo": 10600,
       "src": "IDX Company Report INKP (Jan 2019): listing 1990-07-16. harga IPO Rp10.600",
@@ -1691,6 +2262,13 @@
         "Indovest Securities",
         "PDFCI Securities"
       ]
+    },
+    {
+      "code": "INPP",
+      "ipo": 105,
+      "src": "IDX Company Report INPP: listing 2004-12-01. harga IPO Rp105",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "listedIpo": "2004-12-01"
     },
     {
       "code": "INPS",
@@ -1803,6 +2381,15 @@
       ]
     },
     {
+      "code": "ITMG",
+      "ipo": 14000,
+      "src": "IDX Company Report ITMG: listing 2007-12-18. harga IPO Rp14.000",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "UBS Securities Indonesia"
+      ]
+    },
+    {
       "code": "JAST",
       "ipo": 246,
       "nameIpo": "PT Jasnita Telekomindo Tbk",
@@ -1839,6 +2426,15 @@
         "Merchant Investment Corporation",
         "Multicor",
         "Danareksa"
+      ]
+    },
+    {
+      "code": "JKON",
+      "ipo": 615,
+      "src": "IDX Company Report JKON: listing 2007-12-04. harga IPO Rp615",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Indo Premier Securities"
       ]
     },
     {
@@ -1880,6 +2476,24 @@
       ]
     },
     {
+      "code": "JTPE",
+      "ipo": 225,
+      "src": "IDX Company Report JTPE: listing 2002-04-16. harga IPO Rp225",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Victoria Kapitalindo International"
+      ]
+    },
+    {
+      "code": "KAEF",
+      "ipo": 200,
+      "src": "IDX Company Report KAEF: listing 2001-07-04. harga IPO Rp200",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Danareksa Sekuritas"
+      ]
+    },
+    {
       "code": "KAYU",
       "ipo": 150,
       "nameIpo": "PT Darmi Bersaudara Tbk",
@@ -1890,6 +2504,16 @@
       "ipo": 100,
       "nameIpo": "PT Karya Bersama Anugerah Tbk",
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "KBRI",
+      "ipo": 260,
+      "src": "IDX Company Report KBRI: listing 2008-07-11. harga IPO Rp260",
+      "splitExtra": 0.5,
+      "splitNote": "Reverse split 2:1 Sep 2010 (×0,5, Issued History IDX; data Yahoo tidak tersedia).",
+      "uw": [
+        "Henan Putihrai"
+      ]
     },
     {
       "code": "KEEN",
@@ -1960,6 +2584,15 @@
       "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
     },
     {
+      "code": "KOIN",
+      "ipo": 170,
+      "src": "IDX Company Report KOIN: listing 2008-04-09. harga IPO Rp170",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Makinta Securities"
+      ]
+    },
+    {
       "code": "KOPI",
       "ipo": 250,
       "nameIpo": "PT Kopitime Dot Com Tbk",
@@ -1989,10 +2622,30 @@
       ]
     },
     {
+      "code": "KREN",
+      "ipo": 215,
+      "nameIpo": "PT Kresna Graha Sekurindo Tbk",
+      "src": "IDX Company Report KREN: listing 2002-06-28. harga IPO Rp215",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Dhanawibawa Arthacemerlang"
+      ]
+    },
+    {
       "code": "LAND",
       "ipo": 390,
       "nameIpo": "PT Trimitra Propertindo Tbk",
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "LAPD",
+      "ipo": 200,
+      "src": "IDX Company Report LAPD: listing 2001-07-17. harga IPO Rp200",
+      "splitExtra": 1.2,
+      "splitNote": "Bonus 5:1 Nov 2001 (×1,2, tabel dividen IDX).",
+      "uw": [
+        "Danatama Makmur"
+      ]
     },
     {
       "code": "LCKM",
@@ -2095,6 +2748,15 @@
       "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
     },
     {
+      "code": "MAIN",
+      "ipo": 880,
+      "src": "IDX Company Report MAIN: listing 2006-02-10. harga IPO Rp880",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "CIMB-GK Securities Indonesia"
+      ]
+    },
+    {
       "code": "MAPA",
       "ipo": 2100,
       "nameIpo": "PT Map Aktif Adiperkasa Tbk",
@@ -2105,6 +2767,15 @@
       "ipo": 168,
       "nameIpo": "PT MAP Boga Adiperkasa Tbk",
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
+    },
+    {
+      "code": "MAPI",
+      "ipo": 625,
+      "src": "IDX Company Report MAPI: listing 2004-11-10. harga IPO Rp625",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Mandiri Sekuritas"
+      ]
     },
     {
       "code": "MARI",
@@ -2144,6 +2815,17 @@
       "ipo": 1385,
       "nameIpo": "PT M Cash Integrasi Tbk",
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
+    },
+    {
+      "code": "MCOR",
+      "ipo": 200,
+      "src": "IDX Company Report MCOR: listing 2007-07-03. harga IPO Rp200",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Danpac Sekuritas",
+        "Sucorinvest Central Gani",
+        "Transpacific Securindo"
+      ]
     },
     {
       "code": "MDIA",
@@ -2189,6 +2871,18 @@
       ]
     },
     {
+      "code": "META",
+      "ipo": 200,
+      "nameIpo": "PT Metamedia Technologies Tbk",
+      "src": "IDX Company Report META: listing 2001-07-18. harga IPO Rp200",
+      "splitExtra": 0.5,
+      "splitNote": "Reverse split 2:1 Jul 2010 (×0,5, Issued History IDX; data Yahoo tidak tersedia).",
+      "uw": [
+        "Harita Kencana Securities",
+        "Trimegah Securities Tbk"
+      ]
+    },
+    {
       "code": "MFMI",
       "ipo": 200,
       "src": "IDX Company Report MFMI: listing 2010-12-29. harga IPO Rp200",
@@ -2208,6 +2902,15 @@
       "ipo": 225,
       "nameIpo": "PT Mahkota Group Tbk",
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "MICE",
+      "ipo": 490,
+      "src": "IDX Company Report MICE: listing 2005-12-21. harga IPO Rp490",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Makinta Securities"
+      ]
     },
     {
       "code": "MIDI",
@@ -2235,6 +2938,16 @@
       "ipo": 200,
       "nameIpo": "PT Mitra Komunikasi Nusantara Tbk",
       "src": "OJK, Statistik Pasar Modal 2015 (Des mgg ke-4)"
+    },
+    {
+      "code": "MKPI",
+      "ipo": 2100,
+      "src": "IDX Company Report MKPI: listing 2009-07-10. harga IPO Rp2.100",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Mandiri Sekuritas",
+        "Lautandhana Securindo"
+      ]
     },
     {
       "code": "MLBI",
@@ -2270,6 +2983,16 @@
       "ipo": 585,
       "nameIpo": "PT Mega Manunggal Property Tbk",
       "src": "OJK, Statistik Pasar Modal 2015 (Des mgg ke-4)"
+    },
+    {
+      "code": "MNCN",
+      "ipo": 900,
+      "src": "IDX Company Report MNCN: listing 2007-06-22. harga IPO Rp900",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Bhakti Securities",
+        "Danareksa Sekuritas"
+      ]
     },
     {
       "code": "MOLI",
@@ -2421,6 +3144,15 @@
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
     },
     {
+      "code": "NIKL",
+      "ipo": 325,
+      "src": "IDX Company Report NIKL: listing 2009-12-14. harga IPO Rp325",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Bahana Securities"
+      ]
+    },
+    {
       "code": "NIRO",
       "ipo": 1050,
       "nameIpo": "PT Nirvana Development Tbk",
@@ -2455,6 +3187,20 @@
       "ipo": 190,
       "nameIpo": "PT Protech Mitra Perkasa",
       "src": "OJK, Statistik Pasar Modal 2016 (Des mgg ke-4)"
+    },
+    {
+      "code": "OCAP",
+      "ipo": 200,
+      "src": "IDX Company Report OCAP: listing 2003-11-10. harga IPO Rp200",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "listedIpo": "2003-11-10"
+    },
+    {
+      "code": "OKAS",
+      "ipo": 110,
+      "src": "IDX Company Report OKAS: listing 2006-04-17. harga IPO Rp110",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "listedIpo": "2006-04-17"
     },
     {
       "code": "OPMS",
@@ -2493,6 +3239,15 @@
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
     },
     {
+      "code": "PANR",
+      "ipo": 500,
+      "src": "IDX Company Report PANR: listing 2001-09-18. harga IPO Rp500",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Dinamika Usahajaya"
+      ]
+    },
+    {
       "code": "PBID",
       "ipo": 850,
       "nameIpo": "PT Panca Budi Idaman Tbk",
@@ -2522,12 +3277,42 @@
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
     },
     {
+      "code": "PDES",
+      "ipo": 200,
+      "src": "IDX Company Report PDES: listing 2008-07-08. harga IPO Rp200",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Dinamika Usaha Jaya",
+        "Danasakti Securities"
+      ]
+    },
+    {
+      "code": "PEGE",
+      "ipo": 105,
+      "nameIpo": "PT Panca Global Securities Tbk",
+      "src": "IDX Company Report PEGE: listing 2005-06-24. harga IPO Rp105",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Evergreen Capital"
+      ]
+    },
+    {
       "code": "PEHA",
       "ipo": 1198,
       "src": "IDX Company Report PEHA: listing 2018-12-26. harga IPO Rp1.198",
       "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
       "uw": [
         "Bahana Sekuritas"
+      ]
+    },
+    {
+      "code": "PGAS",
+      "ipo": 1500,
+      "src": "IDX Company Report PGAS: listing 2003-12-15. harga IPO Rp1.500",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Danareksa Sekuritas",
+        "ABN AMRO Asia Securities Indonesia"
       ]
     },
     {
@@ -2541,6 +3326,25 @@
       "ipo": 115,
       "nameIpo": "PT Pradiksi Gunatama Tbk",
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "PJAA",
+      "ipo": 1025,
+      "src": "IDX Company Report PJAA: listing 2004-07-02. harga IPO Rp1.025",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Danareksa Sekuritas"
+      ]
+    },
+    {
+      "code": "PKPK",
+      "ipo": 400,
+      "src": "IDX Company Report PKPK: listing 2007-07-11. harga IPO Rp400",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Investindo Nusantara Sekuritas",
+        "Danasakti Securities"
+      ]
     },
     {
       "code": "PLAN",
@@ -2698,6 +3502,13 @@
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
     },
     {
+      "code": "PSAB",
+      "ipo": 250,
+      "nameIpo": "PT Pelita Sejahtera Abadi Tbk",
+      "src": "IDX Company Report PSAB: listing 2003-04-22. harga IPO Rp250",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung."
+    },
+    {
       "code": "PSGO",
       "ipo": 105,
       "nameIpo": "PT Palma Serasih Tbk",
@@ -2761,6 +3572,15 @@
       ]
     },
     {
+      "code": "PTSN",
+      "ipo": 580,
+      "src": "IDX Company Report PTSN: listing 2007-11-08. harga IPO Rp580",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Trimegah Securities"
+      ]
+    },
+    {
       "code": "PURA",
       "ipo": 105,
       "nameIpo": "PT Putra Rajawali Kencana Tbk",
@@ -2792,10 +3612,27 @@
       ]
     },
     {
+      "code": "PYFA",
+      "ipo": 105,
+      "src": "IDX Company Report PYFA: listing 2001-10-16. harga IPO Rp105",
+      "splitExtra": 1.029,
+      "splitNote": "Dividen saham 500:14,5 Nov 2002 (×1,029, tabel dividen IDX).",
+      "uw": [
+        "Trimegah Securities Tbk",
+        "Kresna Graha Sekurindo"
+      ]
+    },
+    {
       "code": "PZZA",
       "ipo": 1100,
       "nameIpo": "PT Sarimelati Kencana Tbk",
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "RAJA",
+      "ipo": 120,
+      "src": "IDX Company Report RAJA: listing 2006-04-19. harga IPO Rp120",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung."
     },
     {
       "code": "RANC",
@@ -2848,6 +3685,16 @@
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
+      "code": "RODA",
+      "ipo": 120,
+      "nameIpo": "PT Royal Oak Development Asia Tbk",
+      "src": "IDX Company Report RODA: listing 2001-10-22. harga IPO Rp120",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Harita Kencana Securities"
+      ]
+    },
+    {
       "code": "RONY",
       "ipo": 100,
       "nameIpo": "PT Aesler Grup Internasional Tbk",
@@ -2861,6 +3708,15 @@
       "listedIpo": "2010-06-28",
       "uw": [
         "OSK Nusadana Securities Indonesia"
+      ]
+    },
+    {
+      "code": "RUIS",
+      "ipo": 250,
+      "src": "IDX Company Report RUIS: listing 2006-07-12. harga IPO Rp250",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Makinta Securities"
       ]
     },
     {
@@ -2900,6 +3756,15 @@
       ]
     },
     {
+      "code": "SCMA",
+      "ipo": 1100,
+      "src": "IDX Company Report SCMA: listing 2002-07-16. harga IPO Rp1.100",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "CLSA Indonesia"
+      ]
+    },
+    {
       "code": "SCNP",
       "ipo": 110,
       "nameIpo": "PT Selaras Citra Nusantara Perkasa Tbk",
@@ -2934,6 +3799,16 @@
       ]
     },
     {
+      "code": "SDRA",
+      "ipo": 115,
+      "nameIpo": "PT Bank Himpunan Saudara 1906 Tbk",
+      "src": "IDX Company Report SDRA: listing 2006-12-15. harga IPO Rp115",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Kresna Graha Sekurindo Tbk"
+      ]
+    },
+    {
       "code": "SFAN",
       "ipo": 188,
       "nameIpo": "PT Surya Fajar Capital Tbk",
@@ -2944,6 +3819,16 @@
       "ipo": 108,
       "nameIpo": "PT Sumber Global Energy Tbk",
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "SGRO",
+      "ipo": 2340,
+      "nameIpo": "PT Sampoerna Agro Tbk",
+      "src": "IDX Company Report SGRO: listing 2007-06-18. harga IPO Rp2.340",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Danareksa Sekuritas"
+      ]
     },
     {
       "code": "SHID",
@@ -3125,6 +4010,16 @@
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
     },
     {
+      "code": "SQMI",
+      "ipo": 250,
+      "src": "IDX Company Report SQMI: listing 2004-07-15. harga IPO Rp250",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Hortus Danavest Tbk",
+        "Meridian Capital Indonesia"
+      ]
+    },
+    {
       "code": "SRAJ",
       "ipo": 120,
       "nameIpo": "PT Sejahteraraya Anugrahjaya Tbk",
@@ -3304,6 +4199,26 @@
       ]
     },
     {
+      "code": "TMAS",
+      "ipo": 550,
+      "nameIpo": "PT Pelayaran Tempuran Emas Tbk",
+      "src": "IDX Company Report TMAS: listing 2003-07-09. harga IPO Rp550",
+      "splitExtra": 1.265,
+      "splitNote": "Bonus 10:1 Jul 2005 (×1,1) dan dividen saham 100:15 Jul 2006 (×1,15), tabel dividen IDX; split 2006, 2019, 2023 dari Yahoo.",
+      "uw": [
+        "Danareksa Sekuritas"
+      ]
+    },
+    {
+      "code": "TMPO",
+      "ipo": 300,
+      "src": "IDX Company Report TMPO: listing 2001-01-08. harga IPO Rp300",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Trimegah Securities Tbk"
+      ]
+    },
+    {
       "code": "TNCA",
       "ipo": 150,
       "nameIpo": "PT Trimuda Nuansa Citra Tbk",
@@ -3320,6 +4235,15 @@
       "ipo": 310,
       "nameIpo": "PT Totalindo Eka Persada Tbk",
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
+    },
+    {
+      "code": "TOTL",
+      "ipo": 345,
+      "src": "IDX Company Report TOTL: listing 2006-07-25. harga IPO Rp345",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "CLSA Indonesia"
+      ]
     },
     {
       "code": "TOTO",
@@ -3361,6 +4285,17 @@
       "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
     },
     {
+      "code": "TRAM",
+      "ipo": 125,
+      "nameIpo": "PT Trada Maritime Tbk",
+      "src": "IDX Company Report TRAM: listing 2008-09-10. harga IPO Rp125",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Danatama Makmur",
+        "HD Capital Tbk"
+      ]
+    },
+    {
       "code": "TRIN",
       "ipo": 200,
       "nameIpo": "PT Perintis Triniti Properti Tbk",
@@ -3369,6 +4304,16 @@
       "uw": [
         "Mirae Asset Sekuritas Indonesia",
         "Royal Investium Sekuritas"
+      ]
+    },
+    {
+      "code": "TRIO",
+      "ipo": 225,
+      "src": "IDX Company Report TRIO: listing 2009-04-14. harga IPO Rp225",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Mandiri Sekuritas",
+        "Sucorinvest Central Gani"
       ]
     },
     {
@@ -3399,6 +4344,12 @@
       "ipo": 230,
       "nameIpo": "PT Guna Timur Raya Tbk",
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "TRUS",
+      "ipo": 170,
+      "src": "IDX Company Report TRUS: listing 2002-11-28. harga IPO Rp170",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung."
     },
     {
       "code": "TUGU",
@@ -3530,10 +4481,36 @@
       ]
     },
     {
+      "code": "VRNA",
+      "ipo": 100,
+      "nameIpo": "PT Verena Multi Finance Tbk",
+      "src": "IDX Company Report VRNA: listing 2008-06-25. harga IPO Rp100",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung."
+    },
+    {
+      "code": "WAPO",
+      "ipo": 175,
+      "src": "IDX Company Report WAPO: listing 2001-06-22. harga IPO Rp175",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Sinartama Gunita"
+      ]
+    },
+    {
       "code": "WEGE",
       "ipo": 290,
       "nameIpo": "PT Wijaya Karya Bangunan Gedung Tbk",
       "src": "OJK, Statistik Pasar Modal 2017 (Des mgg ke-4)"
+    },
+    {
+      "code": "WEHA",
+      "ipo": 245,
+      "nameIpo": "PT Panorama Transportasi Tbk",
+      "src": "IDX Company Report WEHA: listing 2007-05-31. harga IPO Rp245",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Danpac Sekuritas"
+      ]
     },
     {
       "code": "WIFI",
@@ -3546,6 +4523,17 @@
       "ipo": 650,
       "nameIpo": "PT Wismilak Inti Makmur Tbk",
       "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
+    },
+    {
+      "code": "WIKA",
+      "ipo": 420,
+      "src": "IDX Company Report WIKA: listing 2007-10-29. harga IPO Rp420",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "CIMB-GK Securities Indonesia",
+        "Bahana Securities",
+        "Indo Premier Securities"
+      ]
     },
     {
       "code": "WINS",
@@ -3607,6 +4595,17 @@
       "ipo": 375,
       "nameIpo": "PT Yelooo Integra Datanet Tbk",
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
+    },
+    {
+      "code": "YPAS",
+      "ipo": 545,
+      "src": "IDX Company Report YPAS: listing 2008-03-05. harga IPO Rp545",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Investindo Nusantara Sekuritas",
+        "BNI Securities",
+        "Panca Global Securities Tbk"
+      ]
     },
     {
       "code": "ZINC",
