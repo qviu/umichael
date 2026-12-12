@@ -219,7 +219,11 @@
       "listed": "2021-09-06",
       "ipo": 180,
       "sector": "Perindustrian",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "NH Korindo Sekuritas Indonesia",
+        "Surya Fajar Sekuritas"
+      ]
     },
     {
       "code": "OILS",
@@ -238,7 +242,10 @@
       "listed": "2021-09-07",
       "ipo": 1420,
       "sector": "Energi",
-      "board": "Utama"
+      "board": "Utama",
+      "uw": [
+        "Buana Capital Sekuritas"
+      ]
     },
     {
       "code": "CMNT",
@@ -246,7 +253,12 @@
       "listed": "2021-09-08",
       "ipo": 680,
       "sector": "Barang Baku",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Ciptadana Sekuritas Asia",
+        "Mandiri Sekuritas",
+        "UBS Sekuritas Indonesia"
+      ]
     },
     {
       "code": "GTSI",
@@ -262,7 +274,10 @@
       "listed": "2021-09-08",
       "ipo": 1720,
       "sector": "Kesehatan",
-      "board": "Pemantauan Khusus"
+      "board": "Pemantauan Khusus",
+      "uw": [
+        "Buana Capital Sekuritas"
+      ]
     },
     {
       "code": "RUNS",
