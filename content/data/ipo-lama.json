@@ -3659,6 +3659,15 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "RELI",
+      "ipo": 250,
+      "src": "Harga IPO dari pemilik situs; listing 2005-07-13 dan penjamin emisi dari IDX Company Report RELI",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Danareksa Sekuritas"
+      ]
+    },
+    {
       "code": "RIGS",
       "ipo": 2500,
       "src": "IDX Company Report RIGS (Jan 2019): listing 1990-03-05. harga IPO Rp2.500",
@@ -4605,6 +4614,15 @@
         "Investindo Nusantara Sekuritas",
         "BNI Securities",
         "Panca Global Securities Tbk"
+      ]
+    },
+    {
+      "code": "YULE",
+      "ipo": 215,
+      "src": "Harga IPO dari pemilik situs; listing 2004-12-10 dan penjamin emisi dari IDX Company Report YULE",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance; right issue, waran dan ESOP tidak dihitung.",
+      "uw": [
+        "Victoria Sekuritas"
       ]
     },
     {
