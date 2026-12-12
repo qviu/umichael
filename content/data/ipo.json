@@ -116,9 +116,13 @@
       "code": "HOPE",
       "name": "Harapan Duta Pertiwi Tbk",
       "listed": "2021-05-24",
-      "ipo": 200,
+      "ipo": 118,
       "sector": "Perindustrian",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Danatama Makmur Sekuritas",
+        "Yuanta Sekuritas Indonesia"
+      ]
     },
     {
       "code": "MGLV",
