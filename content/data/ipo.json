@@ -40,7 +40,11 @@
       "listed": "2021-03-30",
       "ipo": 250,
       "sector": "Teknologi",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "BNI Sekuritas",
+        "Mirae Asset Sekuritas Indonesia"
+      ]
     },
     {
       "code": "LFLO",
