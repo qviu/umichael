@@ -21,7 +21,7 @@
       "code": "SNLK",
       "name": "Sunter Lakeside Hotel Tbk",
       "listed": "2021-03-29",
-      "ipo": null,
+      "ipo": 150,
       "sector": "Barang Konsumen Non-Primer",
       "board": "Pengembangan"
     },
@@ -29,7 +29,7 @@
       "code": "ZYRX",
       "name": "Zyrexindo Mandiri Buana Tbk",
       "listed": "2021-03-30",
-      "ipo": null,
+      "ipo": 250,
       "sector": "Teknologi",
       "board": "Pengembangan"
     },
@@ -37,7 +37,7 @@
       "code": "LFLO",
       "name": "Imago Mulia Persada Tbk",
       "listed": "2021-04-07",
-      "ipo": null,
+      "ipo": 100,
       "sector": "Barang Konsumen Non-Primer",
       "board": "Akselerasi"
     },
@@ -45,7 +45,7 @@
       "code": "FIMP",
       "name": "Fimperkasa Utama Tbk",
       "listed": "2021-04-09",
-      "ipo": null,
+      "ipo": 125,
       "sector": "Infrastruktur",
       "board": "Pemantauan Khusus"
     },
@@ -53,7 +53,7 @@
       "code": "TAPG",
       "name": "Triputra Agro Persada Tbk",
       "listed": "2021-04-12",
-      "ipo": null,
+      "ipo": 200,
       "sector": "Barang Konsumen Primer",
       "board": "Utama"
     },
@@ -61,7 +61,7 @@
       "code": "NPGF",
       "name": "Nusa Palapa Gemilang Tbk",
       "listed": "2021-04-14",
-      "ipo": null,
+      "ipo": 100,
       "sector": "Barang Baku",
       "board": "Pengembangan"
     },
@@ -69,15 +69,15 @@
       "code": "LUCY",
       "name": "Lima Dua Lima Tiga Tbk",
       "listed": "2021-05-05",
-      "ipo": null,
+      "ipo": 100,
       "sector": "Barang Konsumen Non-Primer",
       "board": "Akselerasi"
     },
     {
       "code": "ADCP",
       "name": "Adhi Commuter Properti Tbk",
-      "listed": "2021-05-21",
-      "ipo": null,
+      "listed": "2022-02-23",
+      "ipo": 130,
       "sector": "Properti & Real Estat",
       "board": "Pengembangan"
     },
@@ -85,7 +85,7 @@
       "code": "HOPE",
       "name": "Harapan Duta Pertiwi Tbk",
       "listed": "2021-05-24",
-      "ipo": null,
+      "ipo": 200,
       "sector": "Perindustrian",
       "board": "Pengembangan"
     },
@@ -93,25 +93,27 @@
       "code": "MGLV",
       "name": "NexAI Digital Infrastruktur Tbk",
       "listed": "2021-06-08",
-      "ipo": null,
+      "ipo": 135,
       "sector": "Barang Konsumen Non-Primer",
       "board": "Akselerasi",
-      "former": "Panca Anugrah Wisesa Tbk"
+      "former": "Panca Anugrah Wisesa Tbk",
+      "nameIpo": "PT Panca Anugrah Wisesa Tbk"
     },
     {
       "code": "LABA",
       "name": "Green Power Group Tbk",
       "listed": "2021-06-10",
-      "ipo": null,
+      "ipo": 125,
       "sector": "Perindustrian",
       "board": "Pengembangan",
-      "former": "Ladangbaja Murni Tbk"
+      "former": "Ladangbaja Murni Tbk",
+      "nameIpo": "PT Ladangbaja Murni Tbk"
     },
     {
       "code": "TRUE",
       "name": "Triniti Dinamik Tbk",
       "listed": "2021-06-10",
-      "ipo": null,
+      "ipo": 100,
       "sector": "Properti & Real Estat",
       "board": "Pengembangan"
     },
@@ -127,7 +129,7 @@
       "code": "IPAC",
       "name": "Era Graharealty Tbk",
       "listed": "2021-06-30",
-      "ipo": null,
+      "ipo": 120,
       "sector": "Properti & Real Estat",
       "board": "Akselerasi"
     },
@@ -135,7 +137,7 @@
       "code": "MASB",
       "name": "Bank Multiarta Sentosa Tbk",
       "listed": "2021-06-30",
-      "ipo": null,
+      "ipo": 3360,
       "sector": "Keuangan",
       "board": "Pengembangan"
     },
@@ -143,7 +145,7 @@
       "code": "BMHS",
       "name": "Bundamedik Tbk",
       "listed": "2021-07-06",
-      "ipo": null,
+      "ipo": 340,
       "sector": "Kesehatan",
       "board": "Utama"
     },
@@ -151,7 +153,7 @@
       "code": "FLMC",
       "name": "Falmaco Nonwoven Industri Tbk",
       "listed": "2021-07-08",
-      "ipo": null,
+      "ipo": 200,
       "sector": "Barang Konsumen Primer",
       "board": "Akselerasi"
     },
@@ -159,7 +161,7 @@
       "code": "NICL",
       "name": "PAM Mineral Tbk",
       "listed": "2021-07-09",
-      "ipo": null,
+      "ipo": 100,
       "sector": "Barang Baku",
       "board": "Pengembangan"
     },
@@ -167,7 +169,7 @@
       "code": "UVCR",
       "name": "Trimegah Karya Pratama Tbk",
       "listed": "2021-07-27",
-      "ipo": null,
+      "ipo": 100,
       "sector": "Teknologi",
       "board": "Pengembangan"
     },
@@ -183,7 +185,7 @@
       "code": "HAIS",
       "name": "Hasnur Internasional Shipping Tbk",
       "listed": "2021-09-01",
-      "ipo": null,
+      "ipo": 300,
       "sector": "Transportasi & Logistik",
       "board": "Pengembangan"
     },
@@ -191,7 +193,7 @@
       "code": "GPSO",
       "name": "Geoprima Solusi Tbk",
       "listed": "2021-09-06",
-      "ipo": null,
+      "ipo": 180,
       "sector": "Perindustrian",
       "board": "Pengembangan"
     },
@@ -207,7 +209,7 @@
       "code": "MCOL",
       "name": "Prima Andalan Mandiri Tbk",
       "listed": "2021-09-07",
-      "ipo": null,
+      "ipo": 1420,
       "sector": "Energi",
       "board": "Utama"
     },
@@ -215,7 +217,7 @@
       "code": "CMNT",
       "name": "Cemindo Gemilang Tbk",
       "listed": "2021-09-08",
-      "ipo": null,
+      "ipo": 680,
       "sector": "Barang Baku",
       "board": "Pengembangan"
     },
@@ -223,7 +225,7 @@
       "code": "GTSI",
       "name": "GTS Internasional Tbk",
       "listed": "2021-09-08",
-      "ipo": null,
+      "ipo": 100,
       "sector": "Energi",
       "board": "Utama"
     },
@@ -231,7 +233,7 @@
       "code": "RSGK",
       "name": "Kedoya Adyaraya Tbk",
       "listed": "2021-09-08",
-      "ipo": null,
+      "ipo": 1720,
       "sector": "Kesehatan",
       "board": "Pemantauan Khusus"
     },
@@ -239,7 +241,7 @@
       "code": "RUNS",
       "name": "Global Sukses Solusi Tbk",
       "listed": "2021-09-08",
-      "ipo": null,
+      "ipo": 254,
       "sector": "Teknologi",
       "board": "Akselerasi"
     },
@@ -247,7 +249,7 @@
       "code": "SBMA",
       "name": "Surya Biru Murni Acetylene Tbk",
       "listed": "2021-09-08",
-      "ipo": null,
+      "ipo": 180,
       "sector": "Barang Baku",
       "board": "Pengembangan"
     },
@@ -255,7 +257,7 @@
       "code": "IDEA",
       "name": "Idea Indonesia Akademi Tbk",
       "listed": "2021-09-09",
-      "ipo": null,
+      "ipo": 140,
       "sector": "Barang Konsumen Non-Primer",
       "board": "Akselerasi"
     },
@@ -263,7 +265,7 @@
       "code": "KUAS",
       "name": "Ace Oldfields Tbk",
       "listed": "2021-10-25",
-      "ipo": null,
+      "ipo": 195,
       "sector": "Perindustrian",
       "board": "Pengembangan"
     },
@@ -271,7 +273,7 @@
       "code": "BOBA",
       "name": "Formosa Ingredient Factory Tbk",
       "listed": "2021-11-01",
-      "ipo": null,
+      "ipo": 280,
       "sector": "Barang Konsumen Primer",
       "board": "Pengembangan"
     },
@@ -287,7 +289,7 @@
       "code": "BINO",
       "name": "Perma Plasindo Tbk",
       "listed": "2021-11-25",
-      "ipo": null,
+      "ipo": 138,
       "sector": "Perindustrian",
       "board": "Pengembangan"
     },
@@ -295,7 +297,7 @@
       "code": "DEPO",
       "name": "Caturkarda Depo Bangunan Tbk",
       "listed": "2021-11-25",
-      "ipo": null,
+      "ipo": 482,
       "sector": "Barang Konsumen Non-Primer",
       "board": "Pengembangan"
     },
@@ -311,7 +313,7 @@
       "code": "TAYS",
       "name": "Jaya Swarasa Agung Tbk",
       "listed": "2021-12-06",
-      "ipo": null,
+      "ipo": 360,
       "sector": "Barang Konsumen Primer",
       "board": "Pengembangan"
     },
@@ -319,7 +321,7 @@
       "code": "WGSH",
       "name": "Wira Global Solusi Tbk",
       "listed": "2021-12-06",
-      "ipo": null,
+      "ipo": 140,
       "sector": "Teknologi",
       "board": "Akselerasi"
     },
@@ -327,7 +329,7 @@
       "code": "WMPP",
       "name": "Widodo Makmur Perkasa Tbk",
       "listed": "2021-12-06",
-      "ipo": null,
+      "ipo": 160,
       "sector": "Barang Konsumen Primer",
       "board": "Pemantauan Khusus"
     },
@@ -335,7 +337,7 @@
       "code": "RMKE",
       "name": "RMK Energy Tbk",
       "listed": "2021-12-07",
-      "ipo": null,
+      "ipo": 206,
       "sector": "Energi",
       "board": "Utama"
     },
@@ -343,7 +345,7 @@
       "code": "AVIA",
       "name": "Avia Avian Tbk",
       "listed": "2021-12-08",
-      "ipo": null,
+      "ipo": 930,
       "sector": "Barang Baku",
       "board": "Utama"
     },
@@ -351,7 +353,7 @@
       "code": "OBMD",
       "name": "OBM Drilchem Tbk",
       "listed": "2021-12-08",
-      "ipo": null,
+      "ipo": 180,
       "sector": "Barang Baku",
       "board": "Pengembangan"
     },
@@ -359,7 +361,7 @@
       "code": "IPPE",
       "name": "Indo Pureco Pratama Tbk",
       "listed": "2021-12-09",
-      "ipo": null,
+      "ipo": 100,
       "sector": "Barang Konsumen Primer",
       "board": "Pemantauan Khusus"
     },
@@ -367,7 +369,7 @@
       "code": "NASI",
       "name": "Wahana Inti Makmur Tbk",
       "listed": "2021-12-13",
-      "ipo": null,
+      "ipo": 155,
       "sector": "Barang Konsumen Primer",
       "board": "Pengembangan"
     },
@@ -375,7 +377,7 @@
       "code": "BSML",
       "name": "Bintang Samudera Mandiri Lines Tbk",
       "listed": "2021-12-16",
-      "ipo": null,
+      "ipo": 117,
       "sector": "Energi",
       "board": "Pengembangan"
     },

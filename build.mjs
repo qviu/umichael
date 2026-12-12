@@ -966,7 +966,7 @@ const IPO_INFO = {}, IPO_DATE = {};
     return { ...it, price, adj, factor, chg, year: it.listed.slice(0, 4) };
   }).sort((a, b) => b.listed.localeCompare(a.listed) || a.code.localeCompare(b.code));
   for (const r of rows) if (r.listed) IPO_DATE[r.code] = r.listed;
-  for (const r of rows) if (r.adj) IPO_INFO[r.code] = { ipo: r.ipo, adj: Math.round(r.adj * 100) / 100, chg: r.chg === null ? null : Math.round(r.chg * 10) / 10, uw: r.uw || [] };
+  for (const r of rows) if (r.adj) IPO_INFO[r.code] = { ipo: r.ipo, adj: Math.round(r.adj * 100) / 100, chg: r.chg === null ? null : Math.round(r.chg * 10) / 10, uw: r.uw || [], nameIpo: r.nameIpo || "" };
   {
     const beiListed = Object.fromEntries(JSON.parse(await readFile(join(ROOT, "content", "data", "saham-bei.json"), "utf8")).items.map((x) => [x.code, x.listed]));
     for (const it of lama) {
