@@ -985,7 +985,7 @@ const IPO_INFO = {}, IPO_DATE = {};
   const ipoCodes = rows.map((r) => r.code.toLowerCase()).join(" ");
   // Penjamin pelaksana emisi → kode broker (dari daftar sekuritas Anggota Bursa)
   const skItems = JSON.parse(await readFile(join(ROOT, "content", "data", "sekuritas.json"), "utf8")).items;
-  const skKey = (n) => String(n).toLowerCase().replace(/^pt\.?\s+/, "").replace(/\s+tbk\.?$/, "").replace(/\s+(indonesia|asia)$/, "").replace(/\bkay hian\b/, "uob kay hian").replace(/\buob uob\b/, "uob").trim();
+  const skKey = (n) => String(n).toLowerCase().replace(/^pt\.?\s+/, "").replace(/\s*(&|\band\b)\s*/g, " & ").replace(/\s+tbk\.?$/, "").replace(/\s+(indonesia|asia)$/, "").replace(/\bkay hian\b/, "uob kay hian").replace(/\buob uob\b/, "uob").trim();
   const skMap = new Map(skItems.map((x) => [skKey(x.name), x.code]));
   // Sekuritas yang sudah tidak aktif (tidak ada di daftar sekuritas), ditampilkan dengan kode broker lama dan keterangan.
   for (const [n, c] of [["Royal Investium Sekuritas", "LH, izin dicabut 2025"]]) if (!skMap.has(skKey(n))) skMap.set(skKey(n), c);

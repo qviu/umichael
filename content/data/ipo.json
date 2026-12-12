@@ -208,7 +208,10 @@
       "listed": "2021-09-01",
       "ipo": 300,
       "sector": "Transportasi & Logistik",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "RHB Sekuritas Indonesia"
+      ]
     },
     {
       "code": "GPSO",
@@ -224,7 +227,10 @@
       "listed": "2021-09-06",
       "ipo": 270,
       "sector": "Barang Konsumen Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Korea Investment & Sekuritas Indonesia"
+      ]
     },
     {
       "code": "MCOL",
