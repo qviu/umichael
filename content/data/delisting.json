@@ -275,6 +275,30 @@
       "src": "Kontan; Bisnis.com 9 Apr 2023; Katadata"
     },
     {
+      "code": "FINN",
+      "name": "PT First Indo American Leasing Tbk",
+      "date": "2021-03-02",
+      "type": "forced",
+      "reason": "izin usaha dicabut OJK (Okt 2020); suspensi sejak Des 2019",
+      "src": "https://investasi.kontan.co.id/news/bei-akan-menghapus-pencatatan-delisting-saham-first-indo-finn-pada-2-maret"
+    },
+    {
+      "code": "GREN",
+      "name": "PT Evergreen Invesco Tbk",
+      "date": "2020-11-23",
+      "type": "forced",
+      "reason": "suspensi sejak 2017",
+      "src": "https://market.bisnis.com/read/20201122/7/1320901/pernah-bikin-heboh-dengan-bumiputera-evergreen-invesco-gren-pamit-dari-lantai-bursa"
+    },
+    {
+      "code": "CKRA",
+      "name": "PT Cakra Mineral Tbk",
+      "date": "2020-08-28",
+      "type": "forced",
+      "reason": "suspensi sejak Juli 2018",
+      "src": "https://investasi.kontan.co.id/news/bei-akan-delisting-saham-cakra-mineral-ckra-pada-28-agustus-2020"
+    },
+    {
       "code": "SCBD",
       "name": "PT Danayasa Arthatama Tbk",
       "date": "2020-04-20",
@@ -291,6 +315,22 @@
       "src": "Kontan; Bisnis.com 5 Apr 2020"
     },
     {
+      "code": "ITTG",
+      "name": "PT Leo Investments Tbk",
+      "date": "2020-01-23",
+      "type": "forced",
+      "reason": "suspensi > 24 bulan",
+      "src": "https://investasi.kontan.co.id/news/akan-delisting-ini-tanggapan-dan-rencana-bisnis-leo-investments-ittg"
+    },
+    {
+      "code": "BORN",
+      "name": "PT Borneo Lumbung Energi & Metal Tbk",
+      "date": "2020-01-20",
+      "type": "forced",
+      "reason": "suspensi > 24 bulan",
+      "src": "https://investasi.kontan.co.id/news/saham-borneo-lumbung-energi-metal-born-delisting-hari-ini"
+    },
+    {
       "code": "TMPI",
       "name": "PT Sigmagold Inti Perkasa Tbk",
       "date": "2019-11-11",
@@ -305,6 +345,14 @@
       "type": "forced",
       "reason": "kelangsungan usaha terganggu, tanpa indikasi pemulihan",
       "src": "BEI via CNBC Indonesia; IPOT News"
+    },
+    {
+      "code": "NAGA",
+      "name": "PT Bank Mitraniaga Tbk",
+      "date": "2019-08-23",
+      "type": "merger",
+      "reason": "melebur ke Bank Agris (AGRS)",
+      "src": "https://finansial.bisnis.com/read/20190815/90/1137177/merger-dengan-agrs-naga-resmi-delisting-22-agustus"
     },
     {
       "code": "GMCW",
@@ -379,6 +427,22 @@
       "src": "Pengumuman BEI Peng-DEL-00002/BEI.PP1/11-2017 (15 Nov 2017); Kontan"
     },
     {
+      "code": "INVS",
+      "name": "PT Inovisi Infracom Tbk",
+      "date": "2017-10-23",
+      "type": "forced",
+      "reason": "masalah laporan keuangan; suspensi > 2 tahun",
+      "src": "https://economy.okezone.com/read/2017/09/28/278/1784939/tak-penuhi-ketentuan-saham-inovisi-infracom-dihapus-23-oktober"
+    },
+    {
+      "code": "CPGT",
+      "name": "PT Citra Maharlika Nusantara Corpora Tbk (d/h Cipaganti Citra Graha)",
+      "date": "2017-10-19",
+      "type": "forced",
+      "reason": "pailit; harta pailit insolven",
+      "src": "https://investasi.kontan.co.id/news/cpgt-delisting-dari-bursa-mulai-besok"
+    },
+    {
       "code": "SOBI",
       "name": "PT Sorini Agro Asia Corporindo Tbk",
       "date": "2017-07-03",
@@ -387,12 +451,44 @@
       "src": "Kontan Mar 2017; KSEI; Bisnis.com; tanggal efektif dari pengguna"
     },
     {
+      "code": "CTRS",
+      "name": "PT Ciputra Surya Tbk",
+      "date": "2017-01-19",
+      "type": "merger",
+      "reason": "melebur ke Ciputra Development (CTRA); 1 CTRS = 2,13 CTRA",
+      "src": "https://www.bareksa.com/berita/berita-ekonomi-terkini/2017-01-13/terkait-merger-ctrp-dan-ctrs-delisting-19-januari-2017/amp"
+    },
+    {
+      "code": "CTRP",
+      "name": "PT Ciputra Property Tbk",
+      "date": "2017-01-19",
+      "type": "merger",
+      "reason": "melebur ke Ciputra Development (CTRA)",
+      "src": "https://www.bareksa.com/berita/berita-ekonomi-terkini/2017-01-13/terkait-merger-ctrp-dan-ctrs-delisting-19-januari-2017/amp"
+    },
+    {
+      "code": "DAVO",
+      "name": "PT Davomas Abadi Tbk",
+      "date": "2015-01-21",
+      "type": "forced",
+      "reason": "suspensi sejak Maret 2012; perseroan sulit dihubungi",
+      "src": "https://investasi.kontan.co.id/news/davo-akan-resmi-delisting-januari-2015"
+    },
+    {
       "code": "BAEK",
       "name": "PT Bank Ekonomi Raharja Tbk (kini Bank HSBC Indonesia)",
       "date": "2015",
       "type": "voluntary",
       "reason": "go private sebagai langkah merger dengan HSBC Indonesia; tender offer Rp10.000/saham",
       "src": "Bisnis.com Feb dan Mei 2015; CNN Indonesia"
+    },
+    {
+      "code": "MBAI",
+      "name": "PT Multibreeder Adirama Indonesia Tbk",
+      "date": "2012",
+      "type": "merger",
+      "reason": "melebur ke Japfa Comfeed (JPFA); 1 MBAI = 3,025 JPFA; merger efektif 1 Juli 2012",
+      "src": "https://investasi.kontan.co.id/news/merger-jpfa-dan-mbai-efektif-1-juli-2012"
     },
     {
       "code": "DYNA",
