@@ -402,9 +402,12 @@
       "code": "SEMA",
       "name": "Semacom Integrated Tbk",
       "listed": "2022-01-10",
-      "ipo": null,
+      "ipo": 180,
       "sector": "Energi",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "NH Korindo Sekuritas Indonesia"
+      ]
     },
     {
       "code": "ASLC",
