@@ -800,6 +800,13 @@
       "src": "OJK, Statistik Pasar Modal 2018 (Nov mgg ke-4)"
     },
     {
+      "code": "DGNS",
+      "ipo": 200,
+      "nameIpo": "PT Diagnos Laboratorium Utama Tbk",
+      "src": "Statistik Pasar Modal OJK Desember 2020 minggu ke-5: efektif 29 Des 2020, 250.000.000 saham, nilai emisi Rp50 miliar",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance."
+    },
+    {
       "code": "DIGI",
       "ipo": 200,
       "nameIpo": "PT Arkadia Digital Media Tbk",
