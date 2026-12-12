@@ -110,7 +110,16 @@
       "listed": "2022-02-23",
       "ipo": 130,
       "sector": "Properti & Real Estat",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Sucor Sekuritas",
+        "CIMB Niaga Sekuritas",
+        "Mirae Asset Sekuritas Indonesia",
+        "Maybank Sekuritas Indonesia",
+        "Indosurya Bersinar Sekuritas",
+        "Panin Sekuritas",
+        "Yulie Sekuritas Indonesia"
+      ]
     },
     {
       "code": "HOPE",
@@ -638,7 +647,11 @@
       "listed": "2022-01-25",
       "ipo": 256,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Trimegah Sekuritas Indonesia",
+        "Ciptadana Sekuritas Asia"
+      ]
     },
     {
       "code": "NETV",
@@ -647,7 +660,10 @@
       "ipo": 196,
       "sector": "Barang Konsumen Non-Primer",
       "board": "Pengembangan",
-      "former": "Net Visi Media Tbk"
+      "former": "Net Visi Media Tbk",
+      "uw": [
+        "NH Korindo Sekuritas Indonesia"
+      ]
     },
     {
       "code": "BAUT",
@@ -655,7 +671,10 @@
       "listed": "2022-01-28",
       "ipo": 100,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Pemantauan Khusus"
+      "board": "Pemantauan Khusus",
+      "uw": [
+        "UOB Kay Hian Sekuritas"
+      ]
     },
     {
       "code": "ENAK",
@@ -663,7 +682,10 @@
       "listed": "2022-02-08",
       "ipo": 850,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "UOB Kay Hian Sekuritas"
+      ]
     },
     {
       "code": "NTBK",
@@ -671,7 +693,11 @@
       "listed": "2022-02-09",
       "ipo": 100,
       "sector": "Perindustrian",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Surya Fajar Sekuritas",
+        "Danatama Makmur Sekuritas"
+      ]
     },
     {
       "code": "SMKM",
@@ -679,7 +705,10 @@
       "listed": "2022-03-09",
       "ipo": 264,
       "sector": "Infrastruktur",
-      "board": "Akselerasi"
+      "board": "Akselerasi",
+      "uw": [
+        "Erdikha Elit Sekuritas"
+      ]
     },
     {
       "code": "NANO",
@@ -687,7 +716,10 @@
       "listed": "2022-03-10",
       "ipo": 100,
       "sector": "Barang Konsumen Primer",
-      "board": "Akselerasi"
+      "board": "Akselerasi",
+      "uw": [
+        "UOB Kay Hian Sekuritas"
+      ]
     },
     {
       "code": "STAA",
@@ -695,7 +727,11 @@
       "listed": "2022-03-10",
       "ipo": 600,
       "sector": "Barang Konsumen Primer",
-      "board": "Utama"
+      "board": "Utama",
+      "uw": [
+        "CIMB Niaga Sekuritas",
+        "DBS Vickers Sekuritas Indonesia"
+      ]
     },
     {
       "code": "BIKE",
@@ -704,7 +740,12 @@
       "ipo": 170,
       "sector": "Barang Konsumen Non-Primer",
       "board": "Pengembangan",
-      "former": "Sepeda Bersama Indonesia Tbk"
+      "former": "Sepeda Bersama Indonesia Tbk",
+      "uw": [
+        "Trimegah Sekuritas Indonesia",
+        "Mirae Asset Sekuritas Indonesia",
+        "NH Korindo Sekuritas Indonesia"
+      ]
     },
     {
       "code": "WIRG",
