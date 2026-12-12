@@ -73,7 +73,11 @@
       "listed": "2021-04-12",
       "ipo": 200,
       "sector": "Barang Konsumen Primer",
-      "board": "Utama"
+      "board": "Utama",
+      "uw": [
+        "Ciptadana Sekuritas Asia",
+        "Trimegah Sekuritas Indonesia"
+      ]
     },
     {
       "code": "NPGF",
