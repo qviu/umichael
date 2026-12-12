@@ -1642,13 +1642,11 @@
       "code": "INDR",
       "ipo": 12500,
       "src": "IDX Company Report INDR (Jan 2019): listing 1990-08-03. harga IPO Rp12.500",
-      "splitExtra": 2.7,
-      "splitUnknown": true,
-      "splitNote": "Diketahui: bonus 2:1 1995 (×1,5), 5:4 1996 (×1,8). Rasio stock split Des 1996 belum diketahui.",
+      "splitExtra": 16.2,
+      "splitNote": "Bonus 3:1 Feb/Mar 1992 (×3, Investing.com; Issued History mencatat saham bonus mulai 23 Mar 1992); dari tabel dividen IDX: bonus 2:1 Jan 1995 (×1,5), 5:4 Nov 1996 (×1,8); stock split 2:1 Des 1996 (×2). Konversi, share swap dan CB tidak dihitung.",
       "uw": [
         "PDFCI Securities",
-        "Pentasena Arthasentosa",
-        "PDFCI"
+        "Pentasena Arthasentosa"
       ]
     },
     {
