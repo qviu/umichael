@@ -218,7 +218,11 @@
       "listed": "2021-07-08",
       "ipo": 200,
       "sector": "Barang Konsumen Primer",
-      "board": "Akselerasi"
+      "board": "Akselerasi",
+      "uw": [
+        "Wanteg Sekuritas",
+        "Victoria Sekuritas Indonesia"
+      ]
     },
     {
       "code": "NICL",
