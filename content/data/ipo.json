@@ -132,7 +132,11 @@
       "sector": "Barang Konsumen Non-Primer",
       "board": "Akselerasi",
       "former": "Panca Anugrah Wisesa Tbk",
-      "nameIpo": "PT Panca Anugrah Wisesa Tbk"
+      "nameIpo": "PT Panca Anugrah Wisesa Tbk",
+      "uw": [
+        "Danatama Makmur Sekuritas",
+        "Henan Putihrai Sekuritas"
+      ]
     },
     {
       "code": "LABA",
