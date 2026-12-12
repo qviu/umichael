@@ -92,10 +92,30 @@
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
     },
     {
+      "code": "AMAR",
+      "ipo": 174,
+      "nameIpo": "PT Bank Amar Indonesia Tbk",
+      "src": "Data dari pemilik situs (Desember 2026)",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance.",
+      "uw": [
+        "UOB Kay Hian Sekuritas"
+      ]
+    },
+    {
       "code": "AMIN",
       "ipo": 128,
       "nameIpo": "PT Ateliers Mecaniques D Indonesie Tbk",
       "src": "OJK, Statistik Pasar Modal 2015 (Des mgg ke-4)"
+    },
+    {
+      "code": "AMOR",
+      "ipo": 1900,
+      "nameIpo": "PT Ashmore Asset Management Indonesia Tbk",
+      "src": "Data dari pemilik situs (Desember 2026)",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance.",
+      "uw": [
+        "Mandiri Sekuritas"
+      ]
     },
     {
       "code": "ANDI",
@@ -733,6 +753,16 @@
       "ipo": 196,
       "nameIpo": "PT Cipta Selera Murni Tbk",
       "src": "OJK, Statistik Pasar Modal 2020 (Des mgg ke-4)"
+    },
+    {
+      "code": "CSRA",
+      "ipo": 125,
+      "nameIpo": "PT Cisadane Sawit Raya Tbk",
+      "src": "Data dari pemilik situs (Desember 2026)",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance.",
+      "uw": [
+        "UOB Kay Hian Sekuritas"
+      ]
     },
     {
       "code": "CTBN",
@@ -2862,6 +2892,17 @@
       "ipo": 230,
       "nameIpo": "PT Trans Power Marine Tbk",
       "src": "OJK, Statistik Pasar Modal 2013 (Des mgg ke-4)"
+    },
+    {
+      "code": "TRIN",
+      "ipo": 200,
+      "nameIpo": "PT Perintis Triniti Properti Tbk",
+      "src": "Data dari pemilik situs (Desember 2026)",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance.",
+      "uw": [
+        "Mirae Asset Sekuritas Indonesia",
+        "Royal Investium Sekuritas"
+      ]
     },
     {
       "code": "TRIS",
