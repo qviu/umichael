@@ -2997,12 +2997,12 @@
       "code": "SKBM",
       "ipo": 5000,
       "src": "IDX Company Report SKBM: listing 1993-01-05. harga IPO Rp5.000",
-      "splitUnknown": true,
-      "splitNote": "Saham dividen/bonus Apr 1994 (×2) dan stock split Sep 1997 (×2); delisting 1999, relisting 2012 dengan jumlah saham berbeda, perubahan selama tidak tercatat belum diketahui.",
+      "splitNote": "Dari tabel dividen IDX: bonus 10:7 dan dividen saham 10:3 Apr 1994 (total ×2), stock split 1:2 Sep 1997 (×2); reverse split 100:70 (×0,7, konfirmasi pemilik situs). Delisting 1999, relisting 2012; right issue dan MESOP tidak dihitung.",
       "listedIpo": "1993-01-05",
       "uw": [
         "Danareksa Sekuritas"
-      ]
+      ],
+      "splitExtra": 2.8
     },
     {
       "code": "SKRN",
