@@ -342,7 +342,20 @@
       "listed": "2021-11-22",
       "ipo": 800,
       "sector": "Infrastruktur",
-      "board": "Utama"
+      "board": "Utama",
+      "uw": [
+        "BRI Danareksa Sekuritas",
+        "Mandiri Sekuritas",
+        "HSBC Sekuritas Indonesia",
+        "J.P. Morgan Sekuritas Indonesia",
+        "Morgan Stanley Sekuritas Indonesia",
+        "Danasakti Sekuritas Indonesia",
+        "Investindo Nusantara Sekuritas",
+        "Panin Sekuritas",
+        "Samuel Sekuritas Indonesia",
+        "Valbury Sekuritas Indonesia",
+        "Yulie Sekuritas Indonesia"
+      ]
     },
     {
       "code": "BINO",
@@ -350,7 +363,12 @@
       "listed": "2021-11-25",
       "ipo": 138,
       "sector": "Perindustrian",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Indo Capital Sekuritas",
+        "Semesta Indovest Sekuritas",
+        "Phillip Sekuritas Indonesia"
+      ]
     },
     {
       "code": "DEPO",
@@ -358,7 +376,10 @@
       "listed": "2021-11-25",
       "ipo": 482,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Mirae Asset Sekuritas Indonesia"
+      ]
     },
     {
       "code": "CMRY",
@@ -374,7 +395,11 @@
       "listed": "2021-12-06",
       "ipo": 360,
       "sector": "Barang Konsumen Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "KGI Sekuritas Indonesia",
+        "NH Korindo Sekuritas Indonesia"
+      ]
     },
     {
       "code": "WGSH",
@@ -382,7 +407,10 @@
       "listed": "2021-12-06",
       "ipo": 140,
       "sector": "Teknologi",
-      "board": "Akselerasi"
+      "board": "Akselerasi",
+      "uw": [
+        "Shinhan Sekuritas Indonesia"
+      ]
     },
     {
       "code": "WMPP",
