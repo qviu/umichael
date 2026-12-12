@@ -903,9 +903,8 @@
       "code": "CFIN",
       "ipo": 8850,
       "src": "IDX Company Report CFIN (Jan 2019): listing 1990-08-27. harga IPO Rp8.850",
-      "splitExtra": 2.196,
-      "splitUnknown": true,
-      "splitNote": "Diketahui: bonus 3:1 1993 (×1,333), 2:1 1995 (×1,5), 51:5 1998 (×1,098). Rasio stock split 1998–2003 belum diketahui.",
+      "splitExtra": 4.392,
+      "splitNote": "Dari tabel dividen IDX: bonus 3:1 1993 (×1,333), 2:1 1995 (×1,5), 51:5 1998 (×1,098); stock split 2:1 Jul 2003 (×2, Investing.com). Faktor Investing.com 1,20051 (2007) dan 1,015 (2011) dianggap penyesuaian right issue/waran, tidak dihitung.",
       "uw": [
         "Inter-Pacific Securities"
       ]
