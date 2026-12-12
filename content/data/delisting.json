@@ -371,6 +371,22 @@
       "src": "Okezone 30 Jun 2011; Bisnis.com; detikFinance"
     },
     {
+      "code": "TALFB",
+      "name": "PT Tunas Alfin Tbk (seri B)",
+      "date": "2009-12-01",
+      "type": "forced",
+      "reason": "tidak menambah saham beredar dalam 2 tahun sejak 30 Nov 2007 (eks Bursa Efek Surabaya)",
+      "src": "Kompas 30 Nov 2009"
+    },
+    {
+      "code": "TALFA",
+      "name": "PT Tunas Alfin Tbk (seri A)",
+      "date": "2009-12-01",
+      "type": "forced",
+      "reason": "tidak menambah saham beredar dalam 2 tahun sejak 30 Nov 2007 (eks Bursa Efek Surabaya)",
+      "src": "Kompas 30 Nov 2009"
+    },
+    {
       "code": "SKBM",
       "name": "PT Sekar Bumi Tbk",
       "date": "2009-12-01",
@@ -379,8 +395,32 @@
       "src": "Kompas 30 Nov 2009; Tempo"
     },
     {
+      "code": "SING",
+      "name": "PT Singleterra Tbk",
+      "date": "2009-12-01",
+      "type": "forced",
+      "reason": "tidak menambah saham beredar dalam 2 tahun sejak 30 Nov 2007 (eks Bursa Efek Surabaya)",
+      "src": "Kompas 30 Nov 2009"
+    },
+    {
       "code": "PROD",
       "name": "PT Sara Lee Body Care Indonesia Tbk",
+      "date": "2009-12-01",
+      "type": "forced",
+      "reason": "tidak menambah saham beredar dalam 2 tahun sejak 30 Nov 2007 (eks Bursa Efek Surabaya)",
+      "src": "Kompas 30 Nov 2009"
+    },
+    {
+      "code": "MACO",
+      "name": "PT Courts Indonesia Tbk",
+      "date": "2009-12-01",
+      "type": "forced",
+      "reason": "tidak menambah saham beredar dalam 2 tahun sejak 30 Nov 2007 (eks Bursa Efek Surabaya)",
+      "src": "Kompas 30 Nov 2009"
+    },
+    {
+      "code": "JASS",
+      "name": "PT Jasa Angkasa Semesta Tbk",
       "date": "2009-12-01",
       "type": "forced",
       "reason": "tidak menambah saham beredar dalam 2 tahun sejak 30 Nov 2007 (eks Bursa Efek Surabaya)",
