@@ -4381,9 +4381,8 @@
       "code": "POOL",
       "ipo": 9000,
       "src": "IDX Company Report POOL: listing 1991-05-20. harga IPO Rp9.000",
-      "splitExtra": 3.333333,
-      "splitUnknown": true,
-      "splitNote": "Diketahui: bonus Feb 1993 (6 juta menjadi 20 juta saham, ×3,333). Rasio stock split 2003–2012 belum diketahui; data Yahoo tidak tersedia.",
+      "splitExtra": 13.333333,
+      "splitNote": "Bonus Feb 1993 (6 juta menjadi 20 juta saham, ×3,333, Issued History IDX), stock split 1:2 Des 2003 (×2) dan 1:2 Jan 2012 (×2); data Yahoo tidak tersedia. Total stock split 125 juta saham di Issued History cocok. Faktor Investing.com 0,97413 (2009), 6,42261 (2016) dan 1,21916 (2017) adalah right issue, tidak dihitung.",
       "uw": [
         "Buanamas Investindo",
         "Panin Sekuritas"
