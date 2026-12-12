@@ -383,7 +383,10 @@
       "listed": "2021-09-08",
       "ipo": 180,
       "sector": "Barang Baku",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "KGI Sekuritas Indonesia"
+      ]
     },
     {
       "code": "IDEA",
