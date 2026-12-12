@@ -3452,9 +3452,8 @@
       "code": "UNSP",
       "ipo": 10700,
       "src": "IDX Company Report UNSP (Jan 2019): listing 1990-03-06. harga IPO Rp10.700",
-      "splitExtra": 2.8,
-      "splitUnknown": true,
-      "splitNote": "Diketahui: bonus 5:9 Sep 1996 (×2,8). Rasio stock split 1996–2004 belum diketahui. Reverse split 10:1 2017 dari Yahoo.",
+      "splitExtra": 33.6,
+      "splitNote": "Stock split 1:2 Agu 1996 (×2, dari Issued History: bonus 133.200.000 saham = 1,8 × 74 juta), bonus 5:9 Sep 1996 (×2,8, tabel dividen IDX), 1,2:1 Jul 1999 dan split 5:1 Nov 2004 (Investing.com; cocok dengan total stock split 1.031.560.000 saham). Reverse split 10:1 Mar 2017 dari Yahoo; entri reverse Nov 2016 di Investing.com dianggap sama (Issued History hanya mencatat satu). Faktor 1,29934 (2004), 1,14084 (2007), 1,02024 (2010) adalah right issue, tidak dihitung.",
       "uw": [
         "Danareksa",
         "Merchant Investment Corporation (Merincorp)"
