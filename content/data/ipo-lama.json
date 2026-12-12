@@ -3718,11 +3718,11 @@
       "ipo": 1175,
       "nameIpo": "PT Mitra Rajasa Tbk",
       "src": "IDX Company Report MIRA: listing 1997-01-30. harga IPO Rp1.175",
-      "splitUnknown": true,
-      "splitNote": "Rasio stock split 2000–2008 belum diketahui (tergabung dengan right issue); split 2008 dari Yahoo.",
+      "splitNote": "Stock split 1:2 Agu 2000 (×2), sebelum data Yahoo; split 2008 dari Yahoo. Faktor Investing.com 1,29616 (Nov 2007, right issue 1:5 — cocok dengan Issued History: 228 juta + 1.140 juta saham sebelum split 2008) dan 0,91743 (Nov 2008) tidak dihitung.",
       "uw": [
         "Trimegah Securindo Lestari"
-      ]
+      ],
+      "splitExtra": 2
     },
     {
       "code": "MITI",
