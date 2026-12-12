@@ -523,6 +523,14 @@
       "src": "Okezone 30 Jun 2011; Bisnis.com; detikFinance"
     },
     {
+      "code": "DSUC",
+      "name": "PT Daya Sakti Unggul Corporation Tbk",
+      "date": "2009-12-08",
+      "type": "forced",
+      "reason": "pailit",
+      "src": "Tanggal efektif dan alasan dari pengguna"
+    },
+    {
       "code": "TALFB",
       "name": "PT Tunas Alfin Tbk (seri B)",
       "date": "2009-12-01",
