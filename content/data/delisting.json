@@ -1,6 +1,6 @@
 {
-  "source": "Pengumuman BEI sebagaimana diberitakan media (Kontan, Bisnis.com)",
-  "note": "Daftar awal, belum lengkap: baru mencakup delisting 2025–2026. Riwayat sebelumnya ditambahkan bertahap.",
+  "source": "Pengumuman delisting BEI dan pemberitaan media (Kontan, Bisnis.com)",
+  "note": "Daftar belum lengkap; riwayat delisting ditambahkan bertahap.",
   "items": [
     {
       "code": "UNIT",
@@ -241,6 +241,14 @@
       "type": "forced",
       "reason": "kelangsungan usaha / suspensi >= 24 bulan",
       "src": "Kontan, 21 Jul 2025 (pengumuman BEI 18 Jul 2025)"
+    },
+    {
+      "code": "AQUA",
+      "name": "PT Aqua Golden Mississippi Tbk",
+      "date": "2011-04-01",
+      "type": "voluntary",
+      "reason": "atas permohonan sendiri, setelah tender offer Rp500.000/saham",
+      "src": "Pengumuman BEI Peng-DEL-00001/BEI.PPR/03-2011 (31 Mar 2011)"
     }
   ]
 }
