@@ -347,12 +347,52 @@
       "src": "Kontan Mar 2017; KSEI; Bisnis.com; tanggal efektif dari pengguna"
     },
     {
+      "code": "DYNA",
+      "name": "PT Dynaplast Tbk",
+      "date": "2011-07-27",
+      "type": "voluntary",
+      "reason": "go private, tender offer Rp4.500/saham oleh PT Hambali Dina Mitra",
+      "src": "Kontan Agu 2011 (keterbukaan informasi BEI 5 Agu 2011)"
+    },
+    {
       "code": "AQUA",
       "name": "PT Aqua Golden Mississippi Tbk",
       "date": "2011-04-01",
       "type": "voluntary",
       "reason": "atas permohonan sendiri, setelah tender offer Rp500.000/saham",
       "src": "Pengumuman BEI Peng-DEL-00001/BEI.PPR/03-2011 (31 Mar 2011)"
+    },
+    {
+      "code": "ALFA",
+      "name": "PT Alfa Retailindo Tbk",
+      "date": "2011",
+      "type": "voluntary",
+      "reason": "go private, saham tidak likuid; tender offer Carrefour Indonesia Rp4.500/saham",
+      "src": "Okezone 30 Jun 2011; Bisnis.com; detikFinance"
+    },
+    {
+      "code": "SKBM",
+      "name": "PT Sekar Bumi Tbk",
+      "date": "2009-12-01",
+      "type": "forced",
+      "reason": "tidak menambah saham beredar dalam 2 tahun sejak 30 Nov 2007 (eks Bursa Efek Surabaya); tercatat kembali (relisting) 28 Sep 2012",
+      "src": "Kompas 30 Nov 2009; Tempo"
+    },
+    {
+      "code": "PROD",
+      "name": "PT Sara Lee Body Care Indonesia Tbk",
+      "date": "2009-12-01",
+      "type": "forced",
+      "reason": "tidak menambah saham beredar dalam 2 tahun sejak 30 Nov 2007 (eks Bursa Efek Surabaya)",
+      "src": "Kompas 30 Nov 2009"
+    },
+    {
+      "code": "BUKK",
+      "name": "PT Bukaka Teknik Utama Tbk",
+      "date": "2009-12-01",
+      "type": "forced",
+      "reason": "tidak menambah saham beredar dalam 2 tahun sejak 30 Nov 2007 (eks Bursa Efek Surabaya); tercatat kembali (relisting) 29 Jun 2015",
+      "src": "Kompas 30 Nov 2009; Antara"
     },
     {
       "code": "BBIA",
