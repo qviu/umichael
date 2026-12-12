@@ -523,12 +523,20 @@
       "src": "Okezone 30 Jun 2011; Bisnis.com; detikFinance"
     },
     {
+      "code": "IATG",
+      "name": "PT Infoasia Teknologi Global Tbk",
+      "date": "2009-12-29",
+      "type": "forced",
+      "reason": "tidak beroperasi; suspensi sejak 23 Sep 2008",
+      "src": "Tempo, 28 Des 2009 \"Sebelas Anggota Tak Lagi Melantai di Bursa\"; https://economy.okezone.com/read/2011/02/16/278/425167/infoasia-dapat-surat-peringatan-iii-denda"
+    },
+    {
       "code": "DSUC",
-      "name": "PT Daya Sakti Unggul Corporation Tbk",
+      "name": "PT Daya Sakti Unggul Corporindo Tbk",
       "date": "2009-12-08",
       "type": "forced",
-      "reason": "pailit",
-      "src": "Tanggal efektif dan alasan dari pengguna"
+      "reason": "pailit (putusan Pengadilan Niaga Jakarta 14 Sep 2009, utang Rp618,81 juta ke CV Ardi Sejahtera Abadi)",
+      "src": "Tempo, 28 Des 2009 \"Sebelas Anggota Tak Lagi Melantai di Bursa\"; tanggal efektif dari pengguna"
     },
     {
       "code": "TALFB",
@@ -593,6 +601,22 @@
       "type": "forced",
       "reason": "tidak menambah saham beredar dalam 2 tahun sejak 30 Nov 2007 (eks Bursa Efek Surabaya); tercatat kembali (relisting) 29 Jun 2015",
       "src": "Kompas 30 Nov 2009; Antara"
+    },
+    {
+      "code": "JAKA",
+      "name": "PT Jaka Inti Realtindo Tbk",
+      "date": "2009-02-19",
+      "type": "forced",
+      "reason": "tidak ada pemulihan usaha yang memadai; suspensi sejak 31 Jan 2007",
+      "src": "https://finance.detik.com/bursa-dan-valas/d-1087220/saham-ades-disuspensi-jaka-delisting; Tempo, 28 Des 2009 \"Sebelas Anggota Tak Lagi Melantai di Bursa\""
+    },
+    {
+      "code": "APEX",
+      "name": "PT Apexindo Pratama Duta Tbk",
+      "date": "2009",
+      "type": "forced",
+      "reason": "aturan chain listing dengan induk, Mitra International Resources (MIRA); relisting 5 Jun 2013",
+      "src": "Tempo, 28 Des 2009 \"Sebelas Anggota Tak Lagi Melantai di Bursa\"; https://market.bisnis.com/read/20130605/192/142994/apexindo-resmi-relisting-hari-ini"
     },
     {
       "code": "BBIA",
