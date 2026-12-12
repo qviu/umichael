@@ -495,9 +495,9 @@
       "code": "BFIN",
       "ipo": 5750,
       "src": "IDX Company Report BFIN: listing 1990-05-16. harga IPO Rp5.750",
-      "splitNote": "Bonus 20:17 Agu 1993 (×1,85) dan stock split 2:1 Nov 1997 (×2), sebelum data Yahoo; split 2012 (×2) dan 2017 (×10) dari Yahoo. Right issue, konversi obligasi dan ESOP tidak dihitung.",
+      "splitNote": "Dari tabel dividen IDX: dividen saham 10:1 Jun 1993 (×1,1), bonus 20:17 Agu 1993 (×1,85), dividen saham 3:1 Mar 1994 (×1,3333), stock split 2:1 Nov 1997 (×2), sebelum data Yahoo (cocok dengan jumlah saham di Issued History); split 2012 (×2) dan 2017 (×10) dari Yahoo. Right issue, konversi obligasi dan ESOP tidak dihitung.",
       "listedIpo": "1990-05-16",
-      "splitExtra": 3.7
+      "splitExtra": 5.426667
     },
     {
       "code": "BGTG",
@@ -3079,13 +3079,13 @@
       "code": "SMRA",
       "ipo": 6800,
       "src": "IDX Company Report SMRA: listing 1990-05-07. harga IPO Rp6.800",
-      "splitUnknown": true,
-      "splitNote": "Bonus dan stock split 1994–2002 di Issued History IDX tergabung (T:) sehingga rasionya belum pasti; bonus 5:2 2006 dan split 2008, 2013 dari Yahoo.",
+      "splitNote": "Dari tabel dividen IDX: bonus 2:1 Mar 1994 (×1,5), dividen saham 50:3 Sep 1994 (×1,06), 2:1 Jan 1995 (×1,5), 100:4 Agu 1996 (×1,04), stock split 1:2 Nov 1996 (×2), dividen saham 100:3 Sep 1997 (×1,03), 10:1 Agu 2002 (×1,1), stock split 1:5 Agu 2002 (×5); bonus 5:2 2006 serta split 2008 dan 2013 dari Yahoo. Faktor Investing.com 1,06492 (2007) dan 1,03202 (2021) adalah penyesuaian right issue, tidak dihitung.",
       "listedIpo": "1990-05-07",
       "uw": [
         "Danareksa Sekuritas",
         "Multicor"
-      ]
+      ],
+      "splitExtra": 28.102932
     },
     {
       "code": "SMRU",
