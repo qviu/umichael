@@ -149,7 +149,10 @@
       "listed": "2021-06-30",
       "ipo": 3360,
       "sector": "Keuangan",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "BCA Sekuritas"
+      ]
     },
     {
       "code": "BMHS",
@@ -157,7 +160,10 @@
       "listed": "2021-07-06",
       "ipo": 340,
       "sector": "Kesehatan",
-      "board": "Utama"
+      "board": "Utama",
+      "uw": [
+        "Ciptadana Sekuritas Asia"
+      ]
     },
     {
       "code": "FLMC",
@@ -181,7 +187,12 @@
       "listed": "2021-07-27",
       "ipo": 100,
       "sector": "Teknologi",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Mirae Asset Sekuritas Indonesia",
+        "NH Korindo Sekuritas Indonesia",
+        "Surya Fajar Sekuritas"
+      ]
     },
     {
       "code": "BUKA",
