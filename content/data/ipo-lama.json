@@ -649,8 +649,7 @@
       "ipo": 9900,
       "nameIpo": "PT Bank Bali Tbk",
       "src": "IDX Company Report BNLI: listing 1990-01-15. harga IPO Rp9.900",
-      "splitUnknown": true,
-      "splitNote": "Bonus 1992–1998 tergabung di Issued History IDX dan rasio reverse split Jun 2004 belum pasti.",
+      "splitNote": "Dari tabel dividen IDX: bonus 1:2 Jul 1992 (×3), stock split 1:2 Okt 1997 (×2), bonus 100:33 Agu 1998 (×1,33); reverse split 25:1 Jun 2004 (×0,04). Faktor Investing.com 2010–2021 adalah penyesuaian right issue, tidak dihitung.",
       "listedIpo": "1990-01-15",
       "uw": [
         "Ficorinvest",
@@ -658,7 +657,8 @@
         "Merchant Investment Corporation",
         "Danareksa",
         "PDFCI"
-      ]
+      ],
+      "splitExtra": 0.3192
     },
     {
       "code": "BOGA",
