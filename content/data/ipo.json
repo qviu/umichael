@@ -18,7 +18,10 @@
       "listed": "2021-03-10",
       "ipo": 100,
       "sector": "Barang Baku",
-      "board": "Pemantauan Khusus"
+      "board": "Pemantauan Khusus",
+      "uw": [
+        "Mirae Asset Sekuritas Indonesia"
+      ]
     },
     {
       "code": "SNLK",
