@@ -1,0 +1,246 @@
+{
+  "source": "Pengumuman BEI sebagaimana diberitakan media (Kontan, Bisnis.com)",
+  "note": "Daftar awal, belum lengkap: baru mencakup delisting 2025–2026. Riwayat sebelumnya ditambahkan bertahap.",
+  "items": [
+    {
+      "code": "UNIT",
+      "name": "PT Nusantara Inti Corpora Tbk",
+      "date": "2026-11-10",
+      "type": "forced",
+      "reason": "suspensi > 50 bulan",
+      "src": "Kontan, 9 Nov 2026"
+    },
+    {
+      "code": "TRIL",
+      "name": "PT Tridana Insanlestari Tbk",
+      "date": "2026-11-10",
+      "type": "forced",
+      "reason": "suspensi > 50 bulan",
+      "src": "Kontan, 9 Nov 2026"
+    },
+    {
+      "code": "TOYS",
+      "name": "PT Sunindo Adipersada Tbk",
+      "date": "2026-11-10",
+      "type": "forced",
+      "reason": "pailit",
+      "src": "Kontan, 9 Nov 2026"
+    },
+    {
+      "code": "TELE",
+      "name": "PT Omni Inovasi Indonesia Tbk",
+      "date": "2026-11-10",
+      "type": "forced",
+      "reason": "pailit",
+      "src": "Kontan, 9 Nov 2026"
+    },
+    {
+      "code": "TDPM",
+      "name": "PT Tianrong Chemicals Industry Tbk",
+      "date": "2026-11-10",
+      "type": "forced",
+      "reason": "pailit",
+      "src": "Kontan, 9 Nov 2026"
+    },
+    {
+      "code": "SUGI",
+      "name": "PT Sugih Energy Tbk",
+      "date": "2026-11-10",
+      "type": "forced",
+      "reason": "suspensi > 50 bulan",
+      "src": "Kontan, 9 Nov 2026"
+    },
+    {
+      "code": "SRIL",
+      "name": "PT Sri Rejeki Isman Tbk (Sritex)",
+      "date": "2026-11-10",
+      "type": "forced",
+      "reason": "pailit",
+      "src": "Kontan, 9 Nov 2026"
+    },
+    {
+      "code": "SKYB",
+      "name": "PT Northcliff Citranusa Indonesia Tbk",
+      "date": "2026-11-10",
+      "type": "forced",
+      "reason": "suspensi > 50 bulan",
+      "src": "Kontan, 9 Nov 2026"
+    },
+    {
+      "code": "SBAT",
+      "name": "PT Sejahtera Bintang Abadi Textile Tbk",
+      "date": "2026-11-10",
+      "type": "forced",
+      "reason": "pailit",
+      "src": "Kontan, 9 Nov 2026"
+    },
+    {
+      "code": "PLAS",
+      "name": "PT Polaris Investama Tbk",
+      "date": "2026-11-10",
+      "type": "forced",
+      "reason": "suspensi > 50 bulan",
+      "src": "Kontan, 9 Nov 2026"
+    },
+    {
+      "code": "MTRA",
+      "name": "PT Mitra Pemuda Tbk",
+      "date": "2026-11-10",
+      "type": "forced",
+      "reason": "pailit",
+      "src": "Kontan, 9 Nov 2026"
+    },
+    {
+      "code": "MABA",
+      "name": "PT Marga Abhinaya Abadi Tbk",
+      "date": "2026-11-10",
+      "type": "forced",
+      "reason": "suspensi > 50 bulan",
+      "src": "Kontan, 9 Nov 2026"
+    },
+    {
+      "code": "LMAS",
+      "name": "PT Limas Indonesia Makmur Tbk",
+      "date": "2026-11-10",
+      "type": "forced",
+      "reason": "suspensi > 50 bulan",
+      "src": "Kontan, 9 Nov 2026"
+    },
+    {
+      "code": "LCGP",
+      "name": "PT Eureka Prima Jakarta Tbk",
+      "date": "2026-11-10",
+      "type": "forced",
+      "reason": "suspensi > 50 bulan",
+      "src": "Kontan, 9 Nov 2026"
+    },
+    {
+      "code": "GOLL",
+      "name": "PT Golden Plantation Tbk",
+      "date": "2026-11-10",
+      "type": "forced",
+      "reason": "suspensi > 50 bulan",
+      "src": "Kontan, 9 Nov 2026"
+    },
+    {
+      "code": "ENVY",
+      "name": "PT Envy Technologies Indonesia Tbk",
+      "date": "2026-11-10",
+      "type": "forced",
+      "reason": "suspensi > 50 bulan",
+      "src": "Kontan, 9 Nov 2026"
+    },
+    {
+      "code": "DUCK",
+      "name": "PT Jaya Bersama Indo Tbk",
+      "date": "2026-11-10",
+      "type": "forced",
+      "reason": "suspensi > 50 bulan",
+      "src": "Kontan, 9 Nov 2026"
+    },
+    {
+      "code": "COWL",
+      "name": "PT Cowell Development Tbk",
+      "date": "2026-11-10",
+      "type": "forced",
+      "reason": "pailit",
+      "src": "Kontan, 9 Nov 2026"
+    },
+    {
+      "code": "CNTX",
+      "name": "PT Century Textile Industry Tbk (seri A)",
+      "date": "2026-07-30",
+      "type": "voluntary",
+      "reason": "atas permohonan sendiri",
+      "src": "Bisnis.com, Des 2026"
+    },
+    {
+      "code": "CNTB",
+      "name": "PT Century Textile Industry Tbk (seri B)",
+      "date": "2026-07-30",
+      "type": "voluntary",
+      "reason": "atas permohonan sendiri",
+      "src": "Bisnis.com, Des 2026"
+    },
+    {
+      "code": "PRAS",
+      "name": "PT Prima Alloy Steel Universal Tbk",
+      "date": "2025-07-21",
+      "type": "forced",
+      "reason": "kelangsungan usaha / suspensi >= 24 bulan",
+      "src": "Kontan, 21 Jul 2025 (pengumuman BEI 18 Jul 2025)"
+    },
+    {
+      "code": "NIPS",
+      "name": "PT Nipress Tbk",
+      "date": "2025-07-21",
+      "type": "forced",
+      "reason": "kelangsungan usaha / suspensi >= 24 bulan",
+      "src": "Kontan, 21 Jul 2025 (pengumuman BEI 18 Jul 2025)"
+    },
+    {
+      "code": "MYRXP",
+      "name": "Saham preferen Hanson International",
+      "date": "2025-07-21",
+      "type": "forced",
+      "reason": "kelangsungan usaha / suspensi >= 24 bulan",
+      "src": "Kontan, 21 Jul 2025 (pengumuman BEI 18 Jul 2025)"
+    },
+    {
+      "code": "MYRX",
+      "name": "PT Hanson International Tbk",
+      "date": "2025-07-21",
+      "type": "forced",
+      "reason": "kelangsungan usaha / suspensi >= 24 bulan",
+      "src": "Kontan, 21 Jul 2025 (pengumuman BEI 18 Jul 2025)"
+    },
+    {
+      "code": "MAMIP",
+      "name": "Saham preferen Mas Murni Indonesia",
+      "date": "2025-07-21",
+      "type": "forced",
+      "reason": "kelangsungan usaha / suspensi >= 24 bulan",
+      "src": "Kontan, 21 Jul 2025 (pengumuman BEI 18 Jul 2025)"
+    },
+    {
+      "code": "MAMI",
+      "name": "PT Mas Murni Indonesia Tbk",
+      "date": "2025-07-21",
+      "type": "forced",
+      "reason": "kelangsungan usaha / suspensi >= 24 bulan",
+      "src": "Kontan, 21 Jul 2025 (pengumuman BEI 18 Jul 2025)"
+    },
+    {
+      "code": "KRAH",
+      "name": "PT Grand Kartech Tbk",
+      "date": "2025-07-21",
+      "type": "forced",
+      "reason": "kelangsungan usaha / suspensi >= 24 bulan",
+      "src": "Kontan, 21 Jul 2025 (pengumuman BEI 18 Jul 2025)"
+    },
+    {
+      "code": "KPAS",
+      "name": "PT Cottonindo Ariesta Tbk",
+      "date": "2025-07-21",
+      "type": "forced",
+      "reason": "kelangsungan usaha / suspensi >= 24 bulan",
+      "src": "Kontan, 21 Jul 2025 (pengumuman BEI 18 Jul 2025)"
+    },
+    {
+      "code": "KPAL",
+      "name": "PT Steadfast Marine Tbk",
+      "date": "2025-07-21",
+      "type": "forced",
+      "reason": "kelangsungan usaha / suspensi >= 24 bulan",
+      "src": "Kontan, 21 Jul 2025 (pengumuman BEI 18 Jul 2025)"
+    },
+    {
+      "code": "FORZ",
+      "name": "PT Forza Land Indonesia Tbk",
+      "date": "2025-07-21",
+      "type": "forced",
+      "reason": "kelangsungan usaha / suspensi >= 24 bulan",
+      "src": "Kontan, 21 Jul 2025 (pengumuman BEI 18 Jul 2025)"
+    }
+  ]
+}

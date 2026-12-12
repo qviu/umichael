@@ -238,7 +238,7 @@ ${body}
     </div>`).join("")}
     <div>
       <h3>Michael.asia</h3>
-      <a href="/bandingkan/">Bandingkan produk</a><a href="/kalkulator/">Kalkulator poin</a><a href="/rekomendasi/">Rekomendasi kartu</a><a href="/saham/">Skrining saham</a><a href="/kalender-libur-bursa/">Kalender libur bursa</a><a href="/kalender-dividen/2026/">Kalender dividen</a><a href="/saham/ipo/">Saham IPO</a><a href="/saham/syariah/">Daftar saham syariah Indonesia</a><a href="/saham/bei/">Daftar saham Indonesia</a><a href="/saham/sekuritas/">Daftar sekuritas</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}<a href="/rss/">RSS review</a>${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}${site.threads ? `<a href="${esc(site.threads)}" rel="noopener me" target="_blank">Threads ${esc(threadsHandle)}</a>` : ""}
+      <a href="/bandingkan/">Bandingkan produk</a><a href="/kalkulator/">Kalkulator poin</a><a href="/rekomendasi/">Rekomendasi kartu</a><a href="/saham/">Skrining saham</a><a href="/kalender-libur-bursa/">Kalender libur bursa</a><a href="/kalender-dividen/2026/">Kalender dividen</a><a href="/saham/ipo/">Saham IPO</a><a href="/saham/syariah/">Daftar saham syariah Indonesia</a><a href="/saham/bei/">Daftar saham Indonesia</a><a href="/saham/sekuritas/">Daftar sekuritas</a><a href="/saham/delisting/">Saham delisting</a>${promos.length ? `<a href="/promo/">Promo</a>` : ""}${news.length ? `<a href="/berita/">Berita terkini</a>` : ""}<a href="/rss/">RSS review</a>${pages.filter((pg) => pg.showInFooter).map((pg) => `<a href="/${pg.slug}/">${esc(pg.footerLabel || pg.title)}</a>`).join("")}${site.email ? `<a href="mailto:${esc(site.email)}">Kontak</a>` : ""}${site.threads ? `<a href="${esc(site.threads)}" rel="noopener me" target="_blank">Threads ${esc(threadsHandle)}</a>` : ""}
     </div>
   </div>
   <div class="wrap fine">© ${YEAR} ${esc(site.name)}. Konten bersifat informasi, bukan nasihat keuangan.${counterUrl ? `<span class="site-total" data-views-total hidden> · 👁 <span></span> kunjungan</span>` : ""}</div>
@@ -431,6 +431,7 @@ function categoryPage(c) {
     <a class="hub-w" href="/saham/ipo/"><strong>🚀 Saham IPO sejak e-IPO</strong><span>Harga IPO dan kinerjanya sekarang</span></a>
     <a class="hub-p" href="/saham/"><strong>📊 Skrining saham</strong><span>JII70, JII, LQ45, IDX30, IDX80, dan indeks lain</span></a>
     <a class="hub-w" href="/saham/sekuritas/"><strong>🏦 Daftar sekuritas di Indonesia</strong><span>Anggota Bursa, kode broker, dan aplikasinya</span></a>
+    <a class="hub-w" href="/saham/delisting/"><strong>📕 Riwayat saham delisting</strong><span>Emiten yang sudah keluar dari BEI dan alasannya</span></a>
   </nav>` : ""}
   ${c.slug === "kartu-kredit" ? `<div class="rec-cta"><p>💡 <strong>Bingung pilih kartu?</strong> Ketik kebutuhan Anda, kami carikan yang paling cocok.</p><a class="btn btn-sm" href="/rekomendasi/">Cari rekomendasi →</a></div>` : ""}
   ${promoBox(c.slug)}
@@ -1048,6 +1049,54 @@ addEventListener("DOMContentLoaded", () => { const f = document.getElementById("
   }));
 }
 
+// ---------- Riwayat saham delisting BEI (content/data/delisting.json) ----------
+{
+  const dl = JSON.parse(await readFile(join(ROOT, "content", "data", "delisting.json"), "utf8"));
+  const TYPE = { forced: "Delisting paksa", voluntary: "Delisting sukarela" };
+  const rows = [...dl.items].sort((a, b) => b.date.localeCompare(a.date) || a.code.localeCompare(b.code));
+  const years = [...new Set(rows.map((x) => x.date.slice(0, 4)))];
+  await out("saham/delisting/index.html", layout({
+    title: "Riwayat Saham Delisting BEI",
+    description: `Riwayat ${rows.length} saham yang dihapus pencatatannya (delisting) dari Bursa Efek Indonesia: kode, nama emiten, tanggal efektif, jenis, dan alasan delisting.`,
+    path: "/saham/delisting/",
+    body: `<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <a href="/kategori/saham/">Saham</a> › <span>Saham delisting</span></nav>
+  <header class="page-head"><h1>📕 Riwayat saham delisting BEI</h1>
+    <p class="lead">${rows.length} saham yang sudah dihapus pencatatannya dari Bursa Efek Indonesia, baik karena dipaksa bursa (pailit, suspensi lama) maupun atas permintaan emiten sendiri. Cari kode atau nama emiten.</p></header>
+  <form id="dl-form" class="sh-form" autocomplete="off">
+    <label><span>Cari</span><input type="search" name="q" placeholder="Kode atau nama, mis. SRIL atau Sritex"></label>
+    <label><span>Jenis</span><select name="t"><option value="">Semua</option>${Object.entries(TYPE).map(([k, v]) => `<option value="${k}">${v}</option>`).join("")}</select></label>
+    <label><span>Tahun</span><select name="y"><option value="">Semua</option>${years.map((y) => `<option>${y}</option>`).join("")}</select></label>
+    <button type="reset" class="btn btn-sm btn-ghost">Reset</button>
+  </form>
+  <p class="sh-info"><span id="dl-count">${rows.length} saham</span></p>
+  <div class="sk-list" id="dl-list">${rows.map((x) => `<article class="sk-row" data-hay="${esc(`${x.code} ${x.name} ${STOCK_ALIAS[x.code] || ""}`)}" data-t="${x.type}" data-y="${x.date.slice(0, 4)}">
+    <span class="sk-code">${esc(x.code)}</span>
+    <div><p class="sk-name">${esc(x.name)}</p>
+      <p class="sk-tags"><span class="sh-tag">${fmtDayIso(x.date)}</span><span class="sh-tag${x.type === "voluntary" ? " sh-cat" : ""}">${TYPE[x.type] || esc(x.type)}</span><span class="sh-tag">${esc(x.reason)}</span></p></div>
+  </article>`).join("")}
+  <p class="sh-empty" hidden>Tidak ada saham delisting yang cocok.</p></div>
+  ${promoBox("saham")}
+  <aside class="note"><strong>Catatan:</strong> sumber: ${esc(dl.source)}. ${esc(dl.note)} Tanggal adalah tanggal efektif penghapusan pencatatan. Emiten yang delisting wajib menawarkan pembelian kembali (buyback) saham publik sesuai ketentuan OJK dan BEI; saham yang sudah delisting tidak bisa lagi diperdagangkan di bursa, tetapi tetap tercatat atas nama pemegangnya di KSEI.</aside>
+</div>
+<script src="/assets/saham.js?v=${BUILD}" defer></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const f = document.getElementById("dl-form"), rows = [...document.querySelectorAll("#dl-list .sk-row")], cnt = document.getElementById("dl-count"), empty = document.querySelector("#dl-list .sh-empty");
+  const codes = new Set(rows.map((r) => r.querySelector(".sk-code").textContent.toLowerCase()));
+  for (const r of rows) r.hay = window.shNorm(r.dataset.hay);
+  const run = () => {
+    const m = window.shMatcher(f.q.value, codes); let n = 0;
+    for (const r of rows) { const ok = m(r.hay, r.querySelector(".sk-code").textContent) && (!f.t.value || r.dataset.t === f.t.value) && (!f.y.value || r.dataset.y === f.y.value); r.hidden = !ok; if (ok) n++; }
+    cnt.textContent = n + " saham"; empty.hidden = n > 0;
+  };
+  f.addEventListener("input", run); f.addEventListener("reset", () => setTimeout(run, 0)); f.addEventListener("submit", (e) => e.preventDefault());
+  const q = new URLSearchParams(location.search).get("q"); if (q) { f.q.value = q; run(); }
+});
+</script>`,
+  }));
+}
+
 // ---------- Daftar seluruh saham BEI (content/data/saham-bei.json, dari berkas Daftar Saham BEI) ----------
 {
   const all = JSON.parse(await readFile(join(ROOT, "content", "data", "saham-bei.json"), "utf8"));
@@ -1276,7 +1325,7 @@ const index = [
 await out("search.json", JSON.stringify(index));
 
 // sitemap & robots
-const urls = ["/", "/review/", "/rss/", "/panduan/", "/bandingkan/", "/kalkulator/", "/rekomendasi/", "/saham/", "/saham/lq45/", "/saham/idx30/", "/saham/idx80/", "/saham/idxhidiv20/", "/saham/kompas100/", "/saham/jii/", "/saham/idxbumn20/", "/kalender-dividen/2026/", "/kalender-libur-bursa/", "/saham/ipo/", "/saham/syariah/", "/saham/bei/", "/saham/sekuritas/", ...(promos.length ? ["/promo/"] : []), ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
+const urls = ["/", "/review/", "/rss/", "/panduan/", "/bandingkan/", "/kalkulator/", "/rekomendasi/", "/saham/", "/saham/lq45/", "/saham/idx30/", "/saham/idx80/", "/saham/idxhidiv20/", "/saham/kompas100/", "/saham/jii/", "/saham/idxbumn20/", "/kalender-dividen/2026/", "/kalender-libur-bursa/", "/saham/ipo/", "/saham/syariah/", "/saham/bei/", "/saham/sekuritas/", "/saham/delisting/", ...(promos.length ? ["/promo/"] : []), ...(news.length ? ["/berita/"] : []), ...pages.map((pg) => `/${pg.slug}/`),
   ...categories.map((c) => `/kategori/${c.slug}/`),
   ...reviews.map((r) => `/review/${r.slug}/`),
   ...guides.map((g) => `/panduan/${g.slug}/`)];
