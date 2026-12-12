@@ -241,6 +241,13 @@
       "src": "OJK, Statistik Pasar Modal 2014 (Des mgg ke-4)"
     },
     {
+      "code": "BANK",
+      "ipo": 103,
+      "nameIpo": "PT Bank Net Indonesia Syariah Tbk",
+      "src": "Statistik Pasar Modal OJK Desember 2021 minggu ke-4: 5.000.000.000 saham, nilai emisi Rp515 miliar",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance."
+    },
+    {
       "code": "BAPI",
       "ipo": 150,
       "nameIpo": "PT Bhakti Agung Propertindo Tbk",
@@ -1563,6 +1570,14 @@
       "ipo": 750,
       "nameIpo": "PT Mulia Boga Raya Tbk",
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
+    },
+    {
+      "code": "KETR",
+      "ipo": 300,
+      "nameIpo": "PT Ketrosden Triasmitra Tbk",
+      "listedIpo": "2022-11-10",
+      "src": "Statistik Pasar Modal OJK Desember 2022 minggu ke-1: efektif 31 Okt 2022, listing 10 Nov 2022, 426.200.000 saham, nilai emisi Rp127,86 miliar",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance."
     },
     {
       "code": "KINO",
@@ -2889,6 +2904,13 @@
       "src": "OJK, Statistik Pasar Modal 2019 (Des mgg ke-4)"
     },
     {
+      "code": "UFOE",
+      "ipo": 101,
+      "nameIpo": "PT Damai Sejahtera Abadi Tbk",
+      "src": "Statistik Pasar Modal OJK Desember 2021 minggu ke-4: 457.500.000 saham, nilai emisi Rp46,21 miliar",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance."
+    },
+    {
       "code": "ULTJ",
       "ipo": 7500,
       "src": "IDX Company Report ULTJ (Jan 2019): listing 1990-07-02. harga IPO Rp7.500",
@@ -3010,6 +3032,13 @@
       "ipo": 650,
       "nameIpo": "PT Wismilak Inti Makmur Tbk",
       "src": "OJK, Statistik Pasar Modal 2012 (Des mgg ke-4)"
+    },
+    {
+      "code": "WMUU",
+      "ipo": 180,
+      "nameIpo": "PT Widodo Makmur Unggas Tbk",
+      "src": "Statistik Pasar Modal OJK Desember 2021 minggu ke-4: 1.941.176.500 saham, nilai emisi Rp349,41 miliar",
+      "splitNote": "Penyesuaian split dari data Yahoo Finance."
     },
     {
       "code": "WOOD",
