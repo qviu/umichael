@@ -2327,14 +2327,14 @@
       "code": "MTDL",
       "ipo": 6800,
       "src": "IDX Company Report MTDL (Jan 2019): listing 1990-04-09. harga IPO Rp6.800",
-      "splitExtra": 14.933333,
-      "splitUnknown": true,
-      "splitNote": "Dari tabel dividen IDX: dividen saham 15:1 Jun 1998 (×1,0667), bonus 5:2 Jan 2000 (×1,4); stock split total ×10 1998–1999 (Investing.com, cocok dengan Issued History). Bonus 1:2 2001 dan dividen saham 2015–2017 serta split 2022 dari Yahoo. Belum diketahui: saham bonus sejak Jul 1991 (tercatat di Issued History, rasionya tidak ada di tabel dividen IDX).",
+      "splitExtra": 37.333333,
+      "splitNote": "Saham bonus 1991–1997 (mulai dicatatkan 19 Jul 1991): rasio tidak tersedia, diperkirakan total ×2,5 dari jumlah saham di Issued History (disetujui pemilik situs). Dari tabel dividen IDX: dividen saham 15:1 Jun 1998 (×1,0667), bonus 5:2 Jan 2000 (×1,4); stock split total ×10 1998–1999 (Investing.com). Bonus 1:2 2001, dividen saham 2015–2017 dan split 2022 dari Yahoo.",
       "uw": [
         "Aseam Indonesia",
         "Merchant Investment Corporation",
         "Multicor"
-      ]
+      ],
+      "nameIpo": "PT Metrodata Epsindo Tbk"
     },
     {
       "code": "MTFN",
