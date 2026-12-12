@@ -1052,8 +1052,8 @@ addEventListener("DOMContentLoaded", () => { const f = document.getElementById("
 // ---------- Riwayat saham delisting BEI (content/data/delisting.json) ----------
 {
   const dl = JSON.parse(await readFile(join(ROOT, "content", "data", "delisting.json"), "utf8"));
-  const TYPE = { forced: "Delisting paksa", voluntary: "Delisting sukarela" };
-  const rows = [...dl.items].sort((a, b) => b.date.localeCompare(a.date) || a.code.localeCompare(b.code));
+  const TYPE = { forced: "Delisting paksa", voluntary: "Delisting sukarela", merger: "Merger" };
+  const rows = [...dl.items].sort((a, b) => b.date.slice(0, 4).localeCompare(a.date.slice(0, 4)) || b.date.localeCompare(a.date) || a.code.localeCompare(b.code));
   const years = [...new Set(rows.map((x) => x.date.slice(0, 4)))];
   await out("saham/delisting/index.html", layout({
     title: "Riwayat Saham Delisting BEI",
@@ -1073,11 +1073,11 @@ addEventListener("DOMContentLoaded", () => { const f = document.getElementById("
   <div class="sk-list" id="dl-list">${rows.map((x) => `<article class="sk-row" data-hay="${esc(`${x.code} ${x.name} ${STOCK_ALIAS[x.code] || ""}`)}" data-t="${x.type}" data-y="${x.date.slice(0, 4)}">
     <span class="sk-code">${esc(x.code)}</span>
     <div><p class="sk-name">${esc(x.name)}</p>
-      <p class="sk-tags"><span class="sh-tag">${fmtDayIso(x.date)}</span><span class="sh-tag${x.type === "voluntary" ? " sh-cat" : ""}">${TYPE[x.type] || esc(x.type)}</span><span class="sh-tag">${esc(x.reason)}</span></p></div>
+      <p class="sk-tags"><span class="sh-tag">${x.date.length === 4 ? x.date : fmtDayIso(x.date)}</span><span class="sh-tag${x.type !== "forced" ? " sh-cat" : ""}">${TYPE[x.type] || esc(x.type)}</span><span class="sh-tag">${esc(x.reason)}</span></p></div>
   </article>`).join("")}
   <p class="sh-empty" hidden>Tidak ada saham delisting yang cocok.</p></div>
   ${promoBox("saham")}
-  <aside class="note"><strong>Catatan:</strong> sumber: ${esc(dl.source)}. ${esc(dl.note)} Tanggal adalah tanggal efektif penghapusan pencatatan. Emiten yang delisting wajib menawarkan pembelian kembali (buyback) saham publik sesuai ketentuan OJK dan BEI; saham yang sudah delisting tidak bisa lagi diperdagangkan di bursa, tetapi tetap tercatat atas nama pemegangnya di KSEI.</aside>
+  <aside class="note"><strong>Catatan:</strong> sumber: ${esc(dl.source)}. ${esc(dl.note)} Tanggal adalah tanggal efektif penghapusan pencatatan (hanya tahun bila tanggal pastinya belum diketahui). Emiten yang delisting wajib menawarkan pembelian kembali (buyback) saham publik sesuai ketentuan OJK dan BEI; saham yang sudah delisting tidak bisa lagi diperdagangkan di bursa, tetapi tetap tercatat atas nama pemegangnya di KSEI.</aside>
 </div>
 <script src="/assets/saham.js?v=${BUILD}" defer></script>
 <script>

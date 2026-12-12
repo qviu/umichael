@@ -243,12 +243,44 @@
       "src": "Kontan, 21 Jul 2025 (pengumuman BEI 18 Jul 2025)"
     },
     {
+      "code": "FREN",
+      "name": "PT Smartfren Telecom Tbk",
+      "date": "2025-04-17",
+      "type": "merger",
+      "reason": "digabung ke XL Axiata (EXCL) menjadi XLSmart",
+      "src": "Pengumuman BEI; Bisnis.com 16 Apr 2025"
+    },
+    {
+      "code": "RMBA",
+      "name": "PT Bentoel Internasional Investama Tbk",
+      "date": "2024-01-16",
+      "type": "voluntary",
+      "reason": "go private, dikendalikan British American Tobacco",
+      "src": "Pengumuman BEI; Kontan/Bisnis.com 16 Jan 2024"
+    },
+    {
+      "code": "SCBD",
+      "name": "PT Danayasa Arthatama Tbk",
+      "date": "2020-04-20",
+      "type": "voluntary",
+      "reason": "go private, setelah tender offer sukarela",
+      "src": "Pengumuman BEI (permohonan perseroan 3 Apr 2020); Bisnis.com 18 Apr 2020"
+    },
+    {
       "code": "AQUA",
       "name": "PT Aqua Golden Mississippi Tbk",
       "date": "2011-04-01",
       "type": "voluntary",
       "reason": "atas permohonan sendiri, setelah tender offer Rp500.000/saham",
       "src": "Pengumuman BEI Peng-DEL-00001/BEI.PPR/03-2011 (31 Mar 2011)"
+    },
+    {
+      "code": "BBIA",
+      "name": "PT Bank UOB Buana Tbk (kini Bank UOB Indonesia)",
+      "date": "2008",
+      "type": "voluntary",
+      "reason": "go private, disetujui RUPSLB 22 Agu 2008",
+      "src": "Laporan Tahunan UOB Buana 2009; detikFinance Jun 2008"
     }
   ]
 }
