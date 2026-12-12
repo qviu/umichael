@@ -482,7 +482,11 @@
       "listed": "2021-12-09",
       "ipo": 100,
       "sector": "Barang Konsumen Primer",
-      "board": "Pemantauan Khusus"
+      "board": "Pemantauan Khusus",
+      "uw": [
+        "KGI Sekuritas Indonesia",
+        "Mirae Asset Sekuritas Indonesia"
+      ]
     },
     {
       "code": "NASI",
@@ -490,7 +494,10 @@
       "listed": "2021-12-13",
       "ipo": 155,
       "sector": "Barang Konsumen Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "UOB Kay Hian Sekuritas"
+      ]
     },
     {
       "code": "BSML",
@@ -498,7 +505,10 @@
       "listed": "2021-12-16",
       "ipo": 117,
       "sector": "Energi",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Danatama Makmur Sekuritas"
+      ]
     },
     {
       "code": "DRMA",
@@ -506,7 +516,12 @@
       "listed": "2021-12-20",
       "ipo": 500,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Utama"
+      "board": "Utama",
+      "uw": [
+        "CIMB Niaga Sekuritas",
+        "Sucor Sekuritas",
+        "MNC Sekuritas"
+      ]
     },
     {
       "code": "ADMR",
@@ -515,7 +530,10 @@
       "ipo": 100,
       "sector": "Energi",
       "board": "Utama",
-      "former": "Adaro Minerals Indonesia Tbk"
+      "former": "Adaro Minerals Indonesia Tbk",
+      "uw": [
+        "Ciptadana Sekuritas Asia"
+      ]
     },
     {
       "code": "SEMA",
