@@ -309,10 +309,10 @@
     {
       "code": "LPBN",
       "name": "PT Bank Lippo Tbk",
-      "date": "2008",
+      "date": "2008-11-03",
       "type": "merger",
       "reason": "digabung ke Bank CIMB Niaga (BNGA), merger efektif 1 Nov 2008; 1 saham LPBN = 2,822 saham BNGA",
-      "src": "CIMB Niaga company history; Kontan; The Jakarta Post 4 Nov 2008"
+      "src": "CIMB Niaga company history; Kontan; The Jakarta Post 4 Nov 2008; tanggal efektif dari pengguna"
     }
   ]
 }
