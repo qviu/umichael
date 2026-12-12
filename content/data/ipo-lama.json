@@ -623,14 +623,14 @@
       "ipo": 12500,
       "nameIpo": "PT Bank Niaga Tbk",
       "src": "IDX Company Report BNGA: listing 1989-11-29. harga IPO Rp12.500",
-      "splitUnknown": true,
-      "splitNote": "Bonus 1:1 Des 1995 (×2) dan 10:18 Sep 1997 (×2,8) dari tabel dividen IDX; rasio reverse split Mei 2004 belum pasti.",
+      "splitNote": "Dari tabel dividen IDX: saham bonus/dividen 10:1 Des 1990 (×1,1), bonus 1:1 Des 1995 (×2), bonus 10:18 Sep 1997 (×2,8); reverse split 10:1 Mei 2004 (×0,1). Faktor Investing.com 1,11627 (2005) dan 1,01802 (2010) adalah penyesuaian right issue, tidak dihitung.",
       "listedIpo": "1989-11-29",
       "uw": [
         "Ficorinvest",
         "Merchant Investment Corporation",
         "Bank Pembangunan Indonesia"
-      ]
+      ],
+      "splitExtra": 0.616
     },
     {
       "code": "BNII",
