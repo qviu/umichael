@@ -267,12 +267,28 @@
       "src": "Pengumuman BEI; Kontan/Bisnis.com 16 Jan 2024"
     },
     {
+      "code": "TURI",
+      "name": "PT Tunas Ridean Tbk",
+      "date": "2023-04-06",
+      "type": "voluntary",
+      "reason": "go private, saham jarang diperdagangkan; buyback Rp1.700/saham",
+      "src": "Kontan; Bisnis.com 9 Apr 2023; Katadata"
+    },
+    {
       "code": "SCBD",
       "name": "PT Danayasa Arthatama Tbk",
       "date": "2020-04-20",
       "type": "voluntary",
       "reason": "go private, setelah tender offer sukarela",
       "src": "Pengumuman BEI (permohonan perseroan 3 Apr 2020); Bisnis.com 18 Apr 2020"
+    },
+    {
+      "code": "APOL",
+      "name": "PT Arpeni Pratama Ocean Line Tbk",
+      "date": "2020-04-06",
+      "type": "forced",
+      "reason": "pailit (putusan Mahkamah Agung); saham, waran dan obligasi dihapus",
+      "src": "Kontan; Bisnis.com 5 Apr 2020"
     },
     {
       "code": "TMPI",
@@ -345,6 +361,14 @@
       "type": "voluntary",
       "reason": "go private, tender offer Cargill Rp4.250/saham; free float hanya 1,3%",
       "src": "Kontan Mar 2017; KSEI; Bisnis.com; tanggal efektif dari pengguna"
+    },
+    {
+      "code": "BAEK",
+      "name": "PT Bank Ekonomi Raharja Tbk (kini Bank HSBC Indonesia)",
+      "date": "2015",
+      "type": "voluntary",
+      "reason": "go private sebagai langkah merger dengan HSBC Indonesia; tender offer Rp10.000/saham",
+      "src": "Bisnis.com Feb dan Mei 2015; CNN Indonesia"
     },
     {
       "code": "DYNA",
