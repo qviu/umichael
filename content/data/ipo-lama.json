@@ -194,9 +194,8 @@
       "ipo": 4000,
       "nameIpo": "PT Aneka Kimia Raya Tbk",
       "src": "IDX Company Report AKRA: listing 1994-10-03. harga IPO Rp4.000",
-      "splitExtra": 1.6,
-      "splitUnknown": true,
-      "splitNote": "Diketahui: bonus Apr 1996 (×1,6, Issued History IDX). Rasio stock split 1996–2007 belum diketahui (baris Issued History tergabung dengan right issue).",
+      "splitExtra": 3.2,
+      "splitNote": "Bonus Feb/Apr 1996 (×1,6) dan stock split 1:2 Sep 1996 (×2); split 2007 dan 2022 dari Yahoo. Faktor Investing.com 1,88888 (2004, right issue 1:2 — cocok dengan Issued History: 208 juta + 416 juta = 624 juta saham sebelum split 2007) dan 1,05485 (2010) adalah right issue, tidak dihitung.",
       "uw": [
         "Lippo Securities"
       ]
