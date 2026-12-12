@@ -267,6 +267,22 @@
       "src": "Pengumuman BEI (permohonan perseroan 3 Apr 2020); Bisnis.com 18 Apr 2020"
     },
     {
+      "code": "BBNP",
+      "name": "PT Bank Nusantara Parahyangan Tbk",
+      "date": "2019-05-02",
+      "type": "merger",
+      "reason": "digabung ke Bank Danamon (BDMN), efektif 1 Mei 2019",
+      "src": "Katadata; Bareksa Jan 2019"
+    },
+    {
+      "code": "BRAU",
+      "name": "PT Berau Coal Energy Tbk",
+      "date": "2017-11-16",
+      "type": "forced",
+      "reason": "suspensi panjang, tidak menyampaikan laporan keuangan sejak 2014",
+      "src": "Pengumuman BEI Peng-DEL-00002/BEI.PP1/11-2017 (15 Nov 2017); Kontan"
+    },
+    {
       "code": "AQUA",
       "name": "PT Aqua Golden Mississippi Tbk",
       "date": "2011-04-01",
