@@ -2327,9 +2327,9 @@
       "code": "MTDL",
       "ipo": 6800,
       "src": "IDX Company Report MTDL (Jan 2019): listing 1990-04-09. harga IPO Rp6.800",
-      "splitExtra": 1.49338,
+      "splitExtra": 14.933333,
       "splitUnknown": true,
-      "splitNote": "Diketahui: dividen saham 15:1 1998 (×1,067), bonus 5:2 Feb 2000 (×1,4). Rasio stock split 1998–1999 belum diketahui. Bonus 1:2 2001 dan lainnya dari Yahoo.",
+      "splitNote": "Dari tabel dividen IDX: dividen saham 15:1 Jun 1998 (×1,0667), bonus 5:2 Jan 2000 (×1,4); stock split total ×10 1998–1999 (Investing.com, cocok dengan Issued History). Bonus 1:2 2001 dan dividen saham 2015–2017 serta split 2022 dari Yahoo. Belum diketahui: saham bonus sejak Jul 1991 (tercatat di Issued History, rasionya tidak ada di tabel dividen IDX).",
       "uw": [
         "Aseam Indonesia",
         "Merchant Investment Corporation",
