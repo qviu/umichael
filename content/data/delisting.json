@@ -305,6 +305,14 @@
       "type": "voluntary",
       "reason": "go private, disetujui RUPSLB 22 Agu 2008",
       "src": "Laporan Tahunan UOB Buana 2009; detikFinance Jun 2008; tanggal efektif dari pengguna"
+    },
+    {
+      "code": "LPBN",
+      "name": "PT Bank Lippo Tbk",
+      "date": "2008",
+      "type": "merger",
+      "reason": "digabung ke Bank CIMB Niaga (BNGA), merger efektif 1 Nov 2008; 1 saham LPBN = 2,822 saham BNGA",
+      "src": "CIMB Niaga company history; Kontan; The Jakarta Post 4 Nov 2008"
     }
   ]
 }
