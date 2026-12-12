@@ -910,7 +910,10 @@
       "listed": "2023-01-06",
       "ipo": 220,
       "sector": "Barang Konsumen Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "UOB Kay Hian Sekuritas"
+      ]
     },
     {
       "code": "CBPE",
@@ -918,7 +921,10 @@
       "listed": "2023-01-06",
       "ipo": 150,
       "sector": "Properti & Real Estat",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Panin Sekuritas Tbk"
+      ]
     },
     {
       "code": "ELIT",
@@ -926,7 +932,10 @@
       "listed": "2023-01-06",
       "ipo": 120,
       "sector": "Teknologi",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "NH Korindo Sekuritas Indonesia"
+      ]
     },
     {
       "code": "SOUL",
@@ -934,7 +943,11 @@
       "listed": "2023-01-06",
       "ipo": 110,
       "sector": "Barang Konsumen Primer",
-      "board": "Akselerasi"
+      "board": "Akselerasi",
+      "uw": [
+        "Shinhan Sekuritas Indonesia",
+        "Wanteg Sekuritas"
+      ]
     },
     {
       "code": "CBRE",
@@ -942,7 +955,11 @@
       "listed": "2023-01-09",
       "ipo": 108,
       "sector": "Energi",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "RHB Sekuritas Indonesia",
+        "KGI Sekuritas Indonesia"
+      ]
     },
     {
       "code": "SUNI",
@@ -950,7 +967,10 @@
       "listed": "2023-01-09",
       "ipo": 300,
       "sector": "Energi",
-      "board": "Utama"
+      "board": "Utama",
+      "uw": [
+        "UOB Kay Hian Sekuritas"
+      ]
     },
     {
       "code": "WINE",
@@ -958,7 +978,10 @@
       "listed": "2023-01-10",
       "ipo": 129,
       "sector": "Barang Konsumen Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "NH Korindo Sekuritas Indonesia"
+      ]
     },
     {
       "code": "BMBL",
@@ -966,7 +989,11 @@
       "listed": "2023-01-11",
       "ipo": 188,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Akselerasi"
+      "board": "Akselerasi",
+      "uw": [
+        "Mirae Asset Sekuritas Indonesia",
+        "KGI Sekuritas Indonesia"
+      ]
     },
     {
       "code": "PEVE",
@@ -985,7 +1012,10 @@
       "listed": "2023-01-27",
       "ipo": 100,
       "sector": "Transportasi & Logistik",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "NH Korindo Sekuritas Indonesia"
+      ]
     },
     {
       "code": "FWCT",
@@ -1004,7 +1034,10 @@
       "listed": "2023-02-06",
       "ipo": 100,
       "sector": "Barang Konsumen Primer",
-      "board": "Akselerasi"
+      "board": "Akselerasi",
+      "uw": [
+        "Surya Fajar Sekuritas"
+      ]
     },
     {
       "code": "IRSX",
@@ -1013,7 +1046,10 @@
       "ipo": 101,
       "sector": "Teknologi",
       "board": "Pengembangan",
-      "former": "Aviana Sinar Abadi Tbk"
+      "former": "Aviana Sinar Abadi Tbk",
+      "uw": [
+        "Shinhan Sekuritas Indonesia"
+      ]
     },
     {
       "code": "CHIP",
@@ -1032,7 +1068,11 @@
       "listed": "2023-02-08",
       "ipo": 100,
       "sector": "Kesehatan",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Danatama Makmur Sekuritas",
+        "KB Valbury Sekuritas"
+      ]
     },
     {
       "code": "PACK",
@@ -1041,7 +1081,10 @@
       "ipo": 162,
       "sector": "Barang Baku",
       "board": "Akselerasi",
-      "former": "Solusi Kemasan Digital Tbk"
+      "former": "Solusi Kemasan Digital Tbk",
+      "uw": [
+        "NH Korindo Sekuritas Indonesia"
+      ]
     },
     {
       "code": "VAST",
@@ -1049,7 +1092,10 @@
       "listed": "2023-02-08",
       "ipo": 108,
       "sector": "Properti & Real Estat",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Erdikha Elit Sekuritas"
+      ]
     },
     {
       "code": "KING",
@@ -1057,7 +1103,10 @@
       "listed": "2023-02-16",
       "ipo": 130,
       "sector": "Perindustrian",
-      "board": "Akselerasi"
+      "board": "Akselerasi",
+      "uw": [
+        "NH Korindo Sekuritas Indonesia"
+      ]
     },
     {
       "code": "PGEO",
@@ -1069,7 +1118,11 @@
       "uw": [
         "Mandiri Sekuritas",
         "CLSA Sekuritas Indonesia",
-        "Credit Suisse Sekuritas Indonesia"
+        "Credit Suisse Sekuritas Indonesia",
+        "HSBC Sekuritas Indonesia",
+        "Bahana Sekuritas",
+        "Danasakti Sekuritas Indonesia",
+        "Samuel Sekuritas Indonesia"
       ]
     },
     {
@@ -1081,7 +1134,8 @@
       "board": "Pengembangan",
       "former": "Lini Imaji Kreasi Ekosistem Tbk",
       "uw": [
-        "Indo Capital Sekuritas"
+        "Indo Capital Sekuritas",
+        "KGI Sekuritas Indonesia"
       ]
     },
     {
@@ -1114,7 +1168,10 @@
       "listed": "2023-03-06",
       "ipo": 120,
       "sector": "Perindustrian",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "NH Korindo Sekuritas Indonesia"
+      ]
     },
     {
       "code": "CUAN",
@@ -1122,7 +1179,11 @@
       "listed": "2023-03-08",
       "ipo": 220,
       "sector": "Energi",
-      "board": "Utama"
+      "board": "Utama",
+      "uw": [
+        "Henan Putihrai Sekuritas",
+        "BRI Danareksa Sekuritas"
+      ]
     },
     {
       "code": "SAGE",
@@ -1130,7 +1191,11 @@
       "listed": "2023-03-08",
       "ipo": 100,
       "sector": "Properti & Real Estat",
-      "board": "Pemantauan Khusus"
+      "board": "Pemantauan Khusus",
+      "uw": [
+        "Danatama Makmur Sekuritas",
+        "Aartha Sekuritas Indonesia"
+      ]
     },
     {
       "code": "TRON",
@@ -1154,7 +1219,10 @@
         "BRI Danareksa Sekuritas",
         "Mirae Asset Sekuritas Indonesia",
         "Sucor Sekuritas",
-        "Samuel Sekuritas Indonesia"
+        "Samuel Sekuritas Indonesia",
+        "Yulie Sekuritas Indonesia Tbk",
+        "Phillip Sekuritas Indonesia",
+        "Danasakti Sekuritas Indonesia"
       ]
     },
     {
@@ -1214,7 +1282,11 @@
       "listed": "2023-04-18",
       "ipo": 100,
       "sector": "Teknologi",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Samuel Sekuritas Indonesia",
+        "Sucor Sekuritas"
+      ]
     },
     {
       "code": "MBMA",
@@ -1225,7 +1297,12 @@
       "board": "Utama",
       "uw": [
         "Indo Premier Sekuritas",
-        "Trimegah Sekuritas Indonesia"
+        "Trimegah Sekuritas Indonesia",
+        "UBS Sekuritas Indonesia",
+        "Macquarie Sekuritas Indonesia",
+        "Sucor Sekuritas",
+        "Aldiracita Sekuritas Indonesia",
+        "Ciptadana Sekuritas Asia"
       ]
     },
     {
@@ -1236,7 +1313,8 @@
       "sector": "Teknologi",
       "board": "Akselerasi",
       "uw": [
-        "Indo Capital Sekuritas"
+        "Indo Capital Sekuritas",
+        "KGI Sekuritas Indonesia"
       ]
     },
     {
@@ -1245,7 +1323,11 @@
       "listed": "2023-05-08",
       "ipo": 100,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Indo Capital Sekuritas",
+        "KGI Sekuritas Indonesia"
+      ]
     },
     {
       "code": "JATI",
@@ -1253,7 +1335,11 @@
       "listed": "2023-05-08",
       "ipo": 100,
       "sector": "Teknologi",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "KGI Sekuritas Indonesia",
+        "Shinhan Sekuritas Indonesia"
+      ]
     },
     {
       "code": "RAAM",
@@ -1261,7 +1347,11 @@
       "listed": "2023-05-08",
       "ipo": 234,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Utama"
+      "board": "Utama",
+      "uw": [
+        "UOB Kay Hian Sekuritas",
+        "Sucor Sekuritas"
+      ]
     },
     {
       "code": "TYRE",
@@ -1269,7 +1359,10 @@
       "listed": "2023-05-08",
       "ipo": 138,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Victoria Sekuritas Indonesia"
+      ]
     },
     {
       "code": "MPXL",
@@ -1288,7 +1381,12 @@
       "listed": "2023-05-12",
       "ipo": 100,
       "sector": "Perindustrian",
-      "board": "Utama"
+      "board": "Utama",
+      "uw": [
+        "MNC Sekuritas",
+        "KB Valbury Sekuritas",
+        "Erdikha Elit Sekuritas"
+      ]
     },
     {
       "code": "KLAS",
@@ -1296,7 +1394,10 @@
       "listed": "2023-06-12",
       "ipo": 146,
       "sector": "Transportasi & Logistik",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Panin Sekuritas Tbk"
+      ]
     },
     {
       "code": "MAXI",
@@ -1315,7 +1416,12 @@
       "listed": "2023-06-19",
       "ipo": 100,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Samuel Sekuritas Indonesia",
+        "Ciptadana Sekuritas Asia",
+        "Trimegah Sekuritas Indonesia Tbk"
+      ]
     },
     {
       "code": "RELF",
@@ -1323,7 +1429,10 @@
       "listed": "2023-06-22",
       "ipo": 90,
       "sector": "Properti & Real Estat",
-      "board": "Akselerasi"
+      "board": "Akselerasi",
+      "uw": [
+        "UOB Kay Hian Sekuritas"
+      ]
     },
     {
       "code": "AMMN",
@@ -1336,7 +1445,10 @@
         "BNI Sekuritas",
         "CLSA Sekuritas Indonesia",
         "Mandiri Sekuritas",
-        "DBS Vickers Sekuritas Indonesia"
+        "DBS Vickers Sekuritas Indonesia",
+        "BRI Danareksa Sekuritas",
+        "Maybank Sekuritas Indonesia",
+        "Samuel Sekuritas Indonesia"
       ]
     },
     {
@@ -1345,7 +1457,10 @@
       "listed": "2023-07-10",
       "ipo": 125,
       "sector": "Perindustrian",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "NH Korindo Sekuritas Indonesia"
+      ]
     },
     {
       "code": "GRPM",
@@ -1353,7 +1468,10 @@
       "listed": "2023-07-10",
       "ipo": 120,
       "sector": "Barang Konsumen Primer",
-      "board": "Akselerasi"
+      "board": "Akselerasi",
+      "uw": [
+        "NH Korindo Sekuritas Indonesia"
+      ]
     },
     {
       "code": "TGUK",
@@ -1361,7 +1479,10 @@
       "listed": "2023-07-10",
       "ipo": 110,
       "sector": "Barang Konsumen Primer",
-      "board": "Pemantauan Khusus"
+      "board": "Pemantauan Khusus",
+      "uw": [
+        "Semesta Indovest Sekuritas"
+      ]
     },
     {
       "code": "WIDI",
@@ -1369,7 +1490,10 @@
       "listed": "2023-07-10",
       "ipo": 100,
       "sector": "Perindustrian",
-      "board": "Akselerasi"
+      "board": "Akselerasi",
+      "uw": [
+        "Aartha Sekuritas Indonesia"
+      ]
     },
     {
       "code": "INET",
@@ -1377,7 +1501,10 @@
       "listed": "2023-07-24",
       "ipo": 101,
       "sector": "Infrastruktur",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Shinhan Sekuritas Indonesia"
+      ]
     },
     {
       "code": "MAHA",
@@ -1385,7 +1512,10 @@
       "listed": "2023-07-25",
       "ipo": 118,
       "sector": "Energi",
-      "board": "Utama"
+      "board": "Utama",
+      "uw": [
+        "Trimegah Sekuritas Indonesia Tbk"
+      ]
     },
     {
       "code": "RMKO",
@@ -1404,7 +1534,13 @@
       "listed": "2023-08-02",
       "ipo": 270,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Indo Premier Sekuritas",
+        "J.P. Morgan Sekuritas Indonesia",
+        "Mandiri Sekuritas",
+        "UBS Sekuritas Indonesia"
+      ]
     },
     {
       "code": "FOLK",
@@ -1412,7 +1548,11 @@
       "listed": "2023-08-07",
       "ipo": 100,
       "sector": "Perindustrian",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "KGI Sekuritas Indonesia",
+        "Samuel Sekuritas Indonesia"
+      ]
     },
     {
       "code": "HBAT",
@@ -1431,7 +1571,12 @@
       "listed": "2023-08-08",
       "ipo": 100,
       "sector": "Teknologi",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Mirae Asset Sekuritas Indonesia",
+        "Sucor Sekuritas",
+        "Trimegah Sekuritas Indonesia Tbk"
+      ]
     },
     {
       "code": "ERAL",
@@ -1451,7 +1596,10 @@
       "listed": "2023-08-08",
       "ipo": 120,
       "sector": "Properti & Real Estat",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Erdikha Elit Sekuritas"
+      ]
     },
     {
       "code": "PPRI",
@@ -1459,7 +1607,10 @@
       "listed": "2023-08-08",
       "ipo": 140,
       "sector": "Barang Baku",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Indo Capital Sekuritas"
+      ]
     },
     {
       "code": "HUMI",
@@ -1467,7 +1618,10 @@
       "listed": "2023-08-09",
       "ipo": 100,
       "sector": "Energi",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Reliance Sekuritas Indonesia Tbk"
+      ]
     },
     {
       "code": "LMAX",
@@ -1488,7 +1642,8 @@
       "sector": "Perindustrian",
       "board": "Pengembangan",
       "uw": [
-        "Trimegah Sekuritas Indonesia"
+        "Trimegah Sekuritas Indonesia",
+        "Indo Premier Sekuritas"
       ]
     },
     {
@@ -1509,7 +1664,11 @@
       "listed": "2023-08-28",
       "ipo": 115,
       "sector": "Kesehatan",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Shinhan Sekuritas Indonesia",
+        "Elit Sukses Sekuritas"
+      ]
     },
     {
       "code": "BABY",
@@ -1517,7 +1676,10 @@
       "listed": "2023-09-07",
       "ipo": 266,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "UOB Kay Hian Sekuritas"
+      ]
     },
     {
       "code": "AEGS",
@@ -1525,7 +1687,10 @@
       "listed": "2023-09-11",
       "ipo": 100,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Akselerasi"
+      "board": "Akselerasi",
+      "uw": [
+        "Shinhan Sekuritas Indonesia"
+      ]
     },
     {
       "code": "IOTF",
@@ -1533,12 +1698,16 @@
       "listed": "2023-10-06",
       "ipo": 100,
       "sector": "Teknologi",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "KB Valbury Sekuritas",
+        "Shinhan Sekuritas Indonesia"
+      ]
     },
     {
       "code": "KOCI",
       "name": "Kokoh Exa Nusantara",
-      "listed": "2023-10-07",
+      "listed": "2023-10-06",
       "ipo": 120,
       "sector": "Properti & Real Estat",
       "board": "Pengembangan",
@@ -1564,7 +1733,10 @@
       "listed": "2023-10-09",
       "ipo": 198,
       "sector": "Barang Konsumen Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "NH Korindo Sekuritas Indonesia"
+      ]
     },
     {
       "code": "STRK",
@@ -1572,7 +1744,13 @@
       "listed": "2023-10-10",
       "ipo": 100,
       "sector": "Barang Konsumen Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Aartha Sekuritas Indonesia",
+        "Panca Global Sekuritas",
+        "KGI Sekuritas Indonesia",
+        "Waterfront Sekuritas Indonesia"
+      ]
     },
     {
       "code": "KOKA",
@@ -1592,7 +1770,10 @@
       "listed": "2023-10-11",
       "ipo": 100,
       "sector": "Transportasi & Logistik",
-      "board": "Akselerasi"
+      "board": "Akselerasi",
+      "uw": [
+        "Elit Sukses Sekuritas"
+      ]
     },
     {
       "code": "UDNG",
@@ -1603,7 +1784,8 @@
       "board": "Akselerasi",
       "uw": [
         "MNC Sekuritas",
-        "KB Valbury Sekuritas"
+        "KB Valbury Sekuritas",
+        "Korea Investment and Sekuritas Indonesia"
       ]
     },
     {
@@ -1612,7 +1794,10 @@
       "listed": "2023-11-08",
       "ipo": 165,
       "sector": "Kesehatan",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "OCBC Sekuritas Indonesia"
+      ]
     },
     {
       "code": "MSTI",
@@ -1632,7 +1817,10 @@
       "listed": "2023-11-08",
       "ipo": 120,
       "sector": "Energi",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Erdikha Elit Sekuritas"
+      ]
     },
     {
       "code": "AYAM",
@@ -1640,7 +1828,10 @@
       "listed": "2023-11-30",
       "ipo": 100,
       "sector": "Barang Konsumen Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "UOB Kay Hian Sekuritas"
+      ]
     },
     {
       "code": "SURI",
@@ -1648,7 +1839,10 @@
       "listed": "2023-12-07",
       "ipo": 170,
       "sector": "Kesehatan",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Shinhan Sekuritas Indonesia"
+      ]
     },
     {
       "code": "ASLI",
@@ -1656,7 +1850,10 @@
       "listed": "2024-01-05",
       "ipo": 100,
       "sector": "Infrastruktur",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "NH Korindo Sekuritas Indonesia"
+      ]
     },
     {
       "code": "CGAS",
@@ -1675,7 +1872,12 @@
       "listed": "2024-01-09",
       "ipo": 438,
       "sector": "Barang Baku",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "KB Valbury Sekuritas",
+        "Trimegah Sekuritas Indonesia Tbk",
+        "UOB Kay Hian Sekuritas"
+      ]
     },
     {
       "code": "MSJA",
@@ -1697,7 +1899,8 @@
       "sector": "Barang Baku",
       "board": "Pengembangan",
       "uw": [
-        "MNC Sekuritas"
+        "MNC Sekuritas",
+        "Erdikha Elit Sekuritas"
       ]
     },
     {
@@ -1706,7 +1909,10 @@
       "listed": "2024-01-11",
       "ipo": 108,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "UOB Kay Hian Sekuritas"
+      ]
     },
     {
       "code": "MANG",
@@ -1714,15 +1920,21 @@
       "listed": "2024-01-11",
       "ipo": 100,
       "sector": "Infrastruktur",
-      "board": "Akselerasi"
+      "board": "Akselerasi",
+      "uw": [
+        "Panca Global Sekuritas"
+      ]
     },
     {
       "code": "GRPH",
       "name": "Griptha Putra Persada Tbk",
-      "listed": "2024-01-17",
+      "listed": "2024-01-18",
       "ipo": 103,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Elit Sukses Sekuritas"
+      ]
     },
     {
       "code": "SMGA",
@@ -1730,7 +1942,10 @@
       "listed": "2024-01-30",
       "ipo": 105,
       "sector": "Barang Baku",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Victoria Sekuritas Indonesia"
+      ]
     },
     {
       "code": "ALII",
@@ -1738,7 +1953,11 @@
       "listed": "2024-02-07",
       "ipo": 272,
       "sector": "Energi",
-      "board": "Utama"
+      "board": "Utama",
+      "uw": [
+        "Ciptadana Sekuritas Asia",
+        "Samuel Sekuritas Indonesia"
+      ]
     },
     {
       "code": "MPIX",
@@ -1746,7 +1965,11 @@
       "listed": "2024-02-07",
       "ipo": 268,
       "sector": "Teknologi",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "RHB Sekuritas Indonesia",
+        "KGI Sekuritas Indonesia"
+      ]
     },
     {
       "code": "TOSK",
@@ -1792,7 +2015,8 @@
       "sector": "Barang Konsumen Non-Primer",
       "board": "Akselerasi",
       "uw": [
-        "MNC Sekuritas"
+        "MNC Sekuritas",
+        "Erdikha Elit Sekuritas"
       ]
     },
     {
@@ -1857,7 +2081,13 @@
       "listed": "2024-04-16",
       "ipo": 100,
       "sector": "Energi",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Aartha Sekuritas Indonesia",
+        "Panca Global Sekuritas",
+        "KGI Sekuritas Indonesia",
+        "Waterfront Sekuritas Indonesia"
+      ]
     },
     {
       "code": "MHKI",
@@ -1920,7 +2150,12 @@
       "listed": "2024-07-05",
       "ipo": 105,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "MNC Sekuritas",
+        "Erdikha Elit Sekuritas",
+        "KB Valbury Sekuritas"
+      ]
     },
     {
       "code": "BLES",
@@ -2019,7 +2254,11 @@
       "listed": "2024-10-08",
       "ipo": 195,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "UOB Kay Hian Sekuritas",
+        "UOB Kay Hian Sekuritas"
+      ]
     },
     {
       "code": "DAAZ",
@@ -2061,7 +2300,10 @@
       "listed": "2024-12-05",
       "ipo": 5550,
       "sector": "Energi",
-      "board": "Utama"
+      "board": "Utama",
+      "uw": [
+        "Trimegah Sekuritas Indonesia Tbk"
+      ]
     },
     {
       "code": "MDIY",
@@ -2069,7 +2311,11 @@
       "listed": "2024-12-19",
       "ipo": 1650,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Utama"
+      "board": "Utama",
+      "uw": [
+        "CIMB Niaga Sekuritas",
+        "Mandiri Sekuritas"
+      ]
     },
     {
       "code": "KSIX",
@@ -2111,7 +2357,10 @@
       "listed": "2025-01-09",
       "ipo": 210,
       "sector": "Barang Konsumen Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "NH Korindo Sekuritas Indonesia"
+      ]
     },
     {
       "code": "HGII",
@@ -2131,7 +2380,10 @@
       "listed": "2025-01-13",
       "ipo": 4060,
       "sector": "Properti & Real Estat",
-      "board": "Utama"
+      "board": "Utama",
+      "uw": [
+        "Trimegah Sekuritas Indonesia Tbk"
+      ]
     },
     {
       "code": "DGWG",
@@ -2142,7 +2394,8 @@
       "board": "Utama",
       "uw": [
         "Samuel Sekuritas Indonesia",
-        "Shinhan Sekuritas Indonesia"
+        "Shinhan Sekuritas Indonesia",
+        "BRI Danareksa Sekuritas"
       ]
     },
     {
@@ -2220,7 +2473,10 @@
       "listed": "2025-05-08",
       "ipo": 132,
       "sector": "Kesehatan",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "MNC Sekuritas"
+      ]
     },
     {
       "code": "ASPR",
@@ -2250,7 +2506,15 @@
       "listed": "2025-07-09",
       "ipo": 190,
       "sector": "Infrastruktur",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "BCA Sekuritas",
+        "BNI Sekuritas",
+        "DBS Vickers Sekuritas Indonesia",
+        "Henan Putihrai Sekuritas",
+        "OCBC Sekuritas Indonesia",
+        "Trimegah Sekuritas Indonesia Tbk"
+      ]
     },
     {
       "code": "COIN",
@@ -2269,7 +2533,10 @@
       "listed": "2025-07-10",
       "ipo": 250,
       "sector": "Transportasi & Logistik",
-      "board": "Utama"
+      "board": "Utama",
+      "uw": [
+        "BCA Sekuritas"
+      ]
     },
     {
       "code": "CHEK",
@@ -2299,7 +2566,10 @@
       "listed": "2025-07-10",
       "ipo": 180,
       "sector": "Barang Konsumen Non-Primer",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Korea Investment and Sekuritas Indonesia"
+      ]
     },
     {
       "code": "EMAS",
@@ -2320,7 +2590,10 @@
       "listed": "2025-11-06",
       "ipo": 330,
       "sector": "Transportasi & Logistik",
-      "board": "Pengembangan"
+      "board": "Pengembangan",
+      "uw": [
+        "Pilarmas Investindo Sekuritas"
+      ]
     },
     {
       "code": "RLCO",
@@ -2353,7 +2626,12 @@
       "listed": "2026-04-10",
       "ipo": 168,
       "sector": "Transportasi & Logistik",
-      "board": ""
+      "board": "",
+      "uw": [
+        "OCBC Sekuritas Indonesia",
+        "Semesta Indovest Sekuritas",
+        "Indo Capital Sekuritas"
+      ]
     },
     {
       "code": "JECX",
@@ -2397,7 +2675,9 @@
       "board": "",
       "uw": [
         "BRI Danareksa Sekuritas",
-        "INA Sekuritas Indonesia"
+        "INA Sekuritas Indonesia",
+        "Yulie Sekuritas Indonesia Tbk",
+        "Investindo Nusantara Sekuritas"
       ]
     },
     {
