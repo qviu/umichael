@@ -277,10 +277,10 @@
     {
       "code": "BBIA",
       "name": "PT Bank UOB Buana Tbk (kini Bank UOB Indonesia)",
-      "date": "2008",
+      "date": "2008-11-19",
       "type": "voluntary",
       "reason": "go private, disetujui RUPSLB 22 Agu 2008",
-      "src": "Laporan Tahunan UOB Buana 2009; detikFinance Jun 2008"
+      "src": "Laporan Tahunan UOB Buana 2009; detikFinance Jun 2008; tanggal efektif dari pengguna"
     }
   ]
 }
