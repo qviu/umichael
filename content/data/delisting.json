@@ -779,12 +779,36 @@
       "src": "Laporan Tahunan BEI 2008, tabel Perusahaan Delisting"
     },
     {
+      "code": "PGIN",
+      "name": "PT Procter & Gamble Indonesia Tbk",
+      "date": "2003-12-03",
+      "type": "unknown",
+      "reason": "alasan belum diketahui; dihapus juga dari Bursa Efek Surabaya 7 Jun 2004",
+      "src": "Laporan Tahunan BEJ 2003; https://www.ksei.co.id/Announcement/Files/0960_pembatalan%20pendaft.%20PGIN_%20pr.pdf"
+    },
+    {
       "code": "TPIA",
       "name": "PT Tri Polyta Indonesia Tbk",
       "date": "2003",
       "type": "forced",
       "reason": "tidak menyampaikan laporan keuangan; rugi 5 tahun berturut-turut; tercatat kembali (relisting) 26 Mei 2008 (kini Chandra Asri Pacific)",
       "src": "Laporan Tahunan BEJ 2003; Laporan Tahunan BEI 2008; https://www.hukumonline.com/berita/a/kreditur-minta-pengadilan-pailitkan-tri-polyta-hol8298"
+    },
+    {
+      "code": "MWON",
+      "name": "PT Miwon Indonesia Tbk",
+      "date": "2003",
+      "type": "unknown",
+      "reason": "alasan belum diketahui",
+      "src": "Laporan Tahunan BEJ 2003; kode dari https://www.indoexchange.com/jsx/mwon.html"
+    },
+    {
+      "code": "MANY",
+      "name": "PT Manly Unitama Finance Tbk",
+      "date": "2003",
+      "type": "unknown",
+      "reason": "alasan belum diketahui",
+      "src": "Laporan Tahunan BEJ 2003; kode dari https://www.bloomberg.com/profile/company/MANY:IJ"
     }
   ]
 }

@@ -1052,7 +1052,7 @@ addEventListener("DOMContentLoaded", () => { const f = document.getElementById("
 // ---------- Riwayat saham delisting BEI (content/data/delisting.json) ----------
 {
   const dl = JSON.parse(await readFile(join(ROOT, "content", "data", "delisting.json"), "utf8"));
-  const TYPE = { forced: "Delisting paksa", voluntary: "Delisting sukarela", merger: "Merger" };
+  const TYPE = { forced: "Delisting paksa", voluntary: "Delisting sukarela", merger: "Merger", unknown: "Jenis belum diketahui" };
   const rows = [...dl.items].sort((a, b) => b.date.slice(0, 4).localeCompare(a.date.slice(0, 4)) || b.date.localeCompare(a.date) || a.code.localeCompare(b.code));
   const years = [...new Set(rows.map((x) => x.date.slice(0, 4)))];
   await out("saham/delisting/index.html", layout({
