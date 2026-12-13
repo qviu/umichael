@@ -947,6 +947,22 @@
       "src": "https://finance.detik.com/bursa-dan-valas/d-227609/desember-texmaco-wahana-jaya-akan-delisting-dari-bej"
     },
     {
+      "code": "KIAS",
+      "name": "PT Keramika Indonesia Assosiasi Tbk",
+      "date": "2004-09-29",
+      "type": "forced",
+      "reason": "dihapus dari Bursa Efek Jakarta (Peng-07 dan Peng-11/BEJ-PSR/DEL, 23 Agu dan 23 Sep 2004); saham tetap tercatat dan kini masih diperdagangkan di BEI",
+      "src": "http://finance.detik.com/read/2004/08/23/103155/195522/6/delisting-kias-dan-aldi-efektif-pada-29-september-2004; Laporan keuangan KIAS Q3 2024"
+    },
+    {
+      "code": "ALDI",
+      "name": "PT Alter Abadi Tbk",
+      "date": "2004-09-29",
+      "type": "forced",
+      "reason": "kinerja keuangan dan operasional sangat buruk, restrukturisasi utang tak selesai, defisiensi modal, opini disclaimer 6 tahun; disuspensi",
+      "src": "http://finance.detik.com/read/2004/08/23/103155/195522/6/delisting-kias-dan-aldi-efektif-pada-29-september-2004"
+    },
+    {
       "code": "ADFO",
       "name": "PT Adindo Foresta Indonesia Tbk",
       "date": "2004-03-11",
@@ -959,8 +975,24 @@
       "name": "PT Lippo Land Development Tbk",
       "date": "2004",
       "type": "merger",
-      "reason": "merger ke PT Lippo Karawaci Tbk (LPKR) bersama 7 perusahaan Grup Lippo; efektif 30 Jul 2004 (laporan tahunan LPKR) atau 2 Agu 2004",
-      "src": "detikFinance 15 Mei 2004; Laporan Tahunan LPKR 2006"
+      "reason": "merger ke PT Lippo Karawaci Tbk (LPKR) bersama LPLD, BGMT dan HPSB; efektif 30 Jul 2004 (laporan tahunan LPKR) atau 2 Agu 2004",
+      "src": "KSEI-6288/JKS/0704; detikFinance 15 Mei 2004; Laporan Tahunan LPKR 2006"
+    },
+    {
+      "code": "HPSB",
+      "name": "PT Aryaduta Hotels Tbk",
+      "date": "2004",
+      "type": "merger",
+      "reason": "merger ke PT Lippo Karawaci Tbk (LPKR) bersama LPLD, BGMT dan HPSB; efektif 30 Jul 2004 (laporan tahunan LPKR) atau 2 Agu 2004",
+      "src": "KSEI-6288/JKS/0704; detikFinance 15 Mei 2004; Laporan Tahunan LPKR 2006"
+    },
+    {
+      "code": "BGMT",
+      "name": "PT Siloam Health Care Tbk (d/h Baligraha Medikatama)",
+      "date": "2004",
+      "type": "merger",
+      "reason": "merger ke PT Lippo Karawaci Tbk (LPKR) bersama LPLD, BGMT dan HPSB; efektif 30 Jul 2004 (laporan tahunan LPKR) atau 2 Agu 2004",
+      "src": "KSEI-6288/JKS/0704; detikFinance 15 Mei 2004; Laporan Tahunan LPKR 2006"
     },
     {
       "code": "PGIN",
