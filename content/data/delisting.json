@@ -779,12 +779,28 @@
       "src": "Laporan Tahunan BEI 2008, tabel Perusahaan Delisting"
     },
     {
+      "code": "DNKS",
+      "name": "PT Dankos Laboratories Tbk",
+      "date": "2005-12-21",
+      "type": "merger",
+      "reason": "melebur ke Kalbe Farma (KLBF); 1 DNKS = 1,34 KLBF",
+      "src": "https://finance.detik.com/bursa-dan-valas/d-502450/efektif-merger-bej-delisting-saham-dankos-rabu-besok"
+    },
+    {
       "code": "BGIN",
       "name": "PT Bank Global Internasional Tbk",
-      "date": "2005",
+      "date": "2005-01-18",
       "type": "forced",
-      "reason": "izin usaha dicabut dan dilikuidasi Bank Indonesia; suspensi sejak 9 Des 2004",
-      "src": "https://finance.detik.com/bursa-dan-valas/d-273189/dilikuidasi-bi-bej-segera-delisting-saham-bank-global"
+      "reason": "izin usaha dicabut Bank Indonesia (13 Jan 2005); suspensi sejak 9 Des 2004",
+      "src": "https://www.tempo.co/arsip/bej-resmi-i-delisting-i-bank-global-1997775; https://finance.detik.com/bursa-dan-valas/d-273189/dilikuidasi-bi-bej-segera-delisting-saham-bank-global"
+    },
+    {
+      "code": "KOMI",
+      "name": "PT Komatsu Indonesia Tbk",
+      "date": "2005",
+      "type": "voluntary",
+      "reason": "go private (kebijakan global Komatsu Ltd); tender offer Rp8.500/saham; permohonan delisting 12 Des 2005",
+      "src": "https://finance.detik.com/bursa-dan-valas/d-446129/rups-setujui-delisting-komatsu; Laporan Tahunan BEJ 2005"
     },
     {
       "code": "BNPK",
