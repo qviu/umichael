@@ -405,15 +405,23 @@
     {
       "code": "DAJK",
       "name": "PT Dwi Aneka Jaya Kemasindo Tbk",
-      "date": "2018-05-17",
+      "date": "2018-05-18",
       "type": "forced",
       "reason": "pailit",
       "src": "https://market.bisnis.com/read/20180517/192/796479/dwi-aneka-jaya-dajk-resmi-delisting-dari-bursa"
     },
     {
+      "code": "SQBI",
+      "name": "Saham preferen Taisho Pharmaceutical Indonesia",
+      "date": "2018-03-20",
+      "type": "voluntary",
+      "reason": "go private, free float hanya 2%; permohonan delisting Okt 2017",
+      "src": "IDX Fact Book 2018, Stocks Delisting in 2018"
+    },
+    {
       "code": "SQBB",
       "name": "PT Taisho Pharmaceutical Indonesia Tbk",
-      "date": "2018-03-21",
+      "date": "2018-03-20",
       "type": "voluntary",
       "reason": "go private, free float hanya 2%; permohonan delisting Okt 2017",
       "src": "Kontan 26 Okt 2017; Okezone, Bareksa Jan 2018; tanggal efektif dari pengguna"
@@ -483,17 +491,9 @@
       "src": "https://www.bareksa.com/berita/berita-ekonomi-terkini/2017-01-13/terkait-merger-ctrp-dan-ctrs-delisting-19-januari-2017/amp"
     },
     {
-      "code": "DAVO",
-      "name": "PT Davomas Abadi Tbk",
-      "date": "2015-01-21",
-      "type": "forced",
-      "reason": "suspensi sejak Maret 2012; perseroan sulit dihubungi",
-      "src": "https://investasi.kontan.co.id/news/davo-akan-resmi-delisting-januari-2015"
-    },
-    {
       "code": "UNTX",
       "name": "PT Unitex Tbk",
-      "date": "2015",
+      "date": "2015-12-07",
       "type": "voluntary",
       "reason": "go private; saham tidak likuid",
       "src": "https://market.bisnis.com/read/20150410/192/421510/unitex-go-private-ini-6-alasan-perusahaan-keluar-dari-bei; https://investasi.kontan.co.id/news/sembilan-saham-masuk-radar-forced-delisting"
@@ -501,10 +501,18 @@
     {
       "code": "BAEK",
       "name": "PT Bank Ekonomi Raharja Tbk (kini Bank HSBC Indonesia)",
-      "date": "2015",
+      "date": "2015-09-10",
       "type": "voluntary",
       "reason": "go private sebagai langkah merger dengan HSBC Indonesia; tender offer Rp10.000/saham",
       "src": "Bisnis.com Feb dan Mei 2015; CNN Indonesia"
+    },
+    {
+      "code": "DAVO",
+      "name": "PT Davomas Abadi Tbk",
+      "date": "2015-01-21",
+      "type": "forced",
+      "reason": "suspensi sejak Maret 2012; perseroan sulit dihubungi",
+      "src": "https://investasi.kontan.co.id/news/davo-akan-resmi-delisting-januari-2015"
     },
     {
       "code": "ASIA",
