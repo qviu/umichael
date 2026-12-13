@@ -753,6 +753,14 @@
       "type": "forced",
       "reason": "tidak memenuhi syarat pencatatan; masalah kelangsungan usaha (going concern)",
       "src": "https://www.emitennews.com/news/punya-saham-sudi-delisting-2008-kini-mau-buyback-rp1"
+    },
+    {
+      "code": "SUBA",
+      "name": "PT Suba Indah Tbk",
+      "date": "2008",
+      "type": "forced",
+      "reason": "pailit (putusan Pengadilan Niaga Jakarta Pusat, Januari 2008)",
+      "src": "Laporan Tahunan BEI 2008"
     }
   ]
 }
