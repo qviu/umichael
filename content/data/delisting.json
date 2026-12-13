@@ -715,20 +715,20 @@
       "src": "Kompas 30 Nov 2009; Antara; JSX Fact Book 2007 (tabel Delisted Companies)"
     },
     {
+      "code": "APEX",
+      "name": "PT Apexindo Pratama Duta Tbk",
+      "date": "2009-04-13",
+      "type": "forced",
+      "reason": "aturan chain listing dengan induk, Mitra International Resources (MIRA); relisting 5 Jun 2013",
+      "src": "Tempo, 28 Des 2009 \"Sebelas Anggota Tak Lagi Melantai di Bursa\"; https://market.bisnis.com/read/20130605/192/142994/apexindo-resmi-relisting-hari-ini"
+    },
+    {
       "code": "JAKA",
       "name": "PT Jaka Inti Realtindo Tbk",
       "date": "2009-02-19",
       "type": "forced",
       "reason": "tidak ada pemulihan usaha yang memadai; suspensi sejak 31 Jan 2007",
       "src": "https://finance.detik.com/bursa-dan-valas/d-1087220/saham-ades-disuspensi-jaka-delisting; Tempo, 28 Des 2009 \"Sebelas Anggota Tak Lagi Melantai di Bursa\""
-    },
-    {
-      "code": "APEX",
-      "name": "PT Apexindo Pratama Duta Tbk",
-      "date": "2009",
-      "type": "forced",
-      "reason": "aturan chain listing dengan induk, Mitra International Resources (MIRA); relisting 5 Jun 2013",
-      "src": "Tempo, 28 Des 2009 \"Sebelas Anggota Tak Lagi Melantai di Bursa\"; https://market.bisnis.com/read/20130605/192/142994/apexindo-resmi-relisting-hari-ini"
     },
     {
       "code": "BBIA",
