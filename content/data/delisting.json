@@ -777,6 +777,14 @@
       "type": "forced",
       "reason": "pailit (putusan Pengadilan Negeri/Niaga Jakarta Pusat)",
       "src": "Laporan Tahunan BEI 2008, tabel Perusahaan Delisting"
+    },
+    {
+      "code": "TPIA",
+      "name": "PT Tri Polyta Indonesia Tbk",
+      "date": "2003",
+      "type": "forced",
+      "reason": "tidak menyampaikan laporan keuangan; rugi 5 tahun berturut-turut; tercatat kembali (relisting) 26 Mei 2008 (kini Chandra Asri Pacific)",
+      "src": "Laporan Tahunan BEJ 2003; Laporan Tahunan BEI 2008; https://www.hukumonline.com/berita/a/kreditur-minta-pengadilan-pailitkan-tri-polyta-hol8298"
     }
   ]
 }
