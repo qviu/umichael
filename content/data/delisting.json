@@ -725,10 +725,10 @@
     {
       "code": "BBIA",
       "name": "PT Bank UOB Buana Tbk (kini Bank UOB Indonesia)",
-      "date": "2008-11-19",
+      "date": "2008-11-20",
       "type": "voluntary",
       "reason": "go private, disetujui RUPSLB 22 Agu 2008",
-      "src": "Laporan Tahunan UOB Buana 2009; detikFinance Jun 2008; tanggal efektif dari pengguna"
+      "src": "Laporan Tahunan BEI 2008, tabel Perusahaan Delisting"
     },
     {
       "code": "LPBN",
@@ -743,24 +743,32 @@
       "name": "PT Texmaco Jaya Tbk",
       "date": "2008-10-10",
       "type": "forced",
-      "reason": "suspensi sejak 20 Feb 2004 (ketidakpastian restrukturisasi utang)",
-      "src": "Tanggal efektif dari pengguna; https://finance.detik.com/bursa-dan-valas/d-682042/bej-ancam-texmaco-jaya"
+      "reason": "kelangsungan usaha diragukan; suspensi sejak 20 Feb 2004",
+      "src": "Laporan Tahunan BEI 2008, tabel Perusahaan Delisting"
+    },
+    {
+      "code": "BASS",
+      "name": "PT Bahtera Adimina Samudra Tbk",
+      "date": "2008-08-25",
+      "type": "forced",
+      "reason": "kelangsungan usaha diragukan (going concern)",
+      "src": "Laporan Tahunan BEI 2008, tabel Perusahaan Delisting"
     },
     {
       "code": "SUDI",
       "name": "PT Surya Dumai Industri Tbk",
       "date": "2008-02-05",
       "type": "forced",
-      "reason": "tidak memenuhi syarat pencatatan; masalah kelangsungan usaha (going concern)",
-      "src": "https://www.emitennews.com/news/punya-saham-sudi-delisting-2008-kini-mau-buyback-rp1"
+      "reason": "kelangsungan usaha diragukan (going concern)",
+      "src": "Laporan Tahunan BEI 2008, tabel Perusahaan Delisting; https://www.emitennews.com/news/punya-saham-sudi-delisting-2008-kini-mau-buyback-rp1"
     },
     {
       "code": "SUBA",
       "name": "PT Suba Indah Tbk",
-      "date": "2008",
+      "date": "2008-01-14",
       "type": "forced",
-      "reason": "pailit (putusan Pengadilan Niaga Jakarta Pusat, Januari 2008)",
-      "src": "Laporan Tahunan BEI 2008"
+      "reason": "pailit (putusan Pengadilan Negeri/Niaga Jakarta Pusat)",
+      "src": "Laporan Tahunan BEI 2008, tabel Perusahaan Delisting"
     }
   ]
 }
