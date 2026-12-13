@@ -711,8 +711,8 @@
       "name": "PT Bukaka Teknik Utama Tbk",
       "date": "2009-12-01",
       "type": "forced",
-      "reason": "tidak menambah saham beredar dalam 2 tahun sejak 30 Nov 2007 (eks Bursa Efek Surabaya); tercatat kembali (relisting) 29 Jun 2015",
-      "src": "Kompas 30 Nov 2009; Antara"
+      "reason": "dihapus dari Bursa Efek Jakarta 9 Agu 2006 (masih tercatat di Bursa Efek Surabaya); tidak menambah saham beredar dalam 2 tahun sejak 30 Nov 2007 (eks Bursa Efek Surabaya); tercatat kembali (relisting) 29 Jun 2015",
+      "src": "Kompas 30 Nov 2009; Antara; JSX Fact Book 2007 (tabel Delisted Companies)"
     },
     {
       "code": "JAKA",
@@ -779,12 +779,52 @@
       "src": "Laporan Tahunan BEI 2008, tabel Perusahaan Delisting"
     },
     {
+      "code": "GRIV",
+      "name": "PT Great River International Tbk",
+      "date": "2007-05-02",
+      "type": "unknown",
+      "reason": "alasan belum diketahui",
+      "src": "JSX Fact Book 2007 (tabel Delisted Companies)"
+    },
+    {
+      "code": "SHDA",
+      "name": "PT Sari Husada Tbk",
+      "date": "2007-04-23",
+      "type": "voluntary",
+      "reason": "go private; tender offer saham publik Rp6.550/saham",
+      "src": "JSX Fact Book 2007 (tabel Delisted Companies); https://www.hukumonline.com/berita/a/sari-husada-jadi-igo-privatei-hol15953/"
+    },
+    {
+      "code": "MKDO",
+      "name": "PT Makindo Tbk",
+      "date": "2007-04-02",
+      "type": "unknown",
+      "reason": "alasan belum diketahui",
+      "src": "JSX Fact Book 2007 (tabel Delisted Companies)"
+    },
+    {
+      "code": "KOPI",
+      "name": "PT Korpora Persada Investama Tbk",
+      "date": "2007-02-07",
+      "type": "unknown",
+      "reason": "alasan belum diketahui; tercatat kembali (relisting) 4 Mei 2015, kini PT Mitra Energi Persada Tbk",
+      "src": "JSX Fact Book 2007 (tabel Delisted Companies)"
+    },
+    {
+      "code": "ACAP",
+      "name": "PT Andhi Chandra Automotive Products Tbk",
+      "date": "2007-01-02",
+      "type": "unknown",
+      "reason": "alasan belum diketahui",
+      "src": "JSX Fact Book 2007 (tabel Delisted Companies)"
+    },
+    {
       "code": "GDWU",
       "name": "PT Kasogi International Tbk",
       "date": "2006-03-24",
       "type": "unknown",
       "reason": "alasan belum diketahui",
-      "src": "JSX Fact Book (tabel Delisted Companies)"
+      "src": "JSX Fact Book (tabel Delisted Companies); JSX Fact Book 2007 (tabel Delisted Companies)"
     },
     {
       "code": "RYAN",
@@ -792,7 +832,7 @@
       "date": "2006-02-13",
       "type": "unknown",
       "reason": "alasan belum diketahui",
-      "src": "JSX Fact Book (tabel Delisted Companies)"
+      "src": "JSX Fact Book (tabel Delisted Companies); JSX Fact Book 2007 (tabel Delisted Companies)"
     },
     {
       "code": "KOMI",
@@ -800,7 +840,7 @@
       "date": "2006-01-02",
       "type": "voluntary",
       "reason": "go private (kebijakan global Komatsu Ltd); tender offer Rp8.500/saham; permohonan delisting 12 Des 2005",
-      "src": "JSX Fact Book (tabel Delisted Companies); https://finance.detik.com/bursa-dan-valas/d-446129/rups-setujui-delisting-komatsu; Laporan Tahunan BEJ 2005"
+      "src": "JSX Fact Book (tabel Delisted Companies); https://finance.detik.com/bursa-dan-valas/d-446129/rups-setujui-delisting-komatsu; Laporan Tahunan BEJ 2005; JSX Fact Book 2007 (tabel Delisted Companies)"
     },
     {
       "code": "DNKS",
