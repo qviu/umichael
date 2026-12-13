@@ -779,12 +779,44 @@
       "src": "Laporan Tahunan BEI 2008, tabel Perusahaan Delisting"
     },
     {
+      "code": "GDWU",
+      "name": "PT Kasogi International Tbk",
+      "date": "2006-03-24",
+      "type": "unknown",
+      "reason": "alasan belum diketahui",
+      "src": "JSX Fact Book (tabel Delisted Companies)"
+    },
+    {
+      "code": "RYAN",
+      "name": "PT Ryane Adibusana Tbk",
+      "date": "2006-02-13",
+      "type": "unknown",
+      "reason": "alasan belum diketahui",
+      "src": "JSX Fact Book (tabel Delisted Companies)"
+    },
+    {
+      "code": "KOMI",
+      "name": "PT Komatsu Indonesia Tbk",
+      "date": "2006-01-02",
+      "type": "voluntary",
+      "reason": "go private (kebijakan global Komatsu Ltd); tender offer Rp8.500/saham; permohonan delisting 12 Des 2005",
+      "src": "JSX Fact Book (tabel Delisted Companies); https://finance.detik.com/bursa-dan-valas/d-446129/rups-setujui-delisting-komatsu; Laporan Tahunan BEJ 2005"
+    },
+    {
       "code": "DNKS",
       "name": "PT Dankos Laboratories Tbk",
       "date": "2005-12-21",
       "type": "merger",
       "reason": "melebur ke Kalbe Farma (KLBF); 1 DNKS = 1,34 KLBF",
-      "src": "https://finance.detik.com/bursa-dan-valas/d-502450/efektif-merger-bej-delisting-saham-dankos-rabu-besok"
+      "src": "JSX Fact Book (tabel Delisted Companies); https://finance.detik.com/bursa-dan-valas/d-502450/efektif-merger-bej-delisting-saham-dankos-rabu-besok"
+    },
+    {
+      "code": "TRPK",
+      "name": "PT Multi Agro Persada Tbk",
+      "date": "2005-10-25",
+      "type": "voluntary",
+      "reason": "delisting atas permintaan sendiri (menurut Laporan Tahunan BEJ 2005)",
+      "src": "JSX Fact Book (tabel Delisted Companies); Laporan Tahunan BEJ 2005"
     },
     {
       "code": "BGIN",
@@ -792,15 +824,7 @@
       "date": "2005-01-18",
       "type": "forced",
       "reason": "izin usaha dicabut Bank Indonesia (13 Jan 2005); suspensi sejak 9 Des 2004",
-      "src": "https://www.tempo.co/arsip/bej-resmi-i-delisting-i-bank-global-1997775; https://finance.detik.com/bursa-dan-valas/d-273189/dilikuidasi-bi-bej-segera-delisting-saham-bank-global"
-    },
-    {
-      "code": "KOMI",
-      "name": "PT Komatsu Indonesia Tbk",
-      "date": "2005",
-      "type": "voluntary",
-      "reason": "go private (kebijakan global Komatsu Ltd); tender offer Rp8.500/saham; permohonan delisting 12 Des 2005",
-      "src": "https://finance.detik.com/bursa-dan-valas/d-446129/rups-setujui-delisting-komatsu; Laporan Tahunan BEJ 2005"
+      "src": "JSX Fact Book (tabel Delisted Companies); https://www.tempo.co/arsip/bej-resmi-i-delisting-i-bank-global-1997775; https://finance.detik.com/bursa-dan-valas/d-273189/dilikuidasi-bi-bej-segera-delisting-saham-bank-global"
     },
     {
       "code": "BNPK",
