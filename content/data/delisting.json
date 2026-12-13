@@ -779,6 +779,46 @@
       "src": "Laporan Tahunan BEI 2008, tabel Perusahaan Delisting"
     },
     {
+      "code": "BGIN",
+      "name": "PT Bank Global Internasional Tbk",
+      "date": "2005",
+      "type": "forced",
+      "reason": "izin usaha dicabut dan dilikuidasi Bank Indonesia; suspensi sejak 9 Des 2004",
+      "src": "https://finance.detik.com/bursa-dan-valas/d-273189/dilikuidasi-bi-bej-segera-delisting-saham-bank-global"
+    },
+    {
+      "code": "BNPK",
+      "name": "PT Bank Pikko Tbk",
+      "date": "2004-12-15",
+      "type": "merger",
+      "reason": "melebur ke Bank CIC (BCIC) menjadi Bank Century",
+      "src": "https://finance.detik.com/bursa-dan-valas/d-229193/bank-century-efektif-beroperasi-mulai-1-desember; KSEI, konfirmasi harga oddlot BCIC 15 Des 2004"
+    },
+    {
+      "code": "BDPC",
+      "name": "PT Bank Danpac Tbk",
+      "date": "2004-12-15",
+      "type": "merger",
+      "reason": "melebur ke Bank CIC (BCIC) menjadi Bank Century",
+      "src": "https://finance.detik.com/bursa-dan-valas/d-229193/bank-century-efektif-beroperasi-mulai-1-desember; KSEI, konfirmasi harga oddlot BCIC 15 Des 2004"
+    },
+    {
+      "code": "UGAR",
+      "name": "PT Wahana Jaya Perkasa Tbk",
+      "date": "2004-12-01",
+      "type": "forced",
+      "reason": "kelangsungan usaha tidak berjalan normal",
+      "src": "https://finance.detik.com/bursa-dan-valas/d-227609/desember-texmaco-wahana-jaya-akan-delisting-dari-bej"
+    },
+    {
+      "code": "TPEN",
+      "name": "PT Texmaco Perkasa Engineering Tbk",
+      "date": "2004-12-01",
+      "type": "forced",
+      "reason": "kelangsungan usaha tidak berjalan normal",
+      "src": "https://finance.detik.com/bursa-dan-valas/d-227609/desember-texmaco-wahana-jaya-akan-delisting-dari-bej"
+    },
+    {
       "code": "PGIN",
       "name": "PT Procter & Gamble Indonesia Tbk",
       "date": "2003-12-03",
