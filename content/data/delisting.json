@@ -768,7 +768,7 @@
       "date": "2008-02-05",
       "type": "forced",
       "reason": "kelangsungan usaha diragukan (going concern)",
-      "src": "Laporan Tahunan BEI 2008, tabel Perusahaan Delisting; https://www.emitennews.com/news/punya-saham-sudi-delisting-2008-kini-mau-buyback-rp1"
+      "src": "Laporan Tahunan BEI 2008, tabel Perusahaan Delisting; https://www.emitennews.com/news/punya-saham-sudi-delisting-2008-kini-mau-buyback-rp1; IDX Fact Book 2008 (tabel Delisted Companies)"
     },
     {
       "code": "SUBA",
@@ -776,7 +776,31 @@
       "date": "2008-01-14",
       "type": "forced",
       "reason": "pailit (putusan Pengadilan Negeri/Niaga Jakarta Pusat)",
-      "src": "Laporan Tahunan BEI 2008, tabel Perusahaan Delisting"
+      "src": "Laporan Tahunan BEI 2008, tabel Perusahaan Delisting; IDX Fact Book 2008 (tabel Delisted Companies)"
+    },
+    {
+      "code": "MLND",
+      "name": "PT Mulialand Tbk",
+      "date": "2007-09-10",
+      "type": "unknown",
+      "reason": "alasan belum diketahui",
+      "src": "IDX Fact Book 2008 (tabel Delisted Companies)"
+    },
+    {
+      "code": "ANKB",
+      "name": "PT Bank Arta Niaga Kencana Tbk",
+      "date": "2007-08-31",
+      "type": "unknown",
+      "reason": "alasan belum diketahui",
+      "src": "IDX Fact Book 2008 (tabel Delisted Companies)"
+    },
+    {
+      "code": "SMPL",
+      "name": "PT Summitplast Tbk",
+      "date": "2007-06-05",
+      "type": "unknown",
+      "reason": "alasan belum diketahui",
+      "src": "IDX Fact Book 2008 (tabel Delisted Companies)"
     },
     {
       "code": "GRIV",
@@ -784,7 +808,7 @@
       "date": "2007-05-02",
       "type": "unknown",
       "reason": "alasan belum diketahui",
-      "src": "JSX Fact Book 2007 (tabel Delisted Companies)"
+      "src": "JSX Fact Book 2007 (tabel Delisted Companies); IDX Fact Book 2008 (tabel Delisted Companies)"
     },
     {
       "code": "SHDA",
@@ -792,7 +816,7 @@
       "date": "2007-04-23",
       "type": "voluntary",
       "reason": "go private; tender offer saham publik Rp6.550/saham",
-      "src": "JSX Fact Book 2007 (tabel Delisted Companies); https://www.hukumonline.com/berita/a/sari-husada-jadi-igo-privatei-hol15953/"
+      "src": "JSX Fact Book 2007 (tabel Delisted Companies); https://www.hukumonline.com/berita/a/sari-husada-jadi-igo-privatei-hol15953/; IDX Fact Book 2008 (tabel Delisted Companies)"
     },
     {
       "code": "MKDO",
@@ -800,7 +824,7 @@
       "date": "2007-04-02",
       "type": "unknown",
       "reason": "alasan belum diketahui",
-      "src": "JSX Fact Book 2007 (tabel Delisted Companies)"
+      "src": "JSX Fact Book 2007 (tabel Delisted Companies); IDX Fact Book 2008 (tabel Delisted Companies)"
     },
     {
       "code": "KOPI",
@@ -808,7 +832,7 @@
       "date": "2007-02-07",
       "type": "unknown",
       "reason": "alasan belum diketahui; tercatat kembali (relisting) 4 Mei 2015, kini PT Mitra Energi Persada Tbk",
-      "src": "JSX Fact Book 2007 (tabel Delisted Companies)"
+      "src": "JSX Fact Book 2007 (tabel Delisted Companies); IDX Fact Book 2008 (tabel Delisted Companies)"
     },
     {
       "code": "ACAP",
@@ -816,7 +840,7 @@
       "date": "2007-01-02",
       "type": "unknown",
       "reason": "alasan belum diketahui",
-      "src": "JSX Fact Book 2007 (tabel Delisted Companies)"
+      "src": "JSX Fact Book 2007 (tabel Delisted Companies); IDX Fact Book 2008 (tabel Delisted Companies)"
     },
     {
       "code": "GDWU",
