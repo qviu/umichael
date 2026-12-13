@@ -931,6 +931,14 @@
       "src": "https://finance.detik.com/bursa-dan-valas/d-227609/desember-texmaco-wahana-jaya-akan-delisting-dari-bej"
     },
     {
+      "code": "ADFO",
+      "name": "PT Adindo Foresta Indonesia Tbk",
+      "date": "2004-03-11",
+      "type": "forced",
+      "reason": "dihapus Bursa Efek Jakarta (keputusan 3 Feb 2004); suspensi sejak 3 Feb 2002; IPO Jan/Feb 2000; tetap berstatus Tbk sampai go private 2025",
+      "src": "http://www.adindoforesta.com/perpustakaan/Keterbukaan%20Informasi-Final.pdf"
+    },
+    {
       "code": "PGIN",
       "name": "PT Procter & Gamble Indonesia Tbk",
       "date": "2003-12-03",
