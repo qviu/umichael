@@ -483,6 +483,14 @@
       "src": "https://investasi.kontan.co.id/news/davo-akan-resmi-delisting-januari-2015"
     },
     {
+      "code": "UNTX",
+      "name": "PT Unitex Tbk",
+      "date": "2015",
+      "type": "voluntary",
+      "reason": "go private; saham tidak likuid",
+      "src": "https://market.bisnis.com/read/20150410/192/421510/unitex-go-private-ini-6-alasan-perusahaan-keluar-dari-bei; https://investasi.kontan.co.id/news/sembilan-saham-masuk-radar-forced-delisting"
+    },
+    {
       "code": "BAEK",
       "name": "PT Bank Ekonomi Raharja Tbk (kini Bank HSBC Indonesia)",
       "date": "2015",
@@ -499,12 +507,92 @@
       "src": "https://www.jpnn.com/news/bulan-depan-bei-delisting-asia; https://investasi.kontan.co.id/news/bei-pecat-asia-natural-resources-jadi-emiten"
     },
     {
+      "code": "KARK",
+      "name": "PT Dayaindo Resources International Tbk",
+      "date": "2013-12-27",
+      "type": "forced",
+      "reason": "pailit (putusan Pengadilan Niaga Jakarta Pusat)",
+      "src": "https://market.bisnis.com/read/20131127/192/189054/delisting-dayaindo-resources-kark-efektif-27-desember-2013"
+    },
+    {
+      "code": "SAIP",
+      "name": "PT Surabaya Agung Industri Pulp & Kertas Tbk",
+      "date": "2013-10-31",
+      "type": "forced",
+      "reason": "kelangsungan usaha / suspensi berkepanjangan",
+      "src": "https://investasi.kontan.co.id/news/bei-delisting-paksa-saham-kark"
+    },
+    {
+      "code": "CPDW",
+      "name": "PT Indo Setu Bara Resources Tbk",
+      "date": "2013-09-12",
+      "type": "forced",
+      "reason": "tidak ada pemulihan usaha; berulang kali ganti lini bisnis",
+      "src": "https://market.bisnis.com/read/20130814/192/156664/gonta-ganti-lini-bisnis-bei-hapus-saham-indo-setu-bara"
+    },
+    {
+      "code": "PWSI",
+      "name": "PT Panca Wirasakti Tbk",
+      "date": "2013-05-17",
+      "type": "forced",
+      "reason": "kelangsungan usaha diragukan",
+      "src": "https://investasi.kontan.co.id/news/bei-delisting-paksa-saham-kark"
+    },
+    {
+      "code": "IDKM",
+      "name": "PT Indosiar Karya Media Tbk",
+      "date": "2013-05-01",
+      "type": "merger",
+      "reason": "melebur ke Surya Citra Media (SCMA); 1 IDKM = 0,481 SCMA",
+      "src": "https://investasi.kontan.co.id/news/merger-scma-dan-idkm-disetujui-efektif-1-mei-2013"
+    },
+    {
+      "code": "PAFI",
+      "name": "PT Panasia Filament Inti Tbk",
+      "date": "2013-03-14",
+      "type": "forced",
+      "reason": "usaha berhenti sejak Juni 2012; tidak ada rencana bisnis jelas",
+      "src": "https://investasi.kontan.co.id/news/bei-kembali-coret-satu-emiten"
+    },
+    {
+      "code": "INCF",
+      "name": "PT Amstelco Indonesia Tbk",
+      "date": "2013-02-19",
+      "type": "forced",
+      "reason": "tidak ada perbaikan kinerja dan rencana bisnis; tercatat kembali (relisting) 6 Sep 2016 sebagai PT Indo Komoditi Korpora Tbk",
+      "src": "https://investasi.kontan.co.id/news/bei-kembali-coret-satu-emiten"
+    },
+    {
       "code": "MBAI",
       "name": "PT Multibreeder Adirama Indonesia Tbk",
       "date": "2012-07-02",
       "type": "merger",
       "reason": "melebur ke Japfa Comfeed (JPFA); 1 MBAI = 3,025 JPFA; merger efektif 1 Juli 2012",
       "src": "https://investasi.kontan.co.id/news/merger-jpfa-dan-mbai-efektif-1-juli-2012; tanggal efektif dari pengguna"
+    },
+    {
+      "code": "SIMM",
+      "name": "PT Surya Intrindo Makmur Tbk",
+      "date": "2012",
+      "type": "forced",
+      "reason": "emiten tidak aktif",
+      "src": "https://investasi.kontan.co.id/news/berikut-emiten-yang-delisting-di-3-tahun-terakhir; https://market.bisnis.com/read/20121205/190/108212/simm-tidur-terus-bursa-siapkan-delisting-paksa"
+    },
+    {
+      "code": "SIIP",
+      "name": "PT Suryainti Permata Tbk",
+      "date": "2012",
+      "type": "forced",
+      "reason": "tidak memenuhi kewajiban emiten; gagal bayar obligasi",
+      "src": "https://investasi.kontan.co.id/news/berikut-emiten-yang-delisting-di-3-tahun-terakhir"
+    },
+    {
+      "code": "RINA",
+      "name": "PT Katarina Utama Tbk",
+      "date": "2012",
+      "type": "forced",
+      "reason": "tidak memenuhi kewajiban emiten; kasus penyalahgunaan dana IPO",
+      "src": "https://en.antaranews.com/news/84302/katarina-utama-delisted; https://investasi.kontan.co.id/news/berikut-emiten-yang-delisting-di-3-tahun-terakhir"
     },
     {
       "code": "DYNA",
