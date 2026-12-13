@@ -1025,6 +1025,14 @@
       "type": "unknown",
       "reason": "alasan belum diketahui",
       "src": "Laporan Tahunan BEJ 2003; kode dari https://www.bloomberg.com/profile/company/MANY:IJ"
+    },
+    {
+      "code": "BUNI",
+      "name": "PT Bank Universal Tbk",
+      "date": "2002",
+      "type": "merger",
+      "reason": "merger 5 bank di bawah BPPN ke PT Bank Bali Tbk (BNLI), yang kemudian menjadi PT Bank Permata Tbk; Bank Prima Express, Bank Artamedia dan Bank Patriot tidak tercatat di bursa",
+      "src": "https://www.cnbcindonesia.com/market/20261206164523-17-791496/bank-bank-ri-ini-terdepak-dari-bei-terbaru-akan-menyusul-smbc"
     }
   ]
 }
