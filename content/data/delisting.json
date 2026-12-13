@@ -627,6 +627,14 @@
       "src": "Okezone 30 Jun 2011; Bisnis.com; detikFinance"
     },
     {
+      "code": "BATI",
+      "name": "PT BAT Indonesia Tbk",
+      "date": "2010-01-04",
+      "type": "merger",
+      "reason": "melebur ke Bentoel Internasional Investama (RMBA), merger efektif 1 Jan 2010; 1 BATI = 7,68 RMBA",
+      "src": "Laporan Tahunan BEI 2010; https://investasi.kontan.co.id/news/bentoel-bati-merger-2010"
+    },
+    {
       "code": "IATG",
       "name": "PT Infoasia Teknologi Global Tbk",
       "date": "2009-12-29",
