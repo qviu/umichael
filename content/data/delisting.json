@@ -605,10 +605,26 @@
     {
       "code": "SIIP",
       "name": "PT Suryainti Permata Tbk",
-      "date": "2012",
+      "date": "2012-02-28",
       "type": "forced",
       "reason": "tidak memenuhi kewajiban emiten; gagal bayar obligasi",
-      "src": "https://investasi.kontan.co.id/news/berikut-emiten-yang-delisting-di-3-tahun-terakhir"
+      "src": "https://investasi.kontan.co.id/news/berikut-emiten-yang-delisting-di-3-tahun-terakhir; Pengumuman BEI PENG-00004/BEI-PPJ/UPT/01-2012"
+    },
+    {
+      "code": "ALFA",
+      "name": "PT Alfa Retailindo Tbk",
+      "date": "2011-10-17",
+      "type": "voluntary",
+      "reason": "go private, saham tidak likuid; tender offer Carrefour Indonesia Rp4.500/saham",
+      "src": "Okezone 30 Jun 2011; Bisnis.com; detikFinance; https://finance.detik.com/bursa-dan-valas/d-1733790/siap-delisting-suspansi-saham-alfa-dicabut"
+    },
+    {
+      "code": "ANTA",
+      "name": "PT Anta Express Tour & Travel Service Tbk",
+      "date": "2011-10-04",
+      "type": "voluntary",
+      "reason": "go private (likuiditas rendah); tender offer PT Trans Lifestyle Rp300/saham; permohonan delisting 16 Agu 2011",
+      "src": "https://investasi.kontan.co.id/news/rampungkan-tender-offer-anta-ajukan-permohonan-delisting-ke-bei; https://www.sahamok.net/emiten/saham-delisting/saham-delisting-2011-di-bei/"
     },
     {
       "code": "DYNA",
@@ -633,22 +649,6 @@
       "type": "forced",
       "reason": "delisting paksa; perdagangan terakhir 26 Nov 2008; tercatat sejak 28 Mar 1994",
       "src": "IDX Fact Book 2011, Delisted Companies"
-    },
-    {
-      "code": "ANTA",
-      "name": "PT Anta Express Tour & Travel Service Tbk",
-      "date": "2011",
-      "type": "voluntary",
-      "reason": "go private (likuiditas rendah); tender offer PT Trans Lifestyle Rp300/saham; permohonan delisting 16 Agu 2011",
-      "src": "https://investasi.kontan.co.id/news/rampungkan-tender-offer-anta-ajukan-permohonan-delisting-ke-bei"
-    },
-    {
-      "code": "ALFA",
-      "name": "PT Alfa Retailindo Tbk",
-      "date": "2011",
-      "type": "voluntary",
-      "reason": "go private, saham tidak likuid; tender offer Carrefour Indonesia Rp4.500/saham",
-      "src": "Okezone 30 Jun 2011; Bisnis.com; detikFinance"
     },
     {
       "code": "BATI",
@@ -965,10 +965,10 @@
     {
       "code": "TPIA",
       "name": "PT Tri Polyta Indonesia Tbk",
-      "date": "2003",
+      "date": "2003-07-07",
       "type": "forced",
       "reason": "tidak menyampaikan laporan keuangan; rugi 5 tahun berturut-turut; tercatat kembali (relisting) 26 Mei 2008 (kini Chandra Asri Pacific)",
-      "src": "Laporan Tahunan BEJ 2003; Laporan Tahunan BEI 2008; https://www.hukumonline.com/berita/a/kreditur-minta-pengadilan-pailitkan-tri-polyta-hol8298"
+      "src": "Laporan Tahunan BEJ 2003; Laporan Tahunan BEI 2008; https://www.hukumonline.com/berita/a/kreditur-minta-pengadilan-pailitkan-tri-polyta-hol8298; https://economy.okezone.com/read/2008/05/15/21/109515/tri-polyta-siap-catatkan-kembali-sahamnya-di-bei"
     },
     {
       "code": "MWON",
