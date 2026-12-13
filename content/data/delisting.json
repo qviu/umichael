@@ -540,7 +540,7 @@
     },
     {
       "code": "PWSI",
-      "name": "PT Panca Wirasakti Tbk",
+      "name": "PT Panca Wiratama Sakti Tbk",
       "date": "2013-05-17",
       "type": "forced",
       "reason": "kelangsungan usaha diragukan",
@@ -571,6 +571,22 @@
       "src": "https://investasi.kontan.co.id/news/bei-kembali-coret-satu-emiten"
     },
     {
+      "code": "SIMM",
+      "name": "PT Surya Intrindo Makmur Tbk",
+      "date": "2012-12-03",
+      "type": "forced",
+      "reason": "emiten tidak aktif",
+      "src": "https://investasi.kontan.co.id/news/berikut-emiten-yang-delisting-di-3-tahun-terakhir; https://market.bisnis.com/read/20121205/190/108212/simm-tidur-terus-bursa-siapkan-delisting-paksa"
+    },
+    {
+      "code": "RINA",
+      "name": "PT Katarina Utama Tbk",
+      "date": "2012-10-01",
+      "type": "forced",
+      "reason": "tidak memenuhi kewajiban emiten; kasus penyalahgunaan dana IPO",
+      "src": "https://en.antaranews.com/news/84302/katarina-utama-delisted; https://investasi.kontan.co.id/news/berikut-emiten-yang-delisting-di-3-tahun-terakhir"
+    },
+    {
       "code": "MBAI",
       "name": "PT Multibreeder Adirama Indonesia Tbk",
       "date": "2012-07-02",
@@ -579,28 +595,12 @@
       "src": "https://investasi.kontan.co.id/news/merger-jpfa-dan-mbai-efektif-1-juli-2012; tanggal efektif dari pengguna"
     },
     {
-      "code": "SIMM",
-      "name": "PT Surya Intrindo Makmur Tbk",
-      "date": "2012",
-      "type": "forced",
-      "reason": "emiten tidak aktif",
-      "src": "https://investasi.kontan.co.id/news/berikut-emiten-yang-delisting-di-3-tahun-terakhir; https://market.bisnis.com/read/20121205/190/108212/simm-tidur-terus-bursa-siapkan-delisting-paksa"
-    },
-    {
       "code": "SIIP",
       "name": "PT Suryainti Permata Tbk",
       "date": "2012",
       "type": "forced",
       "reason": "tidak memenuhi kewajiban emiten; gagal bayar obligasi",
       "src": "https://investasi.kontan.co.id/news/berikut-emiten-yang-delisting-di-3-tahun-terakhir"
-    },
-    {
-      "code": "RINA",
-      "name": "PT Katarina Utama Tbk",
-      "date": "2012",
-      "type": "forced",
-      "reason": "tidak memenuhi kewajiban emiten; kasus penyalahgunaan dana IPO",
-      "src": "https://en.antaranews.com/news/84302/katarina-utama-delisted; https://investasi.kontan.co.id/news/berikut-emiten-yang-delisting-di-3-tahun-terakhir"
     },
     {
       "code": "DYNA",
@@ -617,6 +617,14 @@
       "type": "voluntary",
       "reason": "atas permohonan sendiri, setelah tender offer Rp500.000/saham",
       "src": "Pengumuman BEI Peng-DEL-00001/BEI.PPR/03-2011 (31 Mar 2011)"
+    },
+    {
+      "code": "PTRA",
+      "name": "PT New Century Development Tbk",
+      "date": "2011-01-24",
+      "type": "forced",
+      "reason": "delisting paksa; perdagangan terakhir 26 Nov 2008; tercatat sejak 28 Mar 1994",
+      "src": "IDX Fact Book 2011, Delisted Companies"
     },
     {
       "code": "ANTA",
