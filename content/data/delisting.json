@@ -1355,6 +1355,14 @@
       "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; kutipan dokumen dari pengguna; https://business-law.binus.ac.id/2016/02/01/go-private-di-pasar-modal-indonesia/; https://www.researchgate.net/publication/377911072_Implementation_of_Forced_Delisting_Mechanism_in_Go-Private_Corporate_Action_in_Indonesia_Is_It_Right"
     },
     {
+      "code": "TEXT",
+      "name": "PT Tectonic Permai Electronic Tbk",
+      "date": "1995-05-19",
+      "type": "forced",
+      "reason": "saldo rugi > 50% modal disetor; kode saham dan ejaan nama (Textronic?) belum terverifikasi",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; kode dari pengguna"
+    },
+    {
       "code": "UNTX",
       "name": "PT Unitex Tbk",
       "date": "1994-04-27",
