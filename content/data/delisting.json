@@ -1195,6 +1195,14 @@
       "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg BDNI:IJ"
     },
     {
+      "code": "BARI",
+      "name": "PT Bank Bahari Tbk",
+      "date": "1999",
+      "type": "forced",
+      "reason": "bank dilikuidasi saat krisis moneter; satu dari 11 emiten bank yang dihapus BEJ (Bisnis Indonesia, 12 Jul 1999)",
+      "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting"
+    },
+    {
       "code": "ARYA",
       "name": "PT Bank Arya Panduarta Tbk",
       "date": "1999",
