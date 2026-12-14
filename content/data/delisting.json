@@ -1081,6 +1081,30 @@
       "type": "merger",
       "reason": "merger 5 bank di bawah BPPN ke PT Bank Bali Tbk (BNLI), yang kemudian menjadi PT Bank Permata Tbk; Bank Prima Express, Bank Artamedia dan Bank Patriot tidak tercatat di bursa",
       "src": "https://www.cnbcindonesia.com/market/20261206164523-17-791496/bank-bank-ri-ini-terdepak-dari-bei-terbaru-akan-menyusul-smbc"
+    },
+    {
+      "code": "TMBN",
+      "name": "PT Bank Tamara Tbk",
+      "date": "2000",
+      "type": "merger",
+      "reason": "merger 8 bank take over BPPN ke PT Bank Danamon Indonesia Tbk (BDMN); legal merger 30 Jun 2000, operational merger Sep 2000",
+      "src": "https://id.wikipedia.org/wiki/Bank_Danamon_Indonesia; Laporan Tahunan Danamon 2008"
+    },
+    {
+      "code": "RAMA",
+      "name": "PT Bank Rama Tbk",
+      "date": "2000",
+      "type": "merger",
+      "reason": "merger 8 bank take over BPPN ke PT Bank Danamon Indonesia Tbk (BDMN); legal merger 30 Jun 2000, operational merger Sep 2000",
+      "src": "https://id.wikipedia.org/wiki/Bank_Danamon_Indonesia; Laporan Tahunan Danamon 2008"
+    },
+    {
+      "code": "BDTA",
+      "name": "PT Bank Duta Tbk",
+      "date": "2000",
+      "type": "merger",
+      "reason": "merger 8 bank take over BPPN ke PT Bank Danamon Indonesia Tbk (BDMN); legal merger 30 Jun 2000, operational merger Sep 2000",
+      "src": "https://id.wikipedia.org/wiki/Bank_Danamon_Indonesia; Laporan Tahunan Danamon 2008"
     }
   ]
 }
