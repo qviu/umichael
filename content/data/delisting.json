@@ -1203,6 +1203,14 @@
       "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; kutipan dokumen dari pengguna; https://economy.okezone.com/read/2012/09/28/278/696320/sebelum-relisting-sekar-bumi-sudah-kuasi-reorganisasi"
     },
     {
+      "code": "IDVS",
+      "name": "PT Bank Indovest Tbk",
+      "date": "1999-07-19",
+      "type": "forced",
+      "reason": "izin usaha bank dicabut",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; kode dari pengguna"
+    },
+    {
       "code": "FICR",
       "name": "PT Bank Ficorinvest Tbk",
       "date": "1999-04-01",
