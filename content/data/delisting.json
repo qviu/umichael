@@ -1123,6 +1123,22 @@
       "src": "https://id.wikipedia.org/wiki/Bank_Danamon_Indonesia; Laporan Tahunan Danamon 2008"
     },
     {
+      "code": "INSA",
+      "name": "PT Intinusa Selareksa Tbk",
+      "date": "1999-03-12",
+      "type": "unknown",
+      "reason": "dihapus dari Bursa Efek Jakarta (kode dari Bloomberg INSA:IJ)",
+      "src": "kutipan dokumen dari pengguna; https://www.bloomberg.com/profile/company/INSA:IJ"
+    },
+    {
+      "code": "SKBM",
+      "name": "PT Sekar Bumi Tbk",
+      "date": "1999",
+      "type": "forced",
+      "reason": "dihapus dari Bursa Efek Jakarta karena kinerja dan keuangan memburuk akibat krisis 1997; masih tercatat di Bursa Efek Surabaya hingga 2009, lalu relisting 28 Sep 2012",
+      "src": "kutipan dokumen dari pengguna; https://economy.okezone.com/read/2012/09/28/278/696320/sebelum-relisting-sekar-bumi-sudah-kuasi-reorganisasi"
+    },
+    {
       "code": "MDBN",
       "name": "PT Bank Modern Tbk",
       "date": "1999",
@@ -1209,6 +1225,14 @@
       "type": "forced",
       "reason": "bank dilikuidasi saat krisis moneter; satu dari 11 emiten bank yang dihapus BEJ (Bisnis Indonesia, 12 Jul 1999)",
       "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg ARYA:IJ"
+    },
+    {
+      "code": "UNTX",
+      "name": "PT Unitex Tbk",
+      "date": "1997-07-04",
+      "type": "unknown",
+      "reason": "dihapus dari Bursa Efek Jakarta; kemudian go private dan delisting lagi dari BEI pada 2015",
+      "src": "kutipan dokumen dari pengguna"
     }
   ]
 }
