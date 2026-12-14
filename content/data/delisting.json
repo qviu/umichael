@@ -1121,6 +1121,62 @@
       "type": "merger",
       "reason": "merger 8 bank take over BPPN ke PT Bank Danamon Indonesia Tbk (BDMN); legal merger 30 Jun 2000, operational merger Sep 2000",
       "src": "https://id.wikipedia.org/wiki/Bank_Danamon_Indonesia; Laporan Tahunan Danamon 2008"
+    },
+    {
+      "code": "MDBN",
+      "name": "PT Bank Modern Tbk",
+      "date": "1999",
+      "type": "forced",
+      "reason": "bank dilikuidasi saat krisis moneter; satu dari 11 emiten bank yang dihapus BEJ (Bisnis Indonesia, 12 Jul 1999); dibekukan 21 Agu 1998",
+      "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg MDBN:IJ"
+    },
+    {
+      "code": "BUSV",
+      "name": "PT Bank Umum Servitia Tbk",
+      "date": "1999",
+      "type": "forced",
+      "reason": "bank dilikuidasi saat krisis moneter; satu dari 11 emiten bank yang dihapus BEJ (Bisnis Indonesia, 12 Jul 1999)",
+      "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg BUSV:IJ"
+    },
+    {
+      "code": "BNUM",
+      "name": "PT Bank Umum Nasional Tbk",
+      "date": "1999",
+      "type": "forced",
+      "reason": "bank dilikuidasi saat krisis moneter; satu dari 11 emiten bank yang dihapus BEJ (Bisnis Indonesia, 12 Jul 1999); dibekukan 21 Agu 1998; tercatat sejak 12 Jul 1990",
+      "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; https://id.wikipedia.org/wiki/Bank_Umum_Nasional; kode: profil Bloomberg BNUM:IJ"
+    },
+    {
+      "code": "BNSY",
+      "name": "PT Bank Surya Tbk",
+      "date": "1999",
+      "type": "forced",
+      "reason": "bank dilikuidasi saat krisis moneter; satu dari 11 emiten bank yang dihapus BEJ (Bisnis Indonesia, 12 Jul 1999)",
+      "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg BNSY:IJ"
+    },
+    {
+      "code": "BNPS",
+      "name": "PT Bank Papan Sejahtera Tbk",
+      "date": "1999",
+      "type": "forced",
+      "reason": "bank dilikuidasi saat krisis moneter; satu dari 11 emiten bank yang dihapus BEJ (Bisnis Indonesia, 12 Jul 1999)",
+      "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg BNPS:IJ"
+    },
+    {
+      "code": "BIRA",
+      "name": "PT Bank Bira Tbk",
+      "date": "1999",
+      "type": "forced",
+      "reason": "bank dilikuidasi saat krisis moneter; satu dari 11 emiten bank yang dihapus BEJ (Bisnis Indonesia, 12 Jul 1999)",
+      "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg BIRA:IJ"
+    },
+    {
+      "code": "BDNI",
+      "name": "PT Bank Dagang Nasional Indonesia Tbk",
+      "date": "1999",
+      "type": "forced",
+      "reason": "bank dilikuidasi saat krisis moneter; satu dari 11 emiten bank yang dihapus BEJ (Bisnis Indonesia, 12 Jul 1999); dibekukan 21 Agu 1998",
+      "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg BDNI:IJ"
     }
   ]
 }
