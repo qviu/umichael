@@ -1091,6 +1091,30 @@
       "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://finance.detik.com/bursa-dan-valas/d-418121/bes-ancam-depak-super-mitory"
     },
     {
+      "code": "DSST",
+      "name": "PT Dharmala Sakti Sejahtera Tbk",
+      "date": "2000-09-12",
+      "type": "forced",
+      "reason": "belum menyerahkan laporan keuangan; kode saham belum terverifikasi (dari Gemini)",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ"
+    },
+    {
+      "code": "DGSA",
+      "name": "PT Dayaguna Samudera Tbk",
+      "date": "2000-09-12",
+      "type": "forced",
+      "reason": "belum menyerahkan laporan keuangan; kode saham belum terverifikasi (dari Gemini)",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ"
+    },
+    {
+      "code": "BINT",
+      "name": "PT Bank Bintoni Minaraya Tbk",
+      "date": "2000-09-12",
+      "type": "forced",
+      "reason": "belum menyerahkan laporan keuangan; kode saham belum terverifikasi (dari Gemini)",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ"
+    },
+    {
       "code": "TMBN",
       "name": "PT Bank Tamara Tbk",
       "date": "2000-07-04",
@@ -1121,6 +1145,30 @@
       "type": "forced",
       "reason": "ekuitas < Rp3 miliar / saldo rugi > 50% modal disetor; kemudian dilebur ke Bank Danamon",
       "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://id.wikipedia.org/wiki/Bank_Danamon_Indonesia; Laporan Tahunan Danamon 2008"
+    },
+    {
+      "code": "PSMD",
+      "name": "PT Putra Mulya Multidana Tbk",
+      "date": "2000-04-14",
+      "type": "forced",
+      "reason": "gugatan pailit; kode saham belum terverifikasi (dari Gemini)",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ"
+    },
+    {
+      "code": "FISK",
+      "name": "PT Fiskara Agung Tbk",
+      "date": "2000-04-14",
+      "type": "forced",
+      "reason": "gugatan pailit; kode saham belum terverifikasi (dari Gemini)",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ"
+    },
+    {
+      "code": "PDFC",
+      "name": "PT Bank PDFCI Tbk",
+      "date": "2000-01-04",
+      "type": "merger",
+      "reason": "merger dengan Bank Danamon (bank yang diambil alih pemerintah/BTO); kode saham belum terverifikasi (dari Gemini)",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ"
     },
     {
       "code": "ASTR",
