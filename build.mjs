@@ -431,7 +431,7 @@ function categoryPage(c) {
     <a class="hub-w" href="/saham/ipo/"><strong>🚀 Saham IPO sejak e-IPO</strong><span>Harga IPO dan kinerjanya sekarang</span></a>
     <a class="hub-p" href="/saham/"><strong>📊 Skrining saham</strong><span>JII70, JII, LQ45, IDX30, IDX80, dan indeks lain</span></a>
     <a class="hub-w" href="/saham/sekuritas/"><strong>🏦 Daftar sekuritas di Indonesia</strong><span>Anggota Bursa, kode broker, dan aplikasinya</span></a>
-    <a class="hub-w" href="/saham/delisting/"><strong>📕 Riwayat saham delisting</strong><span>Emiten yang sudah keluar dari BEI dan alasannya</span></a>
+    <a class="hub-a" href="/saham/delisting/"><strong>📕 Riwayat saham delisting</strong><span>Emiten yang sudah keluar dari BEI dan alasannya</span></a>
   </nav>` : ""}
   ${c.slug === "kartu-kredit" ? `<div class="rec-cta"><p>💡 <strong>Bingung pilih kartu?</strong> Ketik kebutuhan Anda, kami carikan yang paling cocok.</p><a class="btn btn-sm" href="/rekomendasi/">Cari rekomendasi →</a></div>` : ""}
   ${promoBox(c.slug)}

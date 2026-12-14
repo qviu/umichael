@@ -639,14 +639,17 @@ body.has-tray { padding-bottom: 76px; }
 .hub .hub-y { background: #fff6cc; border-color: #f0dc8a; }
 .hub .hub-g { background: #e3f1e1; border-color: #b9d8b3; }
 .hub .hub-p { background: #fde6f3; border-color: #f4b8da; }
+.hub .hub-a { background: #ececec; border-color: #cfcfcf; }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .hub .hub-y { background: #3a331a; border-color: #5c5024; }
   :root:not([data-theme="light"]) .hub .hub-g { background: #1f3626; border-color: #2f5238; }
   :root:not([data-theme="light"]) .hub .hub-p { background: #3d2133; border-color: #63344f; }
+  :root:not([data-theme="light"]) .hub .hub-a { background: #2e3134; border-color: #474b4f; }
 }
 :root[data-theme="dark"] .hub .hub-y { background: #3a331a; border-color: #5c5024; }
 :root[data-theme="dark"] .hub .hub-g { background: #1f3626; border-color: #2f5238; }
 :root[data-theme="dark"] .hub .hub-p { background: #3d2133; border-color: #63344f; }
+:root[data-theme="dark"] .hub .hub-a { background: #2e3134; border-color: #474b4f; }
 /* Daftar sekuritas */
 .sk-list { display: grid; gap: 8px; margin: 12px 0 24px; }
 @media (min-width: 760px) { .sk-list { grid-template-columns: 1fr 1fr; } }
