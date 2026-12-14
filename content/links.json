@@ -159,6 +159,10 @@
     {
       "code": "gopay",
       "target": "https://app.gopay.co.id/NF8p/7jsaznk6"
+    },
+    {
+      "code": "delisting",
+      "target": "/saham/delisting/"
     }
   ]
 }
