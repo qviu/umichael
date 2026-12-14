@@ -1115,6 +1115,14 @@
       "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://id.wikipedia.org/wiki/Bank_Danamon_Indonesia; Laporan Tahunan Danamon 2008"
     },
     {
+      "code": "ASTR",
+      "name": "PT Aster Dharma Industri Tbk",
+      "date": "1999-12-02",
+      "type": "forced",
+      "reason": "10 bulan tidak ada transaksi; ekuitas < Rp3 miliar / saldo rugi > 50% modal disetor (kode dari Bloomberg ASTR:IJ)",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://www.bloomberg.com/profile/company/ASTR:IJ"
+    },
+    {
       "code": "SKBM",
       "name": "PT Sekar Bumi Tbk",
       "date": "1999-09-15",
