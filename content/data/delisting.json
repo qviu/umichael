@@ -1187,6 +1187,14 @@
       "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; kutipan dokumen dari pengguna; kode dari pengguna"
     },
     {
+      "code": "PCMF",
+      "name": "PT Perdana Inti Investama Tbk",
+      "date": "1999-03-12",
+      "type": "forced",
+      "reason": "ekuitas < Rp3 miliar / saldo rugi > 50% modal disetor; likuidasi",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; kode dari pengguna"
+    },
+    {
       "code": "OMTR",
       "name": "PT Ometraco Corporation Tbk",
       "date": "1999-03-12",
