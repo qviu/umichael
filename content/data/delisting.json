@@ -1085,26 +1085,34 @@
     {
       "code": "TMBN",
       "name": "PT Bank Tamara Tbk",
-      "date": "2000",
+      "date": "2000-07-04",
       "type": "merger",
       "reason": "merger 8 bank take over BPPN ke PT Bank Danamon Indonesia Tbk (BDMN); legal merger 30 Jun 2000, operational merger Sep 2000",
-      "src": "https://id.wikipedia.org/wiki/Bank_Danamon_Indonesia; Laporan Tahunan Danamon 2008"
-    },
-    {
-      "code": "RAMA",
-      "name": "PT Bank Rama Tbk",
-      "date": "2000",
-      "type": "merger",
-      "reason": "merger 8 bank take over BPPN ke PT Bank Danamon Indonesia Tbk (BDMN); legal merger 30 Jun 2000, operational merger Sep 2000",
-      "src": "https://id.wikipedia.org/wiki/Bank_Danamon_Indonesia; Laporan Tahunan Danamon 2008"
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://id.wikipedia.org/wiki/Bank_Danamon_Indonesia; Laporan Tahunan Danamon 2008"
     },
     {
       "code": "BNTA",
       "name": "PT Bank Tiara Asia Tbk",
-      "date": "2000",
+      "date": "2000-07-04",
       "type": "merger",
       "reason": "merger 8 bank take over BPPN ke PT Bank Danamon Indonesia Tbk (BDMN); legal merger 30 Jun 2000, operational merger Sep 2000",
-      "src": "https://id.wikipedia.org/wiki/Bank_Danamon_Indonesia; Laporan Tahunan Danamon 2008"
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://id.wikipedia.org/wiki/Bank_Danamon_Indonesia; Laporan Tahunan Danamon 2008"
+    },
+    {
+      "code": "RAMA",
+      "name": "PT Bank Rama Tbk",
+      "date": "2000-06-26",
+      "type": "forced",
+      "reason": "ekuitas < Rp3 miliar / saldo rugi > 50% modal disetor; kemudian dilebur ke Bank Danamon",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://id.wikipedia.org/wiki/Bank_Danamon_Indonesia; Laporan Tahunan Danamon 2008"
+    },
+    {
+      "code": "BDTA",
+      "name": "PT Bank Duta Tbk",
+      "date": "2000-06-26",
+      "type": "forced",
+      "reason": "ekuitas < Rp3 miliar / saldo rugi > 50% modal disetor; kemudian dilebur ke Bank Danamon",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://id.wikipedia.org/wiki/Bank_Danamon_Indonesia; Laporan Tahunan Danamon 2008"
     },
     {
       "code": "BNNI",
@@ -1115,156 +1123,148 @@
       "src": "https://id.wikipedia.org/wiki/Bank_Danamon_Indonesia; Laporan Tahunan Danamon 2008"
     },
     {
-      "code": "BDTA",
-      "name": "PT Bank Duta Tbk",
-      "date": "2000",
-      "type": "merger",
-      "reason": "merger 8 bank take over BPPN ke PT Bank Danamon Indonesia Tbk (BDMN); legal merger 30 Jun 2000, operational merger Sep 2000",
-      "src": "https://id.wikipedia.org/wiki/Bank_Danamon_Indonesia; Laporan Tahunan Danamon 2008"
+      "code": "SKBM",
+      "name": "PT Sekar Bumi Tbk",
+      "date": "1999-09-15",
+      "type": "forced",
+      "reason": "2 tahun berturut-turut memenuhi kriteria delisting akibat krisis 1997; masih tercatat di Bursa Efek Surabaya hingga 2009, lalu relisting 28 Sep 2012",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; kutipan dokumen dari pengguna; https://economy.okezone.com/read/2012/09/28/278/696320/sebelum-relisting-sekar-bumi-sudah-kuasi-reorganisasi"
+    },
+    {
+      "code": "FICR",
+      "name": "PT Bank Ficorinvest Tbk",
+      "date": "1999-04-01",
+      "type": "forced",
+      "reason": "bank dilikuidasi (BBKU 13 Mar 1999)",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting"
+    },
+    {
+      "code": "BUSV",
+      "name": "PT Bank Umum Servitia Tbk",
+      "date": "1999-04-01",
+      "type": "forced",
+      "reason": "bank dilikuidasi (BBKU 13 Mar 1999)",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg BUSV:IJ"
+    },
+    {
+      "code": "BNPS",
+      "name": "PT Bank Papan Sejahtera Tbk",
+      "date": "1999-04-01",
+      "type": "forced",
+      "reason": "bank dilikuidasi (BBKU 13 Mar 1999)",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg BNPS:IJ"
+    },
+    {
+      "code": "BNMU",
+      "name": "PT Bank Mashill Utama Tbk",
+      "date": "1999-04-01",
+      "type": "forced",
+      "reason": "bank dilikuidasi (BBKU 13 Mar 1999)",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting"
+    },
+    {
+      "code": "BIRA",
+      "name": "PT Bank Bira Tbk",
+      "date": "1999-04-01",
+      "type": "forced",
+      "reason": "bank dilikuidasi (BBKU 13 Mar 1999)",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg BIRA:IJ"
+    },
+    {
+      "code": "BARI",
+      "name": "PT Bank Bahari Tbk",
+      "date": "1999-04-01",
+      "type": "forced",
+      "reason": "bank dilikuidasi (BBKU 13 Mar 1999)",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting"
+    },
+    {
+      "code": "ARYA",
+      "name": "PT Bank Arya Panduarta Tbk",
+      "date": "1999-04-01",
+      "type": "forced",
+      "reason": "bank dilikuidasi (BBKU 13 Mar 1999)",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg ARYA:IJ"
     },
     {
       "code": "TPFC",
       "name": "PT Dharmala Agrifood Tbk",
       "date": "1999-03-12",
-      "type": "unknown",
-      "reason": "dihapus dari Bursa Efek Jakarta",
-      "src": "kutipan dokumen dari pengguna; kode dari pengguna"
+      "type": "forced",
+      "reason": "ekuitas < Rp3 miliar / saldo rugi > 50% modal disetor",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; kutipan dokumen dari pengguna; kode dari pengguna"
     },
     {
       "code": "OMTR",
       "name": "PT Ometraco Corporation Tbk",
       "date": "1999-03-12",
-      "type": "unknown",
-      "reason": "dihapus dari Bursa Efek Jakarta",
-      "src": "kutipan dokumen dari pengguna; kode dari pengguna"
+      "type": "forced",
+      "reason": "ekuitas < Rp3 miliar / saldo rugi > 50% modal disetor",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; kutipan dokumen dari pengguna; kode dari pengguna"
+    },
+    {
+      "code": "MDBN",
+      "name": "PT Bank Modern Tbk",
+      "date": "1999-03-12",
+      "type": "forced",
+      "reason": "bank dilikuidasi; ekuitas < Rp3 miliar / saldo rugi > 50% modal disetor",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg MDBN:IJ"
     },
     {
       "code": "INSA",
       "name": "PT Intinusa Selareksa Tbk",
       "date": "1999-03-12",
-      "type": "unknown",
-      "reason": "dihapus dari Bursa Efek Jakarta (kode dari Bloomberg INSA:IJ)",
-      "src": "kutipan dokumen dari pengguna; https://www.bloomberg.com/profile/company/INSA:IJ"
+      "type": "forced",
+      "reason": "ekuitas < Rp3 miliar / saldo rugi > 50% modal disetor (kode dari Bloomberg INSA:IJ)",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; kutipan dokumen dari pengguna; https://www.bloomberg.com/profile/company/INSA:IJ"
     },
     {
       "code": "DMAD",
       "name": "PT Dharmindo Adhiduta Tbk",
       "date": "1999-03-12",
-      "type": "unknown",
-      "reason": "dihapus dari Bursa Efek Jakarta; kemudian berganti nama menjadi Media Komunikasi Nusantara Korporindo, lalu Deemade Karya Indonesia, dan sempat berencana relisting",
-      "src": "https://investasi.kontan.co.id/news/media-komunikasi-nusantara-berencana-relisting; https://nasional.kontan.co.id/news/monjess-investama-digugat-bayaran-saham-deemade; https://web.ksei.co.id/services/registered-securities/shares/lc/DMAD"
-    },
-    {
-      "code": "SKBM",
-      "name": "PT Sekar Bumi Tbk",
-      "date": "1999",
       "type": "forced",
-      "reason": "dihapus dari Bursa Efek Jakarta karena kinerja dan keuangan memburuk akibat krisis 1997; masih tercatat di Bursa Efek Surabaya hingga 2009, lalu relisting 28 Sep 2012",
-      "src": "kutipan dokumen dari pengguna; https://economy.okezone.com/read/2012/09/28/278/696320/sebelum-relisting-sekar-bumi-sudah-kuasi-reorganisasi"
-    },
-    {
-      "code": "MDBN",
-      "name": "PT Bank Modern Tbk",
-      "date": "1999",
-      "type": "forced",
-      "reason": "bank dilikuidasi saat krisis moneter; satu dari 11 emiten bank yang dihapus BEJ (Bisnis Indonesia, 12 Jul 1999); dibekukan 21 Agu 1998",
-      "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg MDBN:IJ"
-    },
-    {
-      "code": "FICR",
-      "name": "PT Bank Ficorinvest Tbk",
-      "date": "1999",
-      "type": "forced",
-      "reason": "bank dilikuidasi saat krisis moneter; satu dari 11 emiten bank yang dihapus BEJ (Bisnis Indonesia, 12 Jul 1999)",
-      "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting"
-    },
-    {
-      "code": "BUSV",
-      "name": "PT Bank Umum Servitia Tbk",
-      "date": "1999",
-      "type": "forced",
-      "reason": "bank dilikuidasi saat krisis moneter; satu dari 11 emiten bank yang dihapus BEJ (Bisnis Indonesia, 12 Jul 1999)",
-      "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg BUSV:IJ"
+      "reason": "tidak ada transaksi 6 bulan berturut-turut; kemudian berganti nama menjadi Media Komunikasi Nusantara Korporindo, lalu Deemade Karya Indonesia",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://investasi.kontan.co.id/news/media-komunikasi-nusantara-berencana-relisting; https://nasional.kontan.co.id/news/monjess-investama-digugat-bayaran-saham-deemade; https://web.ksei.co.id/services/registered-securities/shares/lc/DMAD"
     },
     {
       "code": "BNUM",
       "name": "PT Bank Umum Nasional Tbk",
-      "date": "1999",
+      "date": "1999-03-12",
       "type": "forced",
-      "reason": "bank dilikuidasi saat krisis moneter; satu dari 11 emiten bank yang dihapus BEJ (Bisnis Indonesia, 12 Jul 1999); dibekukan 21 Agu 1998; tercatat sejak 12 Jul 1990",
-      "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; https://id.wikipedia.org/wiki/Bank_Umum_Nasional; kode: profil Bloomberg BNUM:IJ"
+      "reason": "bank dilikuidasi; ekuitas < Rp3 miliar / saldo rugi > 50% modal disetor",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; https://id.wikipedia.org/wiki/Bank_Umum_Nasional; kode: profil Bloomberg BNUM:IJ"
     },
     {
       "code": "BNSY",
       "name": "PT Bank Surya Tbk",
-      "date": "1999",
+      "date": "1999-03-12",
       "type": "forced",
-      "reason": "bank dilikuidasi saat krisis moneter; satu dari 11 emiten bank yang dihapus BEJ (Bisnis Indonesia, 12 Jul 1999)",
-      "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg BNSY:IJ"
-    },
-    {
-      "code": "BNPS",
-      "name": "PT Bank Papan Sejahtera Tbk",
-      "date": "1999",
-      "type": "forced",
-      "reason": "bank dilikuidasi saat krisis moneter; satu dari 11 emiten bank yang dihapus BEJ (Bisnis Indonesia, 12 Jul 1999)",
-      "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg BNPS:IJ"
-    },
-    {
-      "code": "BNMU",
-      "name": "PT Bank Mashill Utama Tbk",
-      "date": "1999",
-      "type": "forced",
-      "reason": "bank dilikuidasi saat krisis moneter; satu dari 11 emiten bank yang dihapus BEJ (Bisnis Indonesia, 12 Jul 1999); IPO 1994; dibekukan sebagai BBKU Mar 1999",
-      "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting"
-    },
-    {
-      "code": "BIRA",
-      "name": "PT Bank Bira Tbk",
-      "date": "1999",
-      "type": "forced",
-      "reason": "bank dilikuidasi saat krisis moneter; satu dari 11 emiten bank yang dihapus BEJ (Bisnis Indonesia, 12 Jul 1999)",
-      "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg BIRA:IJ"
+      "reason": "bank dilikuidasi; ekuitas < Rp3 miliar / saldo rugi > 50% modal disetor",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg BNSY:IJ"
     },
     {
       "code": "BDNI",
       "name": "PT Bank Dagang Nasional Indonesia Tbk",
-      "date": "1999",
+      "date": "1999-03-12",
       "type": "forced",
-      "reason": "bank dilikuidasi saat krisis moneter; satu dari 11 emiten bank yang dihapus BEJ (Bisnis Indonesia, 12 Jul 1999); dibekukan 21 Agu 1998",
-      "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg BDNI:IJ"
-    },
-    {
-      "code": "BARI",
-      "name": "PT Bank Bahari Tbk",
-      "date": "1999",
-      "type": "forced",
-      "reason": "bank dilikuidasi saat krisis moneter; satu dari 11 emiten bank yang dihapus BEJ (Bisnis Indonesia, 12 Jul 1999)",
-      "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting"
-    },
-    {
-      "code": "ARYA",
-      "name": "PT Bank Arya Panduarta Tbk",
-      "date": "1999",
-      "type": "forced",
-      "reason": "bank dilikuidasi saat krisis moneter; satu dari 11 emiten bank yang dihapus BEJ (Bisnis Indonesia, 12 Jul 1999)",
-      "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg ARYA:IJ"
+      "reason": "bank dilikuidasi; ekuitas < Rp3 miliar / saldo rugi > 50% modal disetor",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg BDNI:IJ"
     },
     {
       "code": "UNTX",
       "name": "PT Unitex Tbk",
       "date": "1997-07-04",
-      "type": "unknown",
-      "reason": "dihapus dari Bursa Efek Jakarta; kemudian go private dan delisting lagi dari BEI pada 2015",
-      "src": "kutipan dokumen dari pengguna"
+      "type": "forced",
+      "reason": "jumlah pemegang saham kurang dari 100; sebelumnya juga pernah dihapus 27 Apr 1994; kemudian go private dan delisting lagi dari BEI pada 2015",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; kutipan dokumen dari pengguna"
     },
     {
       "code": "SSGS",
       "name": "PT Praxair Indonesia Tbk",
-      "date": "1996",
+      "date": "1996-01-15",
       "type": "voluntary",
       "reason": "pelopor go private pertama di Indonesia; saham tidak likuid dan tidak membagikan dividen 3 tahun berturut-turut sehingga biaya sebagai emiten dinilai tidak sebanding; sebagian sumber menyebut tahun 1995",
-      "src": "kutipan dokumen dari pengguna; https://business-law.binus.ac.id/2016/02/01/go-private-di-pasar-modal-indonesia/; https://www.researchgate.net/publication/377911072_Implementation_of_Forced_Delisting_Mechanism_in_Go-Private_Corporate_Action_in_Indonesia_Is_It_Right"
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; kutipan dokumen dari pengguna; https://business-law.binus.ac.id/2016/02/01/go-private-di-pasar-modal-indonesia/; https://www.researchgate.net/publication/377911072_Implementation_of_Forced_Delisting_Mechanism_in_Go-Private_Corporate_Action_in_Indonesia_Is_It_Right"
     }
   ]
 }
