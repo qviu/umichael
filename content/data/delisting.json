@@ -1363,6 +1363,14 @@
       "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ"
     },
     {
+      "code": "PROD",
+      "name": "PT Prudenta Indonesia Tbk",
+      "date": "1994-04-27",
+      "type": "forced",
+      "reason": "jumlah pemegang saham kurang dari 100; kode saham dan ejaan nama (Prodenta?) belum terverifikasi",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; kode dari pengguna"
+    },
+    {
       "code": "PFZR",
       "name": "PT Pfizer Indonesia Tbk",
       "date": "1994-04-27",
