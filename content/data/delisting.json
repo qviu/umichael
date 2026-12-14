@@ -1083,6 +1083,14 @@
       "src": "https://www.cnbcindonesia.com/market/20261206164523-17-791496/bank-bank-ri-ini-terdepak-dari-bei-terbaru-akan-menyusul-smbc"
     },
     {
+      "code": "CNBE",
+      "name": "PT Concord Benefit Enterprises Tbk",
+      "date": "2001-09-05",
+      "type": "forced",
+      "reason": "tidak beroperasi; dipailitkan atas permohonan tim likuidasi Sejahtera Bank Umum (putusan MA 2001)",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://www.bloomberg.com/profile/company/CNBE:IJ; https://www.hukumonline.com/berita/a/concord-benefit-mungkin-akan-ajukan-perdamaian-lagi-hol3203/"
+    },
+    {
       "code": "SUMI",
       "name": "PT Super Mitory Utama Tbk",
       "date": "2000-09-12",
