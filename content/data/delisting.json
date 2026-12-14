@@ -1131,6 +1131,14 @@
       "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg MDBN:IJ"
     },
     {
+      "code": "FICR",
+      "name": "PT Bank Ficorinvest Tbk",
+      "date": "1999",
+      "type": "forced",
+      "reason": "bank dilikuidasi saat krisis moneter; satu dari 11 emiten bank yang dihapus BEJ (Bisnis Indonesia, 12 Jul 1999)",
+      "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting"
+    },
+    {
       "code": "BUSV",
       "name": "PT Bank Umum Servitia Tbk",
       "date": "1999",
@@ -1161,6 +1169,14 @@
       "type": "forced",
       "reason": "bank dilikuidasi saat krisis moneter; satu dari 11 emiten bank yang dihapus BEJ (Bisnis Indonesia, 12 Jul 1999)",
       "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting; kode: profil Bloomberg BNPS:IJ"
+    },
+    {
+      "code": "BNMU",
+      "name": "PT Bank Mashill Utama Tbk",
+      "date": "1999",
+      "type": "forced",
+      "reason": "bank dilikuidasi saat krisis moneter; satu dari 11 emiten bank yang dihapus BEJ (Bisnis Indonesia, 12 Jul 1999); IPO 1994; dibekukan sebagai BBKU Mar 1999",
+      "src": "https://market.bisnis.com/read/20210712/7/1416857/historia-bisnis-dihantam-krisis-belasan-emiten-bank-delisting"
     },
     {
       "code": "BIRA",
