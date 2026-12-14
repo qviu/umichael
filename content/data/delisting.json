@@ -971,6 +971,14 @@
       "src": "http://www.adindoforesta.com/perpustakaan/Keterbukaan%20Informasi-Final.pdf"
     },
     {
+      "code": "SRSN",
+      "name": "PT Sarasa Nugraha Tbk",
+      "date": "2004",
+      "type": "voluntary",
+      "reason": "voluntary delisting untuk restrukturisasi korporasi (dari pengguna, belum terverifikasi); kemudian menjadi kendaraan backdoor listing PT Indo Acidatama Chemical Industry (merger 26 Agu 2005) dan kini tercatat sebagai PT Indo Acidatama Tbk",
+      "src": "kode dari pengguna; Laporan Tahunan BEJ 2004 (6 voluntary delisting); https://id.wikipedia.org/wiki/Indo_Acidatama"
+    },
+    {
       "code": "LPLD",
       "name": "PT Lippo Land Development Tbk",
       "date": "2004",
