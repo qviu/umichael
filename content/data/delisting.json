@@ -1083,6 +1083,14 @@
       "src": "https://www.cnbcindonesia.com/market/20261206164523-17-791496/bank-bank-ri-ini-terdepak-dari-bei-terbaru-akan-menyusul-smbc"
     },
     {
+      "code": "SUMI",
+      "name": "PT Super Mitory Utama Tbk",
+      "date": "2000-09-12",
+      "type": "forced",
+      "reason": "belum menyerahkan laporan keuangan; dihapus dari Bursa Efek Jakarta, tetapi masih tercatat di Bursa Efek Surabaya (BES mengancam delisting pada 2005)",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://finance.detik.com/bursa-dan-valas/d-418121/bes-ancam-depak-super-mitory"
+    },
+    {
       "code": "TMBN",
       "name": "PT Bank Tamara Tbk",
       "date": "2000-07-04",
