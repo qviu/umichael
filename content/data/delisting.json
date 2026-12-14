@@ -1353,6 +1353,30 @@
       "type": "voluntary",
       "reason": "pelopor go private pertama di Indonesia; saham tidak likuid dan tidak membagikan dividen 3 tahun berturut-turut sehingga biaya sebagai emiten dinilai tidak sebanding; sebagian sumber menyebut tahun 1995",
       "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; kutipan dokumen dari pengguna; https://business-law.binus.ac.id/2016/02/01/go-private-di-pasar-modal-indonesia/; https://www.researchgate.net/publication/377911072_Implementation_of_Forced_Delisting_Mechanism_in_Go-Private_Corporate_Action_in_Indonesia_Is_It_Right"
+    },
+    {
+      "code": "UNTX",
+      "name": "PT Unitex Tbk",
+      "date": "1994-04-27",
+      "type": "forced",
+      "reason": "jumlah pemegang saham kurang dari 100; dihapus dari Bursa Efek Jakarta",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ"
+    },
+    {
+      "code": "PFZR",
+      "name": "PT Pfizer Indonesia Tbk",
+      "date": "1994-04-27",
+      "type": "forced",
+      "reason": "jumlah pemegang saham kurang dari 100; dihapus dari Bursa Efek Jakarta, tetap tercatat di Bursa Efek Surabaya hingga go private 2002",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://www.pfizer.co.id/our-people/the-journey-in-indonesia/perjalanan-pfizer-di-indonesia"
+    },
+    {
+      "code": "SING",
+      "name": "PT Singer Indonesia Tbk",
+      "date": "1993-05-05",
+      "type": "forced",
+      "reason": "rugi tiga tahun berturut-turut; dihapus dari Bursa Efek Jakarta, tetap tercatat di Bursa Efek Surabaya",
+      "src": "Skripsi Universitas Brawijaya (repository.ub.ac.id), Tabel 1 Daftar Emiten yang di Delist dari BEJ, sumber BEJ; https://web.ksei.co.id/services/registered-securities/shares/lc/SING"
     }
   ]
 }
