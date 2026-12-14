@@ -1107,6 +1107,14 @@
       "src": "https://id.wikipedia.org/wiki/Bank_Danamon_Indonesia; Laporan Tahunan Danamon 2008"
     },
     {
+      "code": "BNNI",
+      "name": "PT Bank Nusa Nasional Tbk",
+      "date": "2000",
+      "type": "merger",
+      "reason": "merger 8 bank take over BPPN ke PT Bank Danamon Indonesia Tbk (BDMN); legal merger 30 Jun 2000, operational merger Sep 2000; kode saham BNNI belum terkonfirmasi",
+      "src": "https://id.wikipedia.org/wiki/Bank_Danamon_Indonesia; Laporan Tahunan Danamon 2008"
+    },
+    {
       "code": "BDTA",
       "name": "PT Bank Duta Tbk",
       "date": "2000",
