@@ -1022,9 +1022,9 @@
       "code": "MWON",
       "name": "PT Miwon Indonesia Tbk",
       "date": "2003",
-      "type": "unknown",
-      "reason": "alasan belum diketahui",
-      "src": "Laporan Tahunan BEJ 2003; kode dari https://www.indoexchange.com/jsx/mwon.html"
+      "type": "voluntary",
+      "reason": "go private: Daesang (pemegang 70,6%) melakukan tender offer atas saham publik (< 4%) seharga US$1 per saham; tidak membagikan dividen sejak 1997",
+      "src": "Laporan Tahunan BEJ 2003; kode dari https://www.indoexchange.com/jsx/mwon.html; https://www.tempo.co/ekonomi/miwon-indonesia-delisting--1000847"
     },
     {
       "code": "MANY",
