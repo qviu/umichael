@@ -639,6 +639,7 @@ body.has-tray { padding-bottom: 76px; }
 .hub .hub-y { background: #fff6cc; border-color: #f0dc8a; }
 .hub .hub-g { background: #e3f1e1; border-color: #b9d8b3; }
 .hub .hub-p { background: #fde6f3; border-color: #f4b8da; }
+.ico-logo { width: 1.15em; height: 1.15em; vertical-align: -.2em; margin-right: .35em; border-radius: 22%; }
 .hub .hub-a { background: #ececec; border-color: #cfcfcf; }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .hub .hub-y { background: #3a331a; border-color: #5c5024; }
