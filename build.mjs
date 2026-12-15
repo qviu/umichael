@@ -431,7 +431,7 @@ function categoryPage(c) {
     <a class="hub-w" href="/saham/ipo/"><strong>🚀 Saham IPO sejak e-IPO</strong><span>Harga IPO dan kinerjanya sekarang</span></a>
     <a class="hub-p" href="/saham/"><strong>📊 Skrining saham</strong><span>JII70, JII, LQ45, IDX30, IDX80, dan indeks lain</span></a>
     <a class="hub-w" href="/saham/sekuritas/"><strong>🏦 Daftar sekuritas di Indonesia</strong><span>Anggota Bursa, kode broker, dan aplikasinya</span></a>
-    <a class="hub-a" href="/saham/delisting/"><strong><img class="ico-logo" src="/assets/delisting.svg" alt="" width="24" height="24">Riwayat saham delisting</strong><span>Emiten yang sudah keluar dari BEI dan alasannya</span></a>
+    <a class="hub-a" href="/saham/delisting/"><strong>📕 Riwayat saham delisting</strong><span>Emiten yang sudah keluar dari BEI dan alasannya</span></a>
   </nav>` : ""}
   ${c.slug === "kartu-kredit" ? `<div class="rec-cta"><p>💡 <strong>Bingung pilih kartu?</strong> Ketik kebutuhan Anda, kami carikan yang paling cocok.</p><a class="btn btn-sm" href="/rekomendasi/">Cari rekomendasi →</a></div>` : ""}
   ${promoBox(c.slug)}
@@ -1061,7 +1061,7 @@ addEventListener("DOMContentLoaded", () => { const f = document.getElementById("
     path: "/saham/delisting/",
     body: `<div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> › <a href="/kategori/saham/">Saham</a> › <span>Saham delisting</span></nav>
-  <header class="page-head"><h1><img class="ico-logo" src="/assets/delisting.svg" alt="" width="24" height="24">Riwayat saham delisting BEI</h1>
+  <header class="page-head"><h1>📕 Riwayat saham delisting BEI</h1>
     <p class="lead">${rows.length} saham yang sudah dihapus pencatatannya dari Bursa Efek Indonesia, baik karena dipaksa bursa (pailit, suspensi lama) maupun atas permintaan emiten sendiri. Cari kode atau nama emiten.</p></header>
   <form id="dl-form" class="sh-form" autocomplete="off">
     <label><span>Cari</span><input type="search" name="q" placeholder="Kode atau nama, mis. SRIL atau Sritex"></label>
