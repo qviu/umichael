@@ -1051,6 +1051,14 @@
       "src": "https://www.hukumonline.com/berita/a/bej-idelistingi-tiga-emiten-sekaligus-hol4816-hol4816/; https://www.hukumonline.com/berita/a/pemegang-saham-minoritas-gugat-toba-pulp-lestari-hol5873/"
     },
     {
+      "code": "UNBN",
+      "name": "PT Bank Unibank Tbk",
+      "date": "2002",
+      "type": "forced",
+      "reason": "bank dibekukan (BBKU) dan tidak lagi beroperasi sejak 29 Okt 2001 karena CAR di bawah 8%; penanganan diserahkan ke BPPN, resmi dilikuidasi 26 Apr 2004; tanggal delisting belum diketahui (diperkirakan 2002)",
+      "src": "Skripsi IPB (repository.ipb.ac.id/handle/123456789/17909); https://www.hukumonline.com/berita/a/tidak-belajar-dari-pengalaman-unibank-dilikuidasi-hol4023/; https://finance.detik.com/moneter/d-129199/bppn-resmi-likuidasi-50-bbo-bbku"
+    },
+    {
       "code": "POFI",
       "name": "PT Panca Overseas Finance Tbk",
       "date": "2002",
