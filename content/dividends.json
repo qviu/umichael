@@ -14,11 +14,11 @@
       "code": "ADRO",
       "cum": "2026-12-08",
       "ex": "2026-12-09",
-      "amt": 223.3,
-      "estimate": true,
+      "amt": 223.52,
+      "estimate": false,
       "type": "Interim 2026",
       "pay": "2026-12-17",
-      "note": "Total US$350 juta; kurs konversi ditetapkan 10 Des 2026"
+      "note": "Total US$350 juta (kurs Rp18.391/US$)"
     },
     {
       "code": "BNGA",
@@ -89,6 +89,86 @@
       "type": "Interim II 2026",
       "pay": "",
       "note": "US$0,017/lembar (total US$100 juta); recording date 21 Des; cum/ex dihitung dari recording date, nilai Rupiah perkiraan kurs ±Rp18.400"
+    },
+    {
+      "code": "RDTX",
+      "cum": "2026-12-22",
+      "ex": "2026-12-23",
+      "amt": 11.5,
+      "estimate": false,
+      "type": "Interim 2026",
+      "pay": "2027-01-13",
+      "note": "Total Rp61,82 miliar"
+    },
+    {
+      "code": "SRTG",
+      "cum": "2026-12-28",
+      "ex": "2026-12-29",
+      "amt": 147.47,
+      "estimate": false,
+      "type": "Final tambahan 2025",
+      "pay": "2027-01-13",
+      "note": "Total maksimal Rp2 triliun"
+    },
+    {
+      "code": "AMAR",
+      "cum": "2026-12-28",
+      "ex": "2026-12-29",
+      "amt": 2.28,
+      "estimate": false,
+      "type": "Interim 2026",
+      "pay": "2027-01-15",
+      "note": "Total Rp41,07 miliar"
+    },
+    {
+      "code": "GDST",
+      "cum": "2026-12-28",
+      "ex": "2026-12-29",
+      "amt": 5.2,
+      "estimate": false,
+      "type": "Interim 2026",
+      "pay": "2027-01-15",
+      "note": "Total Rp48,06 miliar"
+    },
+    {
+      "code": "LPIN",
+      "cum": "2026-12-28",
+      "ex": "2026-12-29",
+      "amt": 68,
+      "estimate": false,
+      "type": "Interim 2026",
+      "pay": "2027-01-15",
+      "note": ""
+    },
+    {
+      "code": "BBRI",
+      "cum": "2026-12-30",
+      "ex": "2027-01-04",
+      "amt": 140,
+      "estimate": false,
+      "type": "Interim 2026",
+      "pay": "2027-01-15",
+      "note": "Total sekitar Rp21,09 triliun"
+    },
+    {
+      "code": "BMRI",
+      "cum": "2026-12-30",
+      "ex": "2027-01-04",
+      "amt": 129,
+      "estimate": false,
+      "type": "Interim II 2026",
+      "pay": "2027-01-15",
+      "note": "Interim I Rp66 sudah dibayar 2 Okt 2026"
+    },
+    {
+      "code": "IPCM",
+      "cum": "2026-12-30",
+      "ex": "2027-01-04",
+      "amt": 4.4,
+      "estimate": false,
+      "type": "Interim 2026",
+      "pay": "2027-01-15",
+      "note": ""
     }
   ]
 }
